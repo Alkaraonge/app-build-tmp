@@ -1,4 +1,4 @@
-# TV LIVE VIP
+# TV LIVE (2.0)
 
 تطبيق تلفزيون وراديو مباشر — أندرويد (موبايل، تابلت، شاشة BYD DiLink، Android TV).
 

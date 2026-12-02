@@ -9,11 +9,11 @@ https://ava001.xyz/upload/ava.m3u8
 https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
 #EXTINF:-1 tvg-id="kurdsat-news" tvg-logo="https://i.imgur.com/F3XRwkt.png" group-title="كردستان",Kurdsat News
 https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8
-#EXTINF:-1 tvg-id="kurdistan-tv" tvg-logo="https://i.imgur.com/mjQptpc.png" group-title="كردستان",Kurdistan TV
+#EXTINF:-1 tvg-id="kurdistan-tv" tvg-logo="https://i.imgur.com/mjQptpc.png" group-title="كردستان",کوردستان تیڤی
 https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="waar" tvg-logo="https://i.imgur.com/rK0y02d.png" group-title="كردستان",Waar TV
 https://live.kwikmotion.com/waarmedialive/waarmedia.smil/waarmediapublish/waarmedia_source/chunks.m3u8
-#EXTINF:-1 tvg-id="zagros" tvg-logo="https://i.imgur.com/9Mspf32.png" group-title="كردستان",Zagros TV
+#EXTINF:-1 tvg-id="zagros" tvg-logo="https://i.imgur.com/9Mspf32.png" group-title="كردستان",زاكروس
 https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8
 #EXTINF:-1 tvg-id="iraqia-kurdish" tvg-logo="https://gateway.esite-lab.com/file-storage/api/v1/public/uploads/2025/3/8/7a8a2548d8e5850e87066d2e573796189.png" group-title="كردستان",Al Iraqia Kurdish
 https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8
@@ -27,37 +27,37 @@ https://avr.host247.net/live/Mix-kurdy/playlist.m3u8
 https://avr.host247.net/live/emantv/playlist.m3u8
 #EXTINF:-1 tvg-id="afarin-baxcha" tvg-logo="https://afarin.tv/images/baxcha.png" group-title="كردستان",Afarin Baxcha
 https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="iraqia" tvg-logo="https://i.imgur.com/8qQouTW.jpg" group-title="العراق",Al Iraqia
+#EXTINF:-1 tvg-id="iraqia" tvg-logo="https://i.imgur.com/8qQouTW.jpg" group-title="العراق",العراقيّة
 https://imn-live.esite-lab.com/hls/iraqia-general.m3u8
 #EXTINF:-1 tvg-id="iraqia-news" tvg-logo="https://i.imgur.com/feQTXeZ.jpg" group-title="العراق",Al Iraqia News
 https://imn-live.esite-lab.com/hls/iraqia-news.m3u8
-#EXTINF:-1 tvg-id="sumaria" tvg-logo="https://i.imgur.com/2eiGt0r.png" group-title="العراق",Al Sumaria
+#EXTINF:-1 tvg-id="sumaria" tvg-logo="https://i.imgur.com/2eiGt0r.png" group-title="العراق",السومرية
 https://live.kwikmotion.com/alsumariatvlive/sumariamob.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="sharqiya" tvg-logo="https://i.imgur.com/mJIG5IV.png" group-title="العراق",Al Sharqiya
+#EXTINF:-1 tvg-id="sharqiya" tvg-logo="https://i.imgur.com/mJIG5IV.png" group-title="العراق",الشرقية
 https://indexforce.com/tvhighres/mystream/playlist.m3u8
-#EXTINF:-1 tvg-id="sharqiya-news" tvg-logo="https://i.imgur.com/PeAcXB9.png" group-title="العراق",Al Sharqiya News
+#EXTINF:-1 tvg-id="sharqiya-news" tvg-logo="https://i.imgur.com/PeAcXB9.png" group-title="العراق",الشرقية للأخبار
 https://indexforce.com/newshighres/mystream/playlist.m3u8
-#EXTINF:-1 tvg-id="mbc-iraq" tvg-logo="https://i.imgur.com/D0LxiPE.png" group-title="العراق",MBC Iraq
+#EXTINF:-1 tvg-id="mbc-iraq" tvg-logo="https://i.imgur.com/D0LxiPE.png" group-title="العراق",إم بي سي العراق
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
-#EXTINF:-1 tvg-id="dijlah" tvg-logo="https://i.imgur.com/kyzH3G5.png" group-title="العراق",Dijlah TV
+#EXTINF:-1 tvg-id="dijlah" tvg-logo="https://i.imgur.com/kyzH3G5.png" group-title="العراق",دجلة
 https://ghaasiflu.online/Dijlah/index.m3u8
 #EXTINF:-1 tvg-id="utv" tvg-logo="https://i.imgur.com/9qFHjnu.png" group-title="العراق",UTV
 https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8
 #EXTINF:-1 tvg-id="inews" tvg-logo="https://i.imgur.com/9lOuzHQ.png" group-title="العراق",iNEWS
 https://live.i-news.tv/hls/stream.m3u8
-#EXTINF:-1 tvg-id="alrasheed" tvg-logo="https://i.imgur.com/ltyRjPK.png" group-title="العراق",Al Rasheed TV
+#EXTINF:-1 tvg-id="alrasheed" tvg-logo="https://i.imgur.com/ltyRjPK.png" group-title="العراق",الرشيد
 https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8
-#EXTINF:-1 tvg-id="alghadeer" tvg-logo="https://i.imgur.com/YPj6kXq.png" group-title="العراق",Alghadeer TV
+#EXTINF:-1 tvg-id="alghadeer" tvg-logo="https://i.imgur.com/YPj6kXq.png" group-title="العراق",الغدير
 https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8
 #EXTINF:-1 tvg-id="iraq-future" tvg-logo="https://i.imgur.com/Z7woTe5.png" group-title="العراق",Iraq Future
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8
-#EXTINF:-1 tvg-id="alawla" tvg-logo="https://i.imgur.com/3Kv0t3X.png" group-title="العراق",Alawla TV
+#EXTINF:-1 tvg-id="alawla" tvg-logo="https://i.imgur.com/3Kv0t3X.png" group-title="العراق",الاولى العراقية
 https://live.alawla.tv/hls/stream.m3u8
-#EXTINF:-1 tvg-id="aljanoub" tvg-logo="https://i.imgur.com/rxDh6W1.png" group-title="العراق",Al Janoub TV
+#EXTINF:-1 tvg-id="aljanoub" tvg-logo="https://i.imgur.com/rxDh6W1.png" group-title="العراق",الجنوب
 https://live.alissahost.net/hls/test.m3u8
-#EXTINF:-1 tvg-id="samarra" tvg-logo="https://i.imgur.com/7uQoIXi.png" group-title="العراق",Samarra TV
+#EXTINF:-1 tvg-id="samarra" tvg-logo="https://i.imgur.com/7uQoIXi.png" group-title="العراق",سامراء
 https://live.bradosti.net/live/samaraweb_playlist.m3u8
-#EXTINF:-1 tvg-id="shams" tvg-logo="https://www.semakurd.net/sites/default/files/imagecache/400xY/shemis-tv.jpg" group-title="العراق",Shams TV
+#EXTINF:-1 tvg-id="shams" tvg-logo="https://www.semakurd.net/sites/default/files/imagecache/400xY/shemis-tv.jpg" group-title="العراق",شبکه آموزشی شمس
 https://stream.shams.tv/hls/stream.m3u8
 #EXTINF:-1 tvg-id="ishtar" tvg-logo="https://i.imgur.com/qzApokm.png" group-title="العراق",Ishtar TV
 https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
@@ -65,7 +65,7 @@ https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
 https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8
 #EXTINF:-1 tvg-id="farmoda" tvg-logo="https://i.imgur.com/x4KCQlH.png" group-title="كردستان",Farmoda TV
 https://avr.host247.net/live/FarmodaTV/playlist.m3u8
-#EXTINF:-1 tvg-id="amozhgary" tvg-logo="https://i.imgur.com/sseqFsO.png" group-title="كردستان",Amozhgary TV
+#EXTINF:-1 tvg-id="amozhgary" tvg-logo="https://i.imgur.com/sseqFsO.png" group-title="كردستان",کەناڵی ئامۆژگاری
 https://app-live.org/live/3268334b/index.m3u8
 #EXTINF:-1 tvg-id="karbala-quran" tvg-logo="https://i.imgur.com/lqVwrAF.png" group-title="العراق",Al Quran (Karbala)
 https://ktvlive.online/stream/hls/ch1.m3u8
@@ -75,7 +75,7 @@ https://ktvlive.online/stream/hls/ch3.m3u8
 https://live.imamhossaintv.com/live/ih2.m3u8
 #EXTINF:-1 tvg-id="alabbassia" tvg-logo="" group-title="العراق",Alabbassia TV
 https://stream.alabbassia.com/live/alabbassia/index.m3u8
-#EXTINF:-1 tvg-id="alaimma" tvg-logo="https://alaimma.tv/assets/images/logo.png" group-title="العراق",Al-Aimma TV
+#EXTINF:-1 tvg-id="alaimma" tvg-logo="https://alaimma.tv/assets/images/logo.png" group-title="العراق",الائمة
 https://alaimma.tv/live/index.m3u8
 #EXTINF:-1 tvg-id="aljawadain" tvg-logo="https://i.imgur.com/Eo3UYCK.png" group-title="العراق",Al-Jawadain TV
 https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8
@@ -83,31 +83,31 @@ https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8
 https://live.beitolabbas.tv/live/beitolabbastv.m3u8
 #EXTINF:-1 tvg-id="marjaeyat" tvg-logo="https://i.imgur.com/LsYYkUI.png" group-title="العراق",Marjaeyat TV
 https://livefa.marjaeyattv.com/mtv_ar/playlist.m3u8
-#EXTINF:-1 tvg-id="saudiya" tvg-logo="https://i.imgur.com/GRQTndk.png" group-title="السعودية",Al Saudiya
+#EXTINF:-1 tvg-id="saudiya" tvg-logo="https://i.imgur.com/GRQTndk.png" group-title="السعودية",السعودية
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
-#EXTINF:-1 tvg-id="sbc" tvg-logo="https://i.imgur.com/9JSQglj.png" group-title="السعودية",SBC
+#EXTINF:-1 tvg-id="sbc" tvg-logo="https://i.imgur.com/9JSQglj.png" group-title="السعودية",اس بي سي
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8
-#EXTINF:-1 tvg-id="ekhbariya" tvg-logo="https://i.imgur.com/WcRlHQm.png" group-title="السعودية",Al Ekhbariya
+#EXTINF:-1 tvg-id="ekhbariya" tvg-logo="https://i.imgur.com/WcRlHQm.png" group-title="السعودية",السعودية الإخبارية
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
-#EXTINF:-1 tvg-id="saudiya-alaan" tvg-logo="https://i.imgur.com/sEOjApe.png" group-title="السعودية",Al Saudiya Alaan
+#EXTINF:-1 tvg-id="saudiya-alaan" tvg-logo="https://i.imgur.com/sEOjApe.png" group-title="السعودية",السعودية الآن
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8
 #EXTINF:-1 tvg-id="thaqafiya" tvg-logo="https://shahid.mbc.net/mediaObject/55f69983-5b4b-47c7-9c25-06ed5ad860a4?height=auto&width=512&croppingPoint=&version=1&type=jpeg" group-title="السعودية",Saudi Thaqafiya
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8
-#EXTINF:-1 tvg-id="asharq-discovery" tvg-logo="https://i.imgur.com/Czxi7yk.png" group-title="السعودية",Asharq Discovery
+#EXTINF:-1 tvg-id="asharq-discovery" tvg-logo="https://i.imgur.com/Czxi7yk.png" group-title="السعودية",الشرق ديسكفري
 https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="asharq-documentary" tvg-logo="https://i.imgur.com/v6VsFEt.png" group-title="السعودية",Asharq Documentary
+#EXTINF:-1 tvg-id="asharq-documentary" tvg-logo="https://i.imgur.com/v6VsFEt.png" group-title="السعودية",الشرق الوثائقية
 https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="mbc-plus-drama" tvg-logo="https://i.imgur.com/lxWdjXG.png" group-title="السعودية",MBC+ Drama
+#EXTINF:-1 tvg-id="mbc-plus-drama" tvg-logo="https://i.imgur.com/lxWdjXG.png" group-title="السعودية",إم بي سي دراما
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
-#EXTINF:-1 tvg-id="maraya" tvg-logo="https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png" group-title="السعودية",Maraya
+#EXTINF:-1 tvg-id="maraya" tvg-logo="https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png" group-title="السعودية",مرايا‎
 https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
-#EXTINF:-1 tvg-id="bab-al-hara" tvg-logo="https://i.imgur.com/QtlnZbq.png" group-title="السعودية",Bab Al Hara
+#EXTINF:-1 tvg-id="bab-al-hara" tvg-logo="https://i.imgur.com/QtlnZbq.png" group-title="السعودية",باب الحارة
 https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
-#EXTINF:-1 tvg-id="aflam" tvg-logo="https://i.imgur.com/cTLj7Yt.png" group-title="السعودية",Aflam
+#EXTINF:-1 tvg-id="aflam" tvg-logo="https://i.imgur.com/cTLj7Yt.png" group-title="السعودية",أفلام
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
 #EXTINF:-1 tvg-id="movies-action" tvg-logo="https://i.imgur.com/NIVhISa.png" group-title="السعودية",Movies Action
 https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
-#EXTINF:-1 tvg-id="tarab" tvg-logo="https://assets.mbcmood.com/channels/1738059679TARAB_Logo.png" group-title="السعودية",Tarab
+#EXTINF:-1 tvg-id="tarab" tvg-logo="https://assets.mbcmood.com/channels/1738059679TARAB_Logo.png" group-title="السعودية",طرب
 https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8
 #EXTINF:-1 tvg-id="mbc-mood" tvg-logo="https://shahid.mbc.net/mediaObject/c2b6a882-458b-446e-b0fe-f97f7992149a?height=auto&width=144&croppingPoint=&version=1&type=png" group-title="السعودية",MBC Mood
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8
@@ -119,31 +119,31 @@ https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8
 #EXTINF:-1 tvg-id="iqraa-quran" tvg-logo="https://i.imgur.com/HPVsIa4.png" group-title="السعودية",Iqraa Quran
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
-#EXTINF:-1 tvg-id="saudi-quran-radio" tvg-logo="https://aloula.faulio.com/storage/mediagallery/14/da/fullhd_823bc2fe722ede75410492d57fd6c201208b4224.png" group-title="السعودية",Holy Quran Radio
+#EXTINF:-1 tvg-id="saudi-quran-radio" tvg-logo="https://aloula.faulio.com/storage/mediagallery/14/da/fullhd_823bc2fe722ede75410492d57fd6c201208b4224.png" group-title="السعودية",إذاعة القرآن الكريم
 https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
-#EXTINF:-1 tvg-id="mbc1" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="الإمارات",MBC 1
+#EXTINF:-1 tvg-id="mbc1" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="الإمارات",ام بي سي 1
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8
-#EXTINF:-1 tvg-id="mbc4" tvg-logo="https://i.imgur.com/BcXASJp.png" group-title="الإمارات",MBC 4
+#EXTINF:-1 tvg-id="mbc4" tvg-logo="https://i.imgur.com/BcXASJp.png" group-title="الإمارات",ام بي سي 4
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8
 #EXTINF:-1 tvg-id="mbc5" tvg-logo="https://i.imgur.com/fRWaDyF.png" group-title="الإمارات",MBC 5
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
-#EXTINF:-1 tvg-id="mbc-drama" tvg-logo="https://i.imgur.com/g5PWnqp.png" group-title="الإمارات",MBC Drama
+#EXTINF:-1 tvg-id="mbc-drama" tvg-logo="https://i.imgur.com/g5PWnqp.png" group-title="الإمارات",إم بي سي دراما
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8
-#EXTINF:-1 tvg-id="sharjah" tvg-logo="https://i.imgur.com/Oz2bPOt.png" group-title="الإمارات",Sharjah TV
+#EXTINF:-1 tvg-id="sharjah" tvg-logo="https://i.imgur.com/Oz2bPOt.png" group-title="الإمارات",الشارقة تي في
 https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ajman" tvg-logo="https://i.imgur.com/hVNIwgE.png" group-title="الإمارات",Ajman TV
+#EXTINF:-1 tvg-id="ajman" tvg-logo="https://i.imgur.com/hVNIwgE.png" group-title="الإمارات",قــنــاة عـجـمـان
 https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="alwousta" tvg-logo="https://i.imgur.com/zgMqQPQ.png" group-title="الإمارات",Al Wousta
 https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="arabiya-business" tvg-logo="https://shahid.mbc.net/mediaObject/73142189-aeca-4f65-8977-d769c91e2573?height=auto&width=600&croppingPoint=&version=1&type=png" group-title="الإمارات",Al Arabiya Business
+#EXTINF:-1 tvg-id="arabiya-business" tvg-logo="https://shahid.mbc.net/mediaObject/73142189-aeca-4f65-8977-d769c91e2573?height=auto&width=600&croppingPoint=&version=1&type=png" group-title="الإمارات",العربية أسواق
 https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="cnbc-arabiya" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/CNBC_Arabia_2025.svg/960px-CNBC_Arabia_2025.svg.png" group-title="الإمارات",CNBC Arabiya
+#EXTINF:-1 tvg-id="cnbc-arabiya" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/CNBC_Arabia_2025.svg/960px-CNBC_Arabia_2025.svg.png" group-title="الإمارات",CNBC عربية
 https://cnbc-live.akamaized.net/cnbc/master.m3u8
-#EXTINF:-1 tvg-id="ktv1" tvg-logo="https://i.imgur.com/kG0d8Ay.png" group-title="الكويت",KTV 1
+#EXTINF:-1 tvg-id="ktv1" tvg-logo="https://i.imgur.com/kG0d8Ay.png" group-title="الكويت",دولة الكويت - الأولى
 https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="ktv2" tvg-logo="https://i.imgur.com/hB57mNh.png" group-title="الكويت",KTV 2
+#EXTINF:-1 tvg-id="ktv2" tvg-logo="https://i.imgur.com/hB57mNh.png" group-title="الكويت",دولة الكويت - الثانية
 https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="ktv-news" tvg-logo="https://i.imgur.com/erZ0Ol1.png" group-title="الكويت",KTV News
+#EXTINF:-1 tvg-id="ktv-news" tvg-logo="https://i.imgur.com/erZ0Ol1.png" group-title="الكويت",كويت الأخبار
 https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="ktv-arabe" tvg-logo="https://i.imgur.com/jg3VAxO.png" group-title="الكويت",KTV Arabe
 https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8
@@ -175,47 +175,47 @@ https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
 #EXTINF:-1 tvg-id="bahrain-quran" tvg-logo="https://i.imgur.com/er5hOK4.png" group-title="البحرين",Bahrain Quran
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8
-#EXTINF:-1 tvg-id="oman-tv" tvg-logo="https://i.imgur.com/rBftT9x.png" group-title="عُمان",Oman TV
+#EXTINF:-1 tvg-id="oman-tv" tvg-logo="https://i.imgur.com/rBftT9x.png" group-title="عُمان",عُمان تي في
 https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="oman-mubashir" tvg-logo="https://i.imgur.com/UkQTR5b.png" group-title="عُمان",Oman TV Mubashir
+#EXTINF:-1 tvg-id="oman-mubashir" tvg-logo="https://i.imgur.com/UkQTR5b.png" group-title="عُمان",عُمان
 https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="oman-cultural" tvg-logo="https://i.imgur.com/b38wNPK.png" group-title="عُمان",Oman TV Cultural
+#EXTINF:-1 tvg-id="oman-cultural" tvg-logo="https://i.imgur.com/b38wNPK.png" group-title="عُمان",القناة الثقافية
 https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="oman-sports" tvg-logo="https://i.imgur.com/1omi7p8.png" group-title="عُمان",Oman Sports
 https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="alistiqama" tvg-logo="https://i.imgur.com/2FPtYZr.png" group-title="عُمان",Alistiqama TV
+#EXTINF:-1 tvg-id="alistiqama" tvg-logo="https://i.imgur.com/2FPtYZr.png" group-title="عُمان",الاستقامة
 https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8
-#EXTINF:-1 tvg-id="jordan-tv" tvg-logo="https://i.imgur.com/0XozB5N.png" group-title="الأردن",Jordan TV
+#EXTINF:-1 tvg-id="jordan-tv" tvg-logo="https://i.imgur.com/0XozB5N.png" group-title="الأردن",الأردني تي في
 https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8
-#EXTINF:-1 tvg-id="roya" tvg-logo="https://i.imgur.com/WX80rty.png" group-title="الأردن",Roya TV
+#EXTINF:-1 tvg-id="roya" tvg-logo="https://i.imgur.com/WX80rty.png" group-title="الأردن",رؤيا تي في
 https://live.kwikmotion.com/royatvpublic/royatv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="amman-tv" tvg-logo="https://i.imgur.com/5l7kw0b.png" group-title="الأردن",Amman TV
+#EXTINF:-1 tvg-id="amman-tv" tvg-logo="https://i.imgur.com/5l7kw0b.png" group-title="الأردن",تلفزيون عمّان
 https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8
-#EXTINF:-1 tvg-id="altaghier" tvg-logo="https://i.imgur.com/YTyCBvB.png" group-title="الأردن",Altaghier TV
+#EXTINF:-1 tvg-id="altaghier" tvg-logo="https://i.imgur.com/YTyCBvB.png" group-title="الأردن",التغيير
 https://jmc-live.ercdn.net/altaghier/altaghier.m3u8
 #EXTINF:-1 tvg-id="jordan-drama" tvg-logo="https://i.imgur.com/gvIAEsJ.png" group-title="الأردن",Jordan Drama
 https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8
 #EXTINF:-1 tvg-id="jordan-comedy" tvg-logo="https://i.imgur.com/DuwwoO2.png" group-title="الأردن",Jordan Comedy
 https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8
-#EXTINF:-1 tvg-id="mbc-masr" tvg-logo="https://i.imgur.com/o2elx0u.png" group-title="مصر",MBC Masr
+#EXTINF:-1 tvg-id="mbc-masr" tvg-logo="https://i.imgur.com/o2elx0u.png" group-title="مصر",إم بي سي مصر
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
-#EXTINF:-1 tvg-id="mbc-masr2" tvg-logo="https://i.imgur.com/KHo7Gtn.png" group-title="مصر",MBC Masr 2
+#EXTINF:-1 tvg-id="mbc-masr2" tvg-logo="https://i.imgur.com/KHo7Gtn.png" group-title="مصر",إم بي سي مصر 2
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
-#EXTINF:-1 tvg-id="mbc-masr-drama" tvg-logo="https://media0070.elcinema.com/tvguide/1399_1.png" group-title="مصر",MBC Masr Drama
+#EXTINF:-1 tvg-id="mbc-masr-drama" tvg-logo="https://media0070.elcinema.com/tvguide/1399_1.png" group-title="مصر",إم بي سي مصر دراما
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
 #EXTINF:-1 tvg-id="watan" tvg-logo="https://i.imgur.com/pZyKaUH.png" group-title="مصر",Watan TV
 https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
 #EXTINF:-1 tvg-id="mtv-lebanon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/Murr_tv.png" group-title="لبنان",MTV Lebanon
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
-#EXTINF:-1 tvg-id="future-tv" tvg-logo="https://i.imgur.com/OaqEpwe.png" group-title="لبنان",Future TV
+#EXTINF:-1 tvg-id="future-tv" tvg-logo="https://i.imgur.com/OaqEpwe.png" group-title="لبنان",تلفزيون المستقبل
 https://live.kwikmotion.com/futurelive/ftv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="otv" tvg-logo="https://i.imgur.com/toxFMeY.png" group-title="لبنان",OTV
+#EXTINF:-1 tvg-id="otv" tvg-logo="https://i.imgur.com/toxFMeY.png" group-title="لبنان",أو تي في
 https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="almayadeen" tvg-logo="https://i.imgur.com/GtQOKeW.png" group-title="لبنان",Al Mayadeen
 https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="red-tv" tvg-logo="https://i.imgur.com/bWwY885.png" group-title="لبنان",Red TV
 https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="vdl" tvg-logo="https://i.imgur.com/f8WcqRY.png" group-title="لبنان",Voice of Lebanon
+#EXTINF:-1 tvg-id="vdl" tvg-logo="https://i.imgur.com/f8WcqRY.png" group-title="لبنان",صوت لبنان
 https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="lana" tvg-logo="https://i.imgur.com/xPoycVY.png" group-title="لبنان",Lana TV
 https://cdn.streamlane.tv/hls/ltv/master.m3u8
@@ -225,29 +225,29 @@ https://cdn.streamlane.tv/hls/aghanitv/index.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
 #EXTINF:-1 tvg-id="syria-tv" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" group-title="سوريا",Syria TV
 https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
-#EXTINF:-1 tvg-id="althania" tvg-logo="https://www.althania.tv/themes/custom/althania/assets/images/stv-logo.svg" group-title="سوريا",Althania
+#EXTINF:-1 tvg-id="althania" tvg-logo="https://www.althania.tv/themes/custom/althania/assets/images/stv-logo.svg" group-title="سوريا",الثانية
 https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="halab-today" tvg-logo="https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png" group-title="سوريا",Halab Today
 https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="prime-syria" tvg-logo="https://prime1tv.com/wp-content/uploads/2025/12/7-1.png" group-title="سوريا",Prime
+#EXTINF:-1 tvg-id="prime-syria" tvg-logo="https://prime1tv.com/wp-content/uploads/2025/12/7-1.png" group-title="سوريا",برايم
 https://cdn.bestream.io/prime/prime.m3u8
 #EXTINF:-1 tvg-id="rojava" tvg-logo="https://i.imgur.com/42noysO.png" group-title="سوريا",Rojava TV
 https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8
 #EXTINF:-1 tvg-id="ronahi" tvg-logo="https://i.imgur.com/JSvJpD8.png" group-title="سوريا",Ronahi TV
 https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8
-#EXTINF:-1 tvg-id="welat-tv" tvg-logo="https://avatars.githubusercontent.com/u/213803648?s=400&u=e27c09d39f813b9698de9c6559cbf7f196bf6fce&v=4" group-title="سوريا",Welat TV
+#EXTINF:-1 tvg-id="welat-tv" tvg-logo="https://avatars.githubusercontent.com/u/213803648?s=400&u=e27c09d39f813b9698de9c6559cbf7f196bf6fce&v=4" group-title="سوريا",ولات
 https://stream.badinan.xyz/welat/tv/playlist.m3u8
-#EXTINF:-1 tvg-id="aljazeera" tvg-logo="https://i.imgur.com/7bRVpnu.png" group-title="الأخبار",Al Jazeera
+#EXTINF:-1 tvg-id="aljazeera" tvg-logo="https://i.imgur.com/7bRVpnu.png" group-title="الأخبار",الجزيرة‎
 https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8
-#EXTINF:-1 tvg-id="aljazeera-mubasher" tvg-logo="https://i.imgur.com/X80DQvF.png" group-title="الأخبار",Al Jazeera Mubasher
+#EXTINF:-1 tvg-id="aljazeera-mubasher" tvg-logo="https://i.imgur.com/X80DQvF.png" group-title="الأخبار",الجزيرة
 https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8
-#EXTINF:-1 tvg-id="alarabiya" tvg-logo="https://shahid.mbc.net/mediaObject/a4c125db-ede8-4970-9eed-963948c78651?height=auto&width=512&croppingPoint=&version=1&type=png" group-title="الأخبار",Al Arabiya
+#EXTINF:-1 tvg-id="alarabiya" tvg-logo="https://shahid.mbc.net/mediaObject/a4c125db-ede8-4970-9eed-963948c78651?height=auto&width=512&croppingPoint=&version=1&type=png" group-title="الأخبار",العربية
 https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="alhadath" tvg-logo="https://i.imgur.com/De4SEWE.png" group-title="الأخبار",Al Hadath
+#EXTINF:-1 tvg-id="alhadath" tvg-logo="https://i.imgur.com/De4SEWE.png" group-title="الأخبار",الحدث
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8
-#EXTINF:-1 tvg-id="skynews-arabia" tvg-logo="https://i.imgur.com/SvjU4h6.png" group-title="الأخبار",Sky News Arabia
+#EXTINF:-1 tvg-id="skynews-arabia" tvg-logo="https://i.imgur.com/SvjU4h6.png" group-title="الأخبار",سكاي نيوز عربية
 https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8
-#EXTINF:-1 tvg-id="asharq-news" tvg-logo="https://i.imgur.com/bqRC3sl.png" group-title="الأخبار",Asharq News
+#EXTINF:-1 tvg-id="asharq-news" tvg-logo="https://i.imgur.com/bqRC3sl.png" group-title="الأخبار",الشرق للأخبار
 https://live-news.asharq.com/asharq.m3u8
 #EXTINF:-1 tvg-id="alaraby" tvg-logo="https://i.imgur.com/YMqWEe4.png" group-title="الأخبار",Al Araby
 https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8
@@ -263,7 +263,7 @@ https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="trt-kurdi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png" group-title="كردستان",TRT Kurdî
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="afarin" tvg-logo="https://i.imgur.com/6MnXD7g.png" group-title="العراق",Afarin TV
+#EXTINF:-1 tvg-id="afarin" tvg-logo="https://i.imgur.com/6MnXD7g.png" group-title="العراق",ئافەرین
 https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="iraqia-sport" tvg-logo="https://i.imgur.com/DrrlxTO.png" group-title="العراق",Al Iraqia Sport
 https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
@@ -273,13 +273,13 @@ https://mediaserver.abnvideos.com/streams/abnsat.m3u8
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000.m3u8
 #EXTINF:-1 tvg-id="alwesam" tvg-logo="https://i.imgur.com/rtqVAxf.png" group-title="السعودية",Al Wesam TV
 https://stream.addresses-sat.com/Alwesam/index.m3u8
-#EXTINF:-1 tvg-id="fairuz" tvg-logo="https://shahid.mbc.net/mediaObject/f809d51c-e83d-43c9-8236-78731c2216ad?type=png" group-title="السعودية",Fairuz
+#EXTINF:-1 tvg-id="fairuz" tvg-logo="https://shahid.mbc.net/mediaObject/f809d51c-e83d-43c9-8236-78731c2216ad?type=png" group-title="السعودية",فيروز
 https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8
-#EXTINF:-1 tvg-id="majid-al-mohandis" tvg-logo="https://i.discogs.com/Fk9Bm8gTYJYeVXIJKX-EOGmYQ90sVQPtkIW5ZK4fydo/rs:fit/g:sm/q:90/h:372/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2OTY4/MzMtMTU2ODk0NjI5/MC01Njk2LmpwZWc.jpeg" group-title="السعودية",Majid Al Mohandis
+#EXTINF:-1 tvg-id="majid-al-mohandis" tvg-logo="https://i.discogs.com/Fk9Bm8gTYJYeVXIJKX-EOGmYQ90sVQPtkIW5ZK4fydo/rs:fit/g:sm/q:90/h:372/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2OTY4/MzMtMTU2ODk0NjI5/MC01Njk2LmpwZWc.jpeg" group-title="السعودية",ماجد المهندس
 https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8
 #EXTINF:-1 tvg-id="movies-thriller" tvg-logo="https://i.imgur.com/JWihdcl.png" group-title="السعودية",Movies Thriller
 https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
-#EXTINF:-1 tvg-id="rabeh-saqer" tvg-logo="https://shahid.mbc.net/mediaObject/b98b0635-c8ed-4a7c-9efa-5856e278f54b?type=png" group-title="السعودية",Rabeh Saqer
+#EXTINF:-1 tvg-id="rabeh-saqer" tvg-logo="https://shahid.mbc.net/mediaObject/b98b0635-c8ed-4a7c-9efa-5856e278f54b?type=png" group-title="السعودية",رابح صقر
 https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8
 #EXTINF:-1 tvg-id="thikrayat" tvg-logo="https://i.imgur.com/AKa1X9d.png" group-title="السعودية",Thikrayat
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8
@@ -299,11 +299,11 @@ https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8
 #EXTINF:-1 tvg-id="jordan-sport" tvg-logo="https://i.imgur.com/2EmrZPQ.png" group-title="الأردن",Jordan Sport
 https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8
-#EXTINF:-1 tvg-id="masriyah" tvg-logo="https://i.imgur.com/wTeOM2J.png" group-title="مصر",Al Masriyah
+#EXTINF:-1 tvg-id="masriyah" tvg-logo="https://i.imgur.com/wTeOM2J.png" group-title="مصر",المصرية
 http://185.9.2.18/chid_247/index.m3u8
-#EXTINF:-1 tvg-id="aljadeed" tvg-logo="https://i.imgur.com/CfxR8o3.png" group-title="لبنان",Al Jadeed
+#EXTINF:-1 tvg-id="aljadeed" tvg-logo="https://i.imgur.com/CfxR8o3.png" group-title="لبنان",الجديد
 http://185.9.2.18/chid_391/mono.m3u8
-#EXTINF:-1 tvg-id="arabica" tvg-logo="https://i.imgur.com/sTOoDy1.png" group-title="لبنان",Arabica TV
+#EXTINF:-1 tvg-id="arabica" tvg-logo="https://i.imgur.com/sTOoDy1.png" group-title="لبنان",أرابيكا‎
 http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8
 #EXTINF:-1 tvg-id="lbci" tvg-logo="https://i.imgur.com/h26xtUv.png" group-title="لبنان",LBCI
 http://185.9.2.18/chid_521/index.m3u8
@@ -311,19 +311,19 @@ http://185.9.2.18/chid_521/index.m3u8
 https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8
 #EXTINF:-1 tvg-id="tele-liban" tvg-logo="https://i.imgur.com/5VPYxJi.png" group-title="لبنان",Télé Liban
 https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8
-#EXTINF:-1 tvg-id="noursat" tvg-logo="https://i.imgur.com/6Zs5rx4.png" group-title="لبنان",Noursat
+#EXTINF:-1 tvg-id="noursat" tvg-logo="https://i.imgur.com/6Zs5rx4.png" group-title="لبنان",نورسات
 https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="alikhbaria" tvg-logo="https://alikhbariah.com/wp-content/themes/alekhbariah-custom-theme/img/logo.webp" group-title="سوريا",Al Ikhbariya Syria
 http://185.9.2.18/chid_423/index.m3u8
-#EXTINF:-1 tvg-id="alarabiya-programs" tvg-logo="https://i.imgur.com/Hoc3cfO.png" group-title="الأخبار",Al Arabiya Programs
+#EXTINF:-1 tvg-id="alarabiya-programs" tvg-logo="https://i.imgur.com/Hoc3cfO.png" group-title="الأخبار",العربية برامج
 https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="aljazeera-doc" tvg-logo="https://i.imgur.com/5dNJlLo.png" group-title="الأخبار",Al Jazeera Documentary
+#EXTINF:-1 tvg-id="aljazeera-doc" tvg-logo="https://i.imgur.com/5dNJlLo.png" group-title="الأخبار",الجزيرة الوثائقية
 https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
-#EXTINF:-1 tvg-id="afaq-tv" tvg-logo="https://i.imgur.com/t7CaTu3.png" group-title="العراق",Afaq TV
+#EXTINF:-1 tvg-id="afaq-tv" tvg-logo="https://i.imgur.com/t7CaTu3.png" group-title="العراق",آفاق
 https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8
 #EXTINF:-1 tvg-id="al-rafidain" tvg-logo="https://i.imgur.com/rjXDCN5.png" group-title="العراق",Al Rafidain
 https://arrafidain.tvplayer.online/arrafidaintv/source/playlist.m3u8
-#EXTINF:-1 tvg-id="al-naeem-tv" tvg-logo="https://i.imgur.com/JyWjfIB.png" group-title="العراق",Al-Naeem TV
+#EXTINF:-1 tvg-id="al-naeem-tv" tvg-logo="https://i.imgur.com/JyWjfIB.png" group-title="العراق",النعيم
 http://37.238.136.61/hls/stream.m3u8
 #EXTINF:-1 tvg-id="althaqalayn-tv" tvg-logo="https://i.imgur.com/u02FSgI.png" group-title="العراق",Althaqalayn TV
 http://62.60.207.173:8080/hls/thaqalayn/index.m3u8
@@ -359,7 +359,7 @@ https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8
 https://zindisorani.zaroktv.com.tr/hls/stream.m3u8
 #EXTINF:-1 tvg-id="3-16-channel" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/3.16%20Channel.jpeg" group-title="السعودية",3.16 Channel
 https://316hls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="abdulmajeed-abdullah" tvg-logo="https://assets.mbcmood.com/channels/1720184087Abdullah%20Majeed%20Abdullah%20banner.png" group-title="السعودية",Abdulmajeed Abdullah
+#EXTINF:-1 tvg-id="abdulmajeed-abdullah" tvg-logo="https://assets.mbcmood.com/channels/1720184087Abdullah%20Majeed%20Abdullah%20banner.png" group-title="السعودية",عبدالمجيد عبدالله
 https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8
 #EXTINF:-1 tvg-id="al-arabiya-al-hadath" tvg-logo="https://i.imgur.com/De4SEWE.png" group-title="السعودية",Al Arabiya Al Hadath
 https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
@@ -367,13 +367,13 @@ https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
 https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="al-hadath-tv" tvg-logo="https://i.imgur.com/De4SEWE.png" group-title="السعودية",Al Hadath TV
 https://live.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="al-riyadh-radio" tvg-logo="https://aloula.faulio.com/storage/mediagallery/37/1a/fullhd_399eddcc4305f34f41c7fab24c3518fab5d55d97.png" group-title="السعودية",Al Riyadh Radio
+#EXTINF:-1 tvg-id="al-riyadh-radio" tvg-logo="https://aloula.faulio.com/storage/mediagallery/37/1a/fullhd_399eddcc4305f34f41c7fab24c3518fab5d55d97.png" group-title="السعودية",إذاعة الرياض
 https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8
-#EXTINF:-1 tvg-id="alkhuzama-radio" tvg-logo="https://shahid.mbc.net/mediaObject/61010cbc-91c5-4ce1-94a4-ed40adadb97b" group-title="السعودية",Alkhuzama Radio
+#EXTINF:-1 tvg-id="alkhuzama-radio" tvg-logo="https://shahid.mbc.net/mediaObject/61010cbc-91c5-4ce1-94a4-ed40adadb97b" group-title="السعودية",خزامى راديو
 https://live.kwikmotion.com/sbrksakhuzamaradiolive/srpkhuzama/playlist.m3u8
-#EXTINF:-1 tvg-id="asharq-radio" tvg-logo="https://i.imgur.com/M6K8cD3.jpeg" group-title="السعودية",Asharq Radio
+#EXTINF:-1 tvg-id="asharq-radio" tvg-logo="https://i.imgur.com/M6K8cD3.jpeg" group-title="السعودية",الشرق راديو
 https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8
-#EXTINF:-1 tvg-id="atfal-mawaheb-tv" tvg-logo="https://i.imgur.com/Y2BqP9m.png" group-title="السعودية",Atfal & Mawaheb TV
+#EXTINF:-1 tvg-id="atfal-mawaheb-tv" tvg-logo="https://i.imgur.com/Y2BqP9m.png" group-title="السعودية",أطفال ومواهب
 https://5d658d7e9f562.streamlock.net/atfal1.com/atfal2/playlist.m3u8
 #EXTINF:-1 tvg-id="big-time-plus" tvg-logo="https://shahid.mbc.net/mediaObject/4e042cb6-500b-4e4c-a8ca-21a5a7a7a71b" group-title="السعودية",Big Time Plus
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8
@@ -383,27 +383,27 @@ https://stream.cisk.tech/drpal/index.m3u8
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
 #EXTINF:-1 tvg-id="jeddah-radio" tvg-logo="https://aloula.faulio.com/storage/mediagallery/bd/f5/fullhd_527bf54a5adb56ac17f572ac2cd0801304db3baf.png" group-title="السعودية",Jeddah Radio
 https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8
-#EXTINF:-1 tvg-id="lbc" tvg-logo="https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402500.webp" group-title="السعودية",LBC
+#EXTINF:-1 tvg-id="lbc" tvg-logo="https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402500.webp" group-title="السعودية",إل بي سي
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lbc_sat/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="mbc-loud" tvg-logo="https://i.imgur.com/mptwwLs.png" group-title="السعودية",MBC Loud
 https://radio-loud-fm.mbc.net/radio-loud-fm_1.m3u8
-#EXTINF:-1 tvg-id="mohammed-abdo" tvg-logo="https://assets.mbcmood.com/channels/1720184012Mohammed%20Abdo%20banner.png" group-title="السعودية",Mohammed Abdo
+#EXTINF:-1 tvg-id="mohammed-abdo" tvg-logo="https://assets.mbcmood.com/channels/1720184012Mohammed%20Abdo%20banner.png" group-title="السعودية",محمد عبده
 https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8
 #EXTINF:-1 tvg-id="nidae-alislam-radio" tvg-logo="https://aloula.faulio.com/storage/mediagallery/0f/c5/fullhd_5da380cdfc304fd7d4672a83aeb6c62bc1d3d3e8.png" group-title="السعودية",Nidae AlIslam Radio
 https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8
 #EXTINF:-1 tvg-id="panorama-fm" tvg-logo="https://i.imgur.com/JkDD3bK.png" group-title="السعودية",Panorama FM
 https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index.m3u8
-#EXTINF:-1 tvg-id="rashid-almajed" tvg-logo="https://assets.mbcmood.com/channels/1720177618Rashid%20AlMajed.webp" group-title="السعودية",Rashid AlMajed
+#EXTINF:-1 tvg-id="rashid-almajed" tvg-logo="https://assets.mbcmood.com/channels/1720177618Rashid%20AlMajed.webp" group-title="السعودية",راشد الماجد
 https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8
-#EXTINF:-1 tvg-id="rotana-classic" tvg-logo="https://i.imgur.com/pMMUvkt.png" group-title="السعودية",Rotana Classic
+#EXTINF:-1 tvg-id="rotana-classic" tvg-logo="https://i.imgur.com/pMMUvkt.png" group-title="السعودية",روتانا كلاسيك
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="rotana-clip" tvg-logo="https://i.imgur.com/nhREk0o.png" group-title="السعودية",Rotana Clip
+#EXTINF:-1 tvg-id="rotana-clip" tvg-logo="https://i.imgur.com/nhREk0o.png" group-title="السعودية",روتانا كليب
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="rotana-music" tvg-logo="https://i.imgur.com/2zFQbQi.png" group-title="السعودية",Rotana Music
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="saudia-radio" tvg-logo="https://aloula.faulio.com/storage/mediagallery/32/f9/fullhd_4c7e170fe0169d36ed17d45a645d4e69fb961793.png" group-title="السعودية",Saudia Radio
 https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8
-#EXTINF:-1 tvg-id="al-mashhad" tvg-logo="https://i.imgur.com/6G6fxs5.png" group-title="الإمارات",Al Mashhad
+#EXTINF:-1 tvg-id="al-mashhad" tvg-logo="https://i.imgur.com/6G6fxs5.png" group-title="الإمارات",المشهد
 https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]
 #EXTINF:-1 tvg-id="al-qamar-tv" tvg-logo="https://i.imgur.com/zkBT0C8.png" group-title="الإمارات",Al Qamar TV
 https://streamer3.premio.link/alqamar/playlist.m3u8
@@ -411,7 +411,7 @@ https://streamer3.premio.link/alqamar/playlist.m3u8
 https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="al-yaum-tv" tvg-logo="https://i.imgur.com/rBixF3P.png" group-title="الإمارات",Al Yaum TV
 https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8
-#EXTINF:-1 tvg-id="fujairah-tv" tvg-logo="https://i.imgur.com/D2tOhbE.png" group-title="الإمارات",Fujairah TV
+#EXTINF:-1 tvg-id="fujairah-tv" tvg-logo="https://i.imgur.com/D2tOhbE.png" group-title="الإمارات",الفجيرة
 https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="mbc-fm" tvg-logo="https://i.imgur.com/lF8UxvR.png" group-title="الإمارات",MBC FM
 https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/index.m3u8
@@ -431,13 +431,13 @@ https://dzkyvlfyge.erbvr.com/PeaceTvEnglish/index.m3u8
 https://dzkyvlfyge.erbvr.com/PeaceTvUrdu/index.m3u8
 #EXTINF:-1 tvg-id="pulse95-radio" tvg-logo="https://maraya.faulio.com/storage/mediagallery/60/26/fullhd_d5c3c81b0562a76bc63f073a5e0947f309b0215b.png" group-title="الإمارات",Pulse95 Radio
 https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8
-#EXTINF:-1 tvg-id="sharjah-radio" tvg-logo="https://i.imgur.com/q7GGALe.png" group-title="الإمارات",Sharjah Radio
+#EXTINF:-1 tvg-id="sharjah-radio" tvg-logo="https://i.imgur.com/q7GGALe.png" group-title="الإمارات",الشارقة راديو
 https://svs.itworkscdn.net/smcradiolive/smcradiolive/playlist.m3u8
 #EXTINF:-1 tvg-id="sharjah-radio-quran" tvg-logo="https://i.imgur.com/MxZlOvc.png" group-title="الإمارات",Sharjah Radio Quran
 https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8
 #EXTINF:-1 tvg-id="star-world-middle-east" tvg-logo="https://i.imgur.com/TD8d1eQ.png" group-title="الإمارات",Star World Middle East
 http://85.237.89.159:3342/ar-s/STAR-World-HD/index.m3u8
-#EXTINF:-1 tvg-id="watar-radio" tvg-logo="https://maraya.faulio.com/storage/mediagallery/33/d7/fullhd_b25ca838c984b6ee2a9a254560f1e7bc1b04aa33.png" group-title="الإمارات",Watar Radio
+#EXTINF:-1 tvg-id="watar-radio" tvg-logo="https://maraya.faulio.com/storage/mediagallery/33/d7/fullhd_b25ca838c984b6ee2a9a254560f1e7bc1b04aa33.png" group-title="الإمارات",وتر راديو
 https://svs.itworkscdn.net/smcwatarlive/smcwatar/playlist.m3u8
 #EXTINF:-1 tvg-id="aghapy-tv" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg" group-title="مصر",Aghapy TV
 https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
@@ -447,15 +447,15 @@ https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8
 https://ctv.icopts.app/CTV/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="el-radio-9090-fm" tvg-logo="https://www.9090.fm/images/logo.png" group-title="مصر",El Radio 9090 FM
 https://9090video.mobtada.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="elsharq-tv" tvg-logo="https://i.imgur.com/8vmfZb5.png" group-title="مصر",Elsharq TV
+#EXTINF:-1 tvg-id="elsharq-tv" tvg-logo="https://i.imgur.com/8vmfZb5.png" group-title="مصر",الشرق
 https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8
 #EXTINF:-1 tvg-id="huda-tv" tvg-logo="https://i.imgur.com/1UUjU26.png" group-title="مصر",Huda TV
 https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
 #EXTINF:-1 tvg-id="hya-tv" tvg-logo="https://i.imgur.com/XjBIi0e.png" group-title="مصر",Hya TV
 https://freem3u.xyz/api/live/play.m3u8?vid=187
-#EXTINF:-1 tvg-id="koogi-tv" tvg-logo="https://i.imgur.com/zojMTP9.png" group-title="مصر",Koogi TV
+#EXTINF:-1 tvg-id="koogi-tv" tvg-logo="https://i.imgur.com/zojMTP9.png" group-title="مصر",كوجى
 https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="mazzika" tvg-logo="https://i.imgur.com/P7PUHIx.png" group-title="مصر",Mazzika
+#EXTINF:-1 tvg-id="mazzika" tvg-logo="https://i.imgur.com/P7PUHIx.png" group-title="مصر",مزيكا
 http://149.100.11.235:8080/Mazzika/index.m3u8
 #EXTINF:-1 tvg-id="mbc-1-egypt" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="مصر",MBC 1 Egypt
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
@@ -469,11 +469,11 @@ https://ch14.tv/live/ch4teendoc/playlist.m3u8
 https://ffs.gulfsat.com/Marina-TV-HD/index.m3u8
 #EXTINF:-1 tvg-id="ritmu-tv" tvg-logo="https://play-lh.googleusercontent.com/aO-2614npPjbJny21ljgGDRqfixPUG39uLfXwG-xX6fd2y5sxjp_SR6ty92d9l08yt10" group-title="الكويت",Ritmu TV
 https://659605a54e9a6.streamlock.net:8443/live/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="al-araby-tv" tvg-logo="https://i.imgur.com/YMqWEe4.png" group-title="قطر",Al Araby TV
+#EXTINF:-1 tvg-id="al-araby-tv" tvg-logo="https://i.imgur.com/YMqWEe4.png" group-title="قطر",العربي
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5616
-#EXTINF:-1 tvg-id="al-araby-tv-2" tvg-logo="https://i.imgur.com/Gp5mNea.png" group-title="قطر",Al Araby TV 2
+#EXTINF:-1 tvg-id="al-araby-tv-2" tvg-logo="https://i.imgur.com/Gp5mNea.png" group-title="قطر",العربي 2
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5617
-#EXTINF:-1 tvg-id="al-jazeera-2" tvg-logo="https://i.imgur.com/miq8O1Q.png" group-title="قطر",Al Jazeera 2
+#EXTINF:-1 tvg-id="al-jazeera-2" tvg-logo="https://i.imgur.com/miq8O1Q.png" group-title="قطر",الجزيرة 2
 https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8
 #EXTINF:-1 tvg-id="al-jazeera-arabic" tvg-logo="https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540" group-title="قطر",Al Jazeera Arabic
 https://live-hls-v3-aja.getaj.net/AJA-V3/index.m3u8
@@ -481,27 +481,27 @@ https://live-hls-v3-aja.getaj.net/AJA-V3/index.m3u8
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #EXTINF:-1 tvg-id="al-jazeera-english-hd" tvg-logo="https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540" group-title="قطر",Al Jazeera English HD
 http://stream.mcquack.net/131/index.m3u8
-#EXTINF:-1 tvg-id="al-jazeera-mubasher-24" tvg-logo="https://i.imgur.com/DfJI4t5.png" group-title="قطر",Al Jazeera Mubasher 24
+#EXTINF:-1 tvg-id="al-jazeera-mubasher-24" tvg-logo="https://i.imgur.com/DfJI4t5.png" group-title="قطر",الجزيرة مباشر 24
 https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8
-#EXTINF:-1 tvg-id="al-jazeera-mubasher-broadcast-2" tvg-logo="https://i.imgur.com/DfJI4t5.png" group-title="قطر",Al Jazeera Mubasher Broadcast 2
+#EXTINF:-1 tvg-id="al-jazeera-mubasher-broadcast-2" tvg-logo="https://i.imgur.com/DfJI4t5.png" group-title="قطر",الجزيرة مباشر التردد 2
 https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8
 #EXTINF:-1 tvg-id="al-maaref-tv" tvg-logo="https://i.imgur.com/QFnztgo.png" group-title="قطر",Al Maaref TV
 https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8
 #EXTINF:-1 tvg-id="al-rayyan-old-tv" tvg-logo="https://i.imgur.com/4qB5iN0.png" group-title="قطر",Al Rayyan Old TV
 https://streamer7.qna.org.qa/148136781_live/148136781_63.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="al-rayyan-tv" tvg-logo="https://i.imgur.com/Ts3RjTV.png" group-title="قطر",Al Rayyan TV
+#EXTINF:-1 tvg-id="al-rayyan-tv" tvg-logo="https://i.imgur.com/Ts3RjTV.png" group-title="قطر",الريان
 https://streamer7.qna.org.qa/148136749_live/148136749_296.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="alaraby-2-tv" tvg-logo="https://i.imgur.com/Gp5mNea.png" group-title="قطر",Alaraby 2 TV
 https://origin-cae-t482536.cdn.nextologies.com/63d8c759c5db83b4/25c4f89d27a79014ALA2306/playlist.m3u8
-#EXTINF:-1 tvg-id="qatar-television" tvg-logo="https://i.imgur.com/N5RB4sp.png" group-title="قطر",Qatar Television
+#EXTINF:-1 tvg-id="qatar-television" tvg-logo="https://i.imgur.com/N5RB4sp.png" group-title="قطر",تلفزيون قطر
 https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8
-#EXTINF:-1 tvg-id="qatar-television-2" tvg-logo="https://i.imgur.com/iWJxDUm.png" group-title="قطر",Qatar Television 2
+#EXTINF:-1 tvg-id="qatar-television-2" tvg-logo="https://i.imgur.com/iWJxDUm.png" group-title="قطر",قطر 2
 https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8
-#EXTINF:-1 tvg-id="qbc" tvg-logo="https://www.qbc.news/_next/static/media/logo.0~2x9wpd284~a.svg" group-title="قطر",QBC
+#EXTINF:-1 tvg-id="qbc" tvg-logo="https://www.qbc.news/_next/static/media/logo.0~2x9wpd284~a.svg" group-title="قطر",كيو بي سي
 https://googlecdn1.alkassdigital.net/livestream/qbc4/main.m3u8
-#EXTINF:-1 tvg-id="alerth-alnabawi-channel" tvg-logo="https://i.imgur.com/iYibJxK.png" group-title="الأردن",Alerth Alnabawi Channel
+#EXTINF:-1 tvg-id="alerth-alnabawi-channel" tvg-logo="https://i.imgur.com/iYibJxK.png" group-title="الأردن",التنبيه النبوي
 http://82.212.74.2:8000/live/7307.m3u8
-#EXTINF:-1 tvg-id="alhaqeqa-aldawlia" tvg-logo="" group-title="الأردن",Alhaqeqa Aldawlia
+#EXTINF:-1 tvg-id="alhaqeqa-aldawlia" tvg-logo="" group-title="الأردن",نقاش المستخدم
 https://ghaasiflu.online/alhqeqa/index.m3u8
 #EXTINF:-1 tvg-id="jordan-archive" tvg-logo="https://i.imgur.com/8UrCl4k.png" group-title="الأردن",Jordan Archive
 https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8
@@ -521,7 +521,7 @@ http://45.63.116.205/hls/stream1.m3u8
 http://45.63.116.205/hls3/stream1.m3u8
 #EXTINF:-1 tvg-id="al-ittihad" tvg-logo="https://i.imgur.com/QMUjPXx.png" group-title="لبنان",Al Ittihad
 http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8
-#EXTINF:-1 tvg-id="al-manar" tvg-logo="https://i.imgur.com/sOQLV7L.png" group-title="لبنان",Al Manar
+#EXTINF:-1 tvg-id="al-manar" tvg-logo="https://i.imgur.com/sOQLV7L.png" group-title="لبنان",المنار
 https://edge.fastpublish.me/live/index.m3u8
 #EXTINF:-1 tvg-id="aliman-tv" tvg-logo="https://i.imgur.com/4WKQppG.png" group-title="لبنان",Aliman TV
 https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8
@@ -535,11 +535,11 @@ https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8
 http://31.14.40.237:1935/live/Nabaa/playlist.m3u8
 #EXTINF:-1 tvg-id="nour-al-koddas" tvg-logo="https://i.imgur.com/dF4Mvts.png" group-title="لبنان",Nour Al Koddas
 https://svs.itworkscdn.net/nour1satlive/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="nour-al-sharq" tvg-logo="https://i.imgur.com/EEy2dUr.png" group-title="لبنان",Nour Al Sharq
+#EXTINF:-1 tvg-id="nour-al-sharq" tvg-logo="https://i.imgur.com/EEy2dUr.png" group-title="لبنان",نور الشباب
 https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="nour-el-shabeb" tvg-logo="https://i.imgur.com/cNr0vl1.png" group-title="لبنان",Nour El Shabeb
+#EXTINF:-1 tvg-id="nour-el-shabeb" tvg-logo="https://i.imgur.com/cNr0vl1.png" group-title="لبنان",الشباب
 https://svs.itworkscdn.net/nour3satlive/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="nour-mariam" tvg-logo="https://i.imgur.com/Ow5Lqh6.jpg" group-title="لبنان",Nour Mariam
+#EXTINF:-1 tvg-id="nour-mariam" tvg-logo="https://i.imgur.com/Ow5Lqh6.jpg" group-title="لبنان",نور مريم
 https://svs.itworkscdn.net/nour9satlive/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="noursat-english" tvg-logo="https://i.imgur.com/RC5Kw82.png" group-title="لبنان",Noursat English
 https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8
@@ -547,7 +547,7 @@ https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8
 https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8
 #EXTINF:-1 tvg-id="onefm" tvg-logo="https://i.ibb.co/Vp2G9wTz/onefmlb.png" group-title="لبنان",OneFM
 https://hms.pfs.gdn/v1/broadcast/onefm/playlist.m3u8
-#EXTINF:-1 tvg-id="palestine-al-yawm" tvg-logo="https://i.imgur.com/n8dSgx4.png" group-title="لبنان",Palestine Al Yawm
+#EXTINF:-1 tvg-id="palestine-al-yawm" tvg-logo="https://i.imgur.com/n8dSgx4.png" group-title="لبنان",فلسطين اليوم
 https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8
 #EXTINF:-1 tvg-id="senses-tv" tvg-logo="https://i.imgur.com/hnTx8eK.png" group-title="لبنان",Senses TV
 http://31.14.41.69:8080/hls/sensesonline/index.m3u8
@@ -555,19 +555,19 @@ http://31.14.41.69:8080/hls/sensesonline/index.m3u8
 https://cdn.catiacast.video/abr/9436b5ab3c1171ab04a59af11951292f/playlist.m3u8
 #EXTINF:-1 tvg-id="alalam-news-channel-syria" tvg-logo="https://i.imgur.com/WQKYPKD.png" group-title="سوريا",Alalam News Channel Syria
 http://live2.alalam.ir/alalam.m3u8
-#EXTINF:-1 tvg-id="halab-today-tv" tvg-logo="https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png" group-title="سوريا",Halab Today TV
+#EXTINF:-1 tvg-id="halab-today-tv" tvg-logo="https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png" group-title="سوريا",حلب اليوم
 https://mn-nl.mncdn.com/halabtoday/livestream/index.m3u8
 #EXTINF:-1 tvg-id="ajyal-tv" tvg-logo="https://i.imgur.com/i6Y7beR.jpg" group-title="فلسطين",Ajyal TV
 http://htvajyal.mada.ps:8888/ajyal/index.m3u8
-#EXTINF:-1 tvg-id="al-madina" tvg-logo="https://i.imgur.com/NVOeM3P.png" group-title="فلسطين",Al Madina
+#EXTINF:-1 tvg-id="al-madina" tvg-logo="https://i.imgur.com/NVOeM3P.png" group-title="فلسطين",المدينة
 https://streaming.zaytonatube.com:8081/AlMadinatv/almadina21/index.m3u8
-#EXTINF:-1 tvg-id="al-najah-news" tvg-logo="https://i.imgur.com/c2bwn4G.png" group-title="فلسطين",Al Najah News
+#EXTINF:-1 tvg-id="al-najah-news" tvg-logo="https://i.imgur.com/c2bwn4G.png" group-title="فلسطين",النجاح الإخباري
 https://streaming.najah.edu:8443/hls/AlNajah.m3u8
 #EXTINF:-1 tvg-id="fajer-tv-1" tvg-logo="https://i.imgur.com/1xERxmB.png" group-title="فلسطين",Fajer TV 1
 https://e.siar.us/live/ozfest.m3u8
 #EXTINF:-1 tvg-id="falastini-tv" tvg-logo="https://i.imgur.com/6B3Cims.png" group-title="فلسطين",Falastini TV
 https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8
-#EXTINF:-1 tvg-id="holy-quran-radio-nablus" tvg-logo="https://quran-radio.com/assets/images/site/quran-radio-logo-h-rtl.png" group-title="فلسطين",Holy Quran Radio Nablus
+#EXTINF:-1 tvg-id="holy-quran-radio-nablus" tvg-logo="https://quran-radio.com/assets/images/site/quran-radio-logo-h-rtl.png" group-title="فلسطين",إذاعة القرآن الكريم نابلس
 http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8
 #EXTINF:-1 tvg-id="kolalnas-tv" tvg-logo="https://i.imgur.com/OyMxcRG.png" group-title="فلسطين",Kolalnas TV
 https://htvint.mada.ps/kolalnas/index.m3u8
@@ -579,7 +579,7 @@ http://htvmada.mada.ps:8888/nabluslive/index.m3u8
 https://pbc.furrera.ps/PalestineEDU/index.m3u8
 #EXTINF:-1 tvg-id="palestine-satellite-channel" tvg-logo="https://i.imgur.com/4B5FvmX.png" group-title="فلسطين",Palestine Satellite Channel
 https://cdn-globecast.akamaized.net/live/eds/palestinian_satellite_channel/hls_roku/palestinian_satellite_channel.m3u8
-#EXTINF:-1 tvg-id="qudsuna-tv" tvg-logo="https://i.imgur.com/rzRs0ed.png" group-title="فلسطين",Qudsuna TV
+#EXTINF:-1 tvg-id="qudsuna-tv" tvg-logo="https://i.imgur.com/rzRs0ed.png" group-title="فلسطين",قدسنا المرئية
 https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
 #EXTINF:-1 tvg-id="radio-albalad-tv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/71/Nothing_whitespace_blank.png" group-title="فلسطين",Radio Albalad TV
 http://streaming.zaytonatube.com:8080/radioalbalad/radioalbalad/playlist.m3u8
@@ -591,75 +591,75 @@ https://streaming.zaytonatube.com:8081/ShababFM/shabab/index.m3u8
 http://htvint.mada.ps:8889/orient/index.m3u8
 #EXTINF:-1 tvg-id="wattan-tv" tvg-logo="https://i.imgur.com/sf2A9vT.png" group-title="فلسطين",Wattan TV
 https://htvmada.mada.ps:4443/wattan/index.m3u8
-#EXTINF:-1 tvg-id="al-masirah" tvg-logo="https://i.imgur.com/V055t5e.png" group-title="اليمن",Al Masirah
+#EXTINF:-1 tvg-id="al-masirah" tvg-logo="https://i.imgur.com/V055t5e.png" group-title="اليمن",المسيرة
 https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8
 #EXTINF:-1 tvg-id="al-masirah-mubacher" tvg-logo="https://i.imgur.com/0xHb3XM.jpg" group-title="اليمن",Al Masirah Mubacher
 https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
-#EXTINF:-1 tvg-id="al-sahat-tv" tvg-logo="https://i.imgur.com/UVndAta.png" group-title="اليمن",Al-Sahat TV
+#EXTINF:-1 tvg-id="al-sahat-tv" tvg-logo="https://i.imgur.com/UVndAta.png" group-title="اليمن",الساحات
 https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8
 #EXTINF:-1 tvg-id="yemen-today-tv" tvg-logo="https://i.imgur.com/8TzcJu5.png" group-title="اليمن",Yemen Today TV
 https://video.yementdy.tv/hls/yementoday.m3u8
-#EXTINF:-1 tvg-id="al-masar-tv" tvg-logo="https://play-lh.googleusercontent.com/FHPrsr391mPFqKfTq6ZdvWPZNVfsZeTAVQ8rjQF-NosnRdNipUy5xa43RWkiF4tGcQU" group-title="المغرب العربي",Al Masar TV
+#EXTINF:-1 tvg-id="al-masar-tv" tvg-logo="https://play-lh.googleusercontent.com/FHPrsr391mPFqKfTq6ZdvWPZNVfsZeTAVQ8rjQF-NosnRdNipUy5xa43RWkiF4tGcQU" group-title="المغرب العربي",تلفزيون المسار
 https://starmenajo.com/hls/almasar/index.m3u8
-#EXTINF:-1 tvg-id="libya-al-wataniya" tvg-logo="https://i.imgur.com/KSUny9D.jpeg" group-title="المغرب العربي",Libya Al Wataniya
+#EXTINF:-1 tvg-id="libya-al-wataniya" tvg-logo="https://i.imgur.com/KSUny9D.jpeg" group-title="المغرب العربي",ليبيا الوطنية
 https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8
-#EXTINF:-1 tvg-id="tanasuh-tv" tvg-logo="https://i.imgur.com/iBAhM2v.png" group-title="المغرب العربي",Tanasuh TV
+#EXTINF:-1 tvg-id="tanasuh-tv" tvg-logo="https://i.imgur.com/iBAhM2v.png" group-title="المغرب العربي",التناصح
 https://kilolink.pulsarstarsolutions.com/live/smil:tanasuhtv.smil/manifest.m3u8
-#EXTINF:-1 tvg-id="el-watania-1" tvg-logo="https://i.imgur.com/gNr2V14.png" group-title="المغرب العربي",El Watania 1
+#EXTINF:-1 tvg-id="el-watania-1" tvg-logo="https://i.imgur.com/gNr2V14.png" group-title="المغرب العربي",الوطنية 1
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8
-#EXTINF:-1 tvg-id="el-watania-2" tvg-logo="https://i.imgur.com/kgkrD3V.png" group-title="المغرب العربي",El Watania 2
+#EXTINF:-1 tvg-id="el-watania-2" tvg-logo="https://i.imgur.com/kgkrD3V.png" group-title="المغرب العربي",الوطنية 2
 https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR
-#EXTINF:-1 tvg-id="elyssa-tv" tvg-logo="https://tv.elyssatv.com/logo.png" group-title="المغرب العربي",Elyssa TV
+#EXTINF:-1 tvg-id="elyssa-tv" tvg-logo="https://tv.elyssatv.com/logo.png" group-title="المغرب العربي",عليسة
 https://tv.elyssatv.com/live/master.m3u8
 #EXTINF:-1 tvg-id="mosaique-fm" tvg-logo="https://i.imgur.com/GDUykah.png" group-title="المغرب العربي",Mosaique FM
 https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR
-#EXTINF:-1 tvg-id="al24-news" tvg-logo="https://i.imgur.com/vyVEXYL.png" group-title="المغرب العربي",AL24 News
+#EXTINF:-1 tvg-id="al24-news" tvg-logo="https://i.imgur.com/vyVEXYL.png" group-title="المغرب العربي",الجزائر الدولية
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8
-#EXTINF:-1 tvg-id="amou-yazid-tv" tvg-logo="https://i.imgur.com/L8UPGPC.png" group-title="المغرب العربي",Amou Yazid TV
+#EXTINF:-1 tvg-id="amou-yazid-tv" tvg-logo="https://i.imgur.com/L8UPGPC.png" group-title="المغرب العربي",عمو يزيد
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
 #EXTINF:-1 tvg-id="cna" tvg-logo="https://i.imgur.com/Ki3ySUE.png" group-title="المغرب العربي",CNA
 https://live.creacast.com/cna/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="cna-cha-ne-nord-africaine" tvg-logo="https://i.imgur.com/Ki3ySUE.png" group-title="المغرب العربي",CNA (Chaîne Nord Africaine)
 https://live.creacast.com/cna/smil:cna.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="el-heddaf-tv" tvg-logo="https://i.imgur.com/cDkIDIA.png" group-title="المغرب العربي",El-Heddaf TV
+#EXTINF:-1 tvg-id="el-heddaf-tv" tvg-logo="https://i.imgur.com/cDkIDIA.png" group-title="المغرب العربي",الهدّاف تي في
 https://live.elheddaftv.com:8081/elheddaftv/index.m3u8
-#EXTINF:-1 tvg-id="elwatania-tv" tvg-logo="https://i.imgur.com/NKR8WFq.png" group-title="المغرب العربي",Elwatania TV
+#EXTINF:-1 tvg-id="elwatania-tv" tvg-logo="https://i.imgur.com/NKR8WFq.png" group-title="المغرب العربي",TV الوطنية‎
 https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8
-#EXTINF:-1 tvg-id="tv2" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="المغرب العربي",TV2
+#EXTINF:-1 tvg-id="tv2" tvg-logo="https://i.imgur.com/VEb631f.png" group-title="المغرب العربي",الجزائر تي في
 http://185.9.2.18/chid_347/index.m3u8
-#EXTINF:-1 tvg-id="tv4" tvg-logo="https://i.imgur.com/BZvdjBN.png" group-title="المغرب العربي",TV4
+#EXTINF:-1 tvg-id="tv4" tvg-logo="https://i.imgur.com/BZvdjBN.png" group-title="المغرب العربي",الجزائرية الرابعة
 http://91.228.35.249:8001/1:0:1:06A6:3138:13E:820000:0:0:0
-#EXTINF:-1 tvg-id="2m" tvg-logo="https://i.imgur.com/PJYTfHi.png" group-title="المغرب العربي",2M
+#EXTINF:-1 tvg-id="2m" tvg-logo="https://i.imgur.com/PJYTfHi.png" group-title="المغرب العربي",2M وطني
 http://185.9.2.18/chid_218/index.m3u8
 #EXTINF:-1 tvg-id="2m-monde-1" tvg-logo="https://i.imgur.com/MvpntzA.png" group-title="المغرب العربي",2M Monde +1
 https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
 #EXTINF:-1 tvg-id="2m-monde-hd" tvg-logo="https://i.imgur.com/MvpntzA.png" group-title="المغرب العربي",2M Monde HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="al-maghribia" tvg-logo="https://i.imgur.com/7GaahYh.png" group-title="المغرب العربي",Al Maghribia
+#EXTINF:-1 tvg-id="al-maghribia" tvg-logo="https://i.imgur.com/7GaahYh.png" group-title="المغرب العربي",المغربية
 http://185.9.2.18/chid_205/index.m3u8
-#EXTINF:-1 tvg-id="arryadia" tvg-logo="https://i.imgur.com/XjzK3gZ.png" group-title="المغرب العربي",Arryadia
+#EXTINF:-1 tvg-id="arryadia" tvg-logo="https://i.imgur.com/XjzK3gZ.png" group-title="المغرب العربي",الرياضية
 http://149.100.11.252:8000/play/a065/index.m3u8
-#EXTINF:-1 tvg-id="chada-tv" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Logo_chada_tv_2ee1412d38.png" group-title="المغرب العربي",Chada TV
+#EXTINF:-1 tvg-id="chada-tv" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Logo_chada_tv_2ee1412d38.png" group-title="المغرب العربي",أول قناة فنية بالمغرب
 https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
-#EXTINF:-1 tvg-id="medi1tv-afrique" tvg-logo="https://i.imgur.com/a20DHnj.png" group-title="المغرب العربي",Medi1TV Afrique
+#EXTINF:-1 tvg-id="medi1tv-afrique" tvg-logo="https://i.imgur.com/a20DHnj.png" group-title="المغرب العربي",مدي آن تي في
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8
-#EXTINF:-1 tvg-id="medi-1-tv-arabic" tvg-logo="https://i.imgur.com/3YsZPY6.jpeg" group-title="المغرب العربي",Medi 1 TV Arabic
+#EXTINF:-1 tvg-id="medi-1-tv-arabic" tvg-logo="https://i.imgur.com/3YsZPY6.jpeg" group-title="المغرب العربي",مدي آن تي في
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8
-#EXTINF:-1 tvg-id="medi-1-tv-maghreb" tvg-logo="https://i.imgur.com/F5OFQsp.jpeg" group-title="المغرب العربي",Medi 1 TV Maghreb
+#EXTINF:-1 tvg-id="medi-1-tv-maghreb" tvg-logo="https://i.imgur.com/F5OFQsp.jpeg" group-title="المغرب العربي",مدي آن تي في
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
 #EXTINF:-1 tvg-id="storychannel-tv" tvg-logo="https://i.imgur.com/ZBV6xph.png" group-title="المغرب العربي",StoryChannel TV
 https://136044159.r.cdnsun.net/storychannel.m3u8
 #EXTINF:-1 tvg-id="al-alamiya-2" tvg-logo="https://i.imgur.com/5FrE3Nv.png" group-title="السودان",Al Alamiya 2
 http://82.212.74.98:8000/live/7815.m3u8
-#EXTINF:-1 tvg-id="dabanga-tv" tvg-logo="https://i.imgur.com/BH1N6TA.png" group-title="السودان",Dabanga TV
+#EXTINF:-1 tvg-id="dabanga-tv" tvg-logo="https://i.imgur.com/BH1N6TA.png" group-title="السودان",راديو دبنقا
 https://hls.dabangasudan.org/hls/stream.m3u8
-#EXTINF:-1 tvg-id="sudan-tv" tvg-logo="https://i.imgur.com/XUPAYAA.png" group-title="السودان",Sudan TV
+#EXTINF:-1 tvg-id="sudan-tv" tvg-logo="https://i.imgur.com/XUPAYAA.png" group-title="السودان",تلفزيون السودان
 https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8
 #EXTINF:-1 tvg-id="vilayet-tv" tvg-logo="https://vilayet.tv/wp-content/uploads/elementor/thumbs/logo-q3w2md1u47q39x7d0004wqzz74xdv1glw356ex6ph0.png" group-title="منوعات",Vilayet TV
 https://nl.livekadeh.com/hls2/vilayet.m3u8
-#EXTINF:-1 tvg-id="cgtn-arabic" tvg-logo="https://i.imgur.com/AkFFrS7.png" group-title="الأخبار",CGTN Arabic
+#EXTINF:-1 tvg-id="cgtn-arabic" tvg-logo="https://i.imgur.com/AkFFrS7.png" group-title="الأخبار",CGTN العربية
 https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8
-#EXTINF:-1 tvg-id="close-up-china" tvg-logo="https://i.imgur.com/Erol9gj.png" group-title="منوعات",Close-Up China
+#EXTINF:-1 tvg-id="close-up-china" tvg-logo="https://i.imgur.com/Erol9gj.png" group-title="منوعات",العربية على
 https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
 #EXTINF:-1 tvg-id="sat-7-arabic" tvg-logo="https://i.imgur.com/BzDjQeQ.png" group-title="منوعات",Sat 7 Arabic
 https://svs.itworkscdn.net/sat7arabiclive/sat7arabic.smil/playlist_dvr.m3u8
@@ -687,7 +687,7 @@ https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
 http://138.121.15.230:9002/FRANCE-24/index.m3u8
 #EXTINF:-1 tvg-id="hala-tv" tvg-logo="https://i.imgur.com/028M4Ew.png" group-title="منوعات",Hala TV
 https://stream.panet.com/edge/halaTV/playlist.m3u8
-#EXTINF:-1 tvg-id="i24news-arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png" group-title="الأخبار",i24NEWS Arabic
+#EXTINF:-1 tvg-id="i24news-arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png" group-title="الأخبار",i24NEWS عربى
 https://hlspackager.akamaized.net/live/DB/i24_ARABIC/HLS/i24_ARABIC.m3u8
 #EXTINF:-1 tvg-id="makan-33" tvg-logo="https://i.imgur.com/RVtQTed.png" group-title="الأخبار",Makan 33
 https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
@@ -703,7 +703,7 @@ https://live.presstv.co.uk/hls/ifilmar.m3u8
 https://ncdn.telewebion.ir/habib/live/playlist.m3u8
 #EXTINF:-1 tvg-id="palestine" tvg-logo="https://i.ibb.co/svrZNZTX/Palestine.png" group-title="منوعات",Palestine
 https://ncdn.telewebion.ir/palestine/live/playlist.m3u8
-#EXTINF:-1 tvg-id="sahara-24" tvg-logo="https://i.imgur.com/pnzWYwT.png" group-title="الأخبار",Sahara 24
+#EXTINF:-1 tvg-id="sahara-24" tvg-logo="https://i.imgur.com/pnzWYwT.png" group-title="الأخبار",صحراء 24
 https://live.saharamedias.net:3317/live/shara24live.m3u8
 #EXTINF:-1 tvg-id="loveworld-arabic" tvg-logo="https://i.imgur.com/KYMjRjK.png" group-title="الدينية",LoveWorld Arabic
 https://go5lm6a6dawb-hls-live.5centscdn.com/lwarabic/53132d996b4263ec0d7b602292c46eaf.sdp/playlist.m3u8
@@ -739,9 +739,9 @@ https://livecdn.live247stream.com/missionasia/tv/playlist.m3u8
 https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8
 #EXTINF:-1 tvg-id="t-rkmenistan" tvg-logo="https://i.imgur.com/iBBpBx4.png" group-title="منوعات",Türkmenistan
 https://alpha.tv.online.tm/hls/ch007.m3u8
-#EXTINF:-1 tvg-id="almahriah-tv" tvg-logo="https://i.imgur.com/GgEeTNr.png" group-title="الأخبار",Almahriah TV
+#EXTINF:-1 tvg-id="almahriah-tv" tvg-logo="https://i.imgur.com/GgEeTNr.png" group-title="الأخبار",المهرية
 https://starmenajo.com/hls/almahriah/index.m3u8
-#EXTINF:-1 tvg-id="mekameleen-tv" tvg-logo="https://i.imgur.com/q7iVchl.png" group-title="الأخبار",Mekameleen TV
+#EXTINF:-1 tvg-id="mekameleen-tv" tvg-logo="https://i.imgur.com/q7iVchl.png" group-title="الأخبار",مكملين
 https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="qaf-tv" tvg-logo="https://i.imgur.com/hrk7Uce.png" group-title="منوعات",Qaf TV
 https://customer-9vqui33qma2rownb.cloudflarestream.com/7792e558fe54e23bdd4b462ec275cdba/manifest/video.m3u8
@@ -749,17 +749,17 @@ https://customer-9vqui33qma2rownb.cloudflarestream.com/7792e558fe54e23bdd4b462ec
 https://mojhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="afghanistan-international" tvg-logo="https://i.imgur.com/r8MmFRX.png" group-title="الأخبار",Afghanistan International
 https://hls.afintl.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="alhiwar-tv" tvg-logo="https://i.imgur.com/UjOxwdd.png" group-title="منوعات",Alhiwar TV
+#EXTINF:-1 tvg-id="alhiwar-tv" tvg-logo="https://i.imgur.com/UjOxwdd.png" group-title="منوعات",الحوار
 https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="hala-london" tvg-logo="https://i.imgur.com/bM4VZDH.png" group-title="منوعات",Hala London
 https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
-#EXTINF:-1 tvg-id="master-chefs-academy-tv" tvg-logo="https://platform-iuoamc.uk/storage/tv/branding/mca-tv-official-logo.png" group-title="منوعات",Master Chefs Academy TV
+#EXTINF:-1 tvg-id="master-chefs-academy-tv" tvg-logo="https://platform-iuoamc.uk/storage/tv/branding/mca-tv-official-logo.png" group-title="منوعات",أكاديمية ماستر شيف TV
 https://platform-iuoamc.uk/iptv/mca-tv/index.m3u8
 #EXTINF:-1 tvg-id="mta1-world" tvg-logo="https://i.imgur.com/bYiRfAg.png" group-title="الدينية",MTA1 World
 https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8
 #EXTINF:-1 tvg-id="mta2-europe" tvg-logo="https://i.imgur.com/aVts0sz.png" group-title="الدينية",MTA2 Europe
 https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8
-#EXTINF:-1 tvg-id="mta3-al-arabia" tvg-logo="https://i.imgur.com/m3PEldJ.png" group-title="الدينية",MTA3 Al-Arabia
+#EXTINF:-1 tvg-id="mta3-al-arabia" tvg-logo="https://i.imgur.com/m3PEldJ.png" group-title="الدينية",MTA3 العربیتہ
 https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8
 #EXTINF:-1 tvg-id="mta6-asia" tvg-logo="https://i.imgur.com/nhCNPJI.png" group-title="الدينية",MTA6 Asia
 https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8
@@ -767,9 +767,9 @@ https://livemtaasia.akamaized.net/hls/live/2039224/mta6asia/playlist.m3u8
 https://livemtaasia.akamaized.net/hls/live/2039224/mtaasia2/playlist.m3u8
 #EXTINF:-1 tvg-id="takbeer-tv" tvg-logo="https://i.imgur.com/Cvnps2J.jpg" group-title="منوعات",Takbeer TV
 https://cd198.anystream.uk:9092/iqapp/t5kb86tv/playlist.m3u8
-#EXTINF:-1 tvg-id="bbc-arabic" tvg-logo="https://i.imgur.com/ScyTG6P.png" group-title="الأخبار",BBC Arabic
+#EXTINF:-1 tvg-id="bbc-arabic" tvg-logo="https://i.imgur.com/ScyTG6P.png" group-title="الأخبار",بي بي سي عربي
 https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd
-#EXTINF:-1 tvg-id="al-horreya-tv" tvg-logo="https://i.imgur.com/EK75DMJ.png" group-title="الدينية",Al Horreya TV
+#EXTINF:-1 tvg-id="al-horreya-tv" tvg-logo="https://i.imgur.com/EK75DMJ.png" group-title="الدينية",الحرية
 http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8
 #EXTINF:-1 tvg-id="al-fady-tv" tvg-logo="https://i.imgur.com/7L0l0iY.png" group-title="الدينية",Al-Fady TV
 https://5d658d7e9f562.streamlock.net/alfadytv.tv/alfadytv.smil/playlist.m3u8
@@ -787,9 +787,9 @@ https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmapa.smil/playlist.m3u8
 https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame2.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="alkarma-tv-youth-english" tvg-logo="https://i.imgur.com/kpuO8m7.png" group-title="الدينية",Alkarma TV Youth & English
 https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmaus.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="almagd-tv-middle-east" tvg-logo="https://i.imgur.com/3pUik3b.png" group-title="الدينية",Almagd TV Middle East
+#EXTINF:-1 tvg-id="almagd-tv-middle-east" tvg-logo="https://i.imgur.com/3pUik3b.png" group-title="الدينية",المجد
 https://597f64b67707a.streamlock.net/almagd.tv/almagd.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="almagd-tv-north-america" tvg-logo="https://i.imgur.com/3pUik3b.png" group-title="الدينية",Almagd TV North America
+#EXTINF:-1 tvg-id="almagd-tv-north-america" tvg-logo="https://i.imgur.com/3pUik3b.png" group-title="الدينية",المجد
 https://5aafcc5de91f1.streamlock.net/almagd.tv/almagd.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="babyfirst" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="الأطفال",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
@@ -819,7 +819,7 @@ https://live.nowtelly.com/now_usa/live_usa/playlist.m3u8
 https://fl1002.bozztv.com/gf-zarintv/index.m3u8
 #EXTINF:-1 tvg-id="france-24-espanol" tvg-logo="https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540" group-title="الأخبار",France 24 Espanol
 https://a-cdn.klowdtv.com/live2/france24sp_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="al-hayat-tv" tvg-logo="https://i.imgur.com/M8ZuzeB.png" group-title="الدينية",Al Hayat TV
+#EXTINF:-1 tvg-id="al-hayat-tv" tvg-logo="https://i.imgur.com/M8ZuzeB.png" group-title="الدينية",الحياة
 https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 tvg-id="melody-fm-jordan" tvg-logo="https://i.imgur.com/J8omcNz.png" group-title="منوعات",Melody FM Jordan
 https://cdn3.wowza.com/1/OVRrOWxXUEswS2Yv/eGVxSWZy/hls/live/playlist.m3u8

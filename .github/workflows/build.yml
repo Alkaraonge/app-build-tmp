@@ -17,11 +17,11 @@ jobs:
       - name: Build
         run: gradle assembleRelease --no-daemon
       - name: Rename
-        run: cp app/build/outputs/apk/release/app-release.apk TV-LIVE-VIP-v1.0.${{ github.run_number }}.apk
+        run: cp app/build/outputs/apk/release/app-release.apk TV-LIVE-v2.0.${{ github.run_number }}.apk
       - uses: actions/upload-artifact@v4
-        with: { name: TV-LIVE-VIP-apk, path: 'TV-LIVE-VIP-*.apk' }
+        with: { name: TV-LIVE-VIP-apk, path: 'TV-LIVE-*.apk' }
       - uses: softprops/action-gh-release@v2
         with:
-          tag_name: tv-live-vip-v1.0.${{ github.run_number }}
-          name: TV LIVE VIP v1.0.${{ github.run_number }}
-          files: 'TV-LIVE-VIP-*.apk'
+          tag_name: tv-live-v2.0.${{ github.run_number }}
+          name: TV LIVE v2.0.${{ github.run_number }}
+          files: 'TV-LIVE-*.apk'

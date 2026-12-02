@@ -48,9 +48,9 @@ public class MainActivity extends Activity {
         super.onCreate(b);
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         root = new FrameLayout(this);
-        root.setBackgroundColor(Color.parseColor("#0E2A24"));
+        root.setBackgroundColor(Color.parseColor("#14211F"));
         web = new WebView(this);
-        web.setBackgroundColor(Color.parseColor("#0E2A24"));
+        web.setBackgroundColor(Color.parseColor("#14211F"));
         root.addView(web, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
         setContentView(root);
 

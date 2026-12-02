@@ -40,7 +40,8 @@
 "id": "kurdistan-tv",
 "n": "Kurdistan TV",
 "u": "https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8",
-"logo": "https://i.imgur.com/mjQptpc.png"
+"logo": "https://i.imgur.com/mjQptpc.png",
+"ar": "کوردستان تیڤی"
 },
 {
 "cat": "KURDISTAN",
@@ -54,7 +55,8 @@
 "id": "zagros",
 "n": "Zagros TV",
 "u": "https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8",
-"logo": "https://i.imgur.com/9Mspf32.png"
+"logo": "https://i.imgur.com/9Mspf32.png",
+"ar": "زاكروس"
 },
 {
 "cat": "KURDISTAN",
@@ -103,7 +105,8 @@
 "id": "iraqia",
 "n": "Al Iraqia",
 "u": "https://imn-live.esite-lab.com/hls/iraqia-general.m3u8",
-"logo": "https://i.imgur.com/8qQouTW.jpg"
+"logo": "https://i.imgur.com/8qQouTW.jpg",
+"ar": "العراقيّة"
 },
 {
 "cat": "IRAQ",
@@ -117,35 +120,40 @@
 "id": "sumaria",
 "n": "Al Sumaria",
 "u": "https://live.kwikmotion.com/alsumariatvlive/sumariamob.smil/playlist.m3u8",
-"logo": "https://i.imgur.com/2eiGt0r.png"
+"logo": "https://i.imgur.com/2eiGt0r.png",
+"ar": "السومرية"
 },
 {
 "cat": "IRAQ",
 "id": "sharqiya",
 "n": "Al Sharqiya",
 "u": "https://indexforce.com/tvhighres/mystream/playlist.m3u8",
-"logo": "https://i.imgur.com/mJIG5IV.png"
+"logo": "https://i.imgur.com/mJIG5IV.png",
+"ar": "الشرقية"
 },
 {
 "cat": "IRAQ",
 "id": "sharqiya-news",
 "n": "Al Sharqiya News",
 "u": "https://indexforce.com/newshighres/mystream/playlist.m3u8",
-"logo": "https://i.imgur.com/PeAcXB9.png"
+"logo": "https://i.imgur.com/PeAcXB9.png",
+"ar": "الشرقية للأخبار"
 },
 {
 "cat": "IRAQ",
 "id": "mbc-iraq",
 "n": "MBC Iraq",
 "u": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8",
-"logo": "https://i.imgur.com/D0LxiPE.png"
+"logo": "https://i.imgur.com/D0LxiPE.png",
+"ar": "إم بي سي العراق"
 },
 {
 "cat": "IRAQ",
 "id": "dijlah",
 "n": "Dijlah TV",
 "u": "https://ghaasiflu.online/Dijlah/index.m3u8",
-"logo": "https://i.imgur.com/kyzH3G5.png"
+"logo": "https://i.imgur.com/kyzH3G5.png",
+"ar": "دجلة"
 },
 {
 "cat": "IRAQ",
@@ -166,14 +174,16 @@
 "id": "alrasheed",
 "n": "Al Rasheed TV",
 "u": "https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8",
-"logo": "https://i.imgur.com/ltyRjPK.png"
+"logo": "https://i.imgur.com/ltyRjPK.png",
+"ar": "الرشيد"
 },
 {
 "cat": "IRAQ",
 "id": "alghadeer",
 "n": "Alghadeer TV",
 "u": "https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8",
-"logo": "https://i.imgur.com/YPj6kXq.png"
+"logo": "https://i.imgur.com/YPj6kXq.png",
+"ar": "الغدير"
 },
 {
 "cat": "IRAQ",
@@ -187,28 +197,32 @@
 "id": "alawla",
 "n": "Alawla TV",
 "u": "https://live.alawla.tv/hls/stream.m3u8",
-"logo": "https://i.imgur.com/3Kv0t3X.png"
+"logo": "https://i.imgur.com/3Kv0t3X.png",
+"ar": "الاولى العراقية"
 },
 {
 "cat": "IRAQ",
 "id": "aljanoub",
 "n": "Al Janoub TV",
 "u": "https://live.alissahost.net/hls/test.m3u8",
-"logo": "https://i.imgur.com/rxDh6W1.png"
+"logo": "https://i.imgur.com/rxDh6W1.png",
+"ar": "الجنوب"
 },
 {
 "cat": "IRAQ",
 "id": "samarra",
 "n": "Samarra TV",
 "u": "https://live.bradosti.net/live/samaraweb_playlist.m3u8",
-"logo": "https://i.imgur.com/7uQoIXi.png"
+"logo": "https://i.imgur.com/7uQoIXi.png",
+"ar": "سامراء"
 },
 {
 "cat": "IRAQ",
 "id": "shams",
 "n": "Shams TV",
 "u": "https://stream.shams.tv/hls/stream.m3u8",
-"logo": "https://www.semakurd.net/sites/default/files/imagecache/400xY/shemis-tv.jpg"
+"logo": "https://www.semakurd.net/sites/default/files/imagecache/400xY/shemis-tv.jpg",
+"ar": "شبکه آموزشی شمس"
 },
 {
 "cat": "IRAQ",
@@ -236,7 +250,8 @@
 "id": "amozhgary",
 "n": "Amozhgary TV",
 "u": "https://app-live.org/live/3268334b/index.m3u8",
-"logo": "https://i.imgur.com/sseqFsO.png"
+"logo": "https://i.imgur.com/sseqFsO.png",
+"ar": "کەناڵی ئامۆژگاری"
 },
 {
 "cat": "IRAQ",
@@ -271,7 +286,8 @@
 "id": "alaimma",
 "n": "Al-Aimma TV",
 "u": "https://alaimma.tv/live/index.m3u8",
-"logo": "https://alaimma.tv/assets/images/logo.png"
+"logo": "https://alaimma.tv/assets/images/logo.png",
+"ar": "الائمة"
 },
 {
 "cat": "IRAQ",
@@ -299,28 +315,32 @@
 "id": "saudiya",
 "n": "Al Saudiya",
 "u": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8",
-"logo": "https://i.imgur.com/GRQTndk.png"
+"logo": "https://i.imgur.com/GRQTndk.png",
+"ar": "السعودية"
 },
 {
 "cat": "SAUDI",
 "id": "sbc",
 "n": "SBC",
 "u": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8",
-"logo": "https://i.imgur.com/9JSQglj.png"
+"logo": "https://i.imgur.com/9JSQglj.png",
+"ar": "اس بي سي"
 },
 {
 "cat": "SAUDI",
 "id": "ekhbariya",
 "n": "Al Ekhbariya",
 "u": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8",
-"logo": "https://i.imgur.com/WcRlHQm.png"
+"logo": "https://i.imgur.com/WcRlHQm.png",
+"ar": "السعودية الإخبارية"
 },
 {
 "cat": "SAUDI",
 "id": "saudiya-alaan",
 "n": "Al Saudiya Alaan",
 "u": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8",
-"logo": "https://i.imgur.com/sEOjApe.png"
+"logo": "https://i.imgur.com/sEOjApe.png",
+"ar": "السعودية الآن"
 },
 {
 "cat": "SAUDI",
@@ -334,42 +354,48 @@
 "id": "asharq-discovery",
 "n": "Asharq Discovery",
 "u": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
-"logo": "https://i.imgur.com/Czxi7yk.png"
+"logo": "https://i.imgur.com/Czxi7yk.png",
+"ar": "الشرق ديسكفري"
 },
 {
 "cat": "SAUDI",
 "id": "asharq-documentary",
 "n": "Asharq Documentary",
 "u": "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8",
-"logo": "https://i.imgur.com/v6VsFEt.png"
+"logo": "https://i.imgur.com/v6VsFEt.png",
+"ar": "الشرق الوثائقية"
 },
 {
 "cat": "SAUDI",
 "id": "mbc-plus-drama",
 "n": "MBC+ Drama",
 "u": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8",
-"logo": "https://i.imgur.com/lxWdjXG.png"
+"logo": "https://i.imgur.com/lxWdjXG.png",
+"ar": "إم بي سي دراما"
 },
 {
 "cat": "SAUDI",
 "id": "maraya",
 "n": "Maraya",
 "u": "https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8",
-"logo": "https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png"
+"logo": "https://shahid.mbc.net/mediaObject/d089a559-4f41-4def-a786-f98fcfbf0464?height=auto&width=288&croppingPoint=&version=1&type=png",
+"ar": "مرايا‎"
 },
 {
 "cat": "SAUDI",
 "id": "bab-al-hara",
 "n": "Bab Al Hara",
 "u": "https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8",
-"logo": "https://i.imgur.com/QtlnZbq.png"
+"logo": "https://i.imgur.com/QtlnZbq.png",
+"ar": "باب الحارة"
 },
 {
 "cat": "SAUDI",
 "id": "aflam",
 "n": "Aflam",
 "u": "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8",
-"logo": "https://i.imgur.com/cTLj7Yt.png"
+"logo": "https://i.imgur.com/cTLj7Yt.png",
+"ar": "أفلام"
 },
 {
 "cat": "SAUDI",
@@ -383,7 +409,8 @@
 "id": "tarab",
 "n": "Tarab",
 "u": "https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8",
-"logo": "https://assets.mbcmood.com/channels/1738059679TARAB_Logo.png"
+"logo": "https://assets.mbcmood.com/channels/1738059679TARAB_Logo.png",
+"ar": "طرب"
 },
 {
 "cat": "SAUDI",
@@ -425,21 +452,24 @@
 "id": "saudi-quran-radio",
 "n": "Holy Quran Radio",
 "u": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8",
-"logo": "https://aloula.faulio.com/storage/mediagallery/14/da/fullhd_823bc2fe722ede75410492d57fd6c201208b4224.png"
+"logo": "https://aloula.faulio.com/storage/mediagallery/14/da/fullhd_823bc2fe722ede75410492d57fd6c201208b4224.png",
+"ar": "إذاعة القرآن الكريم"
 },
 {
 "cat": "UAE",
 "id": "mbc1",
 "n": "MBC 1",
 "u": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8",
-"logo": "https://i.imgur.com/CiA3plN.png"
+"logo": "https://i.imgur.com/CiA3plN.png",
+"ar": "ام بي سي 1"
 },
 {
 "cat": "UAE",
 "id": "mbc4",
 "n": "MBC 4",
 "u": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8",
-"logo": "https://i.imgur.com/BcXASJp.png"
+"logo": "https://i.imgur.com/BcXASJp.png",
+"ar": "ام بي سي 4"
 },
 {
 "cat": "UAE",
@@ -453,21 +483,24 @@
 "id": "mbc-drama",
 "n": "MBC Drama",
 "u": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8",
-"logo": "https://i.imgur.com/g5PWnqp.png"
+"logo": "https://i.imgur.com/g5PWnqp.png",
+"ar": "إم بي سي دراما"
 },
 {
 "cat": "UAE",
 "id": "sharjah",
 "n": "Sharjah TV",
 "u": "https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8",
-"logo": "https://i.imgur.com/Oz2bPOt.png"
+"logo": "https://i.imgur.com/Oz2bPOt.png",
+"ar": "الشارقة تي في"
 },
 {
 "cat": "UAE",
 "id": "ajman",
 "n": "Ajman TV",
 "u": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
-"logo": "https://i.imgur.com/hVNIwgE.png"
+"logo": "https://i.imgur.com/hVNIwgE.png",
+"ar": "قــنــاة عـجـمـان"
 },
 {
 "cat": "UAE",
@@ -481,35 +514,40 @@
 "id": "arabiya-business",
 "n": "Al Arabiya Business",
 "u": "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8",
-"logo": "https://shahid.mbc.net/mediaObject/73142189-aeca-4f65-8977-d769c91e2573?height=auto&width=600&croppingPoint=&version=1&type=png"
+"logo": "https://shahid.mbc.net/mediaObject/73142189-aeca-4f65-8977-d769c91e2573?height=auto&width=600&croppingPoint=&version=1&type=png",
+"ar": "العربية أسواق"
 },
 {
 "cat": "UAE",
 "id": "cnbc-arabiya",
 "n": "CNBC Arabiya",
 "u": "https://cnbc-live.akamaized.net/cnbc/master.m3u8",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/CNBC_Arabia_2025.svg/960px-CNBC_Arabia_2025.svg.png"
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/CNBC_Arabia_2025.svg/960px-CNBC_Arabia_2025.svg.png",
+"ar": "CNBC عربية"
 },
 {
 "cat": "KUWAIT",
 "id": "ktv1",
 "n": "KTV 1",
 "u": "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist.m3u8",
-"logo": "https://i.imgur.com/kG0d8Ay.png"
+"logo": "https://i.imgur.com/kG0d8Ay.png",
+"ar": "دولة الكويت - الأولى"
 },
 {
 "cat": "KUWAIT",
 "id": "ktv2",
 "n": "KTV 2",
 "u": "https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8",
-"logo": "https://i.imgur.com/hB57mNh.png"
+"logo": "https://i.imgur.com/hB57mNh.png",
+"ar": "دولة الكويت - الثانية"
 },
 {
 "cat": "KUWAIT",
 "id": "ktv-news",
 "n": "KTV News",
 "u": "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist.m3u8",
-"logo": "https://i.imgur.com/erZ0Ol1.png"
+"logo": "https://i.imgur.com/erZ0Ol1.png",
+"ar": "كويت الأخبار"
 },
 {
 "cat": "KUWAIT",
@@ -621,21 +659,24 @@
 "id": "oman-tv",
 "n": "Oman TV",
 "u": "https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8",
-"logo": "https://i.imgur.com/rBftT9x.png"
+"logo": "https://i.imgur.com/rBftT9x.png",
+"ar": "عُمان تي في"
 },
 {
 "cat": "OMAN",
 "id": "oman-mubashir",
 "n": "Oman TV Mubashir",
 "u": "https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8",
-"logo": "https://i.imgur.com/UkQTR5b.png"
+"logo": "https://i.imgur.com/UkQTR5b.png",
+"ar": "عُمان"
 },
 {
 "cat": "OMAN",
 "id": "oman-cultural",
 "n": "Oman TV Cultural",
 "u": "https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8",
-"logo": "https://i.imgur.com/b38wNPK.png"
+"logo": "https://i.imgur.com/b38wNPK.png",
+"ar": "القناة الثقافية"
 },
 {
 "cat": "OMAN",
@@ -649,35 +690,40 @@
 "id": "alistiqama",
 "n": "Alistiqama TV",
 "u": "https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8",
-"logo": "https://i.imgur.com/2FPtYZr.png"
+"logo": "https://i.imgur.com/2FPtYZr.png",
+"ar": "الاستقامة"
 },
 {
 "cat": "JORDAN",
 "id": "jordan-tv",
 "n": "Jordan TV",
 "u": "https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8",
-"logo": "https://i.imgur.com/0XozB5N.png"
+"logo": "https://i.imgur.com/0XozB5N.png",
+"ar": "الأردني تي في"
 },
 {
 "cat": "JORDAN",
 "id": "roya",
 "n": "Roya TV",
 "u": "https://live.kwikmotion.com/royatvpublic/royatv.smil/playlist.m3u8",
-"logo": "https://i.imgur.com/WX80rty.png"
+"logo": "https://i.imgur.com/WX80rty.png",
+"ar": "رؤيا تي في"
 },
 {
 "cat": "JORDAN",
 "id": "amman-tv",
 "n": "Amman TV",
 "u": "https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8",
-"logo": "https://i.imgur.com/5l7kw0b.png"
+"logo": "https://i.imgur.com/5l7kw0b.png",
+"ar": "تلفزيون عمّان"
 },
 {
 "cat": "JORDAN",
 "id": "altaghier",
 "n": "Altaghier TV",
 "u": "https://jmc-live.ercdn.net/altaghier/altaghier.m3u8",
-"logo": "https://i.imgur.com/YTyCBvB.png"
+"logo": "https://i.imgur.com/YTyCBvB.png",
+"ar": "التغيير"
 },
 {
 "cat": "JORDAN",
@@ -698,21 +744,24 @@
 "id": "mbc-masr",
 "n": "MBC Masr",
 "u": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8",
-"logo": "https://i.imgur.com/o2elx0u.png"
+"logo": "https://i.imgur.com/o2elx0u.png",
+"ar": "إم بي سي مصر"
 },
 {
 "cat": "EGYPT",
 "id": "mbc-masr2",
 "n": "MBC Masr 2",
 "u": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8",
-"logo": "https://i.imgur.com/KHo7Gtn.png"
+"logo": "https://i.imgur.com/KHo7Gtn.png",
+"ar": "إم بي سي مصر 2"
 },
 {
 "cat": "EGYPT",
 "id": "mbc-masr-drama",
 "n": "MBC Masr Drama",
 "u": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8",
-"logo": "https://media0070.elcinema.com/tvguide/1399_1.png"
+"logo": "https://media0070.elcinema.com/tvguide/1399_1.png",
+"ar": "إم بي سي مصر دراما"
 },
 {
 "cat": "EGYPT",
@@ -733,14 +782,16 @@
 "id": "future-tv",
 "n": "Future TV",
 "u": "https://live.kwikmotion.com/futurelive/ftv.smil/playlist.m3u8",
-"logo": "https://i.imgur.com/OaqEpwe.png"
+"logo": "https://i.imgur.com/OaqEpwe.png",
+"ar": "تلفزيون المستقبل"
 },
 {
 "cat": "LEBANON",
 "id": "otv",
 "n": "OTV",
 "u": "https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8",
-"logo": "https://i.imgur.com/toxFMeY.png"
+"logo": "https://i.imgur.com/toxFMeY.png",
+"ar": "أو تي في"
 },
 {
 "cat": "LEBANON",
@@ -761,7 +812,8 @@
 "id": "vdl",
 "n": "Voice of Lebanon",
 "u": "https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8",
-"logo": "https://i.imgur.com/f8WcqRY.png"
+"logo": "https://i.imgur.com/f8WcqRY.png",
+"ar": "صوت لبنان"
 },
 {
 "cat": "LEBANON",
@@ -796,7 +848,8 @@
 "id": "althania",
 "n": "Althania",
 "u": "https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8",
-"logo": "https://www.althania.tv/themes/custom/althania/assets/images/stv-logo.svg"
+"logo": "https://www.althania.tv/themes/custom/althania/assets/images/stv-logo.svg",
+"ar": "الثانية"
 },
 {
 "cat": "SYRIA",
@@ -810,7 +863,8 @@
 "id": "prime-syria",
 "n": "Prime",
 "u": "https://cdn.bestream.io/prime/prime.m3u8",
-"logo": "https://prime1tv.com/wp-content/uploads/2025/12/7-1.png"
+"logo": "https://prime1tv.com/wp-content/uploads/2025/12/7-1.png",
+"ar": "برايم"
 },
 {
 "cat": "SYRIA",
@@ -831,49 +885,56 @@
 "id": "welat-tv",
 "n": "Welat TV",
 "u": "https://stream.badinan.xyz/welat/tv/playlist.m3u8",
-"logo": "https://avatars.githubusercontent.com/u/213803648?s=400&u=e27c09d39f813b9698de9c6559cbf7f196bf6fce&v=4"
+"logo": "https://avatars.githubusercontent.com/u/213803648?s=400&u=e27c09d39f813b9698de9c6559cbf7f196bf6fce&v=4",
+"ar": "ولات"
 },
 {
 "cat": "NEWS",
 "id": "aljazeera",
 "n": "Al Jazeera",
 "u": "https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8",
-"logo": "https://i.imgur.com/7bRVpnu.png"
+"logo": "https://i.imgur.com/7bRVpnu.png",
+"ar": "الجزيرة‎"
 },
 {
 "cat": "NEWS",
 "id": "aljazeera-mubasher",
 "n": "Al Jazeera Mubasher",
 "u": "https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8",
-"logo": "https://i.imgur.com/X80DQvF.png"
+"logo": "https://i.imgur.com/X80DQvF.png",
+"ar": "الجزيرة"
 },
 {
 "cat": "NEWS",
 "id": "alarabiya",
 "n": "Al Arabiya",
 "u": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
-"logo": "https://shahid.mbc.net/mediaObject/a4c125db-ede8-4970-9eed-963948c78651?height=auto&width=512&croppingPoint=&version=1&type=png"
+"logo": "https://shahid.mbc.net/mediaObject/a4c125db-ede8-4970-9eed-963948c78651?height=auto&width=512&croppingPoint=&version=1&type=png",
+"ar": "العربية"
 },
 {
 "cat": "NEWS",
 "id": "alhadath",
 "n": "Al Hadath",
 "u": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8",
-"logo": "https://i.imgur.com/De4SEWE.png"
+"logo": "https://i.imgur.com/De4SEWE.png",
+"ar": "الحدث"
 },
 {
 "cat": "NEWS",
 "id": "skynews-arabia",
 "n": "Sky News Arabia",
 "u": "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
-"logo": "https://i.imgur.com/SvjU4h6.png"
+"logo": "https://i.imgur.com/SvjU4h6.png",
+"ar": "سكاي نيوز عربية"
 },
 {
 "cat": "NEWS",
 "id": "asharq-news",
 "n": "Asharq News",
 "u": "https://live-news.asharq.com/asharq.m3u8",
-"logo": "https://i.imgur.com/bqRC3sl.png"
+"logo": "https://i.imgur.com/bqRC3sl.png",
+"ar": "الشرق للأخبار"
 },
 {
 "cat": "NEWS",
@@ -929,7 +990,8 @@
 "id": "afarin",
 "n": "Afarin TV",
 "u": "https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8",
-"logo": "https://i.imgur.com/6MnXD7g.png"
+"logo": "https://i.imgur.com/6MnXD7g.png",
+"ar": "ئافەرین"
 },
 {
 "cat": "IRAQ",
@@ -964,14 +1026,16 @@
 "id": "fairuz",
 "n": "Fairuz",
 "u": "https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8",
-"logo": "https://shahid.mbc.net/mediaObject/f809d51c-e83d-43c9-8236-78731c2216ad?type=png"
+"logo": "https://shahid.mbc.net/mediaObject/f809d51c-e83d-43c9-8236-78731c2216ad?type=png",
+"ar": "فيروز"
 },
 {
 "cat": "SAUDI",
 "id": "majid-al-mohandis",
 "n": "Majid Al Mohandis",
 "u": "https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8",
-"logo": "https://i.discogs.com/Fk9Bm8gTYJYeVXIJKX-EOGmYQ90sVQPtkIW5ZK4fydo/rs:fit/g:sm/q:90/h:372/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2OTY4/MzMtMTU2ODk0NjI5/MC01Njk2LmpwZWc.jpeg"
+"logo": "https://i.discogs.com/Fk9Bm8gTYJYeVXIJKX-EOGmYQ90sVQPtkIW5ZK4fydo/rs:fit/g:sm/q:90/h:372/w:412/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTE2OTY4/MzMtMTU2ODk0NjI5/MC01Njk2LmpwZWc.jpeg",
+"ar": "ماجد المهندس"
 },
 {
 "cat": "SAUDI",
@@ -985,7 +1049,8 @@
 "id": "rabeh-saqer",
 "n": "Rabeh Saqer",
 "u": "https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8",
-"logo": "https://shahid.mbc.net/mediaObject/b98b0635-c8ed-4a7c-9efa-5856e278f54b?type=png"
+"logo": "https://shahid.mbc.net/mediaObject/b98b0635-c8ed-4a7c-9efa-5856e278f54b?type=png",
+"ar": "رابح صقر"
 },
 {
 "cat": "SAUDI",
@@ -1055,21 +1120,24 @@
 "id": "masriyah",
 "n": "Al Masriyah",
 "u": "http://185.9.2.18/chid_247/index.m3u8",
-"logo": "https://i.imgur.com/wTeOM2J.png"
+"logo": "https://i.imgur.com/wTeOM2J.png",
+"ar": "المصرية"
 },
 {
 "cat": "LEBANON",
 "id": "aljadeed",
 "n": "Al Jadeed",
 "u": "http://185.9.2.18/chid_391/mono.m3u8",
-"logo": "https://i.imgur.com/CfxR8o3.png"
+"logo": "https://i.imgur.com/CfxR8o3.png",
+"ar": "الجديد"
 },
 {
 "cat": "LEBANON",
 "id": "arabica",
 "n": "Arabica TV",
 "u": "http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8",
-"logo": "https://i.imgur.com/sTOoDy1.png"
+"logo": "https://i.imgur.com/sTOoDy1.png",
+"ar": "أرابيكا‎"
 },
 {
 "cat": "LEBANON",
@@ -1097,7 +1165,8 @@
 "id": "noursat",
 "n": "Noursat",
 "u": "https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8",
-"logo": "https://i.imgur.com/6Zs5rx4.png"
+"logo": "https://i.imgur.com/6Zs5rx4.png",
+"ar": "نورسات"
 },
 {
 "cat": "SYRIA",
@@ -1111,21 +1180,24 @@
 "id": "alarabiya-programs",
 "n": "Al Arabiya Programs",
 "u": "https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8",
-"logo": "https://i.imgur.com/Hoc3cfO.png"
+"logo": "https://i.imgur.com/Hoc3cfO.png",
+"ar": "العربية برامج"
 },
 {
 "cat": "NEWS",
 "id": "aljazeera-doc",
 "n": "Al Jazeera Documentary",
 "u": "https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8",
-"logo": "https://i.imgur.com/5dNJlLo.png"
+"logo": "https://i.imgur.com/5dNJlLo.png",
+"ar": "الجزيرة الوثائقية"
 },
 {
 "cat": "IRAQ",
 "id": "afaq-tv",
 "n": "Afaq TV",
 "u": "https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8",
-"logo": "https://i.imgur.com/t7CaTu3.png"
+"logo": "https://i.imgur.com/t7CaTu3.png",
+"ar": "آفاق"
 },
 {
 "cat": "IRAQ",
@@ -1140,7 +1212,8 @@
 "id": "al-naeem-tv",
 "n": "Al-Naeem TV",
 "u": "http://37.238.136.61/hls/stream.m3u8",
-"logo": "https://i.imgur.com/JyWjfIB.png"
+"logo": "https://i.imgur.com/JyWjfIB.png",
+"ar": "النعيم"
 },
 {
 "cat": "IRAQ",
@@ -1269,7 +1342,8 @@
 "id": "abdulmajeed-abdullah",
 "n": "Abdulmajeed Abdullah",
 "u": "https://d2hng5r56zpsbw.cloudfront.net/out/v1/9c4c990f44bb4767bb46271f326dd574/index.m3u8",
-"logo": "https://assets.mbcmood.com/channels/1720184087Abdullah%20Majeed%20Abdullah%20banner.png"
+"logo": "https://assets.mbcmood.com/channels/1720184087Abdullah%20Majeed%20Abdullah%20banner.png",
+"ar": "عبدالمجيد عبدالله"
 },
 {
 "cat": "SAUDI",
@@ -1299,28 +1373,32 @@
 "id": "al-riyadh-radio",
 "n": "Al Riyadh Radio",
 "u": "https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8",
-"logo": "https://aloula.faulio.com/storage/mediagallery/37/1a/fullhd_399eddcc4305f34f41c7fab24c3518fab5d55d97.png"
+"logo": "https://aloula.faulio.com/storage/mediagallery/37/1a/fullhd_399eddcc4305f34f41c7fab24c3518fab5d55d97.png",
+"ar": "إذاعة الرياض"
 },
 {
 "cat": "SAUDI",
 "id": "alkhuzama-radio",
 "n": "Alkhuzama Radio",
 "u": "https://live.kwikmotion.com/sbrksakhuzamaradiolive/srpkhuzama/playlist.m3u8",
-"logo": "https://shahid.mbc.net/mediaObject/61010cbc-91c5-4ce1-94a4-ed40adadb97b"
+"logo": "https://shahid.mbc.net/mediaObject/61010cbc-91c5-4ce1-94a4-ed40adadb97b",
+"ar": "خزامى راديو"
 },
 {
 "cat": "SAUDI",
 "id": "asharq-radio",
 "n": "Asharq Radio",
 "u": "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8",
-"logo": "https://i.imgur.com/M6K8cD3.jpeg"
+"logo": "https://i.imgur.com/M6K8cD3.jpeg",
+"ar": "الشرق راديو"
 },
 {
 "cat": "SAUDI",
 "id": "atfal-mawaheb-tv",
 "n": "Atfal & Mawaheb TV",
 "u": "https://5d658d7e9f562.streamlock.net/atfal1.com/atfal2/playlist.m3u8",
-"logo": "https://i.imgur.com/Y2BqP9m.png"
+"logo": "https://i.imgur.com/Y2BqP9m.png",
+"ar": "أطفال ومواهب"
 },
 {
 "cat": "SAUDI",
@@ -1355,7 +1433,8 @@
 "id": "lbc",
 "n": "LBC",
 "u": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/lbc_sat/live.livx/playlist.m3u8",
-"logo": "https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402500.webp"
+"logo": "https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402500.webp",
+"ar": "إل بي سي"
 },
 {
 "cat": "SAUDI",
@@ -1369,7 +1448,8 @@
 "id": "mohammed-abdo",
 "n": "Mohammed Abdo",
 "u": "https://d2ow8h651gs7dx.cloudfront.net/out/v1/371fb663da604e659a2fb99bf89d92d4/index.m3u8",
-"logo": "https://assets.mbcmood.com/channels/1720184012Mohammed%20Abdo%20banner.png"
+"logo": "https://assets.mbcmood.com/channels/1720184012Mohammed%20Abdo%20banner.png",
+"ar": "محمد عبده"
 },
 {
 "cat": "SAUDI",
@@ -1390,21 +1470,24 @@
 "id": "rashid-almajed",
 "n": "Rashid AlMajed",
 "u": "https://dphwv2ufgnfsq.cloudfront.net/out/v1/59cd80dfe93a479eb8b4d79bc6f225ca/index.m3u8",
-"logo": "https://assets.mbcmood.com/channels/1720177618Rashid%20AlMajed.webp"
+"logo": "https://assets.mbcmood.com/channels/1720177618Rashid%20AlMajed.webp",
+"ar": "راشد الماجد"
 },
 {
 "cat": "SAUDI",
 "id": "rotana-classic",
 "n": "Rotana Classic",
 "u": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8",
-"logo": "https://i.imgur.com/pMMUvkt.png"
+"logo": "https://i.imgur.com/pMMUvkt.png",
+"ar": "روتانا كلاسيك"
 },
 {
 "cat": "SAUDI",
 "id": "rotana-clip",
 "n": "Rotana Clip",
 "u": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8",
-"logo": "https://i.imgur.com/nhREk0o.png"
+"logo": "https://i.imgur.com/nhREk0o.png",
+"ar": "روتانا كليب"
 },
 {
 "cat": "SAUDI",
@@ -1425,7 +1508,8 @@
 "id": "al-mashhad",
 "n": "Al Mashhad",
 "u": "https://amg30483-amg30483c23-amgplt0794.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30483-amg30483c23-amgplt0794/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.coppa=0&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.ic=[IC]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.network_name=[networkname]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]",
-"logo": "https://i.imgur.com/6G6fxs5.png"
+"logo": "https://i.imgur.com/6G6fxs5.png",
+"ar": "المشهد"
 },
 {
 "cat": "UAE",
@@ -1453,7 +1537,8 @@
 "id": "fujairah-tv",
 "n": "Fujairah TV",
 "u": "https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8",
-"logo": "https://i.imgur.com/D2tOhbE.png"
+"logo": "https://i.imgur.com/D2tOhbE.png",
+"ar": "الفجيرة"
 },
 {
 "cat": "UAE",
@@ -1523,7 +1608,8 @@
 "id": "sharjah-radio",
 "n": "Sharjah Radio",
 "u": "https://svs.itworkscdn.net/smcradiolive/smcradiolive/playlist.m3u8",
-"logo": "https://i.imgur.com/q7GGALe.png"
+"logo": "https://i.imgur.com/q7GGALe.png",
+"ar": "الشارقة راديو"
 },
 {
 "cat": "UAE",
@@ -1544,7 +1630,8 @@
 "id": "watar-radio",
 "n": "Watar Radio",
 "u": "https://svs.itworkscdn.net/smcwatarlive/smcwatar/playlist.m3u8",
-"logo": "https://maraya.faulio.com/storage/mediagallery/33/d7/fullhd_b25ca838c984b6ee2a9a254560f1e7bc1b04aa33.png"
+"logo": "https://maraya.faulio.com/storage/mediagallery/33/d7/fullhd_b25ca838c984b6ee2a9a254560f1e7bc1b04aa33.png",
+"ar": "وتر راديو"
 },
 {
 "cat": "EGYPT",
@@ -1583,7 +1670,8 @@
 "n": "Elsharq TV",
 "u": "https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8",
 "logo": "https://i.imgur.com/8vmfZb5.png",
-"part": true
+"part": true,
+"ar": "الشرق"
 },
 {
 "cat": "EGYPT",
@@ -1605,14 +1693,16 @@
 "id": "koogi-tv",
 "n": "Koogi TV",
 "u": "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8",
-"logo": "https://i.imgur.com/zojMTP9.png"
+"logo": "https://i.imgur.com/zojMTP9.png",
+"ar": "كوجى"
 },
 {
 "cat": "EGYPT",
 "id": "mazzika",
 "n": "Mazzika",
 "u": "http://149.100.11.235:8080/Mazzika/index.m3u8",
-"logo": "https://i.imgur.com/P7PUHIx.png"
+"logo": "https://i.imgur.com/P7PUHIx.png",
+"ar": "مزيكا"
 },
 {
 "cat": "EGYPT",
@@ -1662,21 +1752,24 @@
 "id": "al-araby-tv",
 "n": "Al Araby TV",
 "u": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=5616",
-"logo": "https://i.imgur.com/YMqWEe4.png"
+"logo": "https://i.imgur.com/YMqWEe4.png",
+"ar": "العربي"
 },
 {
 "cat": "QATAR",
 "id": "al-araby-tv-2",
 "n": "Al Araby TV 2",
 "u": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=5617",
-"logo": "https://i.imgur.com/Gp5mNea.png"
+"logo": "https://i.imgur.com/Gp5mNea.png",
+"ar": "العربي 2"
 },
 {
 "cat": "QATAR",
 "id": "al-jazeera-2",
 "n": "Al Jazeera 2",
 "u": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8",
-"logo": "https://i.imgur.com/miq8O1Q.png"
+"logo": "https://i.imgur.com/miq8O1Q.png",
+"ar": "الجزيرة 2"
 },
 {
 "cat": "QATAR",
@@ -1704,14 +1797,16 @@
 "id": "al-jazeera-mubasher-24",
 "n": "Al Jazeera Mubasher 24",
 "u": "https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8",
-"logo": "https://i.imgur.com/DfJI4t5.png"
+"logo": "https://i.imgur.com/DfJI4t5.png",
+"ar": "الجزيرة مباشر 24"
 },
 {
 "cat": "QATAR",
 "id": "al-jazeera-mubasher-broadcast-2",
 "n": "Al Jazeera Mubasher Broadcast 2",
 "u": "https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8",
-"logo": "https://i.imgur.com/DfJI4t5.png"
+"logo": "https://i.imgur.com/DfJI4t5.png",
+"ar": "الجزيرة مباشر التردد 2"
 },
 {
 "cat": "QATAR",
@@ -1732,7 +1827,8 @@
 "id": "al-rayyan-tv",
 "n": "Al Rayyan TV",
 "u": "https://streamer7.qna.org.qa/148136749_live/148136749_296.sdp/playlist.m3u8",
-"logo": "https://i.imgur.com/Ts3RjTV.png"
+"logo": "https://i.imgur.com/Ts3RjTV.png",
+"ar": "الريان"
 },
 {
 "cat": "QATAR",
@@ -1746,28 +1842,32 @@
 "id": "qatar-television",
 "n": "Qatar Television",
 "u": "https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8",
-"logo": "https://i.imgur.com/N5RB4sp.png"
+"logo": "https://i.imgur.com/N5RB4sp.png",
+"ar": "تلفزيون قطر"
 },
 {
 "cat": "QATAR",
 "id": "qatar-television-2",
 "n": "Qatar Television 2",
 "u": "https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8",
-"logo": "https://i.imgur.com/iWJxDUm.png"
+"logo": "https://i.imgur.com/iWJxDUm.png",
+"ar": "قطر 2"
 },
 {
 "cat": "QATAR",
 "id": "qbc",
 "n": "QBC",
 "u": "https://googlecdn1.alkassdigital.net/livestream/qbc4/main.m3u8",
-"logo": "https://www.qbc.news/_next/static/media/logo.0~2x9wpd284~a.svg"
+"logo": "https://www.qbc.news/_next/static/media/logo.0~2x9wpd284~a.svg",
+"ar": "كيو بي سي"
 },
 {
 "cat": "JORDAN",
 "id": "alerth-alnabawi-channel",
 "n": "Alerth Alnabawi Channel",
 "u": "http://82.212.74.2:8000/live/7307.m3u8",
-"logo": "https://i.imgur.com/iYibJxK.png"
+"logo": "https://i.imgur.com/iYibJxK.png",
+"ar": "التنبيه النبوي"
 },
 {
 "cat": "JORDAN",
@@ -1775,7 +1875,8 @@
 "n": "Alhaqeqa Aldawlia",
 "u": "https://ghaasiflu.online/alhqeqa/index.m3u8",
 "logo": null,
-"part": true
+"part": true,
+"ar": "نقاش المستخدم"
 },
 {
 "cat": "JORDAN",
@@ -1851,7 +1952,8 @@
 "n": "Al Manar",
 "u": "https://edge.fastpublish.me/live/index.m3u8",
 "logo": "https://i.imgur.com/sOQLV7L.png",
-"part": true
+"part": true,
+"ar": "المنار"
 },
 {
 "cat": "LEBANON",
@@ -1903,21 +2005,24 @@
 "id": "nour-al-sharq",
 "n": "Nour Al Sharq",
 "u": "https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8",
-"logo": "https://i.imgur.com/EEy2dUr.png"
+"logo": "https://i.imgur.com/EEy2dUr.png",
+"ar": "نور الشباب"
 },
 {
 "cat": "LEBANON",
 "id": "nour-el-shabeb",
 "n": "Nour El Shabeb",
 "u": "https://svs.itworkscdn.net/nour3satlive/livestream/playlist.m3u8",
-"logo": "https://i.imgur.com/cNr0vl1.png"
+"logo": "https://i.imgur.com/cNr0vl1.png",
+"ar": "الشباب"
 },
 {
 "cat": "LEBANON",
 "id": "nour-mariam",
 "n": "Nour Mariam",
 "u": "https://svs.itworkscdn.net/nour9satlive/livestream/playlist.m3u8",
-"logo": "https://i.imgur.com/Ow5Lqh6.jpg"
+"logo": "https://i.imgur.com/Ow5Lqh6.jpg",
+"ar": "نور مريم"
 },
 {
 "cat": "LEBANON",
@@ -1947,7 +2052,8 @@
 "id": "palestine-al-yawm",
 "n": "Palestine Al Yawm",
 "u": "https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8",
-"logo": "https://i.imgur.com/n8dSgx4.png"
+"logo": "https://i.imgur.com/n8dSgx4.png",
+"ar": "فلسطين اليوم"
 },
 {
 "cat": "LEBANON",
@@ -1975,7 +2081,8 @@
 "id": "halab-today-tv",
 "n": "Halab Today TV",
 "u": "https://mn-nl.mncdn.com/halabtoday/livestream/index.m3u8",
-"logo": "https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png"
+"logo": "https://pbs.twimg.com/profile_images/1779495135841075200/aPINrLwe_400x400.png",
+"ar": "حلب اليوم"
 },
 {
 "cat": "PALESTINE",
@@ -1989,14 +2096,16 @@
 "id": "al-madina",
 "n": "Al Madina",
 "u": "https://streaming.zaytonatube.com:8081/AlMadinatv/almadina21/index.m3u8",
-"logo": "https://i.imgur.com/NVOeM3P.png"
+"logo": "https://i.imgur.com/NVOeM3P.png",
+"ar": "المدينة"
 },
 {
 "cat": "PALESTINE",
 "id": "al-najah-news",
 "n": "Al Najah News",
 "u": "https://streaming.najah.edu:8443/hls/AlNajah.m3u8",
-"logo": "https://i.imgur.com/c2bwn4G.png"
+"logo": "https://i.imgur.com/c2bwn4G.png",
+"ar": "النجاح الإخباري"
 },
 {
 "cat": "PALESTINE",
@@ -2017,7 +2126,8 @@
 "id": "holy-quran-radio-nablus",
 "n": "Holy Quran Radio Nablus",
 "u": "http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8",
-"logo": "https://quran-radio.com/assets/images/site/quran-radio-logo-h-rtl.png"
+"logo": "https://quran-radio.com/assets/images/site/quran-radio-logo-h-rtl.png",
+"ar": "إذاعة القرآن الكريم نابلس"
 },
 {
 "cat": "PALESTINE",
@@ -2060,7 +2170,8 @@
 "id": "qudsuna-tv",
 "n": "Qudsuna TV",
 "u": "https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8",
-"logo": "https://i.imgur.com/rzRs0ed.png"
+"logo": "https://i.imgur.com/rzRs0ed.png",
+"ar": "قدسنا المرئية"
 },
 {
 "cat": "PALESTINE",
@@ -2106,7 +2217,8 @@
 "n": "Al Masirah",
 "u": "https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8",
 "logo": "https://i.imgur.com/V055t5e.png",
-"part": true
+"part": true,
+"ar": "المسيرة"
 },
 {
 "cat": "YEMEN",
@@ -2121,7 +2233,8 @@
 "id": "al-sahat-tv",
 "n": "Al-Sahat TV",
 "u": "https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8",
-"logo": "https://i.imgur.com/UVndAta.png"
+"logo": "https://i.imgur.com/UVndAta.png",
+"ar": "الساحات"
 },
 {
 "cat": "YEMEN",
@@ -2135,42 +2248,48 @@
 "id": "al-masar-tv",
 "n": "Al Masar TV",
 "u": "https://starmenajo.com/hls/almasar/index.m3u8",
-"logo": "https://play-lh.googleusercontent.com/FHPrsr391mPFqKfTq6ZdvWPZNVfsZeTAVQ8rjQF-NosnRdNipUy5xa43RWkiF4tGcQU"
+"logo": "https://play-lh.googleusercontent.com/FHPrsr391mPFqKfTq6ZdvWPZNVfsZeTAVQ8rjQF-NosnRdNipUy5xa43RWkiF4tGcQU",
+"ar": "تلفزيون المسار"
 },
 {
 "cat": "MAGHREB",
 "id": "libya-al-wataniya",
 "n": "Libya Al Wataniya",
 "u": "https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8",
-"logo": "https://i.imgur.com/KSUny9D.jpeg"
+"logo": "https://i.imgur.com/KSUny9D.jpeg",
+"ar": "ليبيا الوطنية"
 },
 {
 "cat": "MAGHREB",
 "id": "tanasuh-tv",
 "n": "Tanasuh TV",
 "u": "https://kilolink.pulsarstarsolutions.com/live/smil:tanasuhtv.smil/manifest.m3u8",
-"logo": "https://i.imgur.com/iBAhM2v.png"
+"logo": "https://i.imgur.com/iBAhM2v.png",
+"ar": "التناصح"
 },
 {
 "cat": "MAGHREB",
 "id": "el-watania-1",
 "n": "El Watania 1",
 "u": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8",
-"logo": "https://i.imgur.com/gNr2V14.png"
+"logo": "https://i.imgur.com/gNr2V14.png",
+"ar": "الوطنية 1"
 },
 {
 "cat": "MAGHREB",
 "id": "el-watania-2",
 "n": "El Watania 2",
 "u": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR",
-"logo": "https://i.imgur.com/kgkrD3V.png"
+"logo": "https://i.imgur.com/kgkrD3V.png",
+"ar": "الوطنية 2"
 },
 {
 "cat": "MAGHREB",
 "id": "elyssa-tv",
 "n": "Elyssa TV",
 "u": "https://tv.elyssatv.com/live/master.m3u8",
-"logo": "https://tv.elyssatv.com/logo.png"
+"logo": "https://tv.elyssatv.com/logo.png",
+"ar": "عليسة"
 },
 {
 "cat": "MAGHREB",
@@ -2184,14 +2303,16 @@
 "id": "al24-news",
 "n": "AL24 News",
 "u": "https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8",
-"logo": "https://i.imgur.com/vyVEXYL.png"
+"logo": "https://i.imgur.com/vyVEXYL.png",
+"ar": "الجزائر الدولية"
 },
 {
 "cat": "MAGHREB",
 "id": "amou-yazid-tv",
 "n": "Amou Yazid TV",
 "u": "http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8",
-"logo": "https://i.imgur.com/L8UPGPC.png"
+"logo": "https://i.imgur.com/L8UPGPC.png",
+"ar": "عمو يزيد"
 },
 {
 "cat": "MAGHREB",
@@ -2214,35 +2335,40 @@
 "id": "el-heddaf-tv",
 "n": "El-Heddaf TV",
 "u": "https://live.elheddaftv.com:8081/elheddaftv/index.m3u8",
-"logo": "https://i.imgur.com/cDkIDIA.png"
+"logo": "https://i.imgur.com/cDkIDIA.png",
+"ar": "الهدّاف تي في"
 },
 {
 "cat": "MAGHREB",
 "id": "elwatania-tv",
 "n": "Elwatania TV",
 "u": "https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8",
-"logo": "https://i.imgur.com/NKR8WFq.png"
+"logo": "https://i.imgur.com/NKR8WFq.png",
+"ar": "TV الوطنية‎"
 },
 {
 "cat": "MAGHREB",
 "id": "tv2",
 "n": "TV2",
 "u": "http://185.9.2.18/chid_347/index.m3u8",
-"logo": "https://i.imgur.com/VEb631f.png"
+"logo": "https://i.imgur.com/VEb631f.png",
+"ar": "الجزائر تي في"
 },
 {
 "cat": "MAGHREB",
 "id": "tv4",
 "n": "TV4",
 "u": "http://91.228.35.249:8001/1:0:1:06A6:3138:13E:820000:0:0:0",
-"logo": "https://i.imgur.com/BZvdjBN.png"
+"logo": "https://i.imgur.com/BZvdjBN.png",
+"ar": "الجزائرية الرابعة"
 },
 {
 "cat": "MAGHREB",
 "id": "2m",
 "n": "2M",
 "u": "http://185.9.2.18/chid_218/index.m3u8",
-"logo": "https://i.imgur.com/PJYTfHi.png"
+"logo": "https://i.imgur.com/PJYTfHi.png",
+"ar": "2M وطني"
 },
 {
 "cat": "MAGHREB",
@@ -2263,42 +2389,48 @@
 "id": "al-maghribia",
 "n": "Al Maghribia",
 "u": "http://185.9.2.18/chid_205/index.m3u8",
-"logo": "https://i.imgur.com/7GaahYh.png"
+"logo": "https://i.imgur.com/7GaahYh.png",
+"ar": "المغربية"
 },
 {
 "cat": "MAGHREB",
 "id": "arryadia",
 "n": "Arryadia",
 "u": "http://149.100.11.252:8000/play/a065/index.m3u8",
-"logo": "https://i.imgur.com/XjzK3gZ.png"
+"logo": "https://i.imgur.com/XjzK3gZ.png",
+"ar": "الرياضية"
 },
 {
 "cat": "MAGHREB",
 "id": "chada-tv",
 "n": "Chada TV",
 "u": "https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8",
-"logo": "https://freebox.cdn.scw.iliad.fr/medium_Logo_chada_tv_2ee1412d38.png"
+"logo": "https://freebox.cdn.scw.iliad.fr/medium_Logo_chada_tv_2ee1412d38.png",
+"ar": "أول قناة فنية بالمغرب"
 },
 {
 "cat": "MAGHREB",
 "id": "medi1tv-afrique",
 "n": "Medi1TV Afrique",
 "u": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8",
-"logo": "https://i.imgur.com/a20DHnj.png"
+"logo": "https://i.imgur.com/a20DHnj.png",
+"ar": "مدي آن تي في"
 },
 {
 "cat": "MAGHREB",
 "id": "medi-1-tv-arabic",
 "n": "Medi 1 TV Arabic",
 "u": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8",
-"logo": "https://i.imgur.com/3YsZPY6.jpeg"
+"logo": "https://i.imgur.com/3YsZPY6.jpeg",
+"ar": "مدي آن تي في"
 },
 {
 "cat": "MAGHREB",
 "id": "medi-1-tv-maghreb",
 "n": "Medi 1 TV Maghreb",
 "u": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8",
-"logo": "https://i.imgur.com/F5OFQsp.jpeg"
+"logo": "https://i.imgur.com/F5OFQsp.jpeg",
+"ar": "مدي آن تي في"
 },
 {
 "cat": "MAGHREB",
@@ -2319,14 +2451,16 @@
 "id": "dabanga-tv",
 "n": "Dabanga TV",
 "u": "https://hls.dabangasudan.org/hls/stream.m3u8",
-"logo": "https://i.imgur.com/BH1N6TA.png"
+"logo": "https://i.imgur.com/BH1N6TA.png",
+"ar": "راديو دبنقا"
 },
 {
 "cat": "SUDAN",
 "id": "sudan-tv",
 "n": "Sudan TV",
 "u": "https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8",
-"logo": "https://i.imgur.com/XUPAYAA.png"
+"logo": "https://i.imgur.com/XUPAYAA.png",
+"ar": "تلفزيون السودان"
 },
 {
 "cat": "VARIETY",
@@ -2340,14 +2474,16 @@
 "id": "cgtn-arabic",
 "n": "CGTN Arabic",
 "u": "https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
-"logo": "https://i.imgur.com/AkFFrS7.png"
+"logo": "https://i.imgur.com/AkFFrS7.png",
+"ar": "CGTN العربية"
 },
 {
 "cat": "VARIETY",
 "id": "close-up-china",
 "n": "Close-Up China",
 "u": "https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8",
-"logo": "https://i.imgur.com/Erol9gj.png"
+"logo": "https://i.imgur.com/Erol9gj.png",
+"ar": "العربية على"
 },
 {
 "cat": "VARIETY",
@@ -2446,7 +2582,8 @@
 "id": "i24news-arabic",
 "n": "i24NEWS Arabic",
 "u": "https://hlspackager.akamaized.net/live/DB/i24_ARABIC/HLS/i24_ARABIC.m3u8",
-"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png"
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/960px-LOGO_i24NEWS.png",
+"ar": "i24NEWS عربى"
 },
 {
 "cat": "NEWS",
@@ -2502,7 +2639,8 @@
 "id": "sahara-24",
 "n": "Sahara 24",
 "u": "https://live.saharamedias.net:3317/live/shara24live.m3u8",
-"logo": "https://i.imgur.com/pnzWYwT.png"
+"logo": "https://i.imgur.com/pnzWYwT.png",
+"ar": "صحراء 24"
 },
 {
 "cat": "RELIGIOUS",
@@ -2629,14 +2767,16 @@
 "id": "almahriah-tv",
 "n": "Almahriah TV",
 "u": "https://starmenajo.com/hls/almahriah/index.m3u8",
-"logo": "https://i.imgur.com/GgEeTNr.png"
+"logo": "https://i.imgur.com/GgEeTNr.png",
+"ar": "المهرية"
 },
 {
 "cat": "NEWS",
 "id": "mekameleen-tv",
 "n": "Mekameleen TV",
 "u": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8",
-"logo": "https://i.imgur.com/q7iVchl.png"
+"logo": "https://i.imgur.com/q7iVchl.png",
+"ar": "مكملين"
 },
 {
 "cat": "VARIETY",
@@ -2665,7 +2805,8 @@
 "n": "Alhiwar TV",
 "u": "https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8",
 "logo": "https://i.imgur.com/UjOxwdd.png",
-"part": true
+"part": true,
+"ar": "الحوار"
 },
 {
 "cat": "VARIETY",
@@ -2679,7 +2820,8 @@
 "id": "master-chefs-academy-tv",
 "n": "Master Chefs Academy TV",
 "u": "https://platform-iuoamc.uk/iptv/mca-tv/index.m3u8",
-"logo": "https://platform-iuoamc.uk/storage/tv/branding/mca-tv-official-logo.png"
+"logo": "https://platform-iuoamc.uk/storage/tv/branding/mca-tv-official-logo.png",
+"ar": "أكاديمية ماستر شيف TV"
 },
 {
 "cat": "RELIGIOUS",
@@ -2700,7 +2842,8 @@
 "id": "mta3-al-arabia",
 "n": "MTA3 Al-Arabia",
 "u": "https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8",
-"logo": "https://i.imgur.com/m3PEldJ.png"
+"logo": "https://i.imgur.com/m3PEldJ.png",
+"ar": "MTA3 العربیتہ"
 },
 {
 "cat": "RELIGIOUS",
@@ -2728,14 +2871,16 @@
 "id": "bbc-arabic",
 "n": "BBC Arabic",
 "u": "https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd",
-"logo": "https://i.imgur.com/ScyTG6P.png"
+"logo": "https://i.imgur.com/ScyTG6P.png",
+"ar": "بي بي سي عربي"
 },
 {
 "cat": "RELIGIOUS",
 "id": "al-horreya-tv",
 "n": "Al Horreya TV",
 "u": "http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8",
-"logo": "https://i.imgur.com/EK75DMJ.png"
+"logo": "https://i.imgur.com/EK75DMJ.png",
+"ar": "الحرية"
 },
 {
 "cat": "RELIGIOUS",
@@ -2806,14 +2951,16 @@
 "n": "Almagd TV Middle East",
 "u": "https://597f64b67707a.streamlock.net/almagd.tv/almagd.smil/playlist.m3u8",
 "logo": "https://i.imgur.com/3pUik3b.png",
-"part": true
+"part": true,
+"ar": "المجد"
 },
 {
 "cat": "RELIGIOUS",
 "id": "almagd-tv-north-america",
 "n": "Almagd TV North America",
 "u": "https://5aafcc5de91f1.streamlock.net/almagd.tv/almagd.smil/playlist.m3u8",
-"logo": "https://i.imgur.com/3pUik3b.png"
+"logo": "https://i.imgur.com/3pUik3b.png",
+"ar": "المجد"
 },
 {
 "cat": "KIDS",
@@ -2920,7 +3067,8 @@
 "id": "al-hayat-tv",
 "n": "Al Hayat TV",
 "u": "https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8",
-"logo": "https://i.imgur.com/M8ZuzeB.png"
+"logo": "https://i.imgur.com/M8ZuzeB.png",
+"ar": "الحياة"
 },
 {
 "cat": "VARIETY",
@@ -3546,1009 +3694,6 @@
 "n": "wedotv Big Stories",
 "u": "https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8",
 "logo": "https://i.imgur.com/6uB2U0y.png"
-}
-],
-"radio": [
-{
-"id": "rudaw",
-"n": "Rudaw Radio",
-"u": "https://radio.rudaw.net/stream/live",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "kurdistan24",
-"n": "Kurdistan 24 Radio",
-"u": "https://streams.radiomast.io/04b1ce4c-24f2-4172-b756-065832ef78bf",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "ava",
-"n": "AVA Radio",
-"u": "https://ava.nodeict.online/;",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "dengi-kurdsat",
-"n": "Dengi Kurdsat 96.3",
-"u": "https://stream.zeno.fm/e87fd7r29f8uv",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "voice-of-kurdsat",
-"n": "Voice of Kurdsat 95.7",
-"u": "https://uk3.internet-radio.com/proxy/hawkar2?mp=/stream",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "speda",
-"n": "Speda FM",
-"u": "https://radio.host247.net/spedafm",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "waar",
-"n": "Waar Radio 95.1",
-"u": "https://c4.radioboss.fm:8633/stream",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "dgk",
-"n": "DGK Radio 95.5",
-"u": "https://a10.asurahosting.com:9470/radio.mp3",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "dangi-kurdistan",
-"n": "Dangi Kurdistan 93.1",
-"u": "https://a8.asurahosting.com:7730/radio.mp3",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "gorran",
-"n": "Gorran Radio (KNN)",
-"u": "https://radio.host247.net/dgoran",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "radio-duhok",
-"n": "Radio Duhok 88.9",
-"u": "https://stream.zeno.fm/kfrrct64hoxuv",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "shafaq-kurdish",
-"n": "Shafaq Radio Kurdish",
-"u": "https://radio.shafaq.com/kurdish",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "play-radio",
-"n": "Play Radio 97.1",
-"u": "https://playradiokurdistanstream.com/stream",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "mix-fm-kurdistan",
-"n": "Mix FM 104.3",
-"u": "https://c22.radioboss.fm/stream/937",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "khak",
-"n": "Khak FM 99.1",
-"u": "http://siliconvalley.servep2p.com:8000/khakfm",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "mihrab",
-"n": "Mihrab FM 104.9",
-"u": "http://siliconvalley.servep2p.com:8000/mihrab",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "radio-kurde",
-"n": "Radio Kurde FM 101.9",
-"u": "https://fm.host247.net/kurde",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "welat",
-"n": "Welat FM 102.3",
-"u": "https://rasti.out.airtime.pro/rasti_a",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "kirkuk-fm",
-"n": "Kirkuk FM 93.3",
-"u": "https://video1.getstreamhosting.com:8154/stream",
-"country": "Iraq",
-"lang": "kurdish,arabic"
-},
-{
-"id": "silav",
-"n": "Silav FM 96.9",
-"u": "https://cast1.asurahosting.com/proxy/silavsil/stream",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "tav-music",
-"n": "TAV Music Radio",
-"u": "https://stream.zeno.fm/525ubs0e9rhvv",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "shady",
-"n": "Shady FM",
-"u": "https://stream.zeno.fm/evvkgtwyqxstv",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "dawat",
-"n": "Dawat Radio",
-"u": "https://stream.zeno.fm/yr5dpxrr7mzuv",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "nhel",
-"n": "Nhêl Radio",
-"u": "https://stream.zeno.fm/qk3immampzqvv",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "yagrto",
-"n": "Yagrto Radio 93.5",
-"u": "https://stream.zeno.fm/ud0wera9hy2vv",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "parzink",
-"n": "Parzink 88.3",
-"u": "https://a1.asurahosting.com/listen/parzink/radio.mp3",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "cihan-duhok",
-"n": "Radio Cihan Duhok",
-"u": "https://stream.zeno.fm/8hxct9tdu0hvv",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "kurdland",
-"n": "Radio Kurdland",
-"u": "https://radio.kurdland.net/",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "dange-islam",
-"n": "Dange Islam 100.3",
-"u": "https://radio.host247.net/dislam",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "sunnat",
-"n": "Radio Sunnat 106.9",
-"u": "https://a1.asurahosting.com:9380/radio.mp3",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "qurani-peroz",
-"n": "Dango Qurani Peroz 107.1",
-"u": "https://a1.asurahosting.com/listen/quranradio/radio.mp3",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "quran-kurdish",
-"n": "Quran in Kurdish",
-"u": "https://strw3.openstream.co/2388",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "sumer",
-"n": "Sumer FM",
-"u": "https://l3.itworkscdn.net/itwaudio/9012/stream",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "hawa-dijlah",
-"n": "Hawa Dijlah",
-"u": "https://listen.radioking.com/radio/96766/stream/136030",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "alrasheed",
-"n": "Al Rasheed FM 91.5",
-"u": "https://streaming.shoutcast.com/alrasheed-fm",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "alrasheed-basra",
-"n": "Al Rasheed FM Basra",
-"u": "https://streaming.shoutcast.com/alrasheed-fm-basra",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "alrasheed-kirkuk",
-"n": "Al Rasheed FM Kirkuk",
-"u": "https://streaming.shoutcast.com/alrasheed-kirkuk",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "shafaq",
-"n": "Shafaq Radio",
-"u": "https://radio.shafaq.com/radio",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "alghad",
-"n": "Radio Alghad",
-"u": "https://alghad.fm/radio-stream2",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "alghad-hits",
-"n": "Alghad Hits",
-"u": "http://s9.voscast.com:8984/live",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "babylon",
-"n": "Babylon FM 99.3",
-"u": "https://eu7.fastcast4u.com/proxy/babylonarabia?mp=/1",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "albilad",
-"n": "Al Bilad Radio 93.7",
-"u": "https://streamer.radio.co/sb38bf6e66/listen",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "darusalam",
-"n": "Darusalam Radio",
-"u": "https://streams.radio.co/s0975ec186/listen",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "alnakhla",
-"n": "Al Nakhla FM 105.1",
-"u": "https://a4.asurahosting.com:6970/radio.mp3",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "shanasheel",
-"n": "Shanasheel Radio",
-"u": "https://stream.zeno.fm/a33ka0d94p8uv",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "alawael",
-"n": "Alawael FM 97.5",
-"u": "https://a9.asurahosting.com:7360/radio.mp3",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "mustaqbal",
-"n": "Mustaqbal FM 91.7",
-"u": "https://edge.mixlr.com/channel/vnvcj",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "ankawa",
-"n": "Radio Ankawa",
-"u": "http://178.32.146.187/proxy/radioankawa?mp=/1/",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "imam-hussain",
-"n": "Imam Hussain FM",
-"u": "https://imamhussain-fm.com/radio/stream",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "alseraj",
-"n": "Alseraj Radio",
-"u": "https://eu4.fastcast4u.com/proxy/aabdul00?mp=/1",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "alseraj-quran",
-"n": "Alseraj Radio Quran",
-"u": "http://192.99.170.8:5550/stream",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "turkmeneli",
-"n": "Türkmeneli FM 90.1",
-"u": "https://radyo1.radyo-dinle.tc/8284/stream",
-"country": "Iraq",
-"lang": "turkmen"
-},
-{
-"id": "ashur",
-"n": "Radio Ashur",
-"u": "https://eu7.fastcast4u.com/proxy/radioashur?mp=/1",
-"country": "Iraq",
-"lang": "assyrian"
-},
-{
-"id": "mcd",
-"n": "Monte Carlo Doualiya",
-"u": "https://montecarlodoualiya128k.ice.infomaniak.ch/mc-doualiya.mp3",
-"country": "France",
-"lang": "arabic"
-},
-{
-"id": "bbc-arabic",
-"n": "BBC Arabic Radio",
-"u": "https://stream.live.vc.bbcmedia.co.uk/bbc_arabic_radio",
-"country": "United Kingdom",
-"lang": "arabic"
-},
-{
-"id": "alarabiya",
-"n": "Al Arabiya FM",
-"u": "https://fm.alarabiya.net/fm/myStream/playlist.m3u8",
-"country": "UAE",
-"lang": "arabic"
-},
-{
-"id": "asharq",
-"n": "Radio Asharq with Bloomberg",
-"u": "https://l3.itworkscdn.net/asharqradioalive/asharqradioa/icecast.audio",
-"country": "Saudi Arabia",
-"lang": "arabic"
-},
-{
-"id": "rotana",
-"n": "Rotana Radio 99.9",
-"u": "http://45.63.116.205:8000/stream",
-"country": "Jordan",
-"lang": "arabic"
-},
-{
-"id": "mbc-mood",
-"n": "MBC Mood",
-"u": "https://radio-mbc-mood.mbc.net/radio-mbc-mood.m3u8",
-"country": "Saudi Arabia",
-"lang": "arabic"
-},
-{
-"id": "quran-cairo",
-"n": "Holy Quran Radio Cairo",
-"u": "https://stream.radiojar.com/8s5u5tpdtwzuv",
-"country": "Egypt",
-"lang": "arabic"
-},
-{
-"id": "quran-saudi",
-"n": "Saudi Holy Quran Radio",
-"u": "https://stream.radiojar.com/0tpy1h0kxtzuv",
-"country": "Saudi Arabia",
-"lang": "arabic"
-},
-{
-"id": "m-radio",
-"n": "M Radio 105.5",
-"u": "https://usa13.fastcast4u.com/proxy/mradio02?mp=/1",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "radio-mariam-erbil",
-"n": "Radio Mariam Erbil 104.9",
-"u": "https://dreamsiteradiocp4.com/proxy/rmerbil1?mp=/stream",
-"country": "Iraq",
-"lang": "arabic,kurdish"
-},
-{
-"id": "radio-alsalam",
-"n": "Radio Al-Salam",
-"u": "http://178.32.146.187:5117/stream",
-"country": "Iraq",
-"lang": "arabic,kurdish"
-},
-{
-"id": "sivan-perwer",
-"n": "Radyo Şivan Perwer",
-"u": "https://stream.zeno.fm/x0xhw6c6g2zuv",
-"country": "Iraq",
-"lang": "kurdish"
-},
-{
-"id": "kurdish-radio",
-"n": "Kurdish Radio",
-"u": "https://a12.asurahosting.com/listen/kurdish_radio/radio.mp3",
-"country": "Switzerland",
-"lang": "kurdish"
-},
-{
-"id": "kurdi-fm",
-"n": "Kurdi FM",
-"u": "https://kurdifm.stream.laut.fm/kurdifm",
-"country": "Germany",
-"lang": "kurdish"
-},
-{
-"id": "kurd1",
-"n": "Kurd1 FM",
-"u": "https://listen.radioking.com/radio/119251/stream/158701",
-"country": "Türkiye",
-"lang": "kurdish"
-},
-{
-"id": "trt-kurdi",
-"n": "TRT Radyo Kurdî",
-"u": "https://radio-trtradyo6.medya.trt.com.tr/master.m3u8",
-"country": "Türkiye",
-"lang": "kurdish"
-},
-{
-"id": "denge-qamishlo",
-"n": "Dengê Qamişlo",
-"u": "https://dengeqamishlo.stream.laut.fm/dengeqamishlo",
-"country": "Syria",
-"lang": "kurdish"
-},
-{
-"id": "radyo-dengbej",
-"n": "Radyo Dengbêj",
-"u": "https://wesan.radyodengbej.com/8056/stream",
-"country": "Türkiye",
-"lang": "kurdish"
-},
-{
-"id": "denge-kurdi",
-"n": "Radyo Dengê Kurdî",
-"u": "http://157.90.252.135:8058/stream",
-"country": "Türkiye",
-"lang": "kurdish"
-},
-{
-"id": "havin-fm",
-"n": "Havin FM",
-"u": "http://yayin6.radyohizmeti.com:7050/;stream.mp3",
-"country": "Türkiye",
-"lang": "kurdish"
-},
-{
-"id": "gundi-fm",
-"n": "Gundî FM",
-"u": "http://gundifm.ozelip.com:7830/;",
-"country": "Türkiye",
-"lang": "kurdish"
-},
-{
-"id": "azadi-fm",
-"n": "Azadî FM",
-"u": "https://amed.ozelip.com/8040/;",
-"country": "Türkiye",
-"lang": "kurdish,turkish"
-},
-{
-"id": "radyo-mezopotamya",
-"n": "Radyo Mezopotamya",
-"u": "https://anadolu.liderhost.com.tr/9404/stream",
-"country": "Türkiye",
-"lang": "kurdish,turkish,arabic"
-},
-{
-"id": "denge-cudi",
-"n": "Dengê Cûdî",
-"u": "https://denge-cudi.stream.laut.fm/denge-cudi",
-"country": "Syria",
-"lang": "kurdish"
-},
-{
-"id": "axa-rojava",
-"n": "Axa Rojava",
-"u": "https://stream.zeno.fm/h6mn2c8ha8zuv",
-"country": "Türkiye",
-"lang": "kurdish"
-},
-{
-"id": "govend",
-"n": "Govend Radyo",
-"u": "https://stream.zeno.fm/xzzu8kynq2zuv",
-"country": "Türkiye",
-"lang": "kurdish"
-},
-{
-"id": "radyo-delal",
-"n": "Radyo Delal",
-"u": "https://wowza1.radyotvonline.com/idilpr/radyodelal.stream/playlist.m3u8",
-"country": "Türkiye",
-"lang": "kurdish"
-},
-{
-"id": "new-life",
-"n": "New Life Radio",
-"u": "https://s2.radio.co/sd3c7f8539/listen",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "voice-of-joy",
-"n": "Voice of Joy 106.7",
-"u": "https://s4.radio.co/s18eb6570c/listen",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "hawa-alnas",
-"n": "Radio Hawa Alnas",
-"u": "http://s11.myradiostream.com:26808/listen.mp3",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "times-square",
-"n": "Times Square Radio 102.5",
-"u": "https://edge.mixlr.com/channel/slpyo",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "melodiab",
-"n": "MeloDiab",
-"u": "https://melodiab.com:8000/radio.mp3",
-"country": "Iraq",
-"lang": "arabic"
-},
-{
-"id": "aljazeera-audio",
-"n": "Al Jazeera Arabic",
-"u": "https://live-hls-audio-web-aja.getaj.net/VOICE-AJA/index.m3u8",
-"country": "Qatar",
-"lang": "arabic"
-},
-{
-"id": "alaraby",
-"n": "Al Araby Radio",
-"u": "https://l3.itworkscdn.net/alarabyradiolive/alarabyradio_audio/icecast.audio",
-"country": "Qatar",
-"lang": "arabic"
-},
-{
-"id": "khaleejiya",
-"n": "Al Khaleejiya 100.9",
-"u": "https://stream.radiojar.com/5wpf9e4erxquv",
-"country": "UAE",
-"lang": "arabic"
-},
-{
-"id": "sharjah-radio",
-"n": "Sharjah Radio",
-"u": "https://l3.itworkscdn.net/smcradiolive/smcradiolive/icecast.audio",
-"country": "UAE",
-"lang": "arabic"
-},
-{
-"id": "sharjah-quran",
-"n": "Holy Quran Radio Sharjah",
-"u": "https://l3.itworkscdn.net/smcquranlive/quranradiolive/icecast.audio",
-"country": "UAE",
-"lang": "arabic"
-},
-{
-"id": "abudhabi-fm",
-"n": "Abu Dhabi FM",
-"u": "https://admn-radio-cdn-lb.starzplayarabia.com/out/v1/admn_radio_enc/abudhabi_fm/abudhabi_fm_hls_nd/index.m3u8",
-"country": "UAE",
-"lang": "arabic"
-},
-{
-"id": "emarat-fm",
-"n": "Emarat FM",
-"u": "https://admn-radio-cdn-lb.starzplayarabia.com/out/v1/admn_radio_enc/emarat_fm/emarat_fm_hls_nd/index.m3u8",
-"country": "UAE",
-"lang": "arabic"
-},
-{
-"id": "virgin-lebanon",
-"n": "Virgin Radio Lebanon",
-"u": "https://stream.zeno.fm/dwxw3p9vea0uv",
-"country": "Lebanon",
-"lang": "arabic,english"
-},
-{
-"id": "virgin-lebanon-stars",
-"n": "Virgin Radio Stars",
-"u": "https://stream.zeno.fm/h66yxnapga0uv",
-"country": "Lebanon",
-"lang": "arabic"
-},
-{
-"id": "nogoum-fm",
-"n": "Nogoum FM 100.6",
-"u": "https://stream.zeno.fm/qb1zvsykm98uv",
-"country": "Egypt",
-"lang": "arabic"
-},
-{
-"id": "nogoum-mix",
-"n": "Nogoum FM Mix",
-"u": "https://stream.zeno.fm/0ms1g2tgr18uv",
-"country": "Egypt",
-"lang": "arabic"
-},
-{
-"id": "radio-hits-882",
-"n": "Radio Hits 88.2",
-"u": "https://radiohits882.radioca.st/;",
-"country": "Egypt",
-"lang": "arabic"
-},
-{
-"id": "mix-fm-egypt",
-"n": "Mix FM 87.8",
-"u": "https://stream.zeno.fm/na3vpvn10qruv",
-"country": "Egypt",
-"lang": "arabic"
-},
-{
-"id": "mix-fm-saudi",
-"n": "Mix FM Saudi",
-"u": "https://s1.voscast.com:11377/live.mp3",
-"country": "Saudi Arabia",
-"lang": "arabic,english"
-},
-{
-"id": "rotana-fm",
-"n": "Rotana FM",
-"u": "http://philae.shoutca.st:8250/stream",
-"country": "Saudi Arabia",
-"lang": "arabic"
-},
-{
-"id": "ufm",
-"n": "UFM",
-"u": "http://stream.ufmradio.com:8000/;",
-"country": "Saudi Arabia",
-"lang": "arabic"
-},
-{
-"id": "alif-alif",
-"n": "Alif Alif FM",
-"u": "https://alifalifjobs.com/radio/8000/AlifAlifLive.mp3",
-"country": "Saudi Arabia",
-"lang": "arabic"
-},
-{
-"id": "sba-riyadh",
-"n": "Saudi Radio Riyadh 91.5",
-"u": "https://stream.zeno.fm/pdeizhgrtrstv",
-"country": "Saudi Arabia",
-"lang": "arabic"
-},
-{
-"id": "kuwait-quran",
-"n": "Kuwait Quran Radio",
-"u": "https://radio.mp3islam.com/listen/quran_radio/radio.mp3",
-"country": "Kuwait",
-"lang": "arabic"
-},
-{
-"id": "mishary-alafasy",
-"n": "Mishary Alafasy Quran",
-"u": "https://qurango.net/radio/mishary_alafasi",
-"country": "Saudi Arabia",
-"lang": "arabic"
-},
-{
-"id": "sudais-quran",
-"n": "Al-Sudais Quran",
-"u": "https://radio.mp3islam.com/listen/sudais/radio.mp3",
-"country": "Saudi Arabia",
-"lang": "arabic"
-},
-{
-"id": "quran-jordan",
-"n": "Quran Radio Jordan",
-"u": "https://jrtv-live.ercdn.net/jrradio/quranradio.m3u8",
-"country": "Jordan",
-"lang": "arabic"
-},
-{
-"id": "hala-fm",
-"n": "Hala FM",
-"u": "https://listen-halafm.sharp-stream.com/halafmmid.mp3",
-"country": "Oman",
-"lang": "arabic"
-},
-{
-"id": "al-wisal",
-"n": "Al Wisal",
-"u": "http://uk7.internet-radio.com:8067/stream",
-"country": "Oman",
-"lang": "arabic"
-},
-{
-"id": "mazaj-fm",
-"n": "Mazaj FM",
-"u": "https://mazajfm.ice.infomaniak.ch/mazajfm-192.mp3",
-"country": "Jordan",
-"lang": "arabic"
-},
-{
-"id": "radio-hala",
-"n": "Radio Hala",
-"u": "https://hala-alrayamedia.radioca.st/;",
-"country": "Jordan",
-"lang": "arabic"
-},
-{
-"id": "mazaj-music",
-"n": "Mazaj Music",
-"u": "https://cast1.soundcast.ca:8443/mazaj",
-"country": "Lebanon",
-"lang": "arabic"
-},
-{
-"id": "sawt-el-mada",
-"n": "Sawt El Mada",
-"u": "http://audiostreaming.itworkscdn.com:9018/stream",
-"country": "Lebanon",
-"lang": "arabic"
-},
-{
-"id": "replay-news-ar",
-"n": "Replay News Arabic",
-"u": "https://replaynewsar.ice.infomaniak.ch/replaynewsar-128.mp3",
-"country": "France",
-"lang": "arabic"
-},
-{
-"id": "sham-fm",
-"n": "Sham FM",
-"u": "http://66.248.205.220:8400/stream",
-"country": "Syria",
-"lang": "arabic"
-},
-{
-"id": "ninar-fm",
-"n": "Ninar FM",
-"u": "http://ninarfm.grtvstream.com:8896/;",
-"country": "Syria",
-"lang": "arabic"
-},
-{
-"id": "damascus-radio",
-"n": "Radio Damascus",
-"u": "https://stream.damasradio.fm/radio",
-"country": "Syria",
-"lang": "arabic"
-},
-{
-"id": "asima",
-"n": "Al Asemeh Radio",
-"u": "https://asima.out.airtime.pro/asima_a",
-"country": "Syria",
-"lang": "arabic"
-},
-{
-"id": "arta-fm",
-"n": "ARTA FM",
-"u": "https://edge.mixlr.com/channel/qtgru",
-"country": "Syria",
-"lang": "kurdish,arabic"
-},
-{
-"id": "emaar-fm",
-"n": "Emaar FM",
-"u": "https://stream.zeno.fm/4luag56o066uv",
-"country": "Syria",
-"lang": "arabic"
-},
-{
-"id": "nasaem",
-"n": "Nasaem Syria Radio",
-"u": "https://stream.zeno.fm/u1wbm3k7gxquv",
-"country": "Syria",
-"lang": "arabic"
-},
-{
-"id": "rozana",
-"n": "Radio Rozana",
-"u": "https://stream.radio.co/sea7ed1c60/listen",
-"country": "Syria",
-"lang": "arabic"
-},
-{
-"id": "tayf",
-"n": "Tayf FM",
-"u": "https://stream.zeno.fm/xbohf8qf5uauv",
-"country": "Syria",
-"lang": "arabic"
-},
-{
-"id": "syria-tv-radio",
-"n": "Syria TV Radio",
-"u": "https://live.kwikmotion.com/syriatvlive/syriatv_audio/playlist.m3u8",
-"country": "Syria",
-"lang": "arabic"
-},
-{
-"id": "arabesque-fm",
-"n": "Arabesque FM",
-"u": "http://185.4.87.79:8000/stream.mp3",
-"country": "Syria",
-"lang": "arabic"
-},
-{
-"id": "adeem-fm",
-"n": "Adeem FM (Oldies)",
-"u": "http://usa6.fastcast4u.com:5109/live",
-"country": "Syria",
-"lang": "arabic"
-},
-{
-"id": "djinni",
-"n": "Djinni Radio",
-"u": "https://stream.radiojar.com/x80daa284bkvv",
-"country": "Syria",
-"lang": "arabic"
-},
-{
-"id": "radio-mjd",
-"n": "Radio MJD Aleppo",
-"u": "https://stream.zeno.fm/sq7ntk6zlaquv",
-"country": "Syria",
-"lang": "arabic"
-},
-{
-"id": "rayan-fm",
-"n": "Rayan FM 90.2",
-"u": "https://broadcast.shoutstream.co.uk:8078/stream",
-"country": "Syria",
-"lang": "arabic"
-},
-{
-"id": "sadaljabl",
-"n": "Sada Al Jabal Radio",
-"u": "https://radio.hhost.host:8004/stream",
-"country": "Syria",
-"lang": "arabic"
-},
-{
-"id": "orman",
-"n": "Orman Radio Jabal Al Arab",
-"u": "http://ormanland.no-ip.info:8200/mp3",
-"country": "Syria",
-"lang": "arabic"
-},
-{
-"id": "helmna",
-"n": "Radio Helmna",
-"u": "https://radiohelmna.com/stream/;",
-"country": "Syria",
-"lang": "arabic"
-},
-{
-"id": "agape-me",
-"n": "Middle East Agape Radio 108.1",
-"u": "https://stream.zeno.fm/sb6wmu58938uv",
-"country": "Syria",
-"lang": "arabic"
-},
-{
-"id": "yeraz",
-"n": "Radio Yeraz",
-"u": "http://149.255.60.194:8008/stream",
-"country": "Syria",
-"lang": "armenian"
-},
-{
-"id": "oman-general",
-"n": "Oman Radio General Program",
-"u": "https://partwota.cdn.mgmlcdn.com/omanrdoorg/omanrdo.stream_aac/chunklist.m3u8",
-"country": "Oman",
-"lang": "arabic"
-},
-{
-"id": "oman-youth",
-"n": "Oman Youth Radio",
-"u": "https://partwota.cdn.mgmlcdn.com/shababrdoorg/shababrdo.stream_aac/chunklist.m3u8",
-"country": "Oman",
-"lang": "arabic"
-},
-{
-"id": "oman-quran",
-"n": "Oman Holy Quran Radio",
-"u": "https://partwota.cdn.mgmlcdn.com/quranrdoorg/quranrdo.stream_aac/chunklist.m3u8",
-"country": "Oman",
-"lang": "arabic"
-},
-{
-"id": "oman-english",
-"n": "Oman Radio English 90.4",
-"u": "https://partwota.cdn.mgmlcdn.com/omengrdoorg/omengrdo.stream_aac/chunklist.m3u8",
-"country": "Oman",
-"lang": "english"
-},
-{
-"id": "muscat-fm",
-"n": "Muscat FM 105.3",
-"u": "https://stream.aiir.com/r9fyk1khuywtv",
-"country": "Oman",
-"lang": "arabic"
-},
-{
-"id": "hi-fm-oman",
-"n": "Hi FM Oman 95.9",
-"u": "http://listen-hifmtemp.sharp-stream.com/hifmmid.mp3",
-"country": "Oman",
-"lang": "english"
-},
-{
-"id": "merge",
-"n": "Merge 104.8",
-"u": "http://uk7.internet-radio.com:8040/stream",
-"country": "Oman",
-"lang": "english"
-},
-{
-"id": "virgin-oman",
-"n": "Virgin Radio Oman 100.9",
-"u": "http://uk5.internet-radio.com:8115/stream",
-"country": "Oman",
-"lang": "english"
-},
-{
-"id": "so-radio-oman",
-"n": "So! Radio Oman 91.4",
-"u": "https://listen-soradio.sharp-stream.com/soradio_high.mp3",
-"country": "Oman",
-"lang": "english"
 }
 ]
 }
