@@ -1,0 +1,287 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="rudaw" group-title="Iraq" radio="true",Rudaw Radio
+https://radio.rudaw.net/stream/live
+#EXTINF:-1 tvg-id="kurdistan24" group-title="Iraq" radio="true",Kurdistan 24 Radio
+https://streams.radiomast.io/04b1ce4c-24f2-4172-b756-065832ef78bf
+#EXTINF:-1 tvg-id="ava" group-title="Iraq" radio="true",AVA Radio
+https://ava.nodeict.online/;
+#EXTINF:-1 tvg-id="dengi-kurdsat" group-title="Iraq" radio="true",Dengi Kurdsat 96.3
+https://stream.zeno.fm/e87fd7r29f8uv
+#EXTINF:-1 tvg-id="voice-of-kurdsat" group-title="Iraq" radio="true",Voice of Kurdsat 95.7
+https://uk3.internet-radio.com/proxy/hawkar2?mp=/stream
+#EXTINF:-1 tvg-id="speda" group-title="Iraq" radio="true",Speda FM
+https://radio.host247.net/spedafm
+#EXTINF:-1 tvg-id="waar" group-title="Iraq" radio="true",Waar Radio 95.1
+https://c4.radioboss.fm:8633/stream
+#EXTINF:-1 tvg-id="dgk" group-title="Iraq" radio="true",DGK Radio 95.5
+https://a10.asurahosting.com:9470/radio.mp3
+#EXTINF:-1 tvg-id="dangi-kurdistan" group-title="Iraq" radio="true",Dangi Kurdistan 93.1
+https://a8.asurahosting.com:7730/radio.mp3
+#EXTINF:-1 tvg-id="gorran" group-title="Iraq" radio="true",Gorran Radio (KNN)
+https://radio.host247.net/dgoran
+#EXTINF:-1 tvg-id="radio-duhok" group-title="Iraq" radio="true",Radio Duhok 88.9
+https://stream.zeno.fm/kfrrct64hoxuv
+#EXTINF:-1 tvg-id="shafaq-kurdish" group-title="Iraq" radio="true",Shafaq Radio Kurdish
+https://radio.shafaq.com/kurdish
+#EXTINF:-1 tvg-id="play-radio" group-title="Iraq" radio="true",Play Radio 97.1
+https://playradiokurdistanstream.com/stream
+#EXTINF:-1 tvg-id="mix-fm-kurdistan" group-title="Iraq" radio="true",Mix FM 104.3
+https://c22.radioboss.fm/stream/937
+#EXTINF:-1 tvg-id="khak" group-title="Iraq" radio="true",Khak FM 99.1
+http://siliconvalley.servep2p.com:8000/khakfm
+#EXTINF:-1 tvg-id="mihrab" group-title="Iraq" radio="true",Mihrab FM 104.9
+http://siliconvalley.servep2p.com:8000/mihrab
+#EXTINF:-1 tvg-id="radio-kurde" group-title="Iraq" radio="true",Radio Kurde FM 101.9
+https://fm.host247.net/kurde
+#EXTINF:-1 tvg-id="welat" group-title="Iraq" radio="true",Welat FM 102.3
+https://rasti.out.airtime.pro/rasti_a
+#EXTINF:-1 tvg-id="kirkuk-fm" group-title="Iraq" radio="true",Kirkuk FM 93.3
+https://video1.getstreamhosting.com:8154/stream
+#EXTINF:-1 tvg-id="silav" group-title="Iraq" radio="true",Silav FM 96.9
+https://cast1.asurahosting.com/proxy/silavsil/stream
+#EXTINF:-1 tvg-id="tav-music" group-title="Iraq" radio="true",TAV Music Radio
+https://stream.zeno.fm/525ubs0e9rhvv
+#EXTINF:-1 tvg-id="shady" group-title="Iraq" radio="true",Shady FM
+https://stream.zeno.fm/evvkgtwyqxstv
+#EXTINF:-1 tvg-id="dawat" group-title="Iraq" radio="true",Dawat Radio
+https://stream.zeno.fm/yr5dpxrr7mzuv
+#EXTINF:-1 tvg-id="nhel" group-title="Iraq" radio="true",Nhêl Radio
+https://stream.zeno.fm/qk3immampzqvv
+#EXTINF:-1 tvg-id="yagrto" group-title="Iraq" radio="true",Yagrto Radio 93.5
+https://stream.zeno.fm/ud0wera9hy2vv
+#EXTINF:-1 tvg-id="parzink" group-title="Iraq" radio="true",Parzink 88.3
+https://a1.asurahosting.com/listen/parzink/radio.mp3
+#EXTINF:-1 tvg-id="cihan-duhok" group-title="Iraq" radio="true",Radio Cihan Duhok
+https://stream.zeno.fm/8hxct9tdu0hvv
+#EXTINF:-1 tvg-id="kurdland" group-title="Iraq" radio="true",Radio Kurdland
+https://radio.kurdland.net/
+#EXTINF:-1 tvg-id="dange-islam" group-title="Iraq" radio="true",Dange Islam 100.3
+https://radio.host247.net/dislam
+#EXTINF:-1 tvg-id="sunnat" group-title="Iraq" radio="true",Radio Sunnat 106.9
+https://a1.asurahosting.com:9380/radio.mp3
+#EXTINF:-1 tvg-id="qurani-peroz" group-title="Iraq" radio="true",Dango Qurani Peroz 107.1
+https://a1.asurahosting.com/listen/quranradio/radio.mp3
+#EXTINF:-1 tvg-id="quran-kurdish" group-title="Iraq" radio="true",Quran in Kurdish
+https://strw3.openstream.co/2388
+#EXTINF:-1 tvg-id="sumer" group-title="Iraq" radio="true",Sumer FM
+https://l3.itworkscdn.net/itwaudio/9012/stream
+#EXTINF:-1 tvg-id="hawa-dijlah" group-title="Iraq" radio="true",Hawa Dijlah
+https://listen.radioking.com/radio/96766/stream/136030
+#EXTINF:-1 tvg-id="alrasheed" group-title="Iraq" radio="true",Al Rasheed FM 91.5
+https://streaming.shoutcast.com/alrasheed-fm
+#EXTINF:-1 tvg-id="alrasheed-basra" group-title="Iraq" radio="true",Al Rasheed FM Basra
+https://streaming.shoutcast.com/alrasheed-fm-basra
+#EXTINF:-1 tvg-id="alrasheed-kirkuk" group-title="Iraq" radio="true",Al Rasheed FM Kirkuk
+https://streaming.shoutcast.com/alrasheed-kirkuk
+#EXTINF:-1 tvg-id="shafaq" group-title="Iraq" radio="true",Shafaq Radio
+https://radio.shafaq.com/radio
+#EXTINF:-1 tvg-id="alghad" group-title="Iraq" radio="true",Radio Alghad
+https://alghad.fm/radio-stream2
+#EXTINF:-1 tvg-id="alghad-hits" group-title="Iraq" radio="true",Alghad Hits
+http://s9.voscast.com:8984/live
+#EXTINF:-1 tvg-id="babylon" group-title="Iraq" radio="true",Babylon FM 99.3
+https://eu7.fastcast4u.com/proxy/babylonarabia?mp=/1
+#EXTINF:-1 tvg-id="albilad" group-title="Iraq" radio="true",Al Bilad Radio 93.7
+https://streamer.radio.co/sb38bf6e66/listen
+#EXTINF:-1 tvg-id="darusalam" group-title="Iraq" radio="true",Darusalam Radio
+https://streams.radio.co/s0975ec186/listen
+#EXTINF:-1 tvg-id="alnakhla" group-title="Iraq" radio="true",Al Nakhla FM 105.1
+https://a4.asurahosting.com:6970/radio.mp3
+#EXTINF:-1 tvg-id="shanasheel" group-title="Iraq" radio="true",Shanasheel Radio
+https://stream.zeno.fm/a33ka0d94p8uv
+#EXTINF:-1 tvg-id="alawael" group-title="Iraq" radio="true",Alawael FM 97.5
+https://a9.asurahosting.com:7360/radio.mp3
+#EXTINF:-1 tvg-id="mustaqbal" group-title="Iraq" radio="true",Mustaqbal FM 91.7
+https://edge.mixlr.com/channel/vnvcj
+#EXTINF:-1 tvg-id="ankawa" group-title="Iraq" radio="true",Radio Ankawa
+http://178.32.146.187/proxy/radioankawa?mp=/1/
+#EXTINF:-1 tvg-id="imam-hussain" group-title="Iraq" radio="true",Imam Hussain FM
+https://imamhussain-fm.com/radio/stream
+#EXTINF:-1 tvg-id="alseraj" group-title="Iraq" radio="true",Alseraj Radio
+https://eu4.fastcast4u.com/proxy/aabdul00?mp=/1
+#EXTINF:-1 tvg-id="alseraj-quran" group-title="Iraq" radio="true",Alseraj Radio Quran
+http://192.99.170.8:5550/stream
+#EXTINF:-1 tvg-id="turkmeneli" group-title="Iraq" radio="true",Türkmeneli FM 90.1
+https://radyo1.radyo-dinle.tc/8284/stream
+#EXTINF:-1 tvg-id="ashur" group-title="Iraq" radio="true",Radio Ashur
+https://eu7.fastcast4u.com/proxy/radioashur?mp=/1
+#EXTINF:-1 tvg-id="mcd" group-title="France" radio="true",Monte Carlo Doualiya
+https://montecarlodoualiya128k.ice.infomaniak.ch/mc-doualiya.mp3
+#EXTINF:-1 tvg-id="bbc-arabic" group-title="United Kingdom" radio="true",BBC Arabic Radio
+https://stream.live.vc.bbcmedia.co.uk/bbc_arabic_radio
+#EXTINF:-1 tvg-id="alarabiya" group-title="UAE" radio="true",Al Arabiya FM
+https://fm.alarabiya.net/fm/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="asharq" group-title="Saudi Arabia" radio="true",Radio Asharq with Bloomberg
+https://l3.itworkscdn.net/asharqradioalive/asharqradioa/icecast.audio
+#EXTINF:-1 tvg-id="rotana" group-title="Jordan" radio="true",Rotana Radio 99.9
+http://45.63.116.205:8000/stream
+#EXTINF:-1 tvg-id="mbc-mood" group-title="Saudi Arabia" radio="true",MBC Mood
+https://radio-mbc-mood.mbc.net/radio-mbc-mood.m3u8
+#EXTINF:-1 tvg-id="quran-cairo" group-title="Egypt" radio="true",Holy Quran Radio Cairo
+https://stream.radiojar.com/8s5u5tpdtwzuv
+#EXTINF:-1 tvg-id="quran-saudi" group-title="Saudi Arabia" radio="true",Saudi Holy Quran Radio
+https://stream.radiojar.com/0tpy1h0kxtzuv
+#EXTINF:-1 tvg-id="m-radio" group-title="Iraq" radio="true",M Radio 105.5
+https://usa13.fastcast4u.com/proxy/mradio02?mp=/1
+#EXTINF:-1 tvg-id="radio-mariam-erbil" group-title="Iraq" radio="true",Radio Mariam Erbil 104.9
+https://dreamsiteradiocp4.com/proxy/rmerbil1?mp=/stream
+#EXTINF:-1 tvg-id="radio-alsalam" group-title="Iraq" radio="true",Radio Al-Salam
+http://178.32.146.187:5117/stream
+#EXTINF:-1 tvg-id="sivan-perwer" group-title="Iraq" radio="true",Radyo Şivan Perwer
+https://stream.zeno.fm/x0xhw6c6g2zuv
+#EXTINF:-1 tvg-id="kurdish-radio" group-title="Switzerland" radio="true",Kurdish Radio
+https://a12.asurahosting.com/listen/kurdish_radio/radio.mp3
+#EXTINF:-1 tvg-id="kurdi-fm" group-title="Germany" radio="true",Kurdi FM
+https://kurdifm.stream.laut.fm/kurdifm
+#EXTINF:-1 tvg-id="kurd1" group-title="Türkiye" radio="true",Kurd1 FM
+https://listen.radioking.com/radio/119251/stream/158701
+#EXTINF:-1 tvg-id="trt-kurdi" group-title="Türkiye" radio="true",TRT Radyo Kurdî
+https://radio-trtradyo6.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="denge-qamishlo" group-title="Syria" radio="true",Dengê Qamişlo
+https://dengeqamishlo.stream.laut.fm/dengeqamishlo
+#EXTINF:-1 tvg-id="radyo-dengbej" group-title="Türkiye" radio="true",Radyo Dengbêj
+https://wesan.radyodengbej.com/8056/stream
+#EXTINF:-1 tvg-id="denge-kurdi" group-title="Türkiye" radio="true",Radyo Dengê Kurdî
+http://157.90.252.135:8058/stream
+#EXTINF:-1 tvg-id="havin-fm" group-title="Türkiye" radio="true",Havin FM
+http://yayin6.radyohizmeti.com:7050/;stream.mp3
+#EXTINF:-1 tvg-id="gundi-fm" group-title="Türkiye" radio="true",Gundî FM
+http://gundifm.ozelip.com:7830/;
+#EXTINF:-1 tvg-id="azadi-fm" group-title="Türkiye" radio="true",Azadî FM
+https://amed.ozelip.com/8040/;
+#EXTINF:-1 tvg-id="radyo-mezopotamya" group-title="Türkiye" radio="true",Radyo Mezopotamya
+https://anadolu.liderhost.com.tr/9404/stream
+#EXTINF:-1 tvg-id="denge-cudi" group-title="Syria" radio="true",Dengê Cûdî
+https://denge-cudi.stream.laut.fm/denge-cudi
+#EXTINF:-1 tvg-id="axa-rojava" group-title="Türkiye" radio="true",Axa Rojava
+https://stream.zeno.fm/h6mn2c8ha8zuv
+#EXTINF:-1 tvg-id="govend" group-title="Türkiye" radio="true",Govend Radyo
+https://stream.zeno.fm/xzzu8kynq2zuv
+#EXTINF:-1 tvg-id="radyo-delal" group-title="Türkiye" radio="true",Radyo Delal
+https://wowza1.radyotvonline.com/idilpr/radyodelal.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="new-life" group-title="Iraq" radio="true",New Life Radio
+https://s2.radio.co/sd3c7f8539/listen
+#EXTINF:-1 tvg-id="voice-of-joy" group-title="Iraq" radio="true",Voice of Joy 106.7
+https://s4.radio.co/s18eb6570c/listen
+#EXTINF:-1 tvg-id="hawa-alnas" group-title="Iraq" radio="true",Radio Hawa Alnas
+http://s11.myradiostream.com:26808/listen.mp3
+#EXTINF:-1 tvg-id="times-square" group-title="Iraq" radio="true",Times Square Radio 102.5
+https://edge.mixlr.com/channel/slpyo
+#EXTINF:-1 tvg-id="melodiab" group-title="Iraq" radio="true",MeloDiab
+https://melodiab.com:8000/radio.mp3
+#EXTINF:-1 tvg-id="aljazeera-audio" group-title="Qatar" radio="true",Al Jazeera Arabic
+https://live-hls-audio-web-aja.getaj.net/VOICE-AJA/index.m3u8
+#EXTINF:-1 tvg-id="alaraby" group-title="Qatar" radio="true",Al Araby Radio
+https://l3.itworkscdn.net/alarabyradiolive/alarabyradio_audio/icecast.audio
+#EXTINF:-1 tvg-id="khaleejiya" group-title="UAE" radio="true",Al Khaleejiya 100.9
+https://stream.radiojar.com/5wpf9e4erxquv
+#EXTINF:-1 tvg-id="sharjah-radio" group-title="UAE" radio="true",Sharjah Radio
+https://l3.itworkscdn.net/smcradiolive/smcradiolive/icecast.audio
+#EXTINF:-1 tvg-id="sharjah-quran" group-title="UAE" radio="true",Holy Quran Radio Sharjah
+https://l3.itworkscdn.net/smcquranlive/quranradiolive/icecast.audio
+#EXTINF:-1 tvg-id="abudhabi-fm" group-title="UAE" radio="true",Abu Dhabi FM
+https://admn-radio-cdn-lb.starzplayarabia.com/out/v1/admn_radio_enc/abudhabi_fm/abudhabi_fm_hls_nd/index.m3u8
+#EXTINF:-1 tvg-id="emarat-fm" group-title="UAE" radio="true",Emarat FM
+https://admn-radio-cdn-lb.starzplayarabia.com/out/v1/admn_radio_enc/emarat_fm/emarat_fm_hls_nd/index.m3u8
+#EXTINF:-1 tvg-id="virgin-lebanon" group-title="Lebanon" radio="true",Virgin Radio Lebanon
+https://stream.zeno.fm/dwxw3p9vea0uv
+#EXTINF:-1 tvg-id="virgin-lebanon-stars" group-title="Lebanon" radio="true",Virgin Radio Stars
+https://stream.zeno.fm/h66yxnapga0uv
+#EXTINF:-1 tvg-id="nogoum-fm" group-title="Egypt" radio="true",Nogoum FM 100.6
+https://stream.zeno.fm/qb1zvsykm98uv
+#EXTINF:-1 tvg-id="nogoum-mix" group-title="Egypt" radio="true",Nogoum FM Mix
+https://stream.zeno.fm/0ms1g2tgr18uv
+#EXTINF:-1 tvg-id="radio-hits-882" group-title="Egypt" radio="true",Radio Hits 88.2
+https://radiohits882.radioca.st/;
+#EXTINF:-1 tvg-id="mix-fm-egypt" group-title="Egypt" radio="true",Mix FM 87.8
+https://stream.zeno.fm/na3vpvn10qruv
+#EXTINF:-1 tvg-id="mix-fm-saudi" group-title="Saudi Arabia" radio="true",Mix FM Saudi
+https://s1.voscast.com:11377/live.mp3
+#EXTINF:-1 tvg-id="rotana-fm" group-title="Saudi Arabia" radio="true",Rotana FM
+http://philae.shoutca.st:8250/stream
+#EXTINF:-1 tvg-id="ufm" group-title="Saudi Arabia" radio="true",UFM
+http://stream.ufmradio.com:8000/;
+#EXTINF:-1 tvg-id="alif-alif" group-title="Saudi Arabia" radio="true",Alif Alif FM
+https://alifalifjobs.com/radio/8000/AlifAlifLive.mp3
+#EXTINF:-1 tvg-id="sba-riyadh" group-title="Saudi Arabia" radio="true",Saudi Radio Riyadh 91.5
+https://stream.zeno.fm/pdeizhgrtrstv
+#EXTINF:-1 tvg-id="kuwait-quran" group-title="Kuwait" radio="true",Kuwait Quran Radio
+https://radio.mp3islam.com/listen/quran_radio/radio.mp3
+#EXTINF:-1 tvg-id="mishary-alafasy" group-title="Saudi Arabia" radio="true",Mishary Alafasy Quran
+https://qurango.net/radio/mishary_alafasi
+#EXTINF:-1 tvg-id="sudais-quran" group-title="Saudi Arabia" radio="true",Al-Sudais Quran
+https://radio.mp3islam.com/listen/sudais/radio.mp3
+#EXTINF:-1 tvg-id="quran-jordan" group-title="Jordan" radio="true",Quran Radio Jordan
+https://jrtv-live.ercdn.net/jrradio/quranradio.m3u8
+#EXTINF:-1 tvg-id="hala-fm" group-title="Oman" radio="true",Hala FM
+https://listen-halafm.sharp-stream.com/halafmmid.mp3
+#EXTINF:-1 tvg-id="al-wisal" group-title="Oman" radio="true",Al Wisal
+http://uk7.internet-radio.com:8067/stream
+#EXTINF:-1 tvg-id="mazaj-fm" group-title="Jordan" radio="true",Mazaj FM
+https://mazajfm.ice.infomaniak.ch/mazajfm-192.mp3
+#EXTINF:-1 tvg-id="radio-hala" group-title="Jordan" radio="true",Radio Hala
+https://hala-alrayamedia.radioca.st/;
+#EXTINF:-1 tvg-id="mazaj-music" group-title="Lebanon" radio="true",Mazaj Music
+https://cast1.soundcast.ca:8443/mazaj
+#EXTINF:-1 tvg-id="sawt-el-mada" group-title="Lebanon" radio="true",Sawt El Mada
+http://audiostreaming.itworkscdn.com:9018/stream
+#EXTINF:-1 tvg-id="replay-news-ar" group-title="France" radio="true",Replay News Arabic
+https://replaynewsar.ice.infomaniak.ch/replaynewsar-128.mp3
+#EXTINF:-1 tvg-id="sham-fm" group-title="Syria" radio="true",Sham FM
+http://66.248.205.220:8400/stream
+#EXTINF:-1 tvg-id="ninar-fm" group-title="Syria" radio="true",Ninar FM
+http://ninarfm.grtvstream.com:8896/;
+#EXTINF:-1 tvg-id="damascus-radio" group-title="Syria" radio="true",Radio Damascus
+https://stream.damasradio.fm/radio
+#EXTINF:-1 tvg-id="asima" group-title="Syria" radio="true",Al Asemeh Radio
+https://asima.out.airtime.pro/asima_a
+#EXTINF:-1 tvg-id="arta-fm" group-title="Syria" radio="true",ARTA FM
+https://edge.mixlr.com/channel/qtgru
+#EXTINF:-1 tvg-id="emaar-fm" group-title="Syria" radio="true",Emaar FM
+https://stream.zeno.fm/4luag56o066uv
+#EXTINF:-1 tvg-id="nasaem" group-title="Syria" radio="true",Nasaem Syria Radio
+https://stream.zeno.fm/u1wbm3k7gxquv
+#EXTINF:-1 tvg-id="rozana" group-title="Syria" radio="true",Radio Rozana
+https://stream.radio.co/sea7ed1c60/listen
+#EXTINF:-1 tvg-id="tayf" group-title="Syria" radio="true",Tayf FM
+https://stream.zeno.fm/xbohf8qf5uauv
+#EXTINF:-1 tvg-id="syria-tv-radio" group-title="Syria" radio="true",Syria TV Radio
+https://live.kwikmotion.com/syriatvlive/syriatv_audio/playlist.m3u8
+#EXTINF:-1 tvg-id="arabesque-fm" group-title="Syria" radio="true",Arabesque FM
+http://185.4.87.79:8000/stream.mp3
+#EXTINF:-1 tvg-id="adeem-fm" group-title="Syria" radio="true",Adeem FM (Oldies)
+http://usa6.fastcast4u.com:5109/live
+#EXTINF:-1 tvg-id="djinni" group-title="Syria" radio="true",Djinni Radio
+https://stream.radiojar.com/x80daa284bkvv
+#EXTINF:-1 tvg-id="radio-mjd" group-title="Syria" radio="true",Radio MJD Aleppo
+https://stream.zeno.fm/sq7ntk6zlaquv
+#EXTINF:-1 tvg-id="rayan-fm" group-title="Syria" radio="true",Rayan FM 90.2
+https://broadcast.shoutstream.co.uk:8078/stream
+#EXTINF:-1 tvg-id="sadaljabl" group-title="Syria" radio="true",Sada Al Jabal Radio
+https://radio.hhost.host:8004/stream
+#EXTINF:-1 tvg-id="orman" group-title="Syria" radio="true",Orman Radio Jabal Al Arab
+http://ormanland.no-ip.info:8200/mp3
+#EXTINF:-1 tvg-id="helmna" group-title="Syria" radio="true",Radio Helmna
+https://radiohelmna.com/stream/;
+#EXTINF:-1 tvg-id="agape-me" group-title="Syria" radio="true",Middle East Agape Radio 108.1
+https://stream.zeno.fm/sb6wmu58938uv
+#EXTINF:-1 tvg-id="yeraz" group-title="Syria" radio="true",Radio Yeraz
+http://149.255.60.194:8008/stream
+#EXTINF:-1 tvg-id="oman-general" group-title="Oman" radio="true",Oman Radio General Program
+https://partwota.cdn.mgmlcdn.com/omanrdoorg/omanrdo.stream_aac/chunklist.m3u8
+#EXTINF:-1 tvg-id="oman-youth" group-title="Oman" radio="true",Oman Youth Radio
+https://partwota.cdn.mgmlcdn.com/shababrdoorg/shababrdo.stream_aac/chunklist.m3u8
+#EXTINF:-1 tvg-id="oman-quran" group-title="Oman" radio="true",Oman Holy Quran Radio
+https://partwota.cdn.mgmlcdn.com/quranrdoorg/quranrdo.stream_aac/chunklist.m3u8
+#EXTINF:-1 tvg-id="oman-english" group-title="Oman" radio="true",Oman Radio English 90.4
+https://partwota.cdn.mgmlcdn.com/omengrdoorg/omengrdo.stream_aac/chunklist.m3u8
+#EXTINF:-1 tvg-id="muscat-fm" group-title="Oman" radio="true",Muscat FM 105.3
+https://stream.aiir.com/r9fyk1khuywtv
+#EXTINF:-1 tvg-id="hi-fm-oman" group-title="Oman" radio="true",Hi FM Oman 95.9
+http://listen-hifmtemp.sharp-stream.com/hifmmid.mp3
+#EXTINF:-1 tvg-id="merge" group-title="Oman" radio="true",Merge 104.8
+http://uk7.internet-radio.com:8040/stream
+#EXTINF:-1 tvg-id="virgin-oman" group-title="Oman" radio="true",Virgin Radio Oman 100.9
+http://uk5.internet-radio.com:8115/stream
+#EXTINF:-1 tvg-id="so-radio-oman" group-title="Oman" radio="true",So! Radio Oman 91.4
+https://listen-soradio.sharp-stream.com/soradio_high.mp3
