@@ -3,11 +3,11 @@ android {
     namespace 'com.ahmed.tvlivevip'
     compileSdk 34
     defaultConfig {
-        applicationId 'com.ahmed.tvlive'
+        applicationId 'com.ahmed.tvlivevip'
         minSdk 21
         targetSdk 34
         versionCode 3
-        versionName '2.0.0'
+        versionName '1.2.0'
     }
     buildTypes {
         release { minifyEnabled false; signingConfig signingConfigs.debug }
