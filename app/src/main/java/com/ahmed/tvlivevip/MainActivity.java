@@ -42,6 +42,7 @@ public class MainActivity extends Activity {
     private View fullView;
     private WebChromeClient.CustomViewCallback fullCb;
     private WebViewAssetLoader assets;
+    private int prevOrientation = ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED;
 
     @Override
     protected void onCreate(Bundle b) {
@@ -155,6 +156,9 @@ public class MainActivity extends Activity {
             root.addView(view, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
             web.setVisibility(View.GONE);
             immersive(true);
+            // ملء الشاشة: الشاشة تدور حسب ما يمسك المستخدم الجهاز
+            prevOrientation = getRequestedOrientation();
+            setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_FULL_SENSOR);
         }
 
         @Override
@@ -165,6 +169,7 @@ public class MainActivity extends Activity {
             web.setVisibility(View.VISIBLE);
             if (fullCb != null) fullCb.onCustomViewHidden();
             immersive(false);
+            setRequestedOrientation(prevOrientation);
         }
     }
 
