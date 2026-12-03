@@ -219,22 +219,24 @@ html.rot #rotBtn{left:auto;top:auto;transform:none;right:8px;bottom:8px;opacity:
 .btn.g{background:transparent;border:1px solid var(--line);color:var(--ink)}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .note{font-size:13px;color:var(--mute)}
-#upd{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:20px;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+#upd{position:fixed;left:50%;top:max(10px,env(safe-area-inset-top));transform:translateX(-50%);z-index:50;width:min(380px,calc(100% - 20px));pointer-events:none}
 #upd[hidden]{display:none}
-.uc{position:relative;width:min(420px,100%);padding:26px 22px 20px;border-radius:26px;color:#f4ecd8;text-align:center;background:linear-gradient(160deg,#1b3a33,#0e2420 60%,#1a1508);border:1px solid rgba(231,196,110,.55);box-shadow:0 20px 60px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.08)}
-.uc .badge{width:64px;height:64px;margin:-58px auto 10px;border-radius:20px;display:grid;place-items:center;background:linear-gradient(145deg,#f3d58a,#b98a32);color:#2a1d05;box-shadow:0 8px 24px rgba(217,178,95,.45)}
-.uc h3{margin:0;font-size:21px;color:#f1cf7e}
-.uc .ver{margin:4px 0 12px;font-size:13px;color:#b9c2bd}
-.uc .notes{margin:0 0 16px;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.05);font-size:14px;line-height:1.6;text-align:start;max-height:140px;overflow:auto;white-space:pre-line}
-.uc .pb{height:6px;border-radius:6px;background:rgba(255,255,255,.12);overflow:hidden;margin:0 0 14px}.uc .pb i{display:block;height:100%;width:0;background:linear-gradient(90deg,#d9b25f,#f3d58a);transition:width .2s}
-.uc .row{justify-content:center}.uc .btn{background:linear-gradient(145deg,#f0cf7f,#c49a43);color:#251a04}
-.uc .btn.g{background:transparent;color:#e8e0cc;border-color:rgba(255,255,255,.2)}
+.uc{pointer-events:auto;display:grid;grid-template-columns:36px minmax(0,1fr) auto auto;align-items:center;gap:4px 10px;padding:10px 10px 10px 12px;border-radius:16px;color:#f4ecd8;background:rgba(18,36,31,.96);border:1px solid rgba(231,196,110,.5);box-shadow:0 10px 30px rgba(0,0,0,.45);animation:updIn .35s ease-out}
+@keyframes updIn{from{transform:translateY(-16px);opacity:0}}
+.uc .badge{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(145deg,#f3d58a,#b98a32);color:#2a1d05}
+.uc .badge svg{width:20px;height:20px}
+.uc h3{margin:0;font-size:14px;color:#f1cf7e;line-height:1.3}
+.uc .ver{margin:0;font-size:11.5px;color:#b9c2bd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.uc .notes{display:none}
+.uc .pb{grid-column:1/-1;height:3px;border-radius:3px;background:rgba(255,255,255,.12);overflow:hidden}.uc .pb i{display:block;height:100%;width:0;background:#e7c46e;transition:width .2s}
+.uc .btn{padding:7px 14px;min-height:36px;font-size:13px;border-radius:10px;background:linear-gradient(145deg,#f0cf7f,#c49a43);color:#251a04;border:0}
+.uc .x{width:32px;height:32px;display:grid;place-items:center;color:#cdd5d0;border-radius:50%}
 @media(prefers-reduced-motion:no-preference){.ch,.cell{transition:border-color .2s,box-shadow .2s}}
 </style>
 <script src="hls.min.js"></script>
 </head>
 <body>
-<div id="upd" hidden role="dialog" aria-modal="true" aria-labelledby="updT"><div class="uc"><div class="badge"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 19h14"/></svg></div><h3 id="updT">تحديث جديد متوفّر</h3><p class="ver" id="updV"></p><p class="notes" id="updN"></p><div class="pb" id="updP" hidden><i></i></div><div class="row"><button class="btn" id="updGo">حدّث الآن</button><button class="btn g" id="updLater">لاحقاً</button></div></div></div>
+<div id="upd" hidden role="status" aria-live="polite"><div class="uc"><div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 19h14"/></svg></div><div><h3 id="updT">تحديث جديد متوفّر</h3><p class="ver" id="updV"></p><p class="notes" id="updN"></p></div><button class="btn" id="updGo">حدّث</button><button class="x" id="updLater" aria-label="لاحقاً">✕</button><div class="pb" id="updP" hidden><i></i></div></div></div></div>
 <div id="dg" hidden role="dialog" aria-modal="true" aria-labelledby="dgT"><div class="dgc"><h3 id="dgT">كشف المشاكل</h3><p id="dgS">جاري الفحص…</p><ul class="dgl" id="dgL"></ul><div class="row"><button class="btn" id="dgSend">أرسل للمطوّر</button><button class="btn g" id="dgCopy">انسخ التقرير</button><button class="btn g" id="dgClose">إغلاق</button></div><p class="note" id="dgN"></p></div></div>
 <div id="rot" data-skin="green"><div id="app"></div><div id="navbox"></div></div>
 <input type="file" id="fileVid" accept="video/*" hidden>
@@ -514,15 +516,15 @@ async function checkUpd(manual){
   else if(manual)vEl('عندك آخر نسخة ('+Android.version()+').');
  }catch(e){if(manual)vEl('تعذّر التحقق، تأكد من الإنترنت.')}
 }
-function showUpd(){const r=updRel;$u('updV').textContent='النسخة '+r.tag_name.replace('tv-live-vip-v','')+' • عندك '+Android.version();
+function showUpd(){const r=updRel;$u('updV').textContent='النسخة '+r.tag_name.replace('tv-live-vip-v','');
  const notes=(r.body||'').split(/\n\s*\n/)[0].replace(/Co-Authored-By.*$/gim,'').trim();$u('updN').textContent=notes||'تحسينات وإصلاحات.';$u('updN').hidden=!notes&&false;
- $u('updP').hidden=true;$u('updGo').disabled=false;$u('updGo').textContent='حدّث الآن';$u('upd').hidden=false}
-window.updProgress=p=>{$u('updP').hidden=false;$u('updP').firstChild.style.width=(p<0?60:p)+'%';$u('updGo').textContent=p<0?'جاري التنزيل…':'جاري التنزيل '+p+'%'};
+ $u('updP').hidden=true;$u('updGo').disabled=false;$u('updGo').textContent='حدّث';$u('upd').hidden=false}
+window.updProgress=p=>{$u('updP').hidden=false;$u('updP').firstChild.style.width=(p<0?60:p)+'%';$u('updGo').textContent=p<0?'…':p+'%'};
 window.updState=s=>{const g=$u('updGo');g.disabled=false;
- if(s==='perm')g.textContent='اسمح بتثبيت التطبيقات ثم اضغط هنا';
- else if(s==='install'){g.textContent='ثبّت التحديث';$u('updP').firstChild.style.width='100%'}
- else if(s==='error')g.textContent='فشل التنزيل، حاول مرة ثانية'};
-$u('updGo').onclick=()=>{if(!updRel)return;const apk=updRel.assets.find(z=>/\.apk$/.test(z.name));$u('updGo').disabled=true;$u('updGo').textContent='جاري التنزيل…';Android.update(apk.browser_download_url)};
+ if(s==='perm'){g.textContent='اسمح ثم اضغط';$u('updV').textContent='اسمح بتثبيت التحديثات من الإعدادات'}
+ else if(s==='install'){g.textContent='ثبّت';$u('updP').firstChild.style.width='100%'}
+ else if(s==='error'){g.textContent='أعد';$u('updV').textContent='فشل التنزيل، تأكد من الإنترنت'}};
+$u('updGo').onclick=()=>{if(!updRel)return;const apk=updRel.assets.find(z=>/\.apk$/.test(z.name));$u('updGo').disabled=true;$u('updGo').textContent='…';Android.update(apk.browser_download_url)};
 $u('updLater').onclick=()=>{$u('upd').hidden=true};
 document.addEventListener('click',e=>{if(e.target.closest('[data-act=upd]'))checkUpd(true)});
 render();
