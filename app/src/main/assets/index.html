@@ -121,6 +121,9 @@ html.rot #rotBtn{left:auto;top:auto;transform:none;right:8px;bottom:8px;opacity:
 .mxm{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .mxm button{padding:7px 14px;min-height:38px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);font-size:14px;font-weight:600}
 .mxm button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
+.lg .ini,.tl .ini{font-style:normal;font-weight:800;color:#fff;letter-spacing:.5px;text-shadow:0 1px 3px rgba(0,0,0,.35);font-size:1.05em}
+.lg::after,.tl::after{content:"";position:absolute;inset:auto 4px 4px auto;width:9px;height:7px;border:1.5px solid rgba(255,255,255,.55);border-radius:2px;pointer-events:none}
+.lg img~*,.tl img~*{display:none}
 .fso{display:none}
 .player:fullscreen .tag,.player:-webkit-full-screen .tag{display:none}
 .player:fullscreen .bar,.player:-webkit-full-screen .bar{display:none}
@@ -259,7 +262,7 @@ html.rot #rotBtn{left:auto;top:auto;transform:none;right:8px;bottom:8px;opacity:
 </head>
 <body>
 <div id="upd" hidden role="status" aria-live="polite"><div class="uc"><div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 19h14"/></svg></div><div><h3 id="updT">تحديث جديد متوفّر</h3><p class="ver" id="updV"></p><p class="notes" id="updN"></p></div><button class="btn" id="updGo">حدّث</button><button class="x" id="updLater" aria-label="لاحقاً">✕</button><div class="pb" id="updP" hidden><i></i></div></div></div></div>
-<div id="dg" hidden role="dialog" aria-modal="true" aria-labelledby="dgT"><div class="dgc"><h3 id="dgT">كشف المشاكل</h3><p id="dgS">جاري الفحص…</p><ul class="dgl" id="dgL"></ul><div class="row"><button class="btn" id="dgSend">أرسل للمطوّر</button><button class="btn g" id="dgCopy">انسخ التقرير</button><button class="btn g" id="dgClose">إغلاق</button></div><p class="note" id="dgN"></p></div></div>
+<div id="dg" hidden role="dialog" aria-modal="true" aria-labelledby="dgT"><div class="dgc"><h3 id="dgT">كشف المشاكل</h3><p id="dgS">جارٍ الفحص…</p><ul class="dgl" id="dgL"></ul><div class="row"><button class="btn" id="dgSend">أرسل للمطوّر</button><button class="btn g" id="dgCopy">انسخ التقرير</button><button class="btn g" id="dgClose">إغلاق</button></div><p class="note" id="dgN"></p></div></div>
 <div id="rot" data-skin="green"><div id="app"></div><div id="navbox"></div></div>
 <input type="file" id="fileVid" accept="video/*" hidden>
 <input type="file" id="fileM3u" accept=".m3u,.m3u8,.txt" hidden>
@@ -299,11 +302,13 @@ const app=document.getElementById('app'),rot=document.getElementById('rot'),navb
 const byG=g=>g==='fav'?CH.filter(c=>S.fav.has(c.id)):CH.filter(c=>c.g===g);
 const cur=()=>(S.multi&&S.tab==='live'?CH.find(c=>c.id===(S.mxc||[])[S.audio||0]):null)||CH.find(c=>c.id===S.cur)||CH[0];
 const setCur=id=>{if(S.multi&&S.tab==='live'){const a=mxIds();a[S.audio||0]=id;S.mxc=a}else S.cur=id};
+const ini=n=>{const w=String(n).replace(/\b(HD|FHD|4K|TV|SD|Channel|Live)\b/gi,'').replace(/^(Al[ -]|ال)/i,'').trim().split(/\s+/).filter(Boolean);if(!w.length)return 'TV';const ar=/[\u0600-\u06FF]/.test(w[0]);return esc(ar?w[0].slice(0,2):(w.length>1?w[0][0]+w[1][0]:w[0].slice(0,2)).toUpperCase())};
+const grad=s=>{let h=0;for(const ch of String(s))h=(h*31+ch.charCodeAt(0))>>>0;h%=360;return `linear-gradient(135deg,hsl(${h} 55% 42%),hsl(${(h+40)%360} 60% 22%))`};
 const abbr=n=>esc(String(n).replace(/\b(HD|4K|TV)\b/gi,'').trim().split(/\s+/).slice(0,2).map(w=>w.slice(0,3)).join(' '));
-const logo=c=>`<span class="lg" style="background:${esc(c.col)}">${abbr(c.n)}${c.logo?`<img src="${esc(c.logo)}" alt="" loading="lazy" onerror="this.remove()">`:''}</span>`;
+const logo=c=>`<span class="lg" style="background:${grad(c.en||c.n)}"><i class="ini">${ini(c.n)}</i>${c.logo?`<img src="${esc(c.logo)}" alt="" loading="lazy" onerror="this.remove()">`:''}</span>`;
 const sig=()=>`<span class="sig"><i style="height:5px"></i><i style="height:9px"></i><i style="height:13px"></i><i style="height:16px"></i></span>`;
 const row=c=>`<div class="ch${c.id===S.cur?' on':''}" data-ch="${c.id}" role="button" tabindex="0">${logo(c)}<span class="n"><b>${esc(c.n)}</b><small>${esc(c.d)} — مباشر</small></span><span class="bd">${sig()}<span class="q">${esc(c.q)}</span><button class="fav${S.fav.has(c.id)?' on':''}" data-fav="${c.id}" aria-label="مفضلة">${ic('star',20)}</button></span></div>`;
-const list=g=>{const a=byG(g);return a.length?`<div class="list">${a.map(row).join('')}</div>`:`<div class="empty">${g==='fav'?'ما عندك قنوات مفضلة بعد. اضغط النجمة جنب أي قناة.':'لا توجد قنوات هنا بعد. أضف قائمة M3U من «المزيد».'}</div>`};
+const list=g=>{const a=byG(g);return a.length?`<div class="list">${a.map(row).join('')}</div>`:`<div class="empty">${g==='fav'?'لا توجد قنوات مفضلة بعد. اضغط النجمة بجانب أي قناة.':'لا توجد قنوات هنا بعد. أضف قائمة M3U من «المزيد».'}</div>`};
 const gname=g=>g==='fav'?'المفضلة':CATS[g][0];
 const gic=g=>g==='fav'?'star':CATS[g][1];
 const player=(cls='')=>{const c=cur();return `<div class="player ${cls}"><video id="vid" playsinline></video><span class="tag live">● مباشر</span><span class="tag q">${esc(c.q)}</span>
@@ -313,10 +318,10 @@ const cellT=(c,i)=>{const act=i===(S.audio||0);return `<div class="player cellp$
 <div class="bar">${logo(c)}<div class="bt"><h3>${esc(c.n)}</h3><p>${esc(c.d)}</p></div><button class="ib" data-act="pp" aria-label="تشغيل/إيقاف">${ic('pause')}</button><button class="ib" data-act="mute" aria-label="الصوت">${ic('vol')}</button><button class="ib" data-act="fs" aria-label="ملء الشاشة">${ic('full')}</button></div>
 <div class="msg"${act?' id="msg"':''}></div><div class="fso"${act?' id="fso"':''}>${act?fso(c):''}</div></div>`};
 const grid4=()=>{const ids=mxIds();return `<div class="m4 ${S.mx==='big'?'big':''}">${ids.map((id,i)=>cellT(CH.find(x=>x.id===id),i)).join('')}</div>
- <div class="mxm">${[['2x2','2×2'],['big','رئيسي + 3']].map(m=>`<button data-mx="${m[0]}" aria-pressed="${S.mx===m[0]}">${m[1]}</button>`).join('')}<button data-act="mxfill">املأ من «${gname(S.g)}»</button><button data-act="single">شاشة وحدة</button></div>`};
+ <div class="mxm">${[['2x2','2×2'],['big','رئيسي + 3']].map(m=>`<button data-mx="${m[0]}" aria-pressed="${S.mx===m[0]}">${m[1]}</button>`).join('')}<button data-act="mxfill">املأ من «${gname(S.g)}»</button><button data-act="single">شاشة واحدة</button></div>`};
 function activateSlot(i){if(i===(S.audio||0))return;S.audio=i;save();const cells=[...document.querySelectorAll('.m4 .cellp')];
  cells.forEach((el,j)=>{const on=j===i,v=el.querySelector('video');el.classList.toggle('au',on);v.muted=!on;v.id=on?'vid':'';const m=el.querySelector('.msg');m.id=on?'msg':'';const f=el.querySelector('.fso');f.id=on?'fso':'';if(!on)f.innerHTML='';const q=el.querySelector('.tag.q');if(q)q.textContent=on?'🔊':'🔇'});
- hls=cellH[i]||null;refreshFso()}
+ hls=cellH[i]||null;pc=cellC[i]||null;refreshFso()}
 const chips=()=>`<div class="chips">${chipKeys.map(k=>`<button data-g="${k}" aria-pressed="${S.g===k}">${gname(k)} <small>${byG(k).length}</small></button>`).join('')}</div>`;
 
 function radio(){
@@ -355,11 +360,12 @@ function mxIds(){let a=(S.mxc||[]).filter(id=>CH.some(c=>c.id===id));if(a.length
 function multi(){const ids=mxIds();
  return `<div class="m4 ${S.mx==='big'?'big':''}">${ids.map((id,i)=>{const c=CH.find(x=>x.id===id);return `<div class="cell${i===S.audio?' au':''}" data-au="${i}"><video playsinline muted></video><div class="ctop"><b>${esc(c.n)}</b></div><div class="foot"><span class="snd">${i===S.audio?ic('vol',15)+' صوت':ic('mute',15)+' مكتوم'}</span><button class="cb" data-cfs="${i}" aria-label="تكبير">${ic('full',17)}</button></div><p class="cmsg"></p></div>`}).join('')}</div>
  <div class="mxm">${[['2x2','2×2'],['big','رئيسي + 3']].map(m=>`<button data-mx="${m[0]}" aria-pressed="${S.mx===m[0]}">${m[1]}</button>`).join('')}<button data-act="mxfill">املأ من «${gname(S.g)}»</button></div>
- <p class="note" style="margin:8px 2px 0">اضغط على أي شاشة حتى تسمع صوتها، وبعدها اختار قناة من القائمة حتى تحطها بمكانها.</p>
+ <p class="note" style="margin:8px 2px 0">اضغط على أي شاشة لتسمع صوتها، ثم اختر قناة من القائمة لتضعها مكانها.</p>
  ${chips()}<div class="sec"><h2>${gname(S.g)}</h2></div>${list(S.g)}`}
-let cellH=[];
-function loadOthers(){const ids=mxIds();document.querySelectorAll('.m4 .cellp').forEach((el,i)=>{if(i===(S.audio||0))return;const v=el.querySelector('video'),m=el.querySelector('.msg'),c=CH.find(x=>x.id===ids[i]);if(!c)return;v.muted=true;const list=srvs(c);let k=0;const one=()=>{cellH[i]=load(v,list[k],()=>{if(k+1<list.length){k++;one()}else{m.textContent='القناة متوقفة';m.classList.add('on')}})};one()})}
-function stopCells(){if(cellH.includes(hls))hls=null;cellH.forEach(h=>{try{h&&h.destroy()}catch(e){}});cellH=[]}
+let cellH=[],cellC=[];
+function loadOthers(){const ids=mxIds();document.querySelectorAll('.m4 .cellp').forEach((el,i)=>{if(i===(S.audio||0))return;const v=el.querySelector('video'),m=el.querySelector('.msg'),c=CH.find(x=>x.id===ids[i]);if(!c)return;v.muted=true;
+ cellC[i]=chain(v,srvs(c),{onH:h=>{cellH[i]=h},ok:()=>m.classList.remove('on'),fail:()=>{m.textContent='القناة متوقفة';m.classList.add('on')}})})}
+function stopCells(){if(cellC.includes(pc))pc=null;cellC.forEach(x=>{try{x&&x.stop()}catch(e){}});cellC=[];cellH=[];if(!pc)hls=null}
 function loadCells(){stopCells();const ids=mxIds();document.querySelectorAll('.m4 .cell').forEach((el,i)=>{const v=el.querySelector('video'),m=el.querySelector('.cmsg'),c=CH.find(x=>x.id===ids[i]);if(!c)return;v.muted=i!==S.audio;const list=srvs(c);let k=0;
  const one=()=>{const h=load(v,list[k],()=>{if(k+1<list.length){k++;one()}else{m.textContent='القناة متوقفة';}});cellH[i]=h};one()})}
 function matrix(){
@@ -375,14 +381,14 @@ function settings(){
  if(S.sub==='sizes')return `<div class="sec"><button class="ib" data-act="subback" aria-label="رجوع" style="color:var(--acc);transform:scaleX(-1)">${ic('back')}</button><h2 style="margin-inline-start:4px">إعدادات التطبيق</h2></div><div class="set">${zBox()}</div>`;
  return `<div class="sec"><h2>المزيد والإعدادات</h2></div><div class="set">
  <div class="box"><h3>إعدادات التطبيق</h3><p>الأحجام والتحكم بكل جزء من التطبيق: الشاشة، الأزرار، القوائم، وملء الشاشة.</p><div class="row"><button class="btn" data-act="sizes">${ic('gear',18)} افتح إعدادات التطبيق</button></div></div>
- <div class="box"><h3>كشف المشاكل</h3><p>يفحص الإنترنت والقناة الحالية وسيرفراتها، ويرسل التقرير للمطوّر حتى يصلّحها.</p><div class="row"><button class="btn" data-act="diag">افحص الآن</button></div></div>
- <div class="box"><h3>تحديث التطبيق</h3><p id="vinfo">${window.Android&&Android.version?'النسخة الحالية '+esc(Android.version()):'التحديث يشتغل داخل التطبيق.'}</p><div class="row"><button class="btn" data-act="upd">تحقق من التحديث</button></div></div>
+ <div class="box"><h3>كشف المشاكل</h3><p>يفحص الإنترنت والقناة الحالية وسيرفراتها، ويرسل تقريراً للمطوّر لإصلاحها.</p><div class="row"><button class="btn" data-act="diag">افحص الآن</button></div></div>
+ <div class="box"><h3>تحديث التطبيق</h3><p id="vinfo">${window.Android&&Android.version?'النسخة الحالية '+esc(Android.version()):'التحديث يعمل داخل التطبيق فقط.'}</p><div class="row"><button class="btn" data-act="upd">تحقق من التحديث</button></div></div>
  <div class="box"><h3>تغيير الثيم</h3><p>ألوان التطبيق</p><div class="skins">${SKINS.map(sw).join('')}</div></div>
- <div class="box"><h3>إضافة قائمة قنوات M3U</h3><p>الصق محتوى ملف M3U أو حمّل الملف. القنوات تنضاف لقسم «قائمتي».</p>
+ <div class="box"><h3>إضافة قائمة قنوات M3U</h3><p>الصق محتوى ملف M3U أو حمّل الملف، وستُضاف القنوات إلى قسم «قائمتي».</p>
  <textarea id="m3u" placeholder="#EXTM3U&#10;#EXTINF:-1 group-title=&quot;News&quot;,Channel name&#10;https://example.com/live.m3u8"></textarea>
  <div class="row"><button class="btn" data-act="addm3u">إضافة القنوات</button><button class="btn g" data-act="pickm3u">تحميل ملف M3U</button><button class="btn g" data-act="clearm3u">حذف قائمتي</button></div></div>
  <div class="box"><h3>رابط بث للقناة الحالية</h3><p>${esc(cur().n)}</p><input type="url" id="one" placeholder="https://.../live.m3u8" dir="ltr"><div class="row"><button class="btn" data-act="seturl">حفظ وتشغيل</button><button class="btn g" data-act="pickvid">تجربة بملف فيديو من الجهاز</button></div></div>
- <p class="note" id="dinfo">القنوات تتحدّث تلقائياً كل 6 ساعات من GitHub. داخل معاينة Claude البث محجوب؛ يشتغل داخل التطبيق.</p><div class="row"><button class="btn g" data-act="refresh">حدّث القنوات الآن</button></div></div>`;
+ <p class="note" id="dinfo">تُحدَّث قائمة القنوات تلقائياً كل ساعتين، وتُحذف القنوات المتوقفة وتُضاف سيرفرات بديلة.</p><div class="row"><button class="btn g" data-act="refresh">حدّث القنوات الآن</button></div></div>`;
 }
 
 function render(){
@@ -421,19 +427,33 @@ function fso(c){
  const sv=srvs(c),a=stripList();
  return `<div class="ft"><div class="srvs">${sv.length>1?'<span class="sl">السيرفرات</span>'+sv.map((u,i)=>`<button class="srv${i===(S.srv||0)?' on':''}" data-srv="${i}" aria-label="سيرفر ${i+1}"><small>${qlab(u)}</small>${i+1}</button>`).join(''):''}</div><div class="srvs" id="fq">${qChips()}</div><b class="fname">${esc(c.n)}</b><button class="fx" data-fsa="exit" aria-label="خروج من ملء الشاشة">${ic('full')}</button></div>
  <div class="fc"><button data-fsa="next" aria-label="القناة التالية">${ic('next')}</button><button data-fsa="mute" aria-label="الصوت">${ic('vol')}</button><button data-fsa="pp" aria-label="تشغيل/إيقاف">${ic('pause')}</button><button data-fsa="prev" aria-label="القناة السابقة">${ic('prev')}</button></div>
- <div class="strip">${a.map(x=>`<button class="tile${x.id===c.id?' on':''}" data-fsch="${x.id}"><span class="tl">${abbr(x.n)}${x.logo?`<img src="${esc(x.logo)}" alt="" loading="lazy" onerror="this.remove()">`:''}</span><span class="tn">${esc(x.n)}</span></button>`).join('')}</div>`}
+ <div class="strip">${a.map(x=>`<button class="tile${x.id===c.id?' on':''}" data-fsch="${x.id}"><span class="tl" style="background:${grad(x.en||x.n)}"><i class="ini">${ini(x.n)}</i>${x.logo?`<img src="${esc(x.logo)}" alt="" loading="lazy" onerror="this.remove()">`:''}</span><span class="tn">${esc(x.n)}</span></button>`).join('')}</div>`}
 function markSrv(){document.querySelectorAll('.srv').forEach((b,i)=>b.classList.toggle('on',i===(S.srv||0)))}
 function refreshFso(){const f=document.getElementById('fso');if(!f)return;f.innerHTML=fso(cur());const on=f.querySelector('.tile.on');if(on)on.scrollIntoView({inline:'center',block:'nearest'})}
-function tuneInPlace(id){setCur(id);S.srv=0;srvManual=false;save();refreshFso();start()}
+function tuneInPlace(id){setCur(id);S.srv=0;save();refreshFso();start()}
+/* سلسلة السيرفرات: يجرّب كل سيرفر، وإذا ما اشتغل خلال 14 ثانية أو علّق 15 ثانية ينتقل للي بعده، ويلف القائمة مرتين قبل ما يعلن التوقف */
+function chain(v,list,o){let i=Math.max(0,Math.min(o.from||0,list.length-1)),round=0,h=null,tm=null,st=null,dead=false;
+ const clear=()=>{clearTimeout(tm);clearTimeout(st);if(h){try{h.destroy()}catch(e){}h=null}v.onplaying=v.onwaiting=v.onerror=null};
+ const next=()=>{if(dead)return;clear();i++;if(i>=list.length){i=0;round++;if(round>=2){o.fail&&o.fail();return}tm=setTimeout(go,2500);return}go()};
+ const go=()=>{if(dead)return;o.onTry&&o.onTry(i);h=load(v,list[i],next);o.onH&&o.onH(h);
+  tm=setTimeout(()=>{if(v.readyState<2)next()},14000);
+  v.onplaying=()=>{clearTimeout(tm);clearTimeout(st);round=0;o.ok&&o.ok(i)};
+  v.onwaiting=()=>{clearTimeout(st);o.wait&&o.wait();st=setTimeout(()=>{if(v.readyState<3)next()},15000)}};
+ go();return{stop(){dead=true;clear()},get i(){return i}}}
+let pc=null;
 function start(){
  const v=document.getElementById('vid'),m=document.getElementById('msg');if(!v)return;
- if(hls){hls.destroy();hls=null}
- const c=cur();
- if(!c.u){m.textContent='لا يوجد رابط بث لهذه القناة بعد — أضفه من «المزيد».';m.classList.add('on');return}
- const list=srvs(c);let i=Math.min(S.srv||0,list.length-1);m.classList.remove('on');
- const fail=()=>{if(hls){try{hls.destroy()}catch(e){}hls=null}if(!srvManual&&i+1<list.length){i++;S.srv=i;markSrv();one();return}setNet('err');if(!BLOCK&&navigator.onLine!==false)autoReport(c);m.textContent=BLOCK?'معاينة Claude تحجب البث الخارجي — يشتغل داخل التطبيق.':(list.length>1?'كل سيرفرات هذي القناة متوقفة حالياً. جرّب قناة ثانية.':'هذي القناة متوقفة حالياً. جرّب قناة ثانية.');m.classList.add('on')};
- const one=()=>{QL=[];renderQ();hls=load(v,list[i],fail);if(S.multi&&S.tab==='live')cellH[S.audio||0]=hls};ERRS.length=0;one();markSrv();
- v.onplaying=()=>setNet('ok');let wt;v.onwaiting=()=>{clearTimeout(wt);wt=setTimeout(()=>{if(v.readyState<3&&NET!=='err')setNet('warn')},8000)};
+ if(pc){pc.stop();pc=null}hls=null;
+ const c=cur(),slot=S.audio||0,multi=S.multi&&S.tab==='live';
+ if(!c||!c.u){m.textContent='لا يوجد رابط بث لهذه القناة بعد — أضفه من «المزيد».';m.classList.add('on');return}
+ const list=srvs(c);m.classList.remove('on');ERRS.length=0;
+ pc=chain(v,list,{from:S.srv||0,
+  onTry:i=>{S.srv=i;markSrv();QL=[];renderQ();if(i>0){m.textContent='جارٍ تجربة السيرفر '+(i+1)+' من '+list.length+'…';m.classList.add('on')}},
+  onH:h=>{hls=h;if(multi)cellH[slot]=h},
+  ok:()=>{setNet('ok');m.classList.remove('on')},
+  wait:()=>{if(NET!=='err')setNet('warn')},
+  fail:()=>{setNet('err');if(!BLOCK&&navigator.onLine!==false)autoReport(c);m.innerHTML=esc(BLOCK?'البث لا يعمل في المعاينة، ويعمل داخل التطبيق.':(list.length>1?'جميع سيرفرات هذه القناة متوقفة حالياً. جرّب قناة أخرى.':'هذه القناة متوقفة حالياً. جرّب قناة أخرى.'))+(c.g==='user'?'<br><button class="btn g" data-act="deluser" style="margin-top:8px">احذفها من قائمتي</button>':'');m.classList.add('on')}});
+ if(multi)cellC[slot]=pc;
 }
 function parseM3U(t){const out=[];let meta=null;for(const l of t.split(/\r?\n/).map(s=>s.trim())){if(l.startsWith('#EXTINF')){const n=l.split(',').slice(1).join(',').trim();const g=(l.match(/group-title="([^"]*)"/)||[])[1]||'';meta={n:n||'قناة',d:g||'قائمتي'}}else if(l&&!l.startsWith('#')&&meta){out.push({id:id++,g:'user',n:meta.n,d:meta.d,col:'#'+((out.length*2654435761)>>>8&0xffffff).toString(16).padStart(6,'4'),q:'HD',u:l});meta=null}}return out}
 const persist=()=>{try{localStorage.setItem('tvlv_user',JSON.stringify(CH.filter(c=>c.g==='user')))}catch(e){}};
@@ -474,6 +494,7 @@ document.addEventListener('click',e=>{
  if(a==='refresh'){fetchCH(true)}
  if(a==='multi'){S.tab='live';S.multi=true;S.sub='';render();app.scrollTop=0;return}
  if(a==='single'){S.multi=false;render();return}
+ if(a==='deluser'){const c=cur();if(c&&c.g==='user'){CH=CH.filter(x=>x!==c);persist();S.cur=CH.find(x=>x.g!=='user')?.id||0;render()}return}
  if(a==='mxfill'){S.mxc=byG(S.g).slice(0,4).map(c=>c.id);render();return}
  if(a==='sizes'){S.sub='sizes';render();app.scrollTop=0;return}
  if(a==='subback'){S.sub='';render();app.scrollTop=0;return}
@@ -485,7 +506,7 @@ document.addEventListener('click',e=>{
  if(a==='clearm3u'){CH=CH.filter(c=>c.g!=='user');persist();render()}
  if(a==='seturl'){const u=document.getElementById('one').value.trim();if(u){cur().u=u;S.tab='live';render()}}
 });
-document.addEventListener('input',e=>{if(e.target.id!=='srch')return;const q=e.target.value.trim().toLowerCase(),L=document.getElementById('lst'),H=document.getElementById('lsth');if(!q){L.innerHTML=list(S.g);H.textContent=gname(S.g);return}const a=CH.filter(c=>c.n.toLowerCase().includes(q)||(c.en||'').toLowerCase().includes(q)||c.d.includes(q)).slice(0,80);H.textContent='نتائج البحث ('+a.length+')';L.innerHTML=a.length?'<div class="list">'+a.map(row).join('')+'</div>':'<div class="empty">ماكو قناة بهذا الاسم.</div>'});
+document.addEventListener('input',e=>{if(e.target.id!=='srch')return;const q=e.target.value.trim().toLowerCase(),L=document.getElementById('lst'),H=document.getElementById('lsth');if(!q){L.innerHTML=list(S.g);H.textContent=gname(S.g);return}const a=CH.filter(c=>c.n.toLowerCase().includes(q)||(c.en||'').toLowerCase().includes(q)||c.d.includes(q)).slice(0,80);H.textContent='نتائج البحث ('+a.length+')';L.innerHTML=a.length?'<div class="list">'+a.map(row).join('')+'</div>':'<div class="empty">لا توجد قناة بهذا الاسم.</div>'});
 document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[role=button]')){e.preventDefault();e.target.click()}});
 
 addEventListener('resize',()=>{if(S.rot)document.documentElement.classList.add('rot')});
@@ -495,7 +516,7 @@ const ZG=[['all','حجم التطبيق كله'],['player','ارتفاع شاش�
 let Z={};try{Z=JSON.parse(localStorage.getItem('tvlv_z')||'{}')}catch(e){}
 function applyZ(){const r=document.getElementById('rot');ZG.forEach(([k])=>r.style.setProperty('--z-'+k,(Z[k]||100)/100))}
 applyZ();
-const zBox=()=>`<div class="box"><h3>الأحجام والتحكم</h3><p>كبّر أو صغّر كل جزء من التطبيق لحاله. التغيير يبيّن فوراً.</p><div class="zs">${ZG.map(([k,n])=>`<div class="zr"><label for="z-${k}">${n}</label><output id="zo-${k}">${Z[k]||100}%</output><input type="range" id="z-${k}" data-z="${k}" min="${k==='player'?70:50}" max="${k==='player'?140:160}" step="5" value="${Z[k]||100}"></div>`).join('')}</div><div class="row"><button class="btn g" data-act="zreset">رجّع الأحجام الأصلية</button></div></div>`;
+const zBox=()=>`<div class="box"><h3>الأحجام والتحكم</h3><p>كبّر أو صغّر كل جزء من التطبيق على حدة، ويظهر التغيير فوراً.</p><div class="zs">${ZG.map(([k,n])=>`<div class="zr"><label for="z-${k}">${n}</label><output id="zo-${k}">${Z[k]||100}%</output><input type="range" id="z-${k}" data-z="${k}" min="${k==='player'?70:50}" max="${k==='player'?140:160}" step="5" value="${Z[k]||100}"></div>`).join('')}</div><div class="row"><button class="btn g" data-act="zreset">استعادة الأحجام الأصلية</button></div></div>`;
 document.addEventListener('input',e=>{const k=e.target.dataset&&e.target.dataset.z;if(!k)return;Z[k]=+e.target.value;const o=document.getElementById('zo-'+k);if(o)o.textContent=Z[k]+'%';applyZ();try{localStorage.setItem('tvlv_z',JSON.stringify(Z))}catch(_){}});
 document.addEventListener('click',e=>{if(e.target.closest('[data-act=zreset]')){Z={};try{localStorage.removeItem('tvlv_z')}catch(_){}applyZ();render()}});
 let NET=navigator.onLine===false?'warn':'ok';const ERRS=[];
@@ -513,68 +534,73 @@ async function autoReport(c0){const c=twin(c0)||c0;if(!c.sid)return;const k='tvl
  sendReport({app_version:appVer(),device:devModel(),channel_id:c.sid,net:navigator.onLine===false?'offline':'online',feed_ok:true,srv_ok:res.map(p=>p.ok),srv_code:res.map(p=>p.code||0),srv_ms:res.map(p=>Math.min(60000,p.ms)),errs:errCodes(),verdict:res.some(p=>p.ok)?'partial':'channel',auto:true})}
 let REPORT='';
 async function probe(u){const t0=performance.now();const ac=new AbortController();const to=setTimeout(()=>ac.abort(),9000);
- try{const r=await fetch(u,{cache:'no-store',signal:ac.signal});const txt=(await r.text()).slice(0,200);clearTimeout(to);const ok=r.ok&&(/#EXTM3U/.test(txt)||!/m3u8/i.test(u));return {ok,code:r.status,ms:Math.round(performance.now()-t0),note:ok?'':(r.ok?'الرد مو بث':'')}}
- catch(e){clearTimeout(to);return {ok:false,code:0,ms:Math.round(performance.now()-t0),note:e.name==='AbortError'?'انتهت المهلة':'ما يرد'}}}
+ try{const r=await fetch(u,{cache:'no-store',signal:ac.signal});const txt=(await r.text()).slice(0,200);clearTimeout(to);const ok=r.ok&&(/#EXTM3U/.test(txt)||!/m3u8/i.test(u));return {ok,code:r.status,ms:Math.round(performance.now()-t0),note:ok?'':(r.ok?'الرد ليس بثاً':'')}}
+ catch(e){clearTimeout(to);return {ok:false,code:0,ms:Math.round(performance.now()-t0),note:e.name==='AbortError'?'انتهت المهلة':'لا يستجيب'}}}
 async function diag(){
- const L=document.getElementById('dgL'),Sx=document.getElementById('dgS');document.getElementById('dg').hidden=false;L.innerHTML='';Sx.textContent='جاري الفحص…';document.getElementById('dgN').textContent='';
+ const L=document.getElementById('dgL'),Sx=document.getElementById('dgS');document.getElementById('dg').hidden=false;L.innerHTML='';Sx.textContent='جارٍ الفحص…';document.getElementById('dgN').textContent='';
  const rows=[];const add=(ok,t,sm)=>{rows.push((ok===true?'✓ ':ok===false?'✗ ':'• ')+t+(sm?' — '+sm:''));L.insertAdjacentHTML('beforeend',`<li><b>${ok===true?'✅':ok===false?'❌':'ℹ️'}</b><span>${esc(t)}${sm?`<small>${esc(sm)}</small>`:''}</span></li>`)};
  const c=cur(),ver=window.Android&&Android.version?Android.version():'web';
  add(null,'نسخة التطبيق '+ver,navigator.userAgent.replace(/.*Android/,'Android').slice(0,80));
- add(navigator.onLine!==false,navigator.onLine===false?'ماكو إنترنت بالجهاز':'الجهاز متصل بالإنترنت',(navigator.connection&&navigator.connection.effectiveType)||'');
- const net=await probe(DATA_URL);add(net.ok,net.ok?'سيرفر قائمة القنوات يرد ('+net.ms+'ms)':'ما گدرت أوصل لسيرفر القنوات',net.ok?'':net.note);
+ add(navigator.onLine!==false,navigator.onLine===false?'لا يوجد اتصال بالإنترنت':'الجهاز متصل بالإنترنت',(navigator.connection&&navigator.connection.effectiveType)||'');
+ const net=await probe(DATA_URL);add(net.ok,net.ok?'سيرفر قائمة القنوات يستجيب ('+net.ms+'ms)':'تعذّر الوصول إلى سيرفر القنوات',net.ok?'':net.note);
  add(null,'القناة: '+c.n,'#'+c.id+' • '+(CATS[c.g]?.[0]||c.g));
- if(c.g==='user'){const t=twin(c);add(null,t?'هذي القناة من قائمتك، وأضفنا لها سيرفرات «'+t.n+'» من قنوات التطبيق':'هذي القناة من قائمتك (M3U)، ورابطها من الملف اللي ضفته','')}
+ if(c.g==='user'){const t=twin(c);add(null,t?'هذه القناة من قائمتك، وأُضيفت لها سيرفرات «'+t.n+'» من قنوات التطبيق':'هذه القناة من قائمتك (M3U)، ورابطها من الملف الذي أضفته','')}
  const sv=srvs(c);let good=0;const res=[];
- for(let i=0;i<sv.length;i++){const p=await probe(sv[i]);res.push(p);if(p.ok)good++;add(p.ok,'سيرفر '+(i+1)+(p.ok?' شغّال ('+p.ms+'ms)':' متوقف'+(p.code?' ('+p.code+')':'')+(p.note?'، '+p.note:'')),'')}
+ for(let i=0;i<sv.length;i++){const p=await probe(sv[i]);res.push(p);if(p.ok)good++;add(p.ok,'سيرفر '+(i+1)+(p.ok?' يعمل ('+p.ms+'ms)':' متوقف'+(p.code?' ('+p.code+')':'')+(p.note?'، '+p.note:'')),'')}
  ERRS.slice(-4).forEach(e=>add(false,'خطأ تشغيل',e.err));
- const v=document.getElementById('vid');if(v)add(!v.error&&v.readyState>=2,'المشغّل: '+(v.error?'خطأ '+v.error.code:v.readyState>=3?'يشتغل':v.readyState>=1?'يحمّل':'ما بدأ'),'');
+ const v=document.getElementById('vid');if(v)add(!v.error&&v.readyState>=2,'المشغّل: '+(v.error?'خطأ '+v.error.code:v.readyState>=3?'يعمل':v.readyState>=1?'قيد التحميل':'لم يبدأ'),'');
  let verdict;
- if(navigator.onLine===false){verdict='المشكلة من الإنترنت عندك. اتصل بالشبكة وجرّب مرة ثانية.';setNet('warn')}
- else if(!net.ok&&!good){verdict='الإنترنت ضعيف أو محجوب. جرّب شبكة ثانية أو VPN.';setNet('warn')}
- else if(!good){verdict='سيرفرات هذي القناة متوقفة. أرسل التقرير حتى تتصلّح، وجرّب قناة ثانية.';setNet('err')}
- else {verdict=good<sv.length?'القناة شغّالة على '+good+' من '+sv.length+' سيرفر. إذا ما اشتغلت بدّل السيرفر من ملء الشاشة.':'كل شي سليم.';setNet('ok')}
+ if(navigator.onLine===false){verdict='المشكلة في اتصالك بالإنترنت. اتصل بالشبكة وحاول مرة أخرى.';setNet('warn')}
+ else if(!net.ok&&!good){verdict='الإنترنت ضعيف أو محجوب. جرّب شبكة أخرى أو VPN.';setNet('warn')}
+ else if(!good){verdict='جميع سيرفرات هذه القناة متوقفة. أرسل التقرير لإصلاحها، وجرّب قناة أخرى.';setNet('err')}
+ else {verdict=good<sv.length?'القناة تعمل على '+good+' من '+sv.length+' سيرفر. إذا لم تعمل، بدّل السيرفر من ملء الشاشة.':'كل شيء يعمل بشكل سليم.';setNet('ok')}
  Sx.textContent=verdict;
  RPT={app_version:appVer(),device:devModel(),channel_id:(twin(c)||c).sid&&/^[a-z0-9-]{1,64}$/.test((twin(c)||c).sid)?(twin(c)||c).sid:'',net:navigator.onLine===false?'offline':'online',feed_ok:!!net.ok,srv_ok:res.slice(0,8).map(p=>p.ok),srv_code:res.slice(0,8).map(p=>p.code||0),srv_ms:res.slice(0,8).map(p=>Math.min(60000,p.ms)),errs:errCodes(),verdict:navigator.onLine===false||(!net.ok&&!good)?'net':!good?'channel':good<sv.length?'partial':'ok',auto:false};
  document.getElementById('dgSend').disabled=!RPT.channel_id||!res.length;
  REPORT='TV LIVE VIP — تقرير مشكلة\n'+new Date().toISOString()+'\n'+verdict+'\n\n'+rows.join('\n');
 }
 function openExt(u){if(window.Android&&Android.open)Android.open(u);else{const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()}}
-document.getElementById('dgSend').onclick=async()=>{const b=document.getElementById('dgSend'),n=document.getElementById('dgN');b.disabled=true;n.textContent='جاري الإرسال…';const ok=await sendReport(RPT);n.textContent=ok?'✓ انرسل التقرير. القناة تنفحص وتتصلّح تلقائياً خلال ساعتين، والتحديث يوصلك بدون ما تسوي شي.':'ما انرسل، تأكد من الإنترنت وجرّب مرة ثانية.';b.disabled=ok};
-document.getElementById('dgCopy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(REPORT):Promise.reject()).then(()=>document.getElementById('dgN').textContent='انتسخ التقرير.').catch(()=>{document.getElementById('dgN').textContent='ما گدرت أنسخ تلقائياً.'})};
+document.getElementById('dgSend').onclick=async()=>{const b=document.getElementById('dgSend'),n=document.getElementById('dgN');b.disabled=true;n.textContent='جارٍ الإرسال…';const ok=await sendReport(RPT);n.textContent=ok?'✓ تم إرسال التقرير. ستُفحص القناة وتُصلح تلقائياً خلال ساعتين، ويصلك الإصلاح دون أي إجراء منك.':'لم يُرسل التقرير. تأكد من الإنترنت وحاول مرة أخرى.';b.disabled=ok};
+document.getElementById('dgCopy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(REPORT):Promise.reject()).then(()=>document.getElementById('dgN').textContent='تم نسخ التقرير.').catch(()=>{document.getElementById('dgN').textContent='تعذّر النسخ تلقائياً.'})};
 document.getElementById('dgClose').onclick=()=>{document.getElementById('dg').hidden=true};
 document.addEventListener('click',e=>{if(e.target.closest('[data-act=diag]'))diag()});
 const DATA_URL='https://raw.githubusercontent.com/Alkaraonge/app-build-tmp/tv-live-vip/data/channels.json';
 function useData(d){const user=CH.filter(c=>c.g==='user');CH=[];id=0;for(const t of d.tv)CH.push({id:id++,sid:t.id,alt:t.alt||[],g:t.cat,n:t.ar||t.n,en:t.n,d:(CATS[t.cat]?.[0]||'')+(t.country&&!/^(Iraq|Saudi Arabia|United Arab Emirates|Qatar|Lebanon|Egypt)$/.test(t.country)?' • '+t.country:'')+(t.part?' • غير دائم':''),col:hue(t.n),q:'HD',u:t.u,logo:t.logo});user.forEach(c=>{c.id=id++;CH.push(c)});}
 try{const c=JSON.parse(localStorage.getItem('tvlv_data')||'null');if(c&&c.tv&&c.tv.length>50)useData(c)}catch(e){}
 async function fetchCH(manual){try{const r=await fetch(DATA_URL+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;const d=await r.json();if(!d.tv||d.tv.length<50)throw 0;const curName=cur()?.en;useData(d);const k=CH.find(c=>c.en===curName);if(k)S.cur=k.id;try{localStorage.setItem('tvlv_data',JSON.stringify(d))}catch(e){}if(manual||S.tab!=='live')render();const el=document.getElementById('dinfo');if(el&&manual)el.textContent='تم التحديث: '+CH.length+' قناة.'}catch(e){const el=document.getElementById('dinfo');if(el&&manual)el.textContent='تعذّر التحديث، تأكد من الإنترنت.'}}
-const REL='https://api.github.com/repos/Alkaraonge/app-build-tmp/releases?per_page=15';
+const REL='https://api.github.com/repos/Alkaraonge/app-build-tmp/releases?per_page=15',LATEST='https://raw.githubusercontent.com/Alkaraonge/app-build-tmp/tv-live-vip/data/latest.json';
+let updHideUntil=0;
 let updRel=null;
 const $u=id=>document.getElementById(id);
 const vEl=t=>{const e=$u('vinfo');if(e)e.textContent=t};
+async function latestRel(){
+ try{const r=await fetch(LATEST+'?t='+Date.now(),{cache:'no-store'});if(r.ok){const d=await r.json();if(d&&d.build&&d.url)return {build:+d.build,ver:d.version,url:d.url,notes:d.notes||''}}}catch(e){}
+ const r=await fetch(REL,{cache:'no-store'});if(!r.ok)throw 0;const a=await r.json();
+ const rel=a.filter(x=>!x.draft&&/^tv-live-vip-v/.test(x.tag_name)&&x.assets.some(z=>/\.apk$/.test(z.name))).sort((p,q)=>parseInt(q.tag_name.split('.').pop(),10)-parseInt(p.tag_name.split('.').pop(),10))[0];
+ return rel?{build:parseInt(rel.tag_name.split('.').pop(),10),ver:rel.tag_name.replace('tv-live-vip-v',''),url:rel.assets.find(z=>/\.apk$/.test(z.name)).browser_download_url,notes:rel.body||''}:null}
 async function checkUpd(manual){
- if(!(window.Android&&Android.versionCode)){if(manual)vEl('التحديث يشتغل داخل التطبيق.');return}
- if(manual)vEl('جاري التحقق…');
- try{const r=await fetch(REL,{cache:'no-store'});if(!r.ok)throw 0;const a=await r.json();
-  const rel=a.filter(x=>!x.draft&&/^tv-live-vip-v/.test(x.tag_name)&&x.assets.some(z=>/\.apk$/.test(z.name))).sort((p,q)=>parseInt(q.tag_name.split('.').pop(),10)-parseInt(p.tag_name.split('.').pop(),10))[0];
-  const build=rel?parseInt(rel.tag_name.split('.').pop(),10):0,mine=Android.versionCode();
-  if(rel&&build>mine){updRel=rel;showUpd();if(manual)vEl('أكو نسخة جديدة: '+rel.tag_name.replace('tv-live-vip-v',''))}
-  else if(manual)vEl('عندك آخر نسخة ('+Android.version()+').');
+ if(!(window.Android&&Android.versionCode)){if(manual)vEl('التحديث يعمل داخل التطبيق فقط.');return}
+ if(!manual&&Date.now()<updHideUntil)return;
+ if(manual)vEl('جارٍ التحقق…');
+ try{const rel=await latestRel(),mine=Android.versionCode();
+  if(rel&&rel.build>mine){updRel=rel;showUpd();if(manual)vEl('توجد نسخة جديدة: '+rel.ver)}
+  else if(manual)vEl('لديك أحدث نسخة ('+Android.version()+').');
  }catch(e){if(manual)vEl('تعذّر التحقق، تأكد من الإنترنت.')}
 }
-function showUpd(){const r=updRel;$u('updV').textContent='النسخة '+r.tag_name.replace('tv-live-vip-v','');
- const notes=(r.body||'').split(/\n\s*\n/)[0].replace(/Co-Authored-By.*$/gim,'').trim();$u('updN').textContent=notes||'تحسينات وإصلاحات.';$u('updN').hidden=!notes&&false;
+function showUpd(){const r=updRel;$u('updV').textContent='النسخة '+r.ver;
+ const notes=(r.notes||'').split(/\n\s*\n/)[0].replace(/Co-Authored-By.*$/gim,'').trim();$u('updN').textContent=notes||'تحسينات وإصلاحات.';$u('updN').hidden=!notes&&false;
  $u('updP').hidden=true;$u('updGo').disabled=false;$u('updGo').textContent='حدّث';$u('upd').hidden=false}
 window.updProgress=p=>{$u('updP').hidden=false;$u('updP').firstChild.style.width=(p<0?60:p)+'%';$u('updGo').textContent=p<0?'…':p+'%'};
 window.updState=s=>{const g=$u('updGo');g.disabled=false;
  if(s==='perm'){g.textContent='اسمح ثم اضغط';$u('updV').textContent='اسمح بتثبيت التحديثات من الإعدادات'}
  else if(s==='install'){g.textContent='ثبّت';$u('updP').firstChild.style.width='100%'}
  else if(s==='error'){g.textContent='أعد';$u('updV').textContent='فشل التنزيل، تأكد من الإنترنت'}};
-$u('updGo').onclick=()=>{if(!updRel)return;const apk=updRel.assets.find(z=>/\.apk$/.test(z.name));$u('updGo').disabled=true;$u('updGo').textContent='…';Android.update(apk.browser_download_url)};
-$u('updLater').onclick=()=>{$u('upd').hidden=true};
+$u('updGo').onclick=()=>{if(!updRel)return;$u('updGo').disabled=true;$u('updGo').textContent='…';Android.update(updRel.url)};
+$u('updLater').onclick=()=>{$u('upd').hidden=true;updHideUntil=Date.now()+20*60000};
 document.addEventListener('click',e=>{if(e.target.closest('[data-act=upd]'))checkUpd(true)});
 render();
 fetchCH(false);
-setTimeout(()=>checkUpd(false),2500);
+setTimeout(()=>checkUpd(false),2500);setInterval(()=>checkUpd(false),15*60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkUpd(false)});
 }
 </script>
 </body>

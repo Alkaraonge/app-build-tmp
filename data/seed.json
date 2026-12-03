@@ -333,7 +333,7 @@
 "id": "alabbassia",
 "n": "Alabbassia TV",
 "u": "https://stream.alabbassia.com/live/alabbassia/index.m3u8",
-"logo": null,
+"logo": "https://raw.githubusercontent.com/Alabbassia2026/Alabbassia-TV-Official/main/Logo%20PNG.png",
 "ar": null
 },
 {
@@ -5046,7 +5046,7 @@
 "id": "ctv-2",
 "n": "CTV 2",
 "u": "http://stream.cammonitorplus.net/1731/index.m3u8",
-"logo": null,
+"logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/CTV_2_2018.svg/960px-CTV_2_2018.svg.png",
 "country": "Canada"
 },
 {
@@ -6086,7 +6086,7 @@
 "id": "handicap-tv",
 "n": "Handicap TV",
 "u": "https://srv.webtvmanager.fr:3697/stream/play.m3u8",
-"logo": null,
+"logo": "https://i.imgur.com/vXbAeD0.png",
 "country": "France"
 },
 {
@@ -6198,7 +6198,7 @@
 "id": "lci",
 "n": "LCI",
 "u": "http://145.239.5.177/368/index.m3u8",
-"logo": null,
+"logo": "https://i.imgur.com/DED8EXs.png",
 "country": "France"
 },
 {
@@ -6982,7 +6982,7 @@
 "id": "falestinona-channel",
 "n": "Falestinona Channel",
 "u": "https://ffs3.gulfsat.com/Falestinona-TV/index.fmp4.m3u8",
-"logo": null,
+"logo": "https://i.imgur.com/Z3QeQHk.png",
 "country": "Lebanon"
 },
 {
@@ -7086,7 +7086,7 @@
 "id": "mnb-hd",
 "n": "MNB HD",
 "u": "https://cdn4.skygo.mn/live/disk1/MNB/HLSv3-FTA/MNB.m3u8",
-"logo": null,
+"logo": "https://i.imgur.com/RdRd0to.png",
 "country": "Mongolia"
 },
 {
@@ -7094,7 +7094,7 @@
 "id": "mnb",
 "n": "MNB Монголын Мэдээ",
 "u": "https://cdn4.skygo.mn/live/disk1/MNB2/HLSv3-FTA/MNB2.m3u8",
-"logo": null,
+"logo": "https://i.imgur.com/RdRd0to.png",
 "country": "Mongolia"
 },
 {
@@ -7102,7 +7102,7 @@
 "id": "mnb-sport",
 "n": "MNB Sport",
 "u": "https://live.mnb.mn/hls/mnb_sport.stream.m3u8",
-"logo": null,
+"logo": "https://i.imgur.com/z854PC3.png",
 "country": "Mongolia"
 },
 {
@@ -7118,7 +7118,7 @@
 "id": "mn25",
 "n": "MN25",
 "u": "https://cdn4.skygo.mn/live/disk1/MN25/HLSv3-FTA/MN25.m3u8",
-"logo": null,
+"logo": "https://www.mongolsat.mn/assets/img/channel/5.png",
 "country": "Mongolia"
 },
 {
@@ -7126,7 +7126,7 @@
 "id": "tv5",
 "n": "TV5",
 "u": "https://cdn4.skygo.mn/live/disk1/TV5HD/HLSv3-FTA/TV5HD.m3u8",
-"logo": null,
+"logo": "https://i.imgur.com/L2XfQG0.png",
 "country": "Mongolia"
 },
 {
@@ -7134,7 +7134,7 @@
 "id": "tv8-hd",
 "n": "TV8 HD",
 "u": "https://cdn4.skygo.mn/live/disk1/TV8HD/HLSv3-FTA/TV8HD.m3u8",
-"logo": null,
+"logo": "https://i.imgur.com/nM9iIYX.png",
 "country": "Mongolia"
 },
 {
@@ -7142,7 +7142,7 @@
 "id": "tv9",
 "n": "TV9",
 "u": "https://cdn4.skygo.mn/live/disk1/TV9HD/HLSv3-FTA/TV9HD.m3u8",
-"logo": null,
+"logo": "https://i.imgur.com/fGO0WUa.png",
 "country": "Mongolia"
 },
 {
@@ -7150,7 +7150,7 @@
 "id": "eagle-news-hd",
 "n": "Eagle News HD",
 "u": "https://cdn4.skygo.mn/live/disk1/Eagle/HLSv3-FTA/Eagle.m3u8",
-"logo": null,
+"logo": "https://www.mongolsat.mn/assets/img/channel/13.png",
 "country": "Mongolia"
 },
 {

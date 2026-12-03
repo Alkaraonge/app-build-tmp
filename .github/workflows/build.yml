@@ -34,3 +34,19 @@ jobs:
           name: TV LIVE VIP v1.5.${{ github.run_number }}
           body: ${{ github.event.head_commit.message }}
           files: 'TV-LIVE-VIP-*.apk'
+      - name: Publish latest version info (for in-app update notice)
+        env:
+          NOTES: ${{ github.event.head_commit.message }}
+          RUN: ${{ github.run_number }}
+          REPO: ${{ github.repository }}
+        run: |
+          git config user.name "tv-live-bot"
+          git config user.email "actions@users.noreply.github.com"
+          for t in 1 2 3; do
+            git fetch -q origin tv-live-vip && git checkout -q -B tv-live-vip origin/tv-live-vip
+            python3 -c "import json,os;n=os.environ.get('NOTES','').split('\n')[0][:200];r=os.environ['RUN'];json.dump({'build':int(r),'version':'1.5.'+r,'url':'https://github.com/'+os.environ['REPO']+'/releases/download/tv-live-vip-v1.5.'+r+'/TV-LIVE-VIP-v1.5.'+r+'.apk','notes':n},open('data/latest.json','w'),ensure_ascii=False)"
+            git add data/latest.json
+            git diff --cached --quiet && break
+            git commit -qm "latest: v1.5.$RUN" && git push -q origin HEAD:tv-live-vip && break
+            sleep 5
+          done
