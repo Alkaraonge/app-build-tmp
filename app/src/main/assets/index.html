@@ -706,7 +706,8 @@ document.getElementById('dgClose').onclick=()=>{document.getElementById('dg').hi
 document.addEventListener('click',e=>{if(e.target.closest('[data-act=diag]'))diag()});
 /* مصادر متعددة: إذا وقع مصدر ينتقل للثاني (jsDelivr شبكة توزيع تتحمّل ملايين الطلبات) */
 const GHR='Alkaraonge/app-build-tmp',GHB='tv-live-vip';
-const SRC=p=>['https://cdn.jsdelivr.net/gh/'+GHR+'@'+GHB+'/'+p,'https://fastly.jsdelivr.net/gh/'+GHR+'@'+GHB+'/'+p,'https://raw.githubusercontent.com/'+GHR+'/'+GHB+'/'+p];
+/* GitHub أولاً (أحدث نسخة دائماً)، وjsDelivr احتياطي إذا GitHub وقع أو حدّ الطلبات */
+const SRC=p=>['https://raw.githubusercontent.com/'+GHR+'/'+GHB+'/'+p,'https://cdn.jsdelivr.net/gh/'+GHR+'@'+GHB+'/'+p,'https://fastly.jsdelivr.net/gh/'+GHR+'@'+GHB+'/'+p];
 const DATA_URL=SRC('data/channels.json')[0];
 async function getJSON(p,ok){for(const u of SRC(p)){const ac=new AbortController();const to=setTimeout(()=>ac.abort(),12000);
  try{const r=await fetch(u+(u.includes('raw.githubusercontent')?'?t='+Date.now():''),{cache:'no-store',signal:ac.signal});clearTimeout(to);if(!r.ok)continue;const d=await r.json();if(!ok||ok(d))return d}catch(e){clearTimeout(to)}}throw new Error('all sources failed')}
