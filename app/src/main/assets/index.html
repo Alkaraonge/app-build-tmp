@@ -40,7 +40,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 #app{height:100%;overflow-y:auto;overflow-x:hidden;container-type:inline-size;background:var(--bg);color:var(--ink);-webkit-overflow-scrolling:touch}
 html.rot #rot{inset:auto;top:0;left:100vw;width:100vh;height:100vw;transform:rotate(90deg);transform-origin:top left}
 @supports(height:100dvh){html.rot #rot{left:100dvw;width:100dvh;height:100dvw}}
-#rotBtn{position:fixed;left:6px;top:50%;transform:translateY(-50%);z-index:20;width:36px;height:36px;opacity:.8;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.25);color:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+#rotBtn{display:none!important;position:fixed;left:6px;top:50%;transform:translateY(-50%);z-index:20;width:36px;height:36px;opacity:.8;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.25);color:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 #rotBtn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 html.rot #rotBtn{left:auto;top:auto;transform:none;right:8px;bottom:8px;opacity:1;background:#d9b25f;color:#111}
 [data-skin=green] #app,[data-skin=green]{background:radial-gradient(120% 60% at 50% 0,#164238,#0c2420)}
