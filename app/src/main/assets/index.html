@@ -263,7 +263,7 @@ const LANG={arabic:'عربي',english:'إنجليزي',kurdish:'كردي',turkis
 const lang=s=>String(s||'').split(',').map(x=>LANG[x]||x).join(' / ');
 const hue=s=>{let h=0;for(const ch of String(s))h=(h*31+ch.charCodeAt(0))>>>0;return `hsl(${h%360} 45% 32%)`};
 let CH=[];let id=0;
-for(const t of DATA.tv)CH.push({id:id++,alt:t.alt||[],g:t.cat,n:t.ar||t.n,en:t.n,d:(CATS[t.cat]?.[0]||'')+(t.part?' • غير دائم':''),col:hue(t.n),q:'HD',u:t.u,logo:t.logo});
+for(const t of DATA.tv)CH.push({id:id++,sid:t.id,alt:t.alt||[],g:t.cat,n:t.ar||t.n,en:t.n,d:(CATS[t.cat]?.[0]||'')+(t.part?' • غير دائم':''),col:hue(t.n),q:'HD',u:t.u,logo:t.logo});
 try{const s=JSON.parse(localStorage.getItem('tvlv_user')||'[]');s.forEach(c=>{c.id=id++;CH.push(c)});}catch(e){}
 const RA=DATA.radio.map((r,i)=>({id:i,n:r.n,u:r.u,c:r.country,l:lang(r.lang),col:hue(r.n)}));
 const RCS=[...new Set(RA.map(r=>r.c))];
@@ -386,7 +386,7 @@ function start(){
  const c=cur();
  if(!c.u){m.textContent='لا يوجد رابط بث لهذه القناة بعد — أضفه من «المزيد».';m.classList.add('on');return}
  const list=srvs(c);let i=Math.min(S.srv||0,list.length-1);m.classList.remove('on');
- const fail=()=>{if(hls){try{hls.destroy()}catch(e){}hls=null}if(!srvManual&&i+1<list.length){i++;S.srv=i;markSrv();one();return}setNet('err');m.textContent=BLOCK?'معاينة Claude تحجب البث الخارجي — يشتغل داخل التطبيق.':(list.length>1?'كل سيرفرات هذي القناة متوقفة حالياً. جرّب قناة ثانية.':'هذي القناة متوقفة حالياً. جرّب قناة ثانية.');m.classList.add('on')};
+ const fail=()=>{if(hls){try{hls.destroy()}catch(e){}hls=null}if(!srvManual&&i+1<list.length){i++;S.srv=i;markSrv();one();return}setNet('err');if(!BLOCK&&navigator.onLine!==false)autoReport(c);m.textContent=BLOCK?'معاينة Claude تحجب البث الخارجي — يشتغل داخل التطبيق.':(list.length>1?'كل سيرفرات هذي القناة متوقفة حالياً. جرّب قناة ثانية.':'هذي القناة متوقفة حالياً. جرّب قناة ثانية.');m.classList.add('on')};
  const one=()=>{QL=[];renderQ();hls=load(v,list[i],fail)};ERRS.length=0;one();markSrv();
  v.onplaying=()=>setNet('ok');let wt;v.onwaiting=()=>{clearTimeout(wt);wt=setTimeout(()=>{if(v.readyState<3&&NET!=='err')setNet('warn')},8000)};
 }
@@ -449,7 +449,16 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-act=zreset]')){
 let NET=navigator.onLine===false?'warn':'ok';const ERRS=[];
 function setNet(x){NET=x;document.querySelectorAll('.dot').forEach(d=>{d.classList.remove('ok','warn','err');d.classList.add(x)})}
 addEventListener('offline',()=>setNet('warn'));addEventListener('online',()=>{setNet('ok');start()});
-const REPO_ISSUES='https://github.com/Alkaraonge/app-build-tmp/issues/new';
+const SB='https://zvpsqtojebktrhrfsbgg.supabase.co/rest/v1/tvlive_reports',SBK='sb_publishable_fuKYMjMaAeTyc16FVsF2hQ_RXALq8Ik';
+let RPT=null;
+const clean=(x,re,n)=>String(x||'').replace(re,'').slice(0,n);
+function devModel(){const m=navigator.userAgent.match(/;\s*([^;)]+?)\s+Build\//);return clean(m?m[1]:'',/[^A-Za-z0-9 ._()-]/g,48)}
+function appVer(){const v=window.Android&&Android.version?String(Android.version()):'web';return /^(web|[0-9]{1,3}(\.[0-9]{1,4}){1,3})$/.test(v)?v:'web'}
+async function sendReport(r){if(!r||!r.channel_id)return false;try{const x=await fetch(SB,{method:'POST',headers:{apikey:SBK,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify(r)});return x.ok}catch(e){return false}}
+function errCodes(){return ERRS.slice(-5).map(e=>clean(e.err,/[^A-Za-z0-9 :_().-]/g,60)).filter(Boolean)}
+async function autoReport(c){const k='tvlv_ar_'+c.sid,now=Date.now();try{if(now-(+localStorage.getItem(k)||0)<1800000)return;localStorage.setItem(k,now)}catch(e){}
+ const sv=srvs(c);const res=await Promise.all(sv.slice(0,8).map(probe));
+ sendReport({app_version:appVer(),device:devModel(),channel_id:c.sid,net:navigator.onLine===false?'offline':'online',feed_ok:true,srv_ok:res.map(p=>p.ok),srv_code:res.map(p=>p.code||0),srv_ms:res.map(p=>Math.min(60000,p.ms)),errs:errCodes(),verdict:res.some(p=>p.ok)?'partial':'channel',auto:true})}
 let REPORT='';
 async function probe(u){const t0=performance.now();const ac=new AbortController();const to=setTimeout(()=>ac.abort(),9000);
  try{const r=await fetch(u,{cache:'no-store',signal:ac.signal});const txt=(await r.text()).slice(0,200);clearTimeout(to);const ok=r.ok&&(/#EXTM3U/.test(txt)||!/m3u8/i.test(u));return {ok,code:r.status,ms:Math.round(performance.now()-t0),note:ok?'':(r.ok?'الرد مو بث':'')}}
@@ -462,9 +471,9 @@ async function diag(){
  add(navigator.onLine!==false,navigator.onLine===false?'ماكو إنترنت بالجهاز':'الجهاز متصل بالإنترنت',(navigator.connection&&navigator.connection.effectiveType)||'');
  const net=await probe(DATA_URL);add(net.ok,net.ok?'سيرفر قائمة القنوات يرد ('+net.ms+'ms)':'ما گدرت أوصل لسيرفر القنوات',net.ok?'':net.note);
  add(null,'القناة: '+c.n,'#'+c.id+' • '+(CATS[c.g]?.[0]||c.g));
- const sv=srvs(c);let good=0;
- for(let i=0;i<sv.length;i++){const p=await probe(sv[i]);if(p.ok)good++;add(p.ok,'سيرفر '+(i+1)+(p.ok?' شغّال ('+p.ms+'ms)':' متوقف'+(p.code?' ('+p.code+')':'')+(p.note?'، '+p.note:'')),sv[i])}
- ERRS.slice(-4).forEach(e=>add(false,'خطأ تشغيل',e.err+' — '+e.u));
+ const sv=srvs(c);let good=0;const res=[];
+ for(let i=0;i<sv.length;i++){const p=await probe(sv[i]);res.push(p);if(p.ok)good++;add(p.ok,'سيرفر '+(i+1)+(p.ok?' شغّال ('+p.ms+'ms)':' متوقف'+(p.code?' ('+p.code+')':'')+(p.note?'، '+p.note:'')),'')}
+ ERRS.slice(-4).forEach(e=>add(false,'خطأ تشغيل',e.err));
  const v=document.getElementById('vid');if(v)add(!v.error&&v.readyState>=2,'المشغّل: '+(v.error?'خطأ '+v.error.code:v.readyState>=3?'يشتغل':v.readyState>=1?'يحمّل':'ما بدأ'),'');
  let verdict;
  if(navigator.onLine===false){verdict='المشكلة من الإنترنت عندك. اتصل بالشبكة وجرّب مرة ثانية.';setNet('warn')}
@@ -472,15 +481,17 @@ async function diag(){
  else if(!good){verdict='سيرفرات هذي القناة متوقفة. أرسل التقرير حتى تتصلّح، وجرّب قناة ثانية.';setNet('err')}
  else {verdict=good<sv.length?'القناة شغّالة على '+good+' من '+sv.length+' سيرفر. إذا ما اشتغلت بدّل السيرفر من ملء الشاشة.':'كل شي سليم.';setNet('ok')}
  Sx.textContent=verdict;
+ RPT={app_version:appVer(),device:devModel(),channel_id:c.sid||'',net:navigator.onLine===false?'offline':'online',feed_ok:!!net.ok,srv_ok:res.slice(0,8).map(p=>p.ok),srv_code:res.slice(0,8).map(p=>p.code||0),srv_ms:res.slice(0,8).map(p=>Math.min(60000,p.ms)),errs:errCodes(),verdict:navigator.onLine===false||(!net.ok&&!good)?'net':!good?'channel':good<sv.length?'partial':'ok',auto:false};
+ document.getElementById('dgSend').disabled=!RPT.channel_id||!res.length;
  REPORT='TV LIVE VIP — تقرير مشكلة\n'+new Date().toISOString()+'\n'+verdict+'\n\n'+rows.join('\n');
 }
 function openExt(u){if(window.Android&&Android.open)Android.open(u);else{const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()}}
-document.getElementById('dgSend').onclick=()=>{const c=cur();const url=REPO_ISSUES+'?labels=bug&title='+encodeURIComponent('مشكلة: '+c.n)+'&body='+encodeURIComponent(REPORT.slice(0,6000));openExt(url);document.getElementById('dgN').textContent='انفتحت صفحة الإرسال، اضغط «Submit new issue» حتى يوصل التقرير.'};
+document.getElementById('dgSend').onclick=async()=>{const b=document.getElementById('dgSend'),n=document.getElementById('dgN');b.disabled=true;n.textContent='جاري الإرسال…';const ok=await sendReport(RPT);n.textContent=ok?'✓ انرسل التقرير. القناة تنفحص وتتصلّح تلقائياً خلال ساعتين، والتحديث يوصلك بدون ما تسوي شي.':'ما انرسل، تأكد من الإنترنت وجرّب مرة ثانية.';b.disabled=ok};
 document.getElementById('dgCopy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(REPORT):Promise.reject()).then(()=>document.getElementById('dgN').textContent='انتسخ التقرير.').catch(()=>{document.getElementById('dgN').textContent='ما گدرت أنسخ تلقائياً.'})};
 document.getElementById('dgClose').onclick=()=>{document.getElementById('dg').hidden=true};
 document.addEventListener('click',e=>{if(e.target.closest('[data-act=diag]'))diag()});
 const DATA_URL='https://raw.githubusercontent.com/Alkaraonge/app-build-tmp/tv-live-vip/data/channels.json';
-function useData(d){const user=CH.filter(c=>c.g==='user');CH=[];id=0;for(const t of d.tv)CH.push({id:id++,alt:t.alt||[],g:t.cat,n:t.ar||t.n,en:t.n,d:(CATS[t.cat]?.[0]||'')+(t.part?' • غير دائم':''),col:hue(t.n),q:'HD',u:t.u,logo:t.logo});user.forEach(c=>{c.id=id++;CH.push(c)});}
+function useData(d){const user=CH.filter(c=>c.g==='user');CH=[];id=0;for(const t of d.tv)CH.push({id:id++,sid:t.id,alt:t.alt||[],g:t.cat,n:t.ar||t.n,en:t.n,d:(CATS[t.cat]?.[0]||'')+(t.part?' • غير دائم':''),col:hue(t.n),q:'HD',u:t.u,logo:t.logo});user.forEach(c=>{c.id=id++;CH.push(c)});}
 try{const c=JSON.parse(localStorage.getItem('tvlv_data')||'null');if(c&&c.tv&&c.tv.length>50)useData(c)}catch(e){}
 async function fetchCH(manual){try{const r=await fetch(DATA_URL+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;const d=await r.json();if(!d.tv||d.tv.length<50)throw 0;const curName=cur()?.en;useData(d);const k=CH.find(c=>c.en===curName);if(k)S.cur=k.id;try{localStorage.setItem('tvlv_data',JSON.stringify(d))}catch(e){}if(manual||S.tab!=='live')render();const el=document.getElementById('dinfo');if(el&&manual)el.textContent='تم التحديث: '+CH.length+' قناة.'}catch(e){const el=document.getElementById('dinfo');if(el&&manual)el.textContent='تعذّر التحديث، تأكد من الإنترنت.'}}
 const REL='https://api.github.com/repos/Alkaraonge/app-build-tmp/releases?per_page=15';

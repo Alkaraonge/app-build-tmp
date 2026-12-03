@@ -7,7 +7,7 @@
 4. يفحص كل رابط وكل سيرفر بديل؛ الرابط اللي يفشل مرتين متتاليتين ينشال، والقناة تبقى ما دام عندها سيرفر شغّال.
 5. يكتب data/channels.json اللي التطبيق يقرأه.
 """
-import csv, io, json, re, sys, time, urllib.request, urllib.parse
+import csv, glob, io, json, os, re, subprocess, sys, time, urllib.request, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
@@ -67,6 +67,44 @@ def radio_browser(existing):
     return add
 
 
+SB_URL = 'https://zvpsqtojebktrhrfsbgg.supabase.co'
+SB_KEY = 'sb_publishable_fuKYMjMaAeTyc16FVsF2hQ_RXALq8Ik'  # مفتاح عام: يسمح بالإرسال والملخص فقط
+
+
+def failing_reports():
+    """ملخص التقارير من التطبيق: أي قناة وأي سيرفر فشل (أرقام فقط)."""
+    try:
+        req = urllib.request.Request(SB_URL + '/rest/v1/rpc/tvlive_failing', data=b'{"hours":24}',
+                                     headers={'apikey': SB_KEY, 'Content-Type': 'application/json', 'User-Agent': UA})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.loads(r.read())
+    except Exception as e:
+        print('reports:', e)
+        return []
+
+
+def iptv_candidates():
+    """أسماء القنوات → روابط بديلة من iptv-org (للإصلاح التلقائي)."""
+    d = '/tmp/iptv'
+    if not os.path.isdir(d):
+        subprocess.run(['git', 'clone', '-q', '--depth', '1', '--filter=blob:none', '--sparse',
+                        'https://github.com/iptv-org/iptv', d], check=False)
+        subprocess.run(['git', '-C', d, 'sparse-checkout', 'set', 'streams'], check=False)
+    out = {}
+    for f in glob.glob(d + '/streams/*.m3u'):
+        lines = open(f, encoding='utf-8', errors='ignore').read().splitlines()
+        for i, l in enumerate(lines[:-1]):
+            if not l.startswith('#EXTINF'):
+                continue
+            u = lines[i + 1].strip()
+            name = l.split(',', 1)[-1]
+            if not u.startswith('http') or '[Geo-blocked]' in name:
+                continue
+            k = key(re.sub(r'\s*\((\d+p|\w+)\)|\s*\[[^]]*\]', '', name))
+            out.setdefault(k, []).append(u)
+    return out
+
+
 def alive(u, radio=False):
     for attempt in range(2):
         try:
@@ -91,6 +129,12 @@ def main():
     except Exception:
         health = {}
     tv, radio = seed['tv'], seed.get('radio', [])
+    reports = [] if OFFLINE else failing_reports()
+    reported = {}
+    for r in reports:
+        if r.get('fails'):
+            reported.setdefault(r['channel_id'], []).append(r)
+    fixes = []
     if not OFFLINE:
         names = arabic_names()
         for t in tv:
@@ -108,6 +152,27 @@ def main():
         if ok_ratio < 0.3:
             print('too many failures — network problem? keeping everything this run')
             health = {k: 0 for k in health}
+        else:
+            # الإصلاح التلقائي: قناة مُبلَّغ عنها أو كل سيرفراتها ميتة → دوّر روابط بديلة وجرّبها
+            dead = lambda u: health.get(norm(u), 0) >= 1
+            need = [t for t in tv if t['id'] in reported or all(dead(u) for u in [t['u'], *t.get('alt', [])])]
+            if need:
+                cand = iptv_candidates()
+                for t in need:
+                    known = {norm(u) for u in [t['u'], *t.get('alt', [])]}
+                    new = [u for u in cand.get(key(t['n']), []) if norm(u) not in known][:4]
+                    good = [u for u in new if alive(u)]
+                    for u in good:
+                        health[norm(u)] = 0
+                    # السيرفر المُبلَّغ عنه والفاشل بالفحص الحالي ينشال فوراً
+                    for u in [t['u'], *t.get('alt', [])]:
+                        if t['id'] in reported and dead(u):
+                            health[norm(u)] = max(health.get(norm(u), 0), 2)
+                    if good:
+                        t.setdefault('alt', []).extend(good)
+                    fixes.append({'id': t['id'], 'name': t.get('ar') or t['n'], 'reported': t['id'] in reported,
+                                  'added_servers': len(good)})
+                json.dump(seed, open('data/seed.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     ok = lambda u: health.get(norm(u), 0) < 2
     keep = lambda x: ok(x['u'])
     live_tv = []
@@ -129,6 +194,12 @@ def main():
     out['stats'] = {'tv': len(out['tv']), 'tv_total': len(tv)}
     json.dump(out, open('data/channels.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     json.dump(health, open('data/health.json', 'w', encoding='utf-8'), separators=(',', ':'))
+    byid = {t['id']: t for t in tv}
+    summary = {'updated': out['updated'], 'reports_24h': [
+        {'channel': r['channel_id'], 'name': (byid.get(r['channel_id']) or {}).get('ar') or (byid.get(r['channel_id']) or {}).get('n'),
+         'server': r['server'], 'fails': r['fails'], 'reports': r['reports']} for r in reports],
+        'auto_fixes': fixes, 'channels_live': len(out['tv'])}
+    json.dump(summary, open('data/reports.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(out['stats'])
 
 
