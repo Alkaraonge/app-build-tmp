@@ -99,6 +99,21 @@ html.rot #rotBtn{left:auto;top:auto;transform:none;right:8px;bottom:8px;opacity:
 .zr label{font-size:15px;font-weight:600}.zr output{font-size:14px;color:var(--acc);text-align:end;font-variant-numeric:tabular-nums}
 .zr input{grid-column:1/-1;width:100%;accent-color:var(--acc);height:28px}
 .qv{border-radius:12px;width:auto;padding:0 10px;font-size:13px}
+.wrap .m4,.wrap .m4.one,.wrap .m4.big{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;position:sticky;top:0;z-index:6;margin-inline:-12px;padding:6px;background:var(--bg);border-radius:0 0 18px 18px;box-shadow:0 10px 22px rgba(0,0,0,.3)}
+.wrap .m4 .cell{grid-column:span 3;grid-row:auto;aspect-ratio:16/9;border-radius:12px;border:2px solid var(--line);position:relative;overflow:hidden;background:#000;cursor:pointer}
+.wrap .m4.big .cell:first-child{grid-column:span 6;grid-row:auto}.wrap .m4.big .cell:not(:first-child){grid-column:span 2}
+.m4 .cell.au{border-color:var(--acc)}
+.m4 .cell video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+.ctop{position:absolute;inset:0 0 auto 0;padding:5px 8px;background:linear-gradient(rgba(0,0,0,.7),transparent);color:#fff;font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.m4 .foot{position:absolute;inset:auto 0 0 0;display:flex;align-items:center;justify-content:space-between;padding:2px 4px 2px 8px;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;font-size:11px}
+.m4 .foot .snd{display:flex;align-items:center;gap:3px;opacity:.9}.m4 .cell.au .snd{color:#8ee6a8}
+.m4 .cb{width:30px;height:30px;display:grid;place-items:center;color:#fff}
+.cmsg{position:absolute;inset:40% 0 auto;margin:0;text-align:center;color:#ddd;font-size:11px}
+.m4 .cell:fullscreen{border:0;border-radius:0;aspect-ratio:auto}.m4 .cell:fullscreen video{object-fit:contain}.m4 .cell:fullscreen .ctop{font-size:16px;padding:14px}
+.wrap .m4.big .cell:not(:first-child) .snd{font-size:0}.wrap .m4.big .cell:not(:first-child) .cmsg{top:30%;font-size:10px}
+.mxm{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.mxm button{padding:7px 14px;min-height:38px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);font-size:14px;font-weight:600}
+.mxm button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
 .fso{display:none}
 .player:fullscreen .tag,.player:-webkit-full-screen .tag{display:none}
 .player:fullscreen .bar,.player:-webkit-full-screen .bar{display:none}
@@ -254,10 +269,7 @@ const SKINS=[
  {id:'gold',n:'الأسود الذهبي',c:'#d9b25f',l:'phone'},
  {id:'cream',n:'الكريمي الفاتح',c:'#f7f2ea',l:'phone'},
  {id:'teal',n:'الفيروزي',c:'#7fd8c3',l:'phone'},
- {id:'copper',n:'النحاسي',c:'#e8a98a',l:'phone'},
- {id:'cargold',n:'سيارة — ذهبي فاخر',c:'#8a6a2a',l:'car'},
- {id:'carglass',n:'سيارة — زجاجي',c:'#3f8a4a',l:'car'},
- {id:'matrix',n:'سيارة — مصفوفة 4 شاشات',c:'#4aa3e8',l:'matrix'}];
+ {id:'copper',n:'النحاسي',c:'#e8a98a',l:'phone'}];
 
 const CATS={IRAQ:['قنوات العراق','home'],KURDISTAN:['كردستان','home'],NEWS:['الأخبار','tv'],SPORTS:['الرياضة','ball'],KIDS:['الأطفال','star'],RELIGIOUS:['الدينية','star'],VARIETY:['منوعات وأفلام','film'],SAUDI:['السعودية','sat'],UAE:['الإمارات','sat'],KUWAIT:['الكويت','sat'],QATAR:['قطر','sat'],BAHRAIN:['البحرين','sat'],OMAN:['عُمان','sat'],JORDAN:['الأردن','sat'],LEBANON:['لبنان','sat'],SYRIA:['سوريا','sat'],PALESTINE:['فلسطين','sat'],EGYPT:['مصر','sat'],MAGHREB:['المغرب العربي','sat'],YEMEN:['اليمن','sat'],SUDAN:['السودان','sat'],WNEWS:['أخبار عالمية','tv'],TURKEY:['تركيا','sat'],IRAN:['إيران','sat'],EUROPE:['أوروبا','sat'],AMERICAS:['الأمريكتين','sat'],ASIA:['آسيا','sat'],AFRICA:['أفريقيا','sat'],user:['قائمتي (M3U)','menu']};
 const RC={'Iraq':'العراق','Syria':'سوريا','Türkiye':'تركيا','Oman':'عُمان','Saudi Arabia':'السعودية','UAE':'الإمارات','Egypt':'مصر','Jordan':'الأردن','Lebanon':'لبنان','France':'فرنسا','Qatar':'قطر','United Kingdom':'بريطانيا','Switzerland':'سويسرا','Germany':'ألمانيا','Kuwait':'الكويت'};
@@ -274,7 +286,7 @@ const favDef=CH.filter(c=>['Al Iraqia','Al Iraqia News','Al Sumaria','Al Sharqiy
 const S={skin:'green',tab:'live',g:'fav',cur:favDef[0]||0,fav:new Set(favDef),audio:0,mx:'2x2',rc:'Iraq',rcur:-1,v:2};
 try{const o=JSON.parse(localStorage.getItem('tvlv_ui')||'{}');if(o.v===2){Object.assign(S,o);S.fav=new Set(o.fav||[])}else if(o.skin){S.skin=o.skin;S.rot=o.rot}}catch(e){}
 const chipKeys=['fav',...Object.keys(CATS).filter(k=>k!=='user'),'user'];
-if(!chipKeys.includes(S.g))S.g='fav';if(!['live','more'].includes(S.tab))S.tab='live';
+if(!chipKeys.includes(S.g))S.g='fav';if(!['live','more','multi'].includes(S.tab))S.tab='live';
 const save=()=>{try{localStorage.setItem('tvlv_ui',JSON.stringify({...S,fav:[...S.fav]}))}catch(e){}};
 const app=document.getElementById('app'),rot=document.getElementById('rot'),navbox=document.getElementById('navbox');
 const byG=g=>g==='fav'?CH.filter(c=>S.fav.has(c.id)):CH.filter(c=>c.g===g);
@@ -305,9 +317,10 @@ function phone(){
   body=`${player()}${chips()}
   ${S.g==='fav'?`<div class="tiles">${[['tv','الأخبار','g:NEWS'],['home','قنوات العراق','g:IRAQ'],['star','الأطفال','g:KIDS'],['ball','الرياضة','g:SPORTS']].map(t=>`<button data-go="${t[2]}">${ic(t[0],28)}<span>${t[1]}</span></button>`).join('')}</div>`:''}
   <input class="srch" id="srch" type="search" placeholder="ابحث بين ${CH.length} قناة…" aria-label="بحث"><div class="sec"><h2 id="lsth">${gname(S.g)}</h2><a data-go="g:fav">المفضلة</a></div><div id="lst">${list(S.g)}</div>`;
- }else if(S.tab==='radio')body=radio();
+ }else if(S.tab==='multi')body=multi();
+ else if(S.tab==='radio')body=radio();
  else body=settings();
- const nv=[['tab:live','tv','مباشر',S.tab==='live'&&!['NEWS','fav','SPORTS'].includes(S.g)],['g:fav','star','المفضلة',S.tab==='live'&&S.g==='fav'],['g:NEWS','tv','الأخبار',S.tab==='live'&&S.g==='NEWS'],['g:SPORTS','ball','الرياضة',S.tab==='live'&&S.g==='SPORTS'],['tab:more','menu','المزيد',S.tab==='more']];
+ const nv=[['tab:live','tv','مباشر',S.tab==='live'&&S.g!=='user'&&S.g!=='SPORTS'],['g:user','menu','قائمتي',S.tab==='live'&&S.g==='user'],['tab:multi','grid','4 شاشات',S.tab==='multi'],['g:SPORTS','ball','الرياضة',S.tab==='live'&&S.g==='SPORTS'],['tab:more','gear','المزيد',S.tab==='more']];
  return `<div class="wrap"><header class="hd"><div class="logo"><span class="ib">${ic('tv',38)}</span><div><b>TV LIVE VIP</b><small>تلفزيون مباشر</small></div></div><button class="dot ${NET}" data-act="diag" aria-label="حالة البث، اضغط لكشف المشاكل" title="كشف المشاكل"><i></i></button><span class="vip">${ic('lock',16)} VIP</span><button class="ib" data-go="tab:more" aria-label="الإعدادات">${ic('gear')}</button></header>
  ${body}</div>
  <nav class="nav">${nv.map(t=>`<button data-go="${t[0]}" aria-pressed="${t[3]}">${ic(t[1])}${t[2]}</button>`).join('')}</nav>`;
@@ -323,6 +336,16 @@ function car(){
  else body=`<div style="max-width:900px;margin:14px auto">${S.tab==='radio'?radio():settings()}</div>`;
  return `<div class="car">${top('تلفزيون مباشر — TV LIVE VIP','البث التلفزيوني المباشر')}${body}</div>${carNav()}`;
 }
+function mxIds(){let a=(S.mxc||[]).filter(id=>CH.some(c=>c.id===id));if(a.length<4){const pool=[...byG(S.g==='user'||!byG(S.g).length?'fav':S.g),...byG('fav'),...CH];for(const c of pool){if(a.length>=4)break;if(!a.includes(c.id))a.push(c.id)}}S.mxc=a.slice(0,4);return S.mxc}
+function multi(){const ids=mxIds();
+ return `<div class="m4 ${S.mx==='big'?'big':''}">${ids.map((id,i)=>{const c=CH.find(x=>x.id===id);return `<div class="cell${i===S.audio?' au':''}" data-au="${i}"><video playsinline muted></video><div class="ctop"><b>${esc(c.n)}</b></div><div class="foot"><span class="snd">${i===S.audio?ic('vol',15)+' صوت':ic('mute',15)+' مكتوم'}</span><button class="cb" data-cfs="${i}" aria-label="تكبير">${ic('full',17)}</button></div><p class="cmsg"></p></div>`}).join('')}</div>
+ <div class="mxm">${[['2x2','2×2'],['big','رئيسي + 3']].map(m=>`<button data-mx="${m[0]}" aria-pressed="${S.mx===m[0]}">${m[1]}</button>`).join('')}<button data-act="mxfill">املأ من «${gname(S.g)}»</button></div>
+ <p class="note" style="margin:8px 2px 0">اضغط على أي شاشة حتى تسمع صوتها، وبعدها اختار قناة من القائمة حتى تحطها بمكانها.</p>
+ ${chips()}<div class="sec"><h2>${gname(S.g)}</h2></div>${list(S.g)}`}
+let cellH=[];
+function stopCells(){cellH.forEach(h=>{try{h&&h.destroy()}catch(e){}});cellH=[]}
+function loadCells(){stopCells();const ids=mxIds();document.querySelectorAll('.m4 .cell').forEach((el,i)=>{const v=el.querySelector('video'),m=el.querySelector('.cmsg'),c=CH.find(x=>x.id===ids[i]);if(!c)return;v.muted=i!==S.audio;const list=srvs(c);let k=0;
+ const one=()=>{const h=load(v,list[k],()=>{if(k+1<list.length){k++;one()}else{m.textContent='القناة متوقفة';}});cellH[i]=h};one()})}
 function matrix(){
  const a=byG(S.g).concat(CH).slice(0,4),n=S.mx==='full'?1:4;
  return `<div class="car">${top('مصفوفة البث المتعدد','4 قنوات متزامنة')}${chips()}
@@ -338,7 +361,7 @@ function settings(){
  <div class="box"><h3>إعدادات التطبيق</h3><p>الأحجام والتحكم بكل جزء من التطبيق: الشاشة، الأزرار، القوائم، وملء الشاشة.</p><div class="row"><button class="btn" data-act="sizes">${ic('gear',18)} افتح إعدادات التطبيق</button></div></div>
  <div class="box"><h3>كشف المشاكل</h3><p>يفحص الإنترنت والقناة الحالية وسيرفراتها، ويرسل التقرير للمطوّر حتى يصلّحها.</p><div class="row"><button class="btn" data-act="diag">افحص الآن</button></div></div>
  <div class="box"><h3>تحديث التطبيق</h3><p id="vinfo">${window.Android&&Android.version?'النسخة الحالية '+esc(Android.version()):'التحديث يشتغل داخل التطبيق.'}</p><div class="row"><button class="btn" data-act="upd">تحقق من التحديث</button></div></div>
- <div class="box"><h3>تغيير الثيم</h3><p>ثيمات الهاتف</p><div class="skins">${SKINS.filter(s=>s.l==='phone').map(sw).join('')}</div><p style="margin-top:12px">ثيمات السيارة</p><div class="skins">${SKINS.filter(s=>s.l!=='phone').map(sw).join('')}</div></div>
+ <div class="box"><h3>تغيير الثيم</h3><p>ألوان التطبيق</p><div class="skins">${SKINS.map(sw).join('')}</div></div>
  <div class="box"><h3>إضافة قائمة قنوات M3U</h3><p>الصق محتوى ملف M3U أو حمّل الملف. القنوات تنضاف لقسم «قائمتي».</p>
  <textarea id="m3u" placeholder="#EXTM3U&#10;#EXTINF:-1 group-title=&quot;News&quot;,Channel name&#10;https://example.com/live.m3u8"></textarea>
  <div class="row"><button class="btn" data-act="addm3u">إضافة القنوات</button><button class="btn g" data-act="pickm3u">تحميل ملف M3U</button><button class="btn g" data-act="clearm3u">حذف قائمتي</button></div></div>
@@ -347,12 +370,13 @@ function settings(){
 }
 
 function render(){
- const sk=SKINS.find(s=>s.id===S.skin)||SKINS[0];
+ if(!SKINS.some(s=>s.id===S.skin))S.skin={cargold:'gold',carglass:'green',matrix:'green'}[S.skin]||'green';
+ const sk=SKINS.find(s=>s.id===S.skin);
  rot.dataset.skin=sk.id;document.documentElement.classList.remove('rot');
- const mxOn=sk.l==='matrix'&&S.tab==='live';
- const h=mxOn?matrix():sk.l==='phone'?phone():car(),k=h.lastIndexOf('<nav class=');
+ stopCells();
+ const h=phone(),k=h.lastIndexOf('<nav class=');
  app.innerHTML=h.slice(0,k);navbox.innerHTML=h.slice(k);
- if(mxOn){if(hls){hls.destroy();hls=null}document.querySelectorAll('.cell video').forEach((v,i)=>{v.muted=i!==S.audio;if(v.dataset.u)load(v,v.dataset.u);});}
+ if(S.tab==='multi'){if(hls){hls.destroy();hls=null}loadCells()}
  else start();
  save();
 }
@@ -415,21 +439,23 @@ document.addEventListener('click',e=>{const pl=e.target.closest('.player');if(!p
  e.stopPropagation();if(pl.classList.contains('show')){pl.classList.remove('show');clearTimeout(peekT)}else peek(pl)},true);
 document.addEventListener('scroll',e=>{const t=e.target;if(t&&t.classList&&t.classList.contains('strip')){const p=t.closest('.player');if(p&&fsEl()===p)peek(p)}},true);
 document.addEventListener('touchstart',e=>{const p=e.target.closest&&e.target.closest('.player.show');if(p&&fsEl()===p&&e.target.closest('.fso'))peek(p)},{passive:true,capture:true});
-const onFs=()=>{const p=fsEl();if(p){refreshFso();peek(p)}else{document.querySelectorAll('.player.show').forEach(x=>x.classList.remove('show'));render()}};document.addEventListener('fullscreenchange',onFs);document.addEventListener('webkitfullscreenchange',onFs);
+let fsWasPlayer=false;const onFs=()=>{const p=fsEl();if(p){fsWasPlayer=p.classList.contains('player');if(fsWasPlayer){refreshFso();peek(p)}}else{document.querySelectorAll('.player.show').forEach(x=>x.classList.remove('show'));if(fsWasPlayer)render();fsWasPlayer=false}};document.addEventListener('fullscreenchange',onFs);document.addEventListener('webkitfullscreenchange',onFs);
 document.addEventListener('click',e=>{
- const t=e.target.closest('[data-fav],[data-go],[data-g],[data-ch],[data-r],[data-rc],[data-act],[data-au],[data-mx]');if(!t)return;
+ const t=e.target.closest('[data-cfs],[data-fav],[data-go],[data-g],[data-ch],[data-r],[data-rc],[data-act],[data-au],[data-mx]');if(!t)return;
  if(t.dataset.fav){const i=+t.dataset.fav;S.fav.has(i)?S.fav.delete(i):S.fav.add(i);t.classList.toggle('on');save();if(S.g==='fav')render();return}
  if(t.dataset.r){const i=+t.dataset.r;if(i===S.rcur&&!AU.paused)AU.pause();else playR(i);render();return}
  if(t.dataset.rc){S.rc=t.dataset.rc;render();return}
  if(t.dataset.go){const [k,v]=t.dataset.go.split(':');if(k==='skin'){S.skin=v;if(v==='matrix')S.tab='live';}else if(k==='tab'){S.tab=v;S.sub=''}else if(k==='g'){S.g=v;S.tab='live'}render();app.scrollTop=0;return}
  if(t.dataset.g){S.g=t.dataset.g;render();return}
- if(t.dataset.ch){S.cur=+t.dataset.ch;render();return}
- if(t.dataset.au){S.audio=+t.dataset.au;render();return}
+ if(t.dataset.ch){if(S.tab==='multi'){const ids=mxIds();ids[S.audio]=+t.dataset.ch;S.mxc=ids;save();render();document.querySelector('.m4')?.scrollIntoView({block:'start'});return}S.cur=+t.dataset.ch;render();return}
+ if(t.dataset.au){S.audio=+t.dataset.au;save();document.querySelectorAll('.m4 .cell').forEach((el,i)=>{const on=i===S.audio;el.classList.toggle('au',on);el.querySelector('video').muted=!on;el.querySelector('.snd').innerHTML=on?ic('vol',15)+' صوت':ic('mute',15)+' مكتوم'});return}
+ if(t.dataset.cfs!==undefined){const el=document.querySelectorAll('.m4 .cell')[+t.dataset.cfs];if(el){el.click();const rq=el.requestFullscreen||el.webkitRequestFullscreen;if(rq){const r=rq.call(el);r&&r.catch&&r.catch(()=>{})}}return}
  if(t.dataset.mx){S.mx=t.dataset.mx;render();return}
  const a=t.dataset.act,v=document.getElementById('vid');
  if(a==='pp'&&v){v.paused?v.play().catch(()=>{}):v.pause();t.innerHTML=ic(v.paused?'play':'pause')}
  if(a==='mute'&&v)v.muted=!v.muted;
  if(a==='refresh'){fetchCH(true)}
+ if(a==='mxfill'){S.mxc=byG(S.g).slice(0,4).map(c=>c.id);render();return}
  if(a==='sizes'){S.sub='sizes';render();app.scrollTop=0;return}
  if(a==='subback'){S.sub='';render();app.scrollTop=0;return}
  if(a==='rpp'){AU.paused?AU.play().catch(()=>{}):AU.pause();render()}
@@ -446,7 +472,7 @@ document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.tar
 addEventListener('resize',()=>{if(S.rot)document.documentElement.classList.add('rot')});
 document.getElementById('fileM3u').onchange=async e=>{const f=e.target.files[0];if(!f)return;CH.push(...parseM3U(await f.text()));persist();S.g='user';S.tab='live';render()};
 document.getElementById('fileVid').onchange=e=>{const f=e.target.files[0];if(!f)return;cur().u=URL.createObjectURL(f);S.tab='live';render()};
-const ZG=[['all','حجم التطبيق كله'],['player','ارتفاع شاشة التلفاز'],['hd','الشريط العلوي'],['bar','شريط المشغّل (اسم القناة والأزرار)'],['chips','أزرار الأقسام'],['tiles','مربعات الصفحة الرئيسية'],['srch','مربع البحث'],['list','قائمة القنوات'],['nav','الشريط السفلي'],['side','قائمة الأقسام (السيارة)'],['ft','ملء الشاشة: السيرفرات والجودة'],['fc','ملء الشاشة: أزرار التحكم'],['strip','ملء الشاشة: شريط القنوات'],['set','صفحة الإعدادات']];
+const ZG=[['all','حجم التطبيق كله'],['player','ارتفاع شاشة التلفاز'],['hd','الشريط العلوي'],['bar','شريط المشغّل (اسم القناة والأزرار)'],['chips','أزرار الأقسام'],['tiles','مربعات الصفحة الرئيسية'],['srch','مربع البحث'],['list','قائمة القنوات'],['nav','الشريط السفلي'],['ft','ملء الشاشة: السيرفرات والجودة'],['fc','ملء الشاشة: أزرار التحكم'],['strip','ملء الشاشة: شريط القنوات'],['set','صفحة الإعدادات']];
 let Z={};try{Z=JSON.parse(localStorage.getItem('tvlv_z')||'{}')}catch(e){}
 function applyZ(){const r=document.getElementById('rot');ZG.forEach(([k])=>r.style.setProperty('--z-'+k,(Z[k]||100)/100))}
 applyZ();
