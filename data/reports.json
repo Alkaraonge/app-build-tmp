@@ -1,6 +1,1420 @@
 {
- "updated": "2026-12-03T11:15:04+00:00",
- "reports_24h": [],
- "auto_fixes": [],
- "channels_live": 912
+ "updated": "2026-12-03T15:26:10+00:00",
+ "reports_24h": [
+  {
+   "channel": "sharqiya",
+   "name": "الشرقية",
+   "server": 2,
+   "fails": 1,
+   "reports": 1
+  },
+  {
+   "channel": "abu-dhabi-sports-2",
+   "name": "أبو ظبي الرياضية 2",
+   "server": 2,
+   "fails": 1,
+   "reports": 1
+  },
+  {
+   "channel": "alkass-1",
+   "name": "الكأس 1",
+   "server": 1,
+   "fails": 1,
+   "reports": 1
+  },
+  {
+   "channel": "abu-dhabi-sports-2",
+   "name": "أبو ظبي الرياضية 2",
+   "server": 1,
+   "fails": 1,
+   "reports": 1
+  },
+  {
+   "channel": "alghadeer",
+   "name": "الغدير",
+   "server": 1,
+   "fails": 0,
+   "reports": 1
+  },
+  {
+   "channel": "rally-tv",
+   "name": "Rally TV",
+   "server": 1,
+   "fails": 0,
+   "reports": 2
+  },
+  {
+   "channel": "aflam",
+   "name": "أفلام",
+   "server": 1,
+   "fails": 0,
+   "reports": 1
+  },
+  {
+   "channel": "sharqiya",
+   "name": "الشرقية",
+   "server": 1,
+   "fails": 0,
+   "reports": 1
+  }
+ ],
+ "auto_fixes": [
+  {
+   "id": "iraqia-kurdish",
+   "name": "Al Iraqia Kurdish",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "eman",
+   "name": "Eman TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "afarin-baxcha",
+   "name": "Afarin Baxcha",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "iraqia",
+   "name": "العراقيّة",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "iraqia-news",
+   "name": "Al Iraqia News",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "sumaria",
+   "name": "السومرية",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "sharqiya",
+   "name": "الشرقية",
+   "reported": true,
+   "added_servers": 0
+  },
+  {
+   "id": "aljanoub",
+   "name": "الجنوب",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "iraqia-sport",
+   "name": "Al Iraqia Sport",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "alwesam",
+   "name": "Al Wesam TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "dubai-international",
+   "name": "Dubai TV International",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "masriyah",
+   "name": "المصرية",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tele-liban",
+   "name": "Télé Liban",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "aljazeera-doc",
+   "name": "الجزيرة الوثائقية",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "afaq-tv",
+   "name": "آفاق",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "al-rafidain",
+   "name": "Al Rafidain",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "al-naeem-tv",
+   "name": "النعيم",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "nrt-tv",
+   "name": "NRT TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "dr-pal-tv",
+   "name": "Dr Pal TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "fujairah-tv",
+   "name": "الفجيرة",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "marina-tv",
+   "name": "Marina TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "ritmu-tv",
+   "name": "Ritmu TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "al-jazeera-english-hd",
+   "name": "Al Jazeera English HD",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "al-rayyan-old-tv",
+   "name": "Al Rayyan Old TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "al-rayyan-tv",
+   "name": "الريان",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "nabaa-tv",
+   "name": "Nabaa TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "fajer-tv-1",
+   "name": "Fajer TV 1",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "kolalnas-tv",
+   "name": "Kolalnas TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "nablus-tv",
+   "name": "Nablus TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "cna-cha-ne-nord-africaine",
+   "name": "CNA (Chaîne Nord Africaine)",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "el-heddaf-tv",
+   "name": "الهدّاف تي في",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "elwatania-tv",
+   "name": "TV الوطنية‎",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "al-maghribia",
+   "name": "المغربية",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "qaf-tv",
+   "name": "Qaf TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "now-news-global",
+   "name": "NOW News Global",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "zarin-tv",
+   "name": "Zarin TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "kids-zone",
+   "name": "Kids Zone",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tiny-pop-1",
+   "name": "Tiny Pop +1",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "ketchup-tv",
+   "name": "Ketchup TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "lucas-friends",
+   "name": "Lucas & Friends",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "shin-chan",
+   "name": "Shin-chan",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "racing-com",
+   "name": "Racing.com",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "one-golf",
+   "name": "One Golf",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mma-tv",
+   "name": "MMA-TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "kanali-7",
+   "name": "Kanali 7",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "a2-cnn-albania",
+   "name": "A2 CNN Albania",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "abc-news-albania",
+   "name": "ABC News Albania",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "alpo-tv",
+   "name": "Alpo TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "panorama-tv",
+   "name": "Panorama TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "report-tv",
+   "name": "Report TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "top-news",
+   "name": "Top News",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "tv-apollon",
+   "name": "TV Apollon",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "aunar",
+   "name": "Aunar",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "cine-ar",
+   "name": "Cine.AR",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tec-tv",
+   "name": "Tec TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "deportv",
+   "name": "DeporTV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tv-universidad",
+   "name": "TV Universidad",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "el-nueve",
+   "name": "El Nueve",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "telefe",
+   "name": "Telefe",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "nine",
+   "name": "Nine",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "10-shake",
+   "name": "10 Shake",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "m4tv",
+   "name": "M4TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "p3tv",
+   "name": "P3TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "aztv",
+   "name": "AZTV",
+   "reported": false,
+   "added_servers": 2
+  },
+  {
+   "id": "m-d-niyy-t-tv",
+   "name": "Mədəniyyət TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "x-z-r-x-b-r",
+   "name": "Xəzər Xəbər",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "i-ctimai-tv",
+   "name": "İctimai TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "2",
+   "name": "Беларусь 2",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "3",
+   "name": "Беларусь 3",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "8-kanal-vitebsk",
+   "name": "8 Kanal Vitebsk",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "hawe-tv-vitebsk",
+   "name": "Hawe TV Vitebsk",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "planeta-rtr",
+   "name": "Planeta RTR",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "radio-hit-orsk",
+   "name": "Radio HIT Orsk",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "vitebsk-telekanal",
+   "name": "Vitebsk Telekanal",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "rtl-be",
+   "name": "RTL-Be",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "la-une",
+   "name": "La Une",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "tipik",
+   "name": "Tipik",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "la-trois",
+   "name": "La Trois",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tv5-monde",
+   "name": "TV5 Monde",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "ln24",
+   "name": "LN24",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "een",
+   "name": "EEN",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "bruzz",
+   "name": "Bruzz",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "supertv",
+   "name": "SuperTV",
+   "reported": false,
+   "added_servers": 3
+  },
+  {
+   "id": "agrobrasil-tv",
+   "name": "AgroBrasil TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "futura",
+   "name": "Futura",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "istv",
+   "name": "ISTV",
+   "reported": false,
+   "added_servers": 2
+  },
+  {
+   "id": "ctv-toronto",
+   "name": "CTV Toronto",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "ctv-2",
+   "name": "CTV 2",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "ntv",
+   "name": "NTV",
+   "reported": false,
+   "added_servers": 4
+  },
+  {
+   "id": "chch",
+   "name": "CHCH",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "cbc-news",
+   "name": "CBC News",
+   "reported": false,
+   "added_servers": 3
+  },
+  {
+   "id": "cpac-en",
+   "name": "CPAC (EN)",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "noovo",
+   "name": "Noovo",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "t-l-qu-bec",
+   "name": "Télé Québec",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "cpac-fr",
+   "name": "CPAC (FR)",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "uchile-tv",
+   "name": "UChile TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "solotv",
+   "name": "SoloTV",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "24-horas",
+   "name": "24 horas",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "chilevisi-n-noticias",
+   "name": "Chilevisión Noticias",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "rtl",
+   "name": "RTL",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "nova-tv",
+   "name": "Nova TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "hrt-3",
+   "name": "HRT 3",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "rtl-2",
+   "name": "RTL 2",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "rtl-kockica",
+   "name": "RTL Kockica",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "kanal-ri",
+   "name": "Kanal Ri",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tv-nova",
+   "name": "TV Nova",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "t-d",
+   "name": "ČT :D",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "t-sport-plus",
+   "name": "ČT sport Plus",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "nova-action",
+   "name": "Nova Action",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "nova-fun",
+   "name": "Nova Fun",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "nova-gold",
+   "name": "Nova Gold",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "nova-lady",
+   "name": "Nova Lady",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tn-live",
+   "name": "TN Live",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "cnn-prima-news",
+   "name": "CNN Prima News",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "prima-krimi",
+   "name": "Prima Krimi",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "prima-max",
+   "name": "Prima MAX",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "joj-family",
+   "name": "JOJ Family",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "cs-history",
+   "name": "CS History",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "cs-mystery",
+   "name": "CS Mystery",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "l-gr-premium",
+   "name": "Šlágr Premium",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tv-2-fyn",
+   "name": "TV 2/Fyn",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "al-ghad-plus",
+   "name": "Al Ghad Plus",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "al-qahera-news",
+   "name": "القاهرة الاخبارية",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "star-channel-finland",
+   "name": "Star Channel Finland",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mtv-ava",
+   "name": "MTV Ava",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "viaplay-tv",
+   "name": "Viaplay TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "nopola-news",
+   "name": "Nopola News",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "ylex-studio-live",
+   "name": "YleX Studio Live",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "lcp",
+   "name": "LCP",
+   "reported": false,
+   "added_servers": 2
+  },
+  {
+   "id": "public-s-nat",
+   "name": "Public Sénat",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "cnews",
+   "name": "CNews Ⓓ",
+   "reported": false,
+   "added_servers": 2
+  },
+  {
+   "id": "tf1",
+   "name": "TF1",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "france-4",
+   "name": "France 4",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "france-5",
+   "name": "France 5",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "tmc",
+   "name": "TMC",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "tfx",
+   "name": "TFX",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "tv5-monde-info",
+   "name": "TV5 Monde Info",
+   "reported": false,
+   "added_servers": 2
+  },
+  {
+   "id": "tv5-monde-fbs",
+   "name": "TV5 Monde FBS",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tv5-monde-europe",
+   "name": "TV5 Monde Europe",
+   "reported": false,
+   "added_servers": 2
+  },
+  {
+   "id": "bfm-tv",
+   "name": "BFM TV",
+   "reported": false,
+   "added_servers": 2
+  },
+  {
+   "id": "6ter",
+   "name": "6ter",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "lci",
+   "name": "LCI",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "mtavari-arkhi",
+   "name": "Mtavari Arkhi",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "gds",
+   "name": "GDS",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "pos-tv",
+   "name": "Pos TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "obieqtivi",
+   "name": "Obieqtivi",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "schlager-deluxe",
+   "name": "SCHLAGER DELUXE",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "welt",
+   "name": "Welt",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "ert-news",
+   "name": "ERT News",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "ert-cosmos",
+   "name": "ERT Cosmos",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "ert-sports-1",
+   "name": "ERT Sports 1",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "ert-sports-2",
+   "name": "ERT Sports 2",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "ert-sports-3",
+   "name": "ERT Sports 3",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "ert-sports-4",
+   "name": "ERT Sports 4",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "ant1",
+   "name": "ANT1",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "cnn-news18",
+   "name": "CNN-News18",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "news18-kannada",
+   "name": "News18 Kannada",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "news18-lokmat",
+   "name": "News18 Lokmat",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "press-tv",
+   "name": "Press TV",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "iranpress",
+   "name": "IranPress",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "al-iraqiya",
+   "name": "Al-Iraqiya",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "al-rasheed",
+   "name": "Al-Rasheed",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "dijlah-tarab",
+   "name": "Dijlah Tarab",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "turkmeneli-tv",
+   "name": "Turkmeneli TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "qvc",
+   "name": "QVC",
+   "reported": false,
+   "added_servers": 4
+  },
+  {
+   "id": "gstv",
+   "name": "GSTV",
+   "reported": false,
+   "added_servers": 3
+  },
+  {
+   "id": "tokyo-mx",
+   "name": "TOKYO MX チャンネル",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "kbs-1tv",
+   "name": "KBS 1TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "knn-tv",
+   "name": "KNN TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tjb-tv",
+   "name": "TJB TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "jtv-tv",
+   "name": "JTV TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "falestinona-channel",
+   "name": "Falestinona Channel",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "hipodromo-de-las-americas",
+   "name": "Hipodromo de las Americas",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mvm-noticias",
+   "name": "MVM Noticias",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "rcg-3-saltillo",
+   "name": "RCG 3 Saltillo",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "nrt-4-monclova",
+   "name": "NRT 4 Monclova",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "las-estrellas",
+   "name": "Las Estrellas",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "canal-6-multimedios",
+   "name": "Canal 6 Multimedios",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "silverbird-news-24",
+   "name": "Silverbird News 24",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "waffi-tv",
+   "name": "Waffi TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "alkass-one",
+   "name": "الكأس 1",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "alkass-two",
+   "name": "الكأس 2",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "alkass-three",
+   "name": "الكأس 3",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "alkass-four",
+   "name": "الكأس 4",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "rotana-comedy",
+   "name": "روتانا كوميدي",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "rotana-khalijia",
+   "name": "روتانا خليجية",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "rotana-drama",
+   "name": "روتانا دراما",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "rotana-ciip",
+   "name": "Rotana Ciip",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "dacwa-tv",
+   "name": "Dacwa TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "puntland-tv",
+   "name": "Puntland TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "sbc-somalia",
+   "name": "SBC Somalia",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "somali-cable-tv",
+   "name": "Somali Cable TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "trt-belgesel",
+   "name": "TRT Belgesel",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "cartoon-network-arabic",
+   "name": "كرتون نتورك بالعربية",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "mbc-2",
+   "name": "ام بي سي 2",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mbc-action",
+   "name": "MBC Action",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mbc-max",
+   "name": "MBC Max",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "baynounah-tv",
+   "name": "Baynounah TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "al-aan-tv",
+   "name": "تلفزيون الآن",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "abu-dhabi-tv",
+   "name": "أبوظبي",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "abu-dhabi-sports-1",
+   "name": "أبو ظبي الرياضية 1",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "abu-dhabi-sports-2",
+   "name": "أبو ظبي الرياضية 2",
+   "reported": true,
+   "added_servers": 0
+  },
+  {
+   "id": "national-geographic-abu-dhabi",
+   "name": "National Geographic Abu Dhabi",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "dubai-tv",
+   "name": "Dubai TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "dubai-one",
+   "name": "Dubai One",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "dubai-sports-1",
+   "name": "دبي الرياضية 1",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "dubai-sports-2",
+   "name": "دبي الرياضية 2",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "dubai-sports-3",
+   "name": "دبي الرياضية 3",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "dubai-racing-1",
+   "name": "Dubai Racing 1",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "dubai-racing-2",
+   "name": "دبي ريسينج 2",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "dubai-racing-3",
+   "name": "دبي ريسينج 3",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "dubai-zaman",
+   "name": "Dubai Zaman",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "sama-dubai",
+   "name": "Sama Dubai",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "cgtn",
+   "name": "CGTN العربية",
+   "reported": false,
+   "added_servers": 4
+  },
+  {
+   "id": "the-guardian",
+   "name": "The Guardian",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "cbc-news-network",
+   "name": "CBC News Network",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "ticker-news",
+   "name": "Ticker News",
+   "reported": false,
+   "added_servers": 1
+  },
+  {
+   "id": "taiwan",
+   "name": "Taiwan+",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "i24-news",
+   "name": "i24 News",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "sky-news-now-au",
+   "name": "Sky News Now (AU)",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "cnbc-indonesia",
+   "name": "CNBC Indonesia",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "ausbiz",
+   "name": "Ausbiz",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "karbala-main",
+   "name": "كربلاء",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "alkass-1",
+   "name": "الكأس 1",
+   "reported": true,
+   "added_servers": 0
+  },
+  {
+   "id": "sharjah-sports",
+   "name": "الشارقة الرياضية",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "majid-tv",
+   "name": "ماجد للأطفال",
+   "reported": false,
+   "added_servers": 0
+  }
+ ],
+ "channels_live": 913
 }
