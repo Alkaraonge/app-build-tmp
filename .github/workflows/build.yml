@@ -34,6 +34,23 @@ jobs:
           name: TV LIVE VIP v1.5.${{ github.run_number }}
           body: ${{ github.event.head_commit.message }}
           files: 'TV-LIVE-VIP-*.apk'
+      # نسخة التجربة: تُنشر دائماً في beta.json (تصل فقط للأجهزة المفعّل عليها «استلام نسخ التجربة»)
+      - name: Publish beta info (developer devices)
+        env:
+          NOTES: ${{ github.event.head_commit.message }}
+          RUN: ${{ github.run_number }}
+          REPO: ${{ github.repository }}
+        run: |
+          git config user.name "tv-live-bot"
+          git config user.email "actions@users.noreply.github.com"
+          for t in 1 2 3; do
+            git fetch -q origin tv-live-vip && git checkout -q -B tv-live-vip origin/tv-live-vip
+            python3 -c "import json,os;n=os.environ.get('NOTES','').split('\n')[0][:200].replace('[نشر]','').strip();r=os.environ['RUN'];json.dump({'build':int(r),'version':'1.5.'+r,'url':'https://github.com/'+os.environ['REPO']+'/releases/download/tv-live-vip-v1.5.'+r+'/TV-LIVE-VIP-v1.5.'+r+'.apk','notes':n},open('data/beta.json','w'),ensure_ascii=False)"
+            git add data/beta.json
+            git diff --cached --quiet && break
+            git commit -qm "beta: v1.5.$RUN" && git push -q origin HEAD:tv-live-vip && curl -s "https://purge.jsdelivr.net/gh/${REPO}@tv-live-vip/data/beta.json" >/dev/null; break
+            sleep 5
+          done
       # النشر للمستخدمين ما يصير تلقائياً: فقط إذا رسالة التعديل فيها [نشر]
       # وإلا يتم من زر "Publish update" في GitHub Actions (أو بتعديل data/latest.json)
       - name: Publish latest version info (for in-app update notice)

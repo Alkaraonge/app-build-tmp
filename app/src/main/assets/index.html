@@ -503,7 +503,7 @@ function settings(){
  return `<div class="sec"><h2>المزيد والإعدادات</h2></div><div class="set">
  <div class="box"><h3>إعدادات التطبيق</h3><p>الأحجام والتحكم بكل جزء من التطبيق: الشاشة، الأزرار، القوائم، وملء الشاشة.</p><div class="row"><button class="btn" data-act="sizes">${ic('gear',18)} افتح إعدادات التطبيق</button></div></div>
  <div class="box"><h3>كشف المشاكل</h3><p>يفحص الإنترنت والقناة الحالية وسيرفراتها، ويرسل تقريراً للمطوّر لإصلاحها.</p><div class="row"><button class="btn" data-act="diag">افحص الآن</button></div></div>
- <div class="box"><h3>تحديث التطبيق</h3><p id="vinfo">${window.Android&&Android.version?'النسخة الحالية '+esc(Android.version()):'التحديث يعمل داخل التطبيق فقط.'}</p><div class="row"><button class="btn" data-act="upd">تحقق من التحديث</button></div></div>
+ <div class="box"><h3>تحديث التطبيق</h3><p id="vinfo">${window.Android&&Android.version?'النسخة الحالية '+esc(Android.version()):'التحديث يعمل داخل التطبيق فقط.'}</p><div class="row"><button class="btn" data-act="upd">تحقق من التحديث</button><button class="btn${isBeta()?' g':''}" data-act="beta">${isBeta()?'نسخ التجربة: مفعّلة ✓':'استلام نسخ التجربة'}</button></div><p class="note">نسخ التجربة توصل لجهازك أول بأول قبل ما تنشرها للمستخدمين (للمطوّر).</p></div>
  <div class="box"><h3>تغيير الثيم</h3><p>ألوان التطبيق</p><div class="skins">${SKINS.map(sw).join('')}</div></div>
  <div class="box"><h3>إضافة قائمة قنوات M3U</h3><p>الصق محتوى ملف M3U أو حمّل الملف، وستُضاف القنوات إلى قسم «قائمتي».</p>
  <textarea id="m3u" placeholder="#EXTM3U&#10;#EXTINF:-1 group-title=&quot;News&quot;,Channel name&#10;https://example.com/live.m3u8"></textarea>
@@ -728,8 +728,11 @@ let updHideUntil=0;
 let updRel=null;
 const $u=id=>document.getElementById(id);
 const vEl=t=>{const e=$u('vinfo');if(e)e.textContent=t};
+function isBeta(){try{return localStorage.getItem('tvlv_beta')==='1'}catch(e){return false}}
 function bucket(){try{let b=localStorage.getItem('tvlv_bucket');if(b===null){b=String(Math.floor(Math.random()*100));localStorage.setItem('tvlv_bucket',b)}return +b}catch(e){return 0}}
 async function latestRel(manual){
+ /* جهاز المطوّر: يستلم كل نسخة تجربة تلقائياً من beta.json */
+ if(isBeta()){try{const d=await getJSON('data/beta.json',d=>d&&d.build&&d.url);return {build:+d.build,ver:d.version,url:d.url,notes:(d.notes||'')+' (نسخة تجربة)'}}catch(e){}}
  try{const d=await getJSON('data/latest.json',d=>d&&d.build&&d.url);
   /* التحكم بالنشر من ملف latest.json: paused يوقف الإشعار، rollout نسبة الأجهزة اللي يوصلها (10 / 50 / 100) */
   if(d.paused)return null;if(!manual&&bucket()>=(d.rollout==null?100:+d.rollout))return null;
@@ -757,11 +760,11 @@ window.updState=s=>{const g=$u('updGo');g.disabled=false;
  else if(s==='error'){g.textContent='أعد';$u('updV').textContent='فشل التنزيل، تأكد من الإنترنت'}};
 $u('updGo').onclick=()=>{if(!updRel)return;$u('updGo').disabled=true;$u('updGo').textContent='…';Android.update(updRel.url)};
 $u('updLater').onclick=()=>{$u('upd').hidden=true;updHideUntil=Date.now()+20*60000};
-document.addEventListener('click',e=>{if(e.target.closest('[data-act=upd]'))checkUpd(true)});
+document.addEventListener('click',e=>{if(e.target.closest('[data-act=upd]'))checkUpd(true);if(e.target.closest('[data-act=beta]')){try{localStorage.setItem('tvlv_beta',isBeta()?'0':'1')}catch(x){}render();if(isBeta()){lastUpd=0;checkUpd(true)}}});
 render();
 fetchCH(false);
 /* فحص التحديث: عند الفتح ثم كل 6 ساعات (بدل كل 15 دقيقة) حتى ما نضغط على السيرفر مع آلاف المستخدمين */
-let lastUpd=0;const updTick=()=>{if(Date.now()-lastUpd>6*3600000){lastUpd=Date.now();checkUpd(false)}};
+let lastUpd=0;const updTick=()=>{if(Date.now()-lastUpd>(isBeta()?15*60000:6*3600000)){lastUpd=Date.now();checkUpd(false)}};
 setTimeout(updTick,2500);setInterval(()=>{updTick();if(Date.now()-(window._lastCH||0)>6*3600000)fetchCH(false)},10*60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)updTick()});
 setTimeout(crashFlush,8000);
 }
