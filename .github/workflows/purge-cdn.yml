@@ -1,0 +1,15 @@
+# لما يتعدّل ملف القنوات أو ملف الإصدار يدوياً، نحدّث نسخة شبكة التوزيع فوراً
+name: Refresh CDN
+on:
+  push:
+    branches: [tv-live-vip]
+    paths: ['data/latest.json', 'data/channels.json']
+  workflow_dispatch:
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for f in latest.json channels.json; do
+            curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@tv-live-vip/data/$f"; echo
+          done

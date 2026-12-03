@@ -53,6 +53,12 @@ public class MainActivity extends Activity {
     @Override
     protected void onCreate(Bundle b) {
         super.onCreate(b);
+        // تسجيل أي عطل غير متوقع حتى يُرسل كتقرير (رموز فقط) عند التشغيل التالي
+        final Thread.UncaughtExceptionHandler prev = Thread.getDefaultUncaughtExceptionHandler();
+        Thread.setDefaultUncaughtExceptionHandler((t, ex) -> {
+            try { saveCrash(ex); } catch (Throwable ignore) {}
+            if (prev != null) prev.uncaughtException(t, ex);
+        });
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         root = new FrameLayout(this);
         root.setBackgroundColor(Color.parseColor("#0E2A24"));
@@ -86,6 +92,19 @@ public class MainActivity extends Activity {
 
     /** وكيل: يجيب الطلب بنفسه ويضيف CORS. الصور والخطوط تمر مباشرة. */
     private class Client extends WebViewClient {
+        /** إذا انهار محرك العرض (نفاد ذاكرة مثلاً) لا نطفّي التطبيق: نسجّل ونعيد فتح الشاشة */
+        @Override
+        public boolean onRenderProcessGone(WebView v, android.webkit.RenderProcessGoneDetail d) {
+            try {
+                try (FileOutputStream o = new FileOutputStream(new File(getFilesDir(), "crash.txt"))) {
+                    o.write(("RenderProcessGone: " + (Build.VERSION.SDK_INT >= 26 && d.didCrash() ? "crash" : "oom") + "\nWebView").getBytes("UTF-8"));
+                }
+            } catch (Exception ignore) {}
+            try { ((ViewGroup) v.getParent()).removeView(v); v.destroy(); } catch (Exception ignore) {}
+            recreate();
+            return true;
+        }
+
         @Override
         public WebResourceResponse shouldInterceptRequest(WebView v, WebResourceRequest req) {
             Uri u = req.getUrl();
@@ -195,6 +214,19 @@ public class MainActivity extends Activity {
                 : View.SYSTEM_UI_FLAG_VISIBLE);
     }
 
+    private void saveCrash(Throwable ex) throws Exception {
+        String at = "";
+        for (StackTraceElement el : ex.getStackTrace()) {
+            if (el.getClassName().startsWith("com.ahmed")) { at = el.getClassName().replaceAll(".*\\.", "") + "." + el.getMethodName() + ":" + el.getLineNumber(); break; }
+        }
+        String msg = ex.getClass().getSimpleName() + ": " + String.valueOf(ex.getMessage());
+        msg = msg.replaceAll("[^A-Za-z0-9 ._:;,()=/-]", " ");
+        if (msg.length() > 190) msg = msg.substring(0, 190);
+        try (FileOutputStream o = new FileOutputStream(new File(getFilesDir(), "crash.txt"))) {
+            o.write((msg + "\n" + at).getBytes("UTF-8"));
+        }
+    }
+
     /** واجهة JS: Android.rotate() */
     private class Bridge {
         @JavascriptInterface
@@ -205,6 +237,19 @@ public class MainActivity extends Activity {
                         ? ActivityInfo.SCREEN_ORIENTATION_SENSOR_PORTRAIT
                         : ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE);
             });
+        }
+
+        /** يرجّع آخر عطل محفوظ (سطرين: الرسالة ثم المكان) ويمسحه */
+        @JavascriptInterface
+        public String lastCrash() {
+            File f = new File(getFilesDir(), "crash.txt");
+            if (!f.exists()) return "";
+            try (java.io.FileInputStream in = new java.io.FileInputStream(f)) {
+                byte[] b = new byte[(int) Math.min(f.length(), 400)];
+                int n = in.read(b);
+                f.delete();
+                return n > 0 ? new String(b, 0, n, "UTF-8") : "";
+            } catch (Exception e) { f.delete(); return ""; }
         }
 
         @JavascriptInterface

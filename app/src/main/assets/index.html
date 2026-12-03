@@ -257,6 +257,49 @@ html.rot #rotBtn{left:auto;top:auto;transform:none;right:8px;bottom:8px;opacity:
 .uc .btn{padding:7px 14px;min-height:36px;font-size:13px;border-radius:10px;background:linear-gradient(145deg,#f0cf7f,#c49a43);color:#251a04;border:0}
 .uc .x{width:32px;height:32px;display:grid;place-items:center;color:#cdd5d0;border-radius:50%}
 @media(prefers-reduced-motion:no-preference){.ch,.cell{transition:border-color .2s,box-shadow .2s}}
+
+.vpw{display:grid;gap:14px;padding-bottom:20px}
+.vph{border:1px solid var(--acc);border-radius:20px;padding:18px;background:linear-gradient(135deg,color-mix(in srgb,var(--acc) 22%,var(--card)),var(--card))}
+.vph h1{margin:0 0 4px;font-size:24px;color:var(--acc);display:flex;align-items:center;gap:8px}
+.vph p{margin:0;color:var(--mute);font-size:14px;line-height:1.7}
+.vpdemo{display:inline-block;margin-top:10px;font-size:12px;padding:3px 10px;border-radius:999px;background:var(--bg2);color:var(--mute);border:1px dashed var(--line)}
+.vpt{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
+.vpt button{flex:0 0 auto;padding:9px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:700;font-size:14px}
+.vpt button[aria-pressed=true]{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.vpk{border:1px solid var(--line);border-radius:18px;background:var(--card);padding:16px;display:grid;gap:10px;position:relative}
+.vpk.best{border-color:var(--acc)}
+.vpk .bd{position:absolute;top:-10px;left:14px;background:var(--acc);color:var(--on);font-size:12px;font-weight:800;padding:2px 10px;border-radius:999px}
+.vpk h3{margin:0;font-size:18px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.vpk h3 b{color:var(--acc);font-size:22px;white-space:nowrap}.vpk h3 b small{font-size:12px;color:var(--mute);font-weight:400}
+.vpk .pv{font-size:12px;color:var(--mute)}
+.vpk ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.vpk li{font-size:12px;padding:4px 9px;border-radius:9px;background:var(--bg2);border:1px solid var(--line)}
+.vbtn{border:0;border-radius:13px;padding:12px;background:var(--acc);color:var(--on);font:inherit;font-weight:800;font-size:15px;width:100%}
+.vbtn.ghost{background:transparent;color:var(--acc);border:1px solid var(--acc)}
+.vpc{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.vpc .vpk{padding:12px;gap:8px}.vpc h3{font-size:15px;flex-direction:column;align-items:flex-start}.vpc h3 b{font-size:18px}
+.vlock{display:inline-flex;align-items:center;gap:4px;font-size:11px;color:var(--acc);font-weight:700}
+.vsh{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.6);display:flex;align-items:flex-end;justify-content:center}
+.vsh>div{width:min(560px,100%);max-height:92vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:22px 22px 0 0;padding:18px;display:grid;gap:12px}
+.vsh h2{margin:0;font-size:19px}.vsh label{font-size:13px;color:var(--mute);display:grid;gap:6px}
+.vsh input{font:inherit;font-size:16px;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);direction:ltr;text-align:left}
+.vopt{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.vopt button{padding:10px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:13px;font-weight:700;display:grid;gap:2px}
+.vopt button small{color:var(--mute);font-weight:400;font-size:11px}
+.vopt button[aria-pressed=true]{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc);color:var(--acc)}
+.vsum{border-top:1px dashed var(--line);padding-top:10px;display:grid;gap:4px;font-size:14px}
+.vsum div{display:flex;justify-content:space-between}.vsum .tt{font-weight:800;font-size:17px;color:var(--acc)}
+.vrow{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--card)}
+.vrow b{display:block}.vrow small{color:var(--mute);font-size:12px}
+.vok{text-align:center;display:grid;gap:8px;justify-items:center;padding:10px 0}.vok .ck{width:64px;height:64px;border-radius:50%;background:var(--acc);color:var(--on);display:grid;place-items:center;font-size:34px;font-weight:900}
+.vtab{width:100%;border-collapse:collapse;font-size:13px}.vtab th,.vtab td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right}.vtab th{color:var(--mute);font-weight:600}
+.vkpi{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.vkpi div{border:1px solid var(--line);border-radius:14px;padding:10px;background:var(--card)}.vkpi small{color:var(--mute);font-size:11px;display:block}.vkpi b{font-size:18px}
+button.vip{cursor:pointer;font:inherit}
+
+/* شاشات عريضة (السيارة/الوضع الأفقي): المشغّل ما يغطي القائمة السفلية */
+.wrap .player:first-of-type{max-height:calc(100vh - 210px);max-height:calc(100dvh - 210px)}
+.nav{z-index:20}
+@media (orientation:landscape){.wrap .player:first-of-type{margin-inline:auto}}
 </style>
 <script src="hls.min.js"></script>
 </head>
@@ -296,7 +339,7 @@ const favDef=CH.filter(c=>['Al Iraqia','Al Iraqia News','Al Sumaria','Al Sharqiy
 const S={skin:'green',tab:'live',g:'fav',cur:favDef[0]||0,fav:new Set(favDef),audio:0,mx:'2x2',rc:'Iraq',rcur:-1,v:2};
 try{const o=JSON.parse(localStorage.getItem('tvlv_ui')||'{}');if(o.v===2){Object.assign(S,o);S.fav=new Set(o.fav||[])}else if(o.skin){S.skin=o.skin;S.rot=o.rot}}catch(e){}
 const chipKeys=['fav',...Object.keys(CATS).filter(k=>k!=='user'),'user'];
-if(!chipKeys.includes(S.g))S.g='fav';if(S.tab==='multi'){S.tab='live';S.multi=true}if(!['live','more'].includes(S.tab))S.tab='live';
+if(!chipKeys.includes(S.g))S.g='fav';if(S.tab==='multi'){S.tab='live';S.multi=true}if(!['live','more','vip'].includes(S.tab))S.tab='live';
 const save=()=>{try{localStorage.setItem('tvlv_ui',JSON.stringify({...S,fav:[...S.fav]}))}catch(e){}};
 const app=document.getElementById('app'),rot=document.getElementById('rot'),navbox=document.getElementById('navbox');
 const byG=g=>g==='fav'?CH.filter(c=>S.fav.has(c.id)):CH.filter(c=>c.g===g);
@@ -339,13 +382,14 @@ function phone(){
   ${S.g==='fav'&&!S.multi?`<div class="tiles">${[['tv','الأخبار','g:NEWS'],['home','قنوات العراق','g:IRAQ'],['star','الأطفال','g:KIDS'],['ball','الرياضة','g:SPORTS']].map(t=>`<button data-go="${t[2]}">${ic(t[0],28)}<span>${t[1]}</span></button>`).join('')}</div>`:''}
   <input class="srch" id="srch" type="search" placeholder="ابحث بين ${CH.length} قناة…" aria-label="بحث"><div class="sec"><h2 id="lsth">${gname(S.g)}</h2><a data-go="g:fav">المفضلة</a></div><div id="lst">${list(S.g)}</div>`;
  } else if(S.tab==='radio')body=radio();
+ else if(S.tab==='vip')body=vipPage();
  else body=settings();
  const nv=[['tab:live','tv','مباشر',S.tab==='live'&&!S.multi&&S.g!=='user'&&S.g!=='SPORTS'],['g:user','menu','قائمتي',S.tab==='live'&&!S.multi&&S.g==='user'],['act:multi','grid','4 شاشات',S.tab==='live'&&!!S.multi],['g:SPORTS','ball','الرياضة',S.tab==='live'&&!S.multi&&S.g==='SPORTS'],['tab:more','gear','المزيد',S.tab==='more']];
- return `<div class="wrap"><header class="hd"><div class="logo"><span class="ib">${ic('tv',38)}</span><div><b>TV LIVE VIP</b><small>تلفزيون مباشر</small></div></div><button class="dot ${NET}" data-act="diag" aria-label="حالة البث، اضغط لكشف المشاكل" title="كشف المشاكل"><i></i></button><span class="vip">${ic('lock',16)} VIP</span><button class="ib" data-go="tab:more" aria-label="الإعدادات">${ic('gear')}</button></header>
+ return `<div class="wrap"><header class="hd"><div class="logo"><span class="ib">${ic('tv',38)}</span><div><b>TV LIVE VIP</b><small>تلفزيون مباشر</small></div></div><button class="dot ${NET}" data-act="diag" aria-label="حالة البث، اضغط لكشف المشاكل" title="كشف المشاكل"><i></i></button><button class="vip" data-go="tab:vip" aria-pressed="${S.tab==='vip'}">${ic('lock',16)} VIP</button><button class="ib" data-go="tab:more" aria-label="الإعدادات">${ic('gear')}</button></header>
  ${body}</div>
  <nav class="nav">${nv.map(t=>`<button ${t[0].startsWith('act:')?'data-act="'+t[0].slice(4)+'"':'data-go="'+t[0]+'"'} aria-pressed="${t[3]}">${ic(t[1])}${t[2]}</button>`).join('')}</nav>`;
 }
-function top(title,sub){return `<div class="top"><span>${new Date().toLocaleTimeString('ar-IQ',{hour:'2-digit',minute:'2-digit'})}</span><div class="mid"><b>${title}</b><span style="color:var(--mute)">${sub}</span></div><span class="vip">${ic('lock',16)} VIP</span><span>BYD DiLink</span></div>`}
+function top(title,sub){return `<div class="top"><span>${new Date().toLocaleTimeString('ar-IQ',{hour:'2-digit',minute:'2-digit'})}</span><div class="mid"><b>${title}</b><span style="color:var(--mute)">${sub}</span></div><button class="vip" data-go="tab:vip">${ic('lock',16)} VIP</button><span>BYD DiLink</span></div>`}
 function carNav(){const m=S.skin==='matrix';return `<nav class="cnav">${[['tab:live','tv','TV LIVE VIP',S.tab==='live'&&!m],['skin:matrix','grid','4 شاشات',m&&S.tab==='live'],['tab:more','gear','الإعدادات',S.tab==='more']].map(t=>`<button data-go="${t[0]}" aria-pressed="${t[3]}">${ic(t[1])}${t[2]}</button>`).join('')}</nav>`}
 function car(){
  const c=cur();let body;
@@ -353,7 +397,7 @@ function car(){
   <div class="side">${chipKeys.map(k=>`<button data-g="${k}" aria-pressed="${S.g===k}">${ic(gic(k))}${gname(k)}</button>`).join('')}</div>
   <div>${player()}<div class="info"><h3>${esc(c.n)} — مباشر</h3><p>${esc(c.d)} • ${esc(c.q)}</p></div></div>
   <div><input class="srch" id="srch" type="search" placeholder="ابحث بين ${CH.length} قناة…" aria-label="بحث"><div class="sec"><h2 id="lsth">${gname(S.g)}</h2></div><div id="lst">${list(S.g)}</div></div></div>`;
- else body=`<div style="max-width:900px;margin:14px auto">${S.tab==='radio'?radio():settings()}</div>`;
+ else body=`<div style="max-width:900px;margin:14px auto">${S.tab==='radio'?radio():S.tab==='vip'?vipPage():settings()}</div>`;
  return `<div class="car">${top('تلفزيون مباشر — TV LIVE VIP','البث التلفزيوني المباشر')}${body}</div>${carNav()}`;
 }
 function mxIds(){let a=(S.mxc||[]).filter(id=>CH.some(c=>c.id===id));if(a.length<4){const pool=[...byG(S.g==='user'||!byG(S.g).length?'fav':S.g),...byG('fav'),...CH];for(const c of pool){if(a.length>=4)break;if(!a.includes(c.id))a.push(c.id)}}S.mxc=a.slice(0,4);return S.mxc}
@@ -377,6 +421,60 @@ function matrix(){
  <button class="btn" data-go="skin:cargold">رجوع للتلفزيون</button></div></div></div>${carNav()}`;
 }
 const sw=s=>`<button data-go="skin:${s.id}" aria-pressed="${s.id===S.skin}"><i style="background:${s.c}"></i>${s.n}</button>`;
+
+/* ===== قسم VIP — معاينة ببيانات تجريبية (لا يوجد دفع حقيقي) ===== */
+const VIP={fee:0.02,mine:1,
+ pk:[{id:'sport',n:'باقة الرياضة',pv:'مزوّد رياضي معتمد (مثال)',p:10,best:1,ch:['رياضة 1','رياضة 2','رياضة 3','رياضة 4','رياضة إكسترا','دوري أبطال']},
+     {id:'movies',n:'باقة الأفلام والمسلسلات',pv:'مزوّد أفلام معتمد (مثال)',p:8,ch:['أفلام 1','أفلام 2','مسلسلات','دراما عربية','عروض أولى']},
+     {id:'family',n:'باقة العائلة والأطفال',pv:'مزوّد ترفيه معتمد (مثال)',p:6,ch:['أطفال 1','أطفال 2','وثائقي','طبخ']},
+     {id:'all',n:'الباقة الشاملة',pv:'كل المزوّدين',p:20,ch:['كل قنوات الرياضة','كل الأفلام','كل الأطفال','جودة 4K']}],
+ one:[{id:'s1',n:'رياضة 1',pv:'مزوّد رياضي',p:4,ic:'ball'},{id:'s2',n:'رياضة 2',pv:'مزوّد رياضي',p:4,ic:'ball'},{id:'cl',n:'دوري أبطال',pv:'مزوّد رياضي',p:5,ic:'ball'},{id:'m1',n:'أفلام 1',pv:'مزوّد أفلام',p:3,ic:'film'},{id:'dr',n:'دراما عربية',pv:'مزوّد أفلام',p:3,ic:'film'},{id:'k1',n:'أطفال 1',pv:'مزوّد ترفيه',p:2,ic:'star'}],
+ dur:[{m:1,n:'شهر',d:0},{m:3,n:'3 أشهر',d:.1},{m:12,n:'سنة',d:.2}],
+ pay:[['zain','ZainCash','محفظة زين'],['qi','Qi Card','بطاقة كي'],['fast','FastPay','محفظة'],['card','بطاقة دولية','Visa / Mastercard']]};
+const VST=()=>{S.vip=S.vip||{t:'pk',subs:[]};return S.vip};
+const usd=x=>'$'+(Math.round(x*100)/100).toFixed(x%1?2:0);
+function vItem(k,id){return (k==='pk'?VIP.pk:VIP.one).find(x=>x.id===id)}
+function vCalc(it,dm){const d=VIP.dur.find(x=>x.m===dm)||VIP.dur[0];const tot=it.p*d.m*(1-d.d);const fee=tot*VIP.fee;const mine=VIP.mine;return {tot,fee,mine,prov:tot-fee-mine,d}}
+function vipPage(){const V=VST();const t=V.t;
+ const tabs=[['pk','الباقات'],['one','قناة واحدة'],['my','اشتراكاتي'+(V.subs.length?' ('+V.subs.length+')':'')],['own','لوحة المالك']];
+ let b='';
+ if(t==='pk')b=VIP.pk.map(p=>`<div class="vpk${p.best?' best':''}">${p.best?'<span class="bd">الأكثر طلباً</span>':''}<h3>${esc(p.n)}<b>${usd(p.p)}<small> / شهر</small></b></h3><span class="pv">${esc(p.pv)}</span><ul>${p.ch.map(c=>`<li>${esc(c)}</li>`).join('')}</ul><button class="vbtn" data-vbuy="pk:${p.id}">اشترك الآن</button></div>`).join('');
+ else if(t==='one')b=`<p style="margin:0;color:var(--mute);font-size:14px">اشترك بقناة وحدة بس، بدون باقة كاملة.</p><div class="vpc">${VIP.one.map(c=>`<div class="vpk"><span class="vlock">${ic('lock',13)} VIP</span><h3><span style="display:flex;gap:6px;align-items:center">${ic(c.ic,20)}${esc(c.n)}</span><b>${usd(c.p)}<small> / شهر</small></b></h3><span class="pv">${esc(c.pv)}</span><button class="vbtn" data-vbuy="one:${c.id}">اشترك</button></div>`).join('')}</div>`;
+ else if(t==='my')b=V.subs.length?V.subs.map((s,i)=>{const left=Math.ceil((s.exp-Date.now())/864e5);return `<div class="vrow"><div><b>${esc(s.n)}</b><small>${left>0?'ينتهي بعد '+left+' يوم — '+new Date(s.exp).toLocaleDateString('ar-IQ'):'منتهي'} • ${esc(s.payN)}</small></div><button class="vbtn ghost" style="width:auto;padding:8px 14px" data-vbuy="${s.k}:${s.id}">تجديد</button></div>`}).join(''):`<div class="vrow" style="justify-content:center;text-align:center"><div><b>ما عندك اشتراكات بعد</b><small>اختر باقة أو قناة من التبويبات فوق.</small></div></div>`;
+ else {const S2=V.subs;const tot=S2.reduce((a,s)=>a+s.tot,0),mine=S2.reduce((a,s)=>a+s.mine,0),fee=S2.reduce((a,s)=>a+s.fee,0);
+  b=`<p style="margin:0;color:var(--mute);font-size:14px">هذه اللوحة تظهر لك أنت فقط (المالك). كل اشتراك: <b style="color:var(--acc)">1$ لك عن كل اشتراك</b>، رسوم البوابة 2%، والباقي للشركة المزوّدة.</p>
+  <div class="vkpi"><div><small>المبيعات</small><b>${usd(tot)}</b></div><div><small>أرباحك</small><b style="color:var(--acc)">${usd(mine)}</b></div><div><small>للشركات</small><b>${usd(tot-mine-fee)}</b></div></div>
+  ${S2.length?`<table class="vtab"><tr><th>الاشتراك</th><th>المبلغ</th><th>لك</th><th>الرسوم</th><th>للشركة</th></tr>${S2.map(s=>`<tr><td>${esc(s.n)} <small style="color:var(--mute)">(${esc(s.dN)})</small></td><td>${usd(s.tot)}</td><td style="color:var(--acc)">${usd(s.mine)}</td><td>${usd(s.fee)}</td><td>${usd(s.prov)}</td></tr>`).join('')}</table>`:'<div class="vrow"><small>جرّب تشترك بأي باقة، وراح يطلع هنا كيف ينقسم المبلغ.</small></div>'}
+  <div class="vrow"><div><b>التسوية الأسبوعية</b><small>كل أحد: كشف بحصة كل شركة وزر تحويل.</small></div><span class="vlock">قريباً</span></div>`}
+ return `<div class="vpw"><div class="vph"><h1>${ic('lock',24)} VIP</h1><p>قنوات وباقات مدفوعة من شركات مرخّصة. اشترك بالباقة أو بالقناة اللي تريدها، وتنفتح فوراً.</p><span class="vpdemo">معاينة — أسماء وأسعار تجريبية، بدون دفع حقيقي</span></div>
+ <div class="vpt">${tabs.map(x=>`<button data-vt="${x[0]}" aria-pressed="${t===x[0]}">${x[1]}</button>`).join('')}</div>${b}</div>`}
+let VCO=null;
+function vSheet(){const el=document.getElementById('vsh');if(!VCO){el&&el.remove();return}
+ const it=vItem(VCO.k,VCO.id);const c=vCalc(it,VCO.m);let inner;
+ if(VCO.done)inner=`<div class="vok"><span class="ck">✓</span><h2>تم الاشتراك</h2><p style="margin:0;color:var(--mute)">${esc(it.n)} — ${c.d.n}. القنوات انفتحت الآن (في المعاينة ما يصير دفع حقيقي).</p><button class="vbtn" data-vx="mine">اشتراكاتي</button><button class="vbtn ghost" data-vx="close">إغلاق</button></div>`;
+ else inner=`<h2>${esc(it.n)}</h2><span style="color:var(--mute);font-size:13px">${esc(it.pv)}</span>
+ <label>المدة<div class="vopt">${VIP.dur.map(d=>`<button data-vm="${d.m}" aria-pressed="${VCO.m===d.m}">${d.n}<small>${d.d?'خصم '+d.d*100+'%':usd(it.p)+' / شهر'}</small></button>`).join('')}</div></label>
+ <label>رقم الهاتف (يوصلك رمز تحقق)<input id="vph" inputmode="tel" placeholder="07XX XXX XXXX" value="${esc(VCO.ph||'')}"></label>
+ <label>طريقة الدفع<div class="vopt">${VIP.pay.map(p=>`<button data-vp="${p[0]}" aria-pressed="${VCO.p===p[0]}">${p[1]}<small>${p[2]}</small></button>`).join('')}</div></label>
+ <div class="vsum"><div><span>السعر (${c.d.n})</span><span>${usd(it.p*c.d.m)}</span></div>${c.d.d?`<div><span>الخصم</span><span dir="ltr">-${usd(it.p*c.d.m*c.d.d)}</span></div>`:''}<div class="tt"><span>المجموع</span><span>${usd(c.tot)}</span></div></div>
+ <div id="verr" style="color:#e66;font-size:13px;min-height:1em"></div>
+ <button class="vbtn" data-vx="pay">ادفع ${usd(c.tot)}</button><button class="vbtn ghost" data-vx="close">إلغاء</button>`;
+ const html=`<div class="vsh" id="vsh"><div role="dialog" aria-modal="true">${inner}</div></div>`;
+ if(el)el.outerHTML=html;else (document.getElementById('rot')||document.body).insertAdjacentHTML('beforeend',html)}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-vt],[data-vbuy],[data-vm],[data-vp],[data-vx],.vsh');if(!t)return;
+ if(t.dataset.vt){VST().t=t.dataset.vt;save();render();return}
+ if(t.dataset.vbuy){const [k,id]=t.dataset.vbuy.split(':');VCO={k,id,m:1,p:'zain'};vSheet();return}
+ if(t.dataset.vm){VCO.ph=(document.getElementById('vph')||{}).value;VCO.m=+t.dataset.vm;vSheet();return}
+ if(t.dataset.vp){VCO.ph=(document.getElementById('vph')||{}).value;VCO.p=t.dataset.vp;vSheet();return}
+ if(t.dataset.vx){const a=t.dataset.vx;
+  if(a==='close'){VCO=null;vSheet();return}
+  if(a==='mine'){VCO=null;vSheet();VST().t='my';S.tab='vip';save();render();return}
+  if(a==='pay'){const ph=((document.getElementById('vph')||{}).value||'').replace(/\D/g,'');if(!/^07\d{9}$/.test(ph)){document.getElementById('verr').textContent='اكتب رقم هاتف عراقي صحيح يبدأ بـ 07 (11 رقم).';return}
+   const it=vItem(VCO.k,VCO.id),c=vCalc(it,VCO.m),V=VST();V.subs=V.subs.filter(s=>!(s.k===VCO.k&&s.id===VCO.id));
+   V.subs.unshift({k:VCO.k,id:VCO.id,n:it.n,dN:c.d.n,exp:Date.now()+c.d.m*30*864e5,tot:c.tot,fee:c.fee,mine:c.mine,prov:c.prov,payN:VIP.pay.find(p=>p[0]===VCO.p)[1]});
+   save();VCO.done=true;vSheet();if(S.tab==='vip')render();return}}
+ if(t.classList.contains('vsh')&&e.target===t){VCO=null;vSheet()}},true);
+
 function settings(){
  if(S.sub==='sizes')return `<div class="sec"><button class="ib" data-act="subback" aria-label="رجوع" style="color:var(--acc);transform:scaleX(-1)">${ic('back')}</button><h2 style="margin-inline-start:4px">إعدادات التطبيق</h2></div><div class="set">${zBox()}</div>`;
  return `<div class="sec"><h2>المزيد والإعدادات</h2></div><div class="set">
@@ -534,7 +632,7 @@ function devModel(){const m=navigator.userAgent.match(/;\s*([^;)]+?)\s+Build\//)
 function appVer(){const v=window.Android&&Android.version?String(Android.version()):'web';return /^(web|[0-9]{1,3}(\.[0-9]{1,4}){1,3})$/.test(v)?v:'web'}
 async function sendReport(r){if(!r||!r.channel_id)return false;try{const x=await fetch(SB,{method:'POST',headers:{apikey:SBK,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify(r)});return x.ok}catch(e){return false}}
 function errCodes(){return ERRS.slice(-5).map(e=>clean(e.err,/[^A-Za-z0-9 :_().-]/g,60)).filter(Boolean)}
-async function autoReport(c0){const c=twin(c0)||c0;if(!c.sid)return;const k='tvlv_ar_'+c.sid,now=Date.now();try{if(now-(+localStorage.getItem(k)||0)<1800000)return;localStorage.setItem(k,now)}catch(e){}
+async function autoReport(c0){const c=twin(c0)||c0;if(!c.sid)return;const k='tvlv_ar_'+c.sid,now=Date.now();try{if(now-(+localStorage.getItem(k)||0)<1800000)return;const dk='tvlv_ar_day',day=new Date().toDateString();let st=JSON.parse(localStorage.getItem(dk)||'{}');if(st.d!==day)st={d:day,n:0};if(st.n>=10)return;st.n++;localStorage.setItem(dk,JSON.stringify(st));localStorage.setItem(k,now)}catch(e){}
  const sv=srvs(c);const res=await Promise.all(sv.slice(0,8).map(probe));
  sendReport({app_version:appVer(),device:devModel(),channel_id:c.sid,net:navigator.onLine===false?'offline':'online',feed_ok:true,srv_ok:res.map(p=>p.ok),srv_code:res.map(p=>p.code||0),srv_ms:res.map(p=>Math.min(60000,p.ms)),errs:errCodes(),verdict:res.some(p=>p.ok)?'partial':'channel',auto:true})}
 let REPORT='';
@@ -570,17 +668,37 @@ document.getElementById('dgSend').onclick=async()=>{const b=document.getElementB
 document.getElementById('dgCopy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(REPORT):Promise.reject()).then(()=>document.getElementById('dgN').textContent='تم نسخ التقرير.').catch(()=>{document.getElementById('dgN').textContent='تعذّر النسخ تلقائياً.'})};
 document.getElementById('dgClose').onclick=()=>{document.getElementById('dg').hidden=true};
 document.addEventListener('click',e=>{if(e.target.closest('[data-act=diag]'))diag()});
-const DATA_URL='https://raw.githubusercontent.com/Alkaraonge/app-build-tmp/tv-live-vip/data/channels.json';
+/* مصادر متعددة: إذا وقع مصدر ينتقل للثاني (jsDelivr شبكة توزيع تتحمّل ملايين الطلبات) */
+const GHR='Alkaraonge/app-build-tmp',GHB='tv-live-vip';
+const SRC=p=>['https://cdn.jsdelivr.net/gh/'+GHR+'@'+GHB+'/'+p,'https://fastly.jsdelivr.net/gh/'+GHR+'@'+GHB+'/'+p,'https://raw.githubusercontent.com/'+GHR+'/'+GHB+'/'+p];
+const DATA_URL=SRC('data/channels.json')[0];
+async function getJSON(p,ok){for(const u of SRC(p)){const ac=new AbortController();const to=setTimeout(()=>ac.abort(),12000);
+ try{const r=await fetch(u+(u.includes('raw.githubusercontent')?'?t='+Date.now():''),{cache:'no-store',signal:ac.signal});clearTimeout(to);if(!r.ok)continue;const d=await r.json();if(!ok||ok(d))return d}catch(e){clearTimeout(to)}}throw new Error('all sources failed')}
+/* تقارير الأعطال التلقائية: رموز ونصوص تقنية قصيرة فقط، بحد أقصى 5 باليوم لكل جهاز */
+const CRQ='tvlv_crash';
+function crashLog(kind,msg,at){try{msg=String(msg||'').replace(/[^A-Za-z0-9 ._:;,()\[\]{}<>=+'"\/#@!?&*%$|~^-]/g,' ').trim().slice(0,200);at=String(at||'').replace(/^.*\//,'').replace(/[^A-Za-z0-9 ._:\/()-]/g,'').slice(0,120);if(!msg)return;
+ const q=JSON.parse(localStorage.getItem(CRQ)||'[]');const f=q.find(x=>x.kind===kind&&x.msg===msg&&x.at===at);if(f)f.n=Math.min(1000,f.n+1);else if(q.length<20)q.push({kind,msg,at,n:1});localStorage.setItem(CRQ,JSON.stringify(q))}catch(e){}}
+addEventListener('error',e=>{if(e.message)crashLog('js',e.message,(e.filename||'')+':'+(e.lineno||0))});
+addEventListener('unhandledrejection',e=>{const r=e.reason;if(r&&r.name==='AbortError')return;crashLog('promise',r&&(r.message||r)||'rejection','')});
+async function crashFlush(){try{if(window.Android&&Android.lastCrash){const c=Android.lastCrash();if(c){const [m,a]=c.split('\n');crashLog('java',m,a)}}
+ const q=JSON.parse(localStorage.getItem(CRQ)||'[]');if(!q.length)return;const day=new Date().toDateString(),k='tvlv_crash_day';let st=JSON.parse(localStorage.getItem(k)||'{}');if(st.d!==day)st={d:day,n:0};
+ const send=q.splice(0,Math.max(0,5-st.n));localStorage.setItem(CRQ,JSON.stringify(q));for(const c of send){st.n++;await fetch(SB.replace('tvlive_reports','tvlive_crashes'),{method:'POST',headers:{apikey:SBK,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({app_version:appVer(),device:devModel(),...c})}).catch(()=>{})}
+ localStorage.setItem(k,JSON.stringify(st))}catch(e){}}
 function useData(d){const user=CH.filter(c=>c.g==='user');CH=[];id=0;for(const t of d.tv)CH.push({id:id++,sid:t.id,alt:t.alt||[],g:t.cat,n:t.ar||t.n,en:t.n,d:(CATS[t.cat]?.[0]||'')+(t.country&&!/^(Iraq|Saudi Arabia|United Arab Emirates|Qatar|Lebanon|Egypt)$/.test(t.country)?' • '+t.country:'')+(t.part?' • غير دائم':''),col:hue(t.n),q:'HD',u:t.u,logo:t.logo});user.forEach(c=>{c.id=id++;CH.push(c)});}
 try{const c=JSON.parse(localStorage.getItem('tvlv_data')||'null');if(c&&c.tv&&c.tv.length>50)useData(c)}catch(e){}
-async function fetchCH(manual){try{const r=await fetch(DATA_URL+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;const d=await r.json();if(!d.tv||d.tv.length<50)throw 0;const curName=cur()?.en;useData(d);const k=CH.find(c=>c.en===curName);if(k)S.cur=k.id;try{localStorage.setItem('tvlv_data',JSON.stringify(d))}catch(e){}if(manual||S.tab!=='live')render();const el=document.getElementById('dinfo');if(el&&manual)el.textContent='تم التحديث: '+CH.length+' قناة.'}catch(e){const el=document.getElementById('dinfo');if(el&&manual)el.textContent='تعذّر التحديث، تأكد من الإنترنت.'}}
+async function fetchCH(manual){try{const d=await getJSON('data/channels.json',d=>d&&d.tv&&d.tv.length>=50);const curName=cur()?.en;useData(d);const k=CH.find(c=>c.en===curName);if(k)S.cur=k.id;window._lastCH=Date.now();try{localStorage.setItem('tvlv_data',JSON.stringify(d))}catch(e){}if(manual||S.tab!=='live')render();const el=document.getElementById('dinfo');if(el&&manual)el.textContent='تم التحديث: '+CH.length+' قناة.'}catch(e){const el=document.getElementById('dinfo');if(el&&manual)el.textContent='تعذّر التحديث، تأكد من الإنترنت.'}}
 const REL='https://api.github.com/repos/Alkaraonge/app-build-tmp/releases?per_page=15',LATEST='https://raw.githubusercontent.com/Alkaraonge/app-build-tmp/tv-live-vip/data/latest.json';
 let updHideUntil=0;
 let updRel=null;
 const $u=id=>document.getElementById(id);
 const vEl=t=>{const e=$u('vinfo');if(e)e.textContent=t};
-async function latestRel(){
- try{const r=await fetch(LATEST+'?t='+Date.now(),{cache:'no-store'});if(r.ok){const d=await r.json();if(d&&d.build&&d.url)return {build:+d.build,ver:d.version,url:d.url,notes:d.notes||''}}}catch(e){}
+function bucket(){try{let b=localStorage.getItem('tvlv_bucket');if(b===null){b=String(Math.floor(Math.random()*100));localStorage.setItem('tvlv_bucket',b)}return +b}catch(e){return 0}}
+async function latestRel(manual){
+ try{const d=await getJSON('data/latest.json',d=>d&&d.build&&d.url);
+  /* التحكم بالنشر من ملف latest.json: paused يوقف الإشعار، rollout نسبة الأجهزة اللي يوصلها (10 / 50 / 100) */
+  if(d.paused)return null;if(!manual&&bucket()>=(d.rollout==null?100:+d.rollout))return null;
+  return {build:+d.build,ver:d.version,url:d.url,notes:d.notes||''}}catch(e){}
+ if(!manual)return null;
  const r=await fetch(REL,{cache:'no-store'});if(!r.ok)throw 0;const a=await r.json();
  const rel=a.filter(x=>!x.draft&&/^tv-live-vip-v/.test(x.tag_name)&&x.assets.some(z=>/\.apk$/.test(z.name))).sort((p,q)=>parseInt(q.tag_name.split('.').pop(),10)-parseInt(p.tag_name.split('.').pop(),10))[0];
  return rel?{build:parseInt(rel.tag_name.split('.').pop(),10),ver:rel.tag_name.replace('tv-live-vip-v',''),url:rel.assets.find(z=>/\.apk$/.test(z.name)).browser_download_url,notes:rel.body||''}:null}
@@ -588,7 +706,7 @@ async function checkUpd(manual){
  if(!(window.Android&&Android.versionCode)){if(manual)vEl('التحديث يعمل داخل التطبيق فقط.');return}
  if(!manual&&Date.now()<updHideUntil)return;
  if(manual)vEl('جارٍ التحقق…');
- try{const rel=await latestRel(),mine=Android.versionCode();
+ try{const rel=await latestRel(manual),mine=Android.versionCode();
   if(rel&&rel.build>mine){updRel=rel;showUpd();if(manual)vEl('توجد نسخة جديدة: '+rel.ver)}
   else if(manual)vEl('لديك أحدث نسخة ('+Android.version()+').');
  }catch(e){if(manual)vEl('تعذّر التحقق، تأكد من الإنترنت.')}
@@ -606,7 +724,10 @@ $u('updLater').onclick=()=>{$u('upd').hidden=true;updHideUntil=Date.now()+20*600
 document.addEventListener('click',e=>{if(e.target.closest('[data-act=upd]'))checkUpd(true)});
 render();
 fetchCH(false);
-setTimeout(()=>checkUpd(false),2500);setInterval(()=>checkUpd(false),15*60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkUpd(false)});
+/* فحص التحديث: عند الفتح ثم كل 6 ساعات (بدل كل 15 دقيقة) حتى ما نضغط على السيرفر مع آلاف المستخدمين */
+let lastUpd=0;const updTick=()=>{if(Date.now()-lastUpd>6*3600000){lastUpd=Date.now();checkUpd(false)}};
+setTimeout(updTick,2500);setInterval(()=>{updTick();if(Date.now()-(window._lastCH||0)>6*3600000)fetchCH(false)},10*60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)updTick()});
+setTimeout(crashFlush,8000);
 }
 </script>
 </body>
