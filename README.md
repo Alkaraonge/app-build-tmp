@@ -8,3 +8,4 @@
 - البناء: GitHub Actions يبني APK مع كل دفعة على `main` وينشره في Releases.
 
 © أحمد عبد الكريم
+
