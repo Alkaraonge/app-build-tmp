@@ -9,7 +9,7 @@ android {
         minSdk 21
         targetSdk 34
         versionCode run
-        versionName "1.4.${run}"
+        versionName "1.5.${run}"
     }
     signingConfigs {
         release {

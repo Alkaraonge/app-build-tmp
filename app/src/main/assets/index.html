@@ -491,7 +491,7 @@ async function checkUpd(manual){
  if(!(window.Android&&Android.versionCode)){if(manual)vEl('التحديث يشتغل داخل التطبيق.');return}
  if(manual)vEl('جاري التحقق…');
  try{const r=await fetch(REL,{cache:'no-store'});if(!r.ok)throw 0;const a=await r.json();
-  const rel=a.find(x=>!x.draft&&/^tv-live-vip-v/.test(x.tag_name)&&x.assets.some(z=>/\.apk$/.test(z.name)));
+  const rel=a.filter(x=>!x.draft&&/^tv-live-vip-v/.test(x.tag_name)&&x.assets.some(z=>/\.apk$/.test(z.name))).sort((p,q)=>parseInt(q.tag_name.split('.').pop(),10)-parseInt(p.tag_name.split('.').pop(),10))[0];
   const build=rel?parseInt(rel.tag_name.split('.').pop(),10):0,mine=Android.versionCode();
   if(rel&&build>mine){updRel=rel;showUpd();if(manual)vEl('أكو نسخة جديدة: '+rel.tag_name.replace('tv-live-vip-v',''))}
   else if(manual)vEl('عندك آخر نسخة ('+Android.version()+').');
