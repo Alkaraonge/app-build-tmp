@@ -298,7 +298,9 @@ button.vip{cursor:pointer;font:inherit}
 
 /* شاشات عريضة (السيارة/الوضع الأفقي): المشغّل ما يغطي القائمة السفلية */
 .wrap .player:first-of-type{max-height:calc(100vh - 210px);max-height:calc(100dvh - 210px)}
-.nav{z-index:20}
+.nav{z-index:20;grid-template-columns:repeat(6,1fr)}
+.nav button{min-width:0;font-size:11px}
+.nav [data-go="tab:vip"]{color:var(--acc)}
 @media (orientation:landscape){.wrap .player:first-of-type{margin-inline:auto}}
 </style>
 <script src="hls.min.js"></script>
@@ -384,13 +386,13 @@ function phone(){
  } else if(S.tab==='radio')body=radio();
  else if(S.tab==='vip')body=vipPage();
  else body=settings();
- const nv=[['tab:live','tv','مباشر',S.tab==='live'&&!S.multi&&S.g!=='user'&&S.g!=='SPORTS'],['g:user','menu','قائمتي',S.tab==='live'&&!S.multi&&S.g==='user'],['act:multi','grid','4 شاشات',S.tab==='live'&&!!S.multi],['g:SPORTS','ball','الرياضة',S.tab==='live'&&!S.multi&&S.g==='SPORTS'],['tab:more','gear','المزيد',S.tab==='more']];
+ const nv=[['tab:live','tv','مباشر',S.tab==='live'&&!S.multi&&S.g!=='user'&&S.g!=='SPORTS'],['g:user','menu','قائمتي',S.tab==='live'&&!S.multi&&S.g==='user'],['tab:vip','lock','VIP',S.tab==='vip'],['act:multi','grid','4 شاشات',S.tab==='live'&&!!S.multi],['g:SPORTS','ball','الرياضة',S.tab==='live'&&!S.multi&&S.g==='SPORTS'],['tab:more','gear','المزيد',S.tab==='more']];
  return `<div class="wrap"><header class="hd"><div class="logo"><span class="ib">${ic('tv',38)}</span><div><b>TV LIVE VIP</b><small>تلفزيون مباشر</small></div></div><button class="dot ${NET}" data-act="diag" aria-label="حالة البث، اضغط لكشف المشاكل" title="كشف المشاكل"><i></i></button><button class="vip" data-go="tab:vip" aria-pressed="${S.tab==='vip'}">${ic('lock',16)} VIP</button><button class="ib" data-go="tab:more" aria-label="الإعدادات">${ic('gear')}</button></header>
  ${body}</div>
  <nav class="nav">${nv.map(t=>`<button ${t[0].startsWith('act:')?'data-act="'+t[0].slice(4)+'"':'data-go="'+t[0]+'"'} aria-pressed="${t[3]}">${ic(t[1])}${t[2]}</button>`).join('')}</nav>`;
 }
 function top(title,sub){return `<div class="top"><span>${new Date().toLocaleTimeString('ar-IQ',{hour:'2-digit',minute:'2-digit'})}</span><div class="mid"><b>${title}</b><span style="color:var(--mute)">${sub}</span></div><button class="vip" data-go="tab:vip">${ic('lock',16)} VIP</button><span>BYD DiLink</span></div>`}
-function carNav(){const m=S.skin==='matrix';return `<nav class="cnav">${[['tab:live','tv','TV LIVE VIP',S.tab==='live'&&!m],['skin:matrix','grid','4 شاشات',m&&S.tab==='live'],['tab:more','gear','الإعدادات',S.tab==='more']].map(t=>`<button data-go="${t[0]}" aria-pressed="${t[3]}">${ic(t[1])}${t[2]}</button>`).join('')}</nav>`}
+function carNav(){const m=S.skin==='matrix';return `<nav class="cnav">${[['tab:live','tv','TV LIVE VIP',S.tab==='live'&&!m],['tab:vip','lock','VIP',S.tab==='vip'],['skin:matrix','grid','4 شاشات',m&&S.tab==='live'],['tab:more','gear','الإعدادات',S.tab==='more']].map(t=>`<button data-go="${t[0]}" aria-pressed="${t[3]}">${ic(t[1])}${t[2]}</button>`).join('')}</nav>`}
 function car(){
  const c=cur();let body;
  if(S.tab==='live')body=`<div class="grid3">
@@ -655,6 +657,7 @@ async function diag(){
  let verdict;
  if(navigator.onLine===false){verdict='المشكلة في اتصالك بالإنترنت. اتصل بالشبكة وحاول مرة أخرى.';setNet('warn')}
  else if(!net.ok&&!good){verdict='الإنترنت ضعيف أو محجوب. جرّب شبكة أخرى أو VPN.';setNet('warn')}
+ else if(!good&&c.g==='user'&&res.length&&res.every(p=>p.code===200&&p.note)){verdict='هذا الرابط صفحة موقع وليس بثاً تلفزيونياً، لذلك لن يعمل. احذف القناة من قائمتك أو ضع رابط بث صحيح (ينتهي غالباً بـ m3u8).';setNet('err')}
  else if(!good){verdict='جميع سيرفرات هذه القناة متوقفة. أرسل التقرير لإصلاحها، وجرّب قناة أخرى.';setNet('err')}
  else if(ERRS.length&&!(v&&v.readyState>=2)){const e=ERRS[ERRS.length-1].err||'';verdict=/\b(403|401)\b/.test(e)?'السيرفر موجود لكنه رفض تشغيل البث لجهازك (403). غالباً القناة محجوبة في منطقتك أو على شبكتك؛ جرّب شبكة أخرى أو VPN، والتطبيق سيعيد المحاولة تلقائياً.':'السيرفر يستجيب لكن البث لم يشتغل. أرسل التقرير لإصلاحها، وجرّب سيرفراً آخر.';setNet('warn')}
  else {verdict=good<sv.length?'القناة تعمل على '+good+' من '+sv.length+' سيرفر. إذا لم تعمل، بدّل السيرفر من ملء الشاشة.':'كل شيء يعمل بشكل سليم.';setNet('ok')}
