@@ -111,6 +111,13 @@ html.rot #rotBtn{left:auto;top:auto;transform:none;right:8px;bottom:8px;opacity:
 .cmsg{position:absolute;inset:40% 0 auto;margin:0;text-align:center;color:#ddd;font-size:11px}
 .m4 .cell:fullscreen{border:0;border-radius:0;aspect-ratio:auto}.m4 .cell:fullscreen video{object-fit:contain}.m4 .cell:fullscreen .ctop{font-size:16px;padding:14px}
 .wrap .m4.big .cell:not(:first-child) .snd{font-size:0}.wrap .m4.big .cell:not(:first-child) .cmsg{top:30%;font-size:10px}
+.wrap .m4 .player.cellp{position:relative;top:auto;z-index:auto;margin:0;aspect-ratio:16/9;grid-column:span 3;grid-row:auto;border:2px solid var(--line);border-radius:12px;box-shadow:none;cursor:pointer}
+.wrap .m4.big .player.cellp:first-child{grid-column:span 6}.wrap .m4.big .player.cellp:not(:first-child){grid-column:span 2}
+.wrap .m4 .player.cellp.au{border-color:var(--acc)}
+.cellp .bar{zoom:calc(var(--z-bar,1) * .6);inset-inline:4px;bottom:4px}
+.cellp .tag{zoom:.7}.cellp .msg{font-size:11px;padding:6px}
+.m4.big .cellp:not(:first-child) .bar .bt,.m4.big .cellp:not(:first-child) .bar .lg{display:none}
+.ft .srv.qv{width:auto;height:32px;border-radius:12px;padding:0 10px;font-size:12px;white-space:nowrap}
 .mxm{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .mxm button{padding:7px 14px;min-height:38px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);font-size:14px;font-weight:600}
 .mxm button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
@@ -286,11 +293,12 @@ const favDef=CH.filter(c=>['Al Iraqia','Al Iraqia News','Al Sumaria','Al Sharqiy
 const S={skin:'green',tab:'live',g:'fav',cur:favDef[0]||0,fav:new Set(favDef),audio:0,mx:'2x2',rc:'Iraq',rcur:-1,v:2};
 try{const o=JSON.parse(localStorage.getItem('tvlv_ui')||'{}');if(o.v===2){Object.assign(S,o);S.fav=new Set(o.fav||[])}else if(o.skin){S.skin=o.skin;S.rot=o.rot}}catch(e){}
 const chipKeys=['fav',...Object.keys(CATS).filter(k=>k!=='user'),'user'];
-if(!chipKeys.includes(S.g))S.g='fav';if(!['live','more','multi'].includes(S.tab))S.tab='live';
+if(!chipKeys.includes(S.g))S.g='fav';if(S.tab==='multi'){S.tab='live';S.multi=true}if(!['live','more'].includes(S.tab))S.tab='live';
 const save=()=>{try{localStorage.setItem('tvlv_ui',JSON.stringify({...S,fav:[...S.fav]}))}catch(e){}};
 const app=document.getElementById('app'),rot=document.getElementById('rot'),navbox=document.getElementById('navbox');
 const byG=g=>g==='fav'?CH.filter(c=>S.fav.has(c.id)):CH.filter(c=>c.g===g);
-const cur=()=>CH.find(c=>c.id===S.cur)||CH[0];
+const cur=()=>(S.multi&&S.tab==='live'?CH.find(c=>c.id===(S.mxc||[])[S.audio||0]):null)||CH.find(c=>c.id===S.cur)||CH[0];
+const setCur=id=>{if(S.multi&&S.tab==='live'){const a=mxIds();a[S.audio||0]=id;S.mxc=a}else S.cur=id};
 const abbr=n=>esc(String(n).replace(/\b(HD|4K|TV)\b/gi,'').trim().split(/\s+/).slice(0,2).map(w=>w.slice(0,3)).join(' '));
 const logo=c=>`<span class="lg" style="background:${esc(c.col)}">${abbr(c.n)}${c.logo?`<img src="${esc(c.logo)}" alt="" loading="lazy" onerror="this.remove()">`:''}</span>`;
 const sig=()=>`<span class="sig"><i style="height:5px"></i><i style="height:9px"></i><i style="height:13px"></i><i style="height:16px"></i></span>`;
@@ -301,6 +309,14 @@ const gic=g=>g==='fav'?'star':CATS[g][1];
 const player=(cls='')=>{const c=cur();return `<div class="player ${cls}"><video id="vid" playsinline></video><span class="tag live">● مباشر</span><span class="tag q">${esc(c.q)}</span>
 <div class="bar">${logo(c)}<div class="bt"><h3>${esc(c.n)}</h3><p>${esc(c.d)}</p></div><button class="ib" data-act="pp" aria-label="تشغيل/إيقاف">${ic('pause')}</button><button class="ib" data-act="mute" aria-label="الصوت">${ic('vol')}</button><button class="ib" data-act="fs" aria-label="ملء الشاشة">${ic('full')}</button></div>
 <div class="msg" id="msg"></div><div class="fso" id="fso">${fso(c)}</div></div>`};
+const cellT=(c,i)=>{const act=i===(S.audio||0);return `<div class="player cellp${act?' au':''}" data-slot="${i}"><video${act?' id="vid"':''} playsinline${act?'':' muted'}></video><span class="tag live">● مباشر</span><span class="tag q">${act?'🔊':'🔇'}</span>
+<div class="bar">${logo(c)}<div class="bt"><h3>${esc(c.n)}</h3><p>${esc(c.d)}</p></div><button class="ib" data-act="pp" aria-label="تشغيل/إيقاف">${ic('pause')}</button><button class="ib" data-act="mute" aria-label="الصوت">${ic('vol')}</button><button class="ib" data-act="fs" aria-label="ملء الشاشة">${ic('full')}</button></div>
+<div class="msg"${act?' id="msg"':''}></div><div class="fso"${act?' id="fso"':''}>${act?fso(c):''}</div></div>`};
+const grid4=()=>{const ids=mxIds();return `<div class="m4 ${S.mx==='big'?'big':''}">${ids.map((id,i)=>cellT(CH.find(x=>x.id===id),i)).join('')}</div>
+ <div class="mxm">${[['2x2','2×2'],['big','رئيسي + 3']].map(m=>`<button data-mx="${m[0]}" aria-pressed="${S.mx===m[0]}">${m[1]}</button>`).join('')}<button data-act="mxfill">املأ من «${gname(S.g)}»</button><button data-act="single">شاشة وحدة</button></div>`};
+function activateSlot(i){if(i===(S.audio||0))return;S.audio=i;save();const cells=[...document.querySelectorAll('.m4 .cellp')];
+ cells.forEach((el,j)=>{const on=j===i,v=el.querySelector('video');el.classList.toggle('au',on);v.muted=!on;v.id=on?'vid':'';const m=el.querySelector('.msg');m.id=on?'msg':'';const f=el.querySelector('.fso');f.id=on?'fso':'';if(!on)f.innerHTML='';const q=el.querySelector('.tag.q');if(q)q.textContent=on?'🔊':'🔇'});
+ hls=cellH[i]||null;refreshFso()}
 const chips=()=>`<div class="chips">${chipKeys.map(k=>`<button data-g="${k}" aria-pressed="${S.g===k}">${gname(k)} <small>${byG(k).length}</small></button>`).join('')}</div>`;
 
 function radio(){
@@ -314,16 +330,15 @@ function radio(){
 function phone(){
  let body='';
  if(S.tab==='live'){
-  body=`${player()}${chips()}
-  ${S.g==='fav'?`<div class="tiles">${[['tv','الأخبار','g:NEWS'],['home','قنوات العراق','g:IRAQ'],['star','الأطفال','g:KIDS'],['ball','الرياضة','g:SPORTS']].map(t=>`<button data-go="${t[2]}">${ic(t[0],28)}<span>${t[1]}</span></button>`).join('')}</div>`:''}
+  body=`${S.multi?grid4():player()}${chips()}
+  ${S.g==='fav'&&!S.multi?`<div class="tiles">${[['tv','الأخبار','g:NEWS'],['home','قنوات العراق','g:IRAQ'],['star','الأطفال','g:KIDS'],['ball','الرياضة','g:SPORTS']].map(t=>`<button data-go="${t[2]}">${ic(t[0],28)}<span>${t[1]}</span></button>`).join('')}</div>`:''}
   <input class="srch" id="srch" type="search" placeholder="ابحث بين ${CH.length} قناة…" aria-label="بحث"><div class="sec"><h2 id="lsth">${gname(S.g)}</h2><a data-go="g:fav">المفضلة</a></div><div id="lst">${list(S.g)}</div>`;
- }else if(S.tab==='multi')body=multi();
- else if(S.tab==='radio')body=radio();
+ } else if(S.tab==='radio')body=radio();
  else body=settings();
- const nv=[['tab:live','tv','مباشر',S.tab==='live'&&S.g!=='user'&&S.g!=='SPORTS'],['g:user','menu','قائمتي',S.tab==='live'&&S.g==='user'],['tab:multi','grid','4 شاشات',S.tab==='multi'],['g:SPORTS','ball','الرياضة',S.tab==='live'&&S.g==='SPORTS'],['tab:more','gear','المزيد',S.tab==='more']];
+ const nv=[['tab:live','tv','مباشر',S.tab==='live'&&!S.multi&&S.g!=='user'&&S.g!=='SPORTS'],['g:user','menu','قائمتي',S.tab==='live'&&!S.multi&&S.g==='user'],['act:multi','grid','4 شاشات',S.tab==='live'&&!!S.multi],['g:SPORTS','ball','الرياضة',S.tab==='live'&&!S.multi&&S.g==='SPORTS'],['tab:more','gear','المزيد',S.tab==='more']];
  return `<div class="wrap"><header class="hd"><div class="logo"><span class="ib">${ic('tv',38)}</span><div><b>TV LIVE VIP</b><small>تلفزيون مباشر</small></div></div><button class="dot ${NET}" data-act="diag" aria-label="حالة البث، اضغط لكشف المشاكل" title="كشف المشاكل"><i></i></button><span class="vip">${ic('lock',16)} VIP</span><button class="ib" data-go="tab:more" aria-label="الإعدادات">${ic('gear')}</button></header>
  ${body}</div>
- <nav class="nav">${nv.map(t=>`<button data-go="${t[0]}" aria-pressed="${t[3]}">${ic(t[1])}${t[2]}</button>`).join('')}</nav>`;
+ <nav class="nav">${nv.map(t=>`<button ${t[0].startsWith('act:')?'data-act="'+t[0].slice(4)+'"':'data-go="'+t[0]+'"'} aria-pressed="${t[3]}">${ic(t[1])}${t[2]}</button>`).join('')}</nav>`;
 }
 function top(title,sub){return `<div class="top"><span>${new Date().toLocaleTimeString('ar-IQ',{hour:'2-digit',minute:'2-digit'})}</span><div class="mid"><b>${title}</b><span style="color:var(--mute)">${sub}</span></div><span class="vip">${ic('lock',16)} VIP</span><span>BYD DiLink</span></div>`}
 function carNav(){const m=S.skin==='matrix';return `<nav class="cnav">${[['tab:live','tv','TV LIVE VIP',S.tab==='live'&&!m],['skin:matrix','grid','4 شاشات',m&&S.tab==='live'],['tab:more','gear','الإعدادات',S.tab==='more']].map(t=>`<button data-go="${t[0]}" aria-pressed="${t[3]}">${ic(t[1])}${t[2]}</button>`).join('')}</nav>`}
@@ -343,7 +358,8 @@ function multi(){const ids=mxIds();
  <p class="note" style="margin:8px 2px 0">اضغط على أي شاشة حتى تسمع صوتها، وبعدها اختار قناة من القائمة حتى تحطها بمكانها.</p>
  ${chips()}<div class="sec"><h2>${gname(S.g)}</h2></div>${list(S.g)}`}
 let cellH=[];
-function stopCells(){cellH.forEach(h=>{try{h&&h.destroy()}catch(e){}});cellH=[]}
+function loadOthers(){const ids=mxIds();document.querySelectorAll('.m4 .cellp').forEach((el,i)=>{if(i===(S.audio||0))return;const v=el.querySelector('video'),m=el.querySelector('.msg'),c=CH.find(x=>x.id===ids[i]);if(!c)return;v.muted=true;const list=srvs(c);let k=0;const one=()=>{cellH[i]=load(v,list[k],()=>{if(k+1<list.length){k++;one()}else{m.textContent='القناة متوقفة';m.classList.add('on')}})};one()})}
+function stopCells(){if(cellH.includes(hls))hls=null;cellH.forEach(h=>{try{h&&h.destroy()}catch(e){}});cellH=[]}
 function loadCells(){stopCells();const ids=mxIds();document.querySelectorAll('.m4 .cell').forEach((el,i)=>{const v=el.querySelector('video'),m=el.querySelector('.cmsg'),c=CH.find(x=>x.id===ids[i]);if(!c)return;v.muted=i!==S.audio;const list=srvs(c);let k=0;
  const one=()=>{const h=load(v,list[k],()=>{if(k+1<list.length){k++;one()}else{m.textContent='القناة متوقفة';}});cellH[i]=h};one()})}
 function matrix(){
@@ -376,7 +392,7 @@ function render(){
  stopCells();
  const h=phone(),k=h.lastIndexOf('<nav class=');
  app.innerHTML=h.slice(0,k);navbox.innerHTML=h.slice(k);
- if(S.tab==='multi'){if(hls){hls.destroy();hls=null}loadCells()}
+ if(S.tab==='live'&&S.multi){hls=null;start();loadOthers()}
  else start();
  save();
 }
@@ -408,7 +424,7 @@ function fso(c){
  <div class="strip">${a.map(x=>`<button class="tile${x.id===c.id?' on':''}" data-fsch="${x.id}"><span class="tl">${abbr(x.n)}${x.logo?`<img src="${esc(x.logo)}" alt="" loading="lazy" onerror="this.remove()">`:''}</span><span class="tn">${esc(x.n)}</span></button>`).join('')}</div>`}
 function markSrv(){document.querySelectorAll('.srv').forEach((b,i)=>b.classList.toggle('on',i===(S.srv||0)))}
 function refreshFso(){const f=document.getElementById('fso');if(!f)return;f.innerHTML=fso(cur());const on=f.querySelector('.tile.on');if(on)on.scrollIntoView({inline:'center',block:'nearest'})}
-function tuneInPlace(id){S.cur=id;S.srv=0;srvManual=false;save();refreshFso();start()}
+function tuneInPlace(id){setCur(id);S.srv=0;srvManual=false;save();refreshFso();start()}
 function start(){
  const v=document.getElementById('vid'),m=document.getElementById('msg');if(!v)return;
  if(hls){hls.destroy();hls=null}
@@ -416,7 +432,7 @@ function start(){
  if(!c.u){m.textContent='لا يوجد رابط بث لهذه القناة بعد — أضفه من «المزيد».';m.classList.add('on');return}
  const list=srvs(c);let i=Math.min(S.srv||0,list.length-1);m.classList.remove('on');
  const fail=()=>{if(hls){try{hls.destroy()}catch(e){}hls=null}if(!srvManual&&i+1<list.length){i++;S.srv=i;markSrv();one();return}setNet('err');if(!BLOCK&&navigator.onLine!==false)autoReport(c);m.textContent=BLOCK?'معاينة Claude تحجب البث الخارجي — يشتغل داخل التطبيق.':(list.length>1?'كل سيرفرات هذي القناة متوقفة حالياً. جرّب قناة ثانية.':'هذي القناة متوقفة حالياً. جرّب قناة ثانية.');m.classList.add('on')};
- const one=()=>{QL=[];renderQ();hls=load(v,list[i],fail)};ERRS.length=0;one();markSrv();
+ const one=()=>{QL=[];renderQ();hls=load(v,list[i],fail);if(S.multi&&S.tab==='live')cellH[S.audio||0]=hls};ERRS.length=0;one();markSrv();
  v.onplaying=()=>setNet('ok');let wt;v.onwaiting=()=>{clearTimeout(wt);wt=setTimeout(()=>{if(v.readyState<3&&NET!=='err')setNet('warn')},8000)};
 }
 function parseM3U(t){const out=[];let meta=null;for(const l of t.split(/\r?\n/).map(s=>s.trim())){if(l.startsWith('#EXTINF')){const n=l.split(',').slice(1).join(',').trim();const g=(l.match(/group-title="([^"]*)"/)||[])[1]||'';meta={n:n||'قناة',d:g||'قائمتي'}}else if(l&&!l.startsWith('#')&&meta){out.push({id:id++,g:'user',n:meta.n,d:meta.d,col:'#'+((out.length*2654435761)>>>8&0xffffff).toString(16).padStart(6,'4'),q:'HD',u:l});meta=null}}return out}
@@ -441,13 +457,14 @@ document.addEventListener('scroll',e=>{const t=e.target;if(t&&t.classList&&t.cla
 document.addEventListener('touchstart',e=>{const p=e.target.closest&&e.target.closest('.player.show');if(p&&fsEl()===p&&e.target.closest('.fso'))peek(p)},{passive:true,capture:true});
 let fsWasPlayer=false;const onFs=()=>{const p=fsEl();if(p){fsWasPlayer=p.classList.contains('player');if(fsWasPlayer){refreshFso();peek(p)}}else{document.querySelectorAll('.player.show').forEach(x=>x.classList.remove('show'));if(fsWasPlayer)render();fsWasPlayer=false}};document.addEventListener('fullscreenchange',onFs);document.addEventListener('webkitfullscreenchange',onFs);
 document.addEventListener('click',e=>{
+ const cp=e.target.closest('.cellp');if(cp&&S.multi&&!fsEl()){activateSlot(+cp.dataset.slot);if(!e.target.closest('button'))return}
  const t=e.target.closest('[data-cfs],[data-fav],[data-go],[data-g],[data-ch],[data-r],[data-rc],[data-act],[data-au],[data-mx]');if(!t)return;
  if(t.dataset.fav){const i=+t.dataset.fav;S.fav.has(i)?S.fav.delete(i):S.fav.add(i);t.classList.toggle('on');save();if(S.g==='fav')render();return}
  if(t.dataset.r){const i=+t.dataset.r;if(i===S.rcur&&!AU.paused)AU.pause();else playR(i);render();return}
  if(t.dataset.rc){S.rc=t.dataset.rc;render();return}
- if(t.dataset.go){const [k,v]=t.dataset.go.split(':');if(k==='skin'){S.skin=v;if(v==='matrix')S.tab='live';}else if(k==='tab'){S.tab=v;S.sub=''}else if(k==='g'){S.g=v;S.tab='live'}render();app.scrollTop=0;return}
+ if(t.dataset.go){const [k,v]=t.dataset.go.split(':');if(k==='skin'){S.skin=v;if(v==='matrix')S.tab='live';}else if(k==='tab'){S.tab=v;S.sub='';if(v==='live')S.multi=false}else if(k==='g'){S.g=v;S.tab='live'}render();app.scrollTop=0;return}
  if(t.dataset.g){S.g=t.dataset.g;render();return}
- if(t.dataset.ch){if(S.tab==='multi'){const ids=mxIds();ids[S.audio]=+t.dataset.ch;S.mxc=ids;save();render();document.querySelector('.m4')?.scrollIntoView({block:'start'});return}S.cur=+t.dataset.ch;render();return}
+ if(t.dataset.ch){if(S.multi&&S.tab==='live'){setCur(+t.dataset.ch);save();render();document.querySelector('.m4')?.scrollIntoView({block:'start'});return}S.cur=+t.dataset.ch;render();return}
  if(t.dataset.au){S.audio=+t.dataset.au;save();document.querySelectorAll('.m4 .cell').forEach((el,i)=>{const on=i===S.audio;el.classList.toggle('au',on);el.querySelector('video').muted=!on;el.querySelector('.snd').innerHTML=on?ic('vol',15)+' صوت':ic('mute',15)+' مكتوم'});return}
  if(t.dataset.cfs!==undefined){const el=document.querySelectorAll('.m4 .cell')[+t.dataset.cfs];if(el){el.click();const rq=el.requestFullscreen||el.webkitRequestFullscreen;if(rq){const r=rq.call(el);r&&r.catch&&r.catch(()=>{})}}return}
  if(t.dataset.mx){S.mx=t.dataset.mx;render();return}
@@ -455,6 +472,8 @@ document.addEventListener('click',e=>{
  if(a==='pp'&&v){v.paused?v.play().catch(()=>{}):v.pause();t.innerHTML=ic(v.paused?'play':'pause')}
  if(a==='mute'&&v)v.muted=!v.muted;
  if(a==='refresh'){fetchCH(true)}
+ if(a==='multi'){S.tab='live';S.multi=true;S.sub='';render();app.scrollTop=0;return}
+ if(a==='single'){S.multi=false;render();return}
  if(a==='mxfill'){S.mxc=byG(S.g).slice(0,4).map(c=>c.id);render();return}
  if(a==='sizes'){S.sub='sizes';render();app.scrollTop=0;return}
  if(a==='subback'){S.sub='';render();app.scrollTop=0;return}
