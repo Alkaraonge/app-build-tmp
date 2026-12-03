@@ -4,7 +4,7 @@
 1. يقرأ data/seed.json (قائمة القنوات والإذاعات الأساسية).
 2. يضيف الأسماء العربية من قاعدة iptv-org.
 3. (اختياري --radio) إذاعات من Radio Browser — للتطبيق الثاني.
-4. يفحص كل رابط، والرابط اللي يفشل مرتين متتاليتين ينشال من القائمة المنشورة.
+4. يفحص كل رابط وكل سيرفر بديل؛ الرابط اللي يفشل مرتين متتاليتين ينشال، والقناة تبقى ما دام عندها سيرفر شغّال.
 5. يكتب data/channels.json اللي التطبيق يقرأه.
 """
 import csv, io, json, re, sys, time, urllib.request, urllib.parse
@@ -97,7 +97,7 @@ def main():
             t.setdefault('ar', names.get(key(t['n'])))
         if '--radio' in sys.argv:
             radio = radio + radio_browser(radio)
-        items = [('tv', t) for t in tv] + [('radio', r) for r in radio]
+        items = [('tv', {'u': u}) for t in tv for u in [t['u'], *t.get('alt', [])]] + [('radio', r) for r in radio]
         with ThreadPoolExecutor(48) as ex:
             res = list(ex.map(lambda it: alive(it[1]['u'], it[0] == 'radio'), items))
         ok_ratio = sum(res) / max(1, len(res))
@@ -108,9 +108,21 @@ def main():
         if ok_ratio < 0.3:
             print('too many failures — network problem? keeping everything this run')
             health = {k: 0 for k in health}
-    keep = lambda x: health.get(norm(x['u']), 0) < 2
+    ok = lambda u: health.get(norm(u), 0) < 2
+    keep = lambda x: ok(x['u'])
+    live_tv = []
+    for t in tv:
+        servers = [u for u in [t['u'], *t.get('alt', [])] if ok(u)]
+        if not servers:
+            continue
+        t = dict(t, u=servers[0])
+        if len(servers) > 1:
+            t['alt'] = servers[1:]
+        else:
+            t.pop('alt', None)
+        live_tv.append(t)
     out = {'updated': datetime.now(timezone.utc).isoformat(timespec='seconds'),
-           'tv': [t for t in tv if keep(t)],
+           'tv': live_tv,
            'radio': [r for r in radio if keep(r)][:400]}
     if not radio:
         out.pop('radio')
