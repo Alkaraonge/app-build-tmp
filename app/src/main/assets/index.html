@@ -406,7 +406,7 @@ let hls;
 const BLOCK=/claude|anthropic/.test(location.hostname)||location.protocol==='blob:';
 function load(v,u,onFail){
  const native=()=>{v.src=u;v.play().catch(()=>{});v.onerror=()=>{ERRS.push({u,err:'Media error '+(v.error?v.error.code:'?')});onFail&&onFail()}};
- if(window.Hls&&Hls.isSupported()&&/\.m3u8|playlist|chunks|\/hls\//i.test(u)&&(window.Android||!v.canPlayType('application/vnd.apple.mpegurl'))){const h=new Hls({manifestLoadingMaxRetry:1});h.loadSource(u);h.attachMedia(v);h.on(Hls.Events.MANIFEST_PARSED,()=>{v.play().catch(()=>{});if(v.id==='vid'){QL=h.levels.map((l,i)=>({i,h:l.height||0,b:l.bitrate||0}));QCUR=-1;renderQ()}});h.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal){ERRS.push({u,err:'HLS '+d.type+': '+d.details+(d.response&&d.response.code?' ('+d.response.code+')':'')});h.destroy();native()}});return h}
+ if(window.Hls&&Hls.isSupported()&&/\.m3u8|playlist|chunks|\/hls\//i.test(u)&&(window.Android||!v.canPlayType('application/vnd.apple.mpegurl'))){const h=new Hls({manifestLoadingMaxRetry:3,manifestLoadingRetryDelay:800,levelLoadingMaxRetry:3,fragLoadingMaxRetry:4});h.loadSource(u);h.attachMedia(v);h.on(Hls.Events.MANIFEST_PARSED,()=>{v.play().catch(()=>{});if(v.id==='vid'){QL=h.levels.map((l,i)=>({i,h:l.height||0,b:l.bitrate||0}));QCUR=-1;renderQ()}});h.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal){ERRS.push({u,err:'HLS '+d.type+': '+d.details+(d.response&&d.response.code?' ('+d.response.code+')':'')});h.destroy();native()}});return h}
  native();}
 let rh;function playR(i){const r=RA[i];S.rcur=i;if(rh){rh.destroy();rh=null}const m=()=>{const el=document.getElementById('rmsg');if(el)el.textContent=BLOCK?'معاينة Claude تحجب البث — يشتغل بعد رفع الموقع أو داخل التطبيق.':'تعذّر تشغيل هذه الإذاعة الآن.'};
  AU.onerror=m;if(window.Hls&&Hls.isSupported()&&/\.m3u8/i.test(r.u)){rh=new Hls();rh.loadSource(r.u);rh.attachMedia(AU);rh.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal)m()})}else AU.src=r.u;AU.play().catch(()=>{});
@@ -553,6 +553,7 @@ async function diag(){
  if(navigator.onLine===false){verdict='المشكلة في اتصالك بالإنترنت. اتصل بالشبكة وحاول مرة أخرى.';setNet('warn')}
  else if(!net.ok&&!good){verdict='الإنترنت ضعيف أو محجوب. جرّب شبكة أخرى أو VPN.';setNet('warn')}
  else if(!good){verdict='جميع سيرفرات هذه القناة متوقفة. أرسل التقرير لإصلاحها، وجرّب قناة أخرى.';setNet('err')}
+ else if(ERRS.length&&!(v&&v.readyState>=2)){const e=ERRS[ERRS.length-1].err||'';verdict=/\b(403|401)\b/.test(e)?'السيرفر موجود لكنه رفض تشغيل البث لجهازك (403). غالباً القناة محجوبة في منطقتك أو على شبكتك؛ جرّب شبكة أخرى أو VPN، والتطبيق سيعيد المحاولة تلقائياً.':'السيرفر يستجيب لكن البث لم يشتغل. أرسل التقرير لإصلاحها، وجرّب سيرفراً آخر.';setNet('warn')}
  else {verdict=good<sv.length?'القناة تعمل على '+good+' من '+sv.length+' سيرفر. إذا لم تعمل، بدّل السيرفر من ملء الشاشة.':'كل شيء يعمل بشكل سليم.';setNet('ok')}
  Sx.textContent=verdict;
  RPT={app_version:appVer(),device:devModel(),channel_id:(twin(c)||c).sid&&/^[a-z0-9-]{1,64}$/.test((twin(c)||c).sid)?(twin(c)||c).sid:'',net:navigator.onLine===false?'offline':'online',feed_ok:!!net.ok,srv_ok:res.slice(0,8).map(p=>p.ok),srv_code:res.slice(0,8).map(p=>p.code||0),srv_ms:res.slice(0,8).map(p=>Math.min(60000,p.ms)),errs:errCodes(),verdict:navigator.onLine===false||(!net.ok&&!good)?'net':!good?'channel':good<sv.length?'partial':'ok',auto:false};

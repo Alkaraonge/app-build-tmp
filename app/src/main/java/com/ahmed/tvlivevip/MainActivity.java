@@ -119,8 +119,15 @@ public class MainActivity extends Activity {
         c.setReadTimeout(20000);
         for (Map.Entry<String, String> h : in.entrySet()) {
             String k = h.getKey();
-            if (k.equalsIgnoreCase("Origin") || k.equalsIgnoreCase("Referer") || k.equalsIgnoreCase("Host")) continue;
+            if (k.equalsIgnoreCase("Origin") || k.equalsIgnoreCase("Referer") || k.equalsIgnoreCase("Host")
+                    || k.equalsIgnoreCase("X-Requested-With") || k.toLowerCase().startsWith("sec-")) continue;
             c.setRequestProperty(k, h.getValue());
+        }
+        // بعض سيرفرات القنوات (MBC/شاهد) ترفض الطلب (403) بدون صفحة مصدر معروفة
+        String host = c.getURL().getHost();
+        if (host.endsWith("edgenextcdn.net") || host.endsWith("mbc.net")) {
+            c.setRequestProperty("Referer", "https://shahid.mbc.net/");
+            c.setRequestProperty("Origin", "https://shahid.mbc.net");
         }
         int code = c.getResponseCode();
         if (code >= 300 && code < 400 && hops < 5) {
