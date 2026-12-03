@@ -404,9 +404,14 @@ function render(){
 }
 let hls;
 const BLOCK=/claude|anthropic/.test(location.hostname)||location.protocol==='blob:';
+function hlsCfg(){const cn=navigator.connection||{};const dl=cn.downlink?cn.downlink*1e6*0.6:0;const slow=/(^|-)2g|3g/.test(cn.effectiveType||'')||cn.saveData;
+ return {startLevel:-1,capLevelToPlayerSize:true,abrEwmaDefaultEstimate:slow?250000:Math.max(400000,Math.min(dl||800000,5000000)),abrBandWidthFactor:0.8,abrBandWidthUpFactor:0.6,
+  maxBufferLength:slow?40:30,maxMaxBufferLength:90,backBufferLength:20,liveSyncDurationCount:4,liveMaxLatencyDurationCount:15,maxBufferHole:1,
+  manifestLoadingTimeOut:15000,manifestLoadingMaxRetry:3,manifestLoadingRetryDelay:800,levelLoadingTimeOut:15000,levelLoadingMaxRetry:4,fragLoadingTimeOut:25000,fragLoadingMaxRetry:6,fragLoadingRetryDelay:700,startFragPrefetch:true}}
+function qTag(h,l){const t=document.querySelector('.player .tag.q');const L=h.levels&&h.levels[l];if(!t||!L)return;const n=L.height?(L.height>=1080?'FHD':L.height>=720?'HD':'SD')+' '+L.height+'p':'';if(n)t.textContent=(QCUR<0?'تلقائي · ':'')+n}
 function load(v,u,onFail){
  const native=()=>{v.src=u;v.play().catch(()=>{});v.onerror=()=>{ERRS.push({u,err:'Media error '+(v.error?v.error.code:'?')});onFail&&onFail()}};
- if(window.Hls&&Hls.isSupported()&&/\.m3u8|playlist|chunks|\/hls\//i.test(u)&&(window.Android||!v.canPlayType('application/vnd.apple.mpegurl'))){const h=new Hls({manifestLoadingMaxRetry:3,manifestLoadingRetryDelay:800,levelLoadingMaxRetry:3,fragLoadingMaxRetry:4});h.loadSource(u);h.attachMedia(v);h.on(Hls.Events.MANIFEST_PARSED,()=>{v.play().catch(()=>{});if(v.id==='vid'){QL=h.levels.map((l,i)=>({i,h:l.height||0,b:l.bitrate||0}));QCUR=-1;renderQ()}});h.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal){ERRS.push({u,err:'HLS '+d.type+': '+d.details+(d.response&&d.response.code?' ('+d.response.code+')':'')});h.destroy();native()}});return h}
+ if(window.Hls&&Hls.isSupported()&&/\.m3u8|playlist|chunks|\/hls\//i.test(u)&&(window.Android||!v.canPlayType('application/vnd.apple.mpegurl'))){const h=new Hls(hlsCfg());let rec=0;h.loadSource(u);h.attachMedia(v);h.on(Hls.Events.MANIFEST_PARSED,()=>{v.play().catch(()=>{});if(v.id==='vid'){QL=h.levels.map((l,i)=>({i,h:l.height||0,b:l.bitrate||0}));QCUR=-1;renderQ()}});h.on(Hls.Events.LEVEL_SWITCHED,(e,d)=>{if(v.id==='vid')qTag(h,d.level)});h.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal&&rec<2&&!(d.response&&/^40[134]$/.test(String(d.response.code)))){rec++;if(d.type===Hls.ErrorTypes.MEDIA_ERROR)h.recoverMediaError();else setTimeout(()=>{try{h.startLoad()}catch(x){}},1500);return}if(d.fatal){ERRS.push({u,err:'HLS '+d.type+': '+d.details+(d.response&&d.response.code?' ('+d.response.code+')':'')});h.destroy();native()}});return h}
  native();}
 let rh;function playR(i){const r=RA[i];S.rcur=i;if(rh){rh.destroy();rh=null}const m=()=>{const el=document.getElementById('rmsg');if(el)el.textContent=BLOCK?'معاينة Claude تحجب البث — يشتغل بعد رفع الموقع أو داخل التطبيق.':'تعذّر تشغيل هذه الإذاعة الآن.'};
  AU.onerror=m;if(window.Hls&&Hls.isSupported()&&/\.m3u8/i.test(r.u)){rh=new Hls();rh.loadSource(r.u);rh.attachMedia(AU);rh.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal)m()})}else AU.src=r.u;AU.play().catch(()=>{});
@@ -418,7 +423,7 @@ function qChips(){const L=QL.filter(l=>l.h>0);if(L.length<2)return '';const seen
  return '<span class="sl">الجودة</span>'+[`<button class="srv qv${QCUR<0?' on':''}" data-q="-1">تلقائي</button>`,...u.map(l=>`<button class="srv qv${QCUR===l.i?' on':''}" data-q="${l.i}">${qName(l.h)} ${l.h}</button>`)].join('')}
 function renderQ(){const f=document.getElementById('fq');if(f)f.innerHTML=qChips()}
 const nk=x=>String(x||'').toLowerCase().replace(/\b(hd|fhd|sd|tv|channel|live)\b/g,'').replace(/[^a-z0-9\u0600-\u06ff]/g,'');
-function twin(c){if(c.g!=='user')return null;const k=nk(c.en||c.n);if(!k)return null;return CH.find(x=>x.g!=='user'&&(nk(x.en)===k||nk(x.n)===k))||null}
+function twin(c){if(c.g!=='user')return null;const k=nk(c.en||c.n);if(!k)return null;const k2=k.replace(/[0-9]+$/,'');return CH.find(x=>x.g!=='user'&&(nk(x.en)===k||nk(x.n)===k))||(k2.length>4?CH.find(x=>x.g!=='user'&&nk(x.en)===k2):null)||null}
 function srvs(c){const own=[c.u,...(c.alt||[])].filter(Boolean);const t=twin(c);return t?[...new Set([...own,t.u,...(t.alt||[])])].filter(Boolean):own}
 let srvManual=false;
 const qlab=u=>{const m=String(u).match(/(2160|1080|720|576|480|360)p?/);return m?({2160:'4K',1080:'FHD',720:'HD',576:'SD',480:'SD',360:'LD'})[m[1]]:''};
@@ -432,13 +437,13 @@ function markSrv(){document.querySelectorAll('.srv').forEach((b,i)=>b.classList.
 function refreshFso(){const f=document.getElementById('fso');if(!f)return;f.innerHTML=fso(cur());const on=f.querySelector('.tile.on');if(on)on.scrollIntoView({inline:'center',block:'nearest'})}
 function tuneInPlace(id){setCur(id);S.srv=0;save();refreshFso();start()}
 /* سلسلة السيرفرات: يجرّب كل سيرفر، وإذا ما اشتغل خلال 14 ثانية أو علّق 15 ثانية ينتقل للي بعده، ويلف القائمة مرتين قبل ما يعلن التوقف */
-function chain(v,list,o){let i=Math.max(0,Math.min(o.from||0,list.length-1)),round=0,h=null,tm=null,st=null,dead=false;
- const clear=()=>{clearTimeout(tm);clearTimeout(st);if(h){try{h.destroy()}catch(e){}h=null}v.onplaying=v.onwaiting=v.onerror=null};
+function chain(v,list,o){let i=Math.max(0,Math.min(o.from||0,list.length-1)),round=0,h=null,tm=null,st=null,dq=null,dead=false;
+ const clear=()=>{clearTimeout(tm);clearTimeout(st);clearTimeout(dq);if(h){try{h.destroy()}catch(e){}h=null}v.onplaying=v.onwaiting=v.onerror=null};
  const next=()=>{if(dead)return;clear();i++;if(i>=list.length){i=0;round++;if(round>=2){o.fail&&o.fail();return}tm=setTimeout(go,2500);return}go()};
  const go=()=>{if(dead)return;o.onTry&&o.onTry(i);h=load(v,list[i],next);o.onH&&o.onH(h);
-  tm=setTimeout(()=>{if(v.readyState<2)next()},14000);
-  v.onplaying=()=>{clearTimeout(tm);clearTimeout(st);round=0;o.ok&&o.ok(i)};
-  v.onwaiting=()=>{clearTimeout(st);o.wait&&o.wait();st=setTimeout(()=>{if(v.readyState<3)next()},15000)}};
+  tm=setTimeout(()=>{if(v.readyState<2)next()},/2g|3g/.test((navigator.connection||{}).effectiveType||'')?22000:15000);
+  v.onplaying=()=>{clearTimeout(tm);clearTimeout(st);clearTimeout(dq);round=0;o.ok&&o.ok(i)};
+  v.onwaiting=()=>{clearTimeout(st);clearTimeout(dq);o.wait&&o.wait();const lv=h&&h.levels?h.levels.length:0;dq=setTimeout(()=>{if(v.readyState<3&&h&&QCUR<0&&h.currentLevel>0){h.nextLevel=0}},4000);st=setTimeout(()=>{if(v.readyState<3)next()},lv>1?25000:18000)}};
  go();return{stop(){dead=true;clear()},get i(){return i}}}
 let pc=null;
 function start(){
