@@ -13,14 +13,6 @@
 "logo": "https://i.imgur.com/uJosqHh.png"
 },
 {
-"cat": "SPORTS",
-"id": "bein-sports-news",
-"n": "beIN SPORTS News",
-"ar": "بي إن سبورت الإخبارية",
-"u": "https://live.kwikmotion.com/beinsportsnewslive/beinsportsnews.smil/playlist.m3u8",
-"logo": "https://i.imgur.com/ZNjQzR5.png"
-},
-{
 "cat": "KURDISTAN",
 "id": "rudaw",
 "n": "Rudaw",
