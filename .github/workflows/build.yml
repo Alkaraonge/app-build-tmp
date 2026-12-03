@@ -2,6 +2,7 @@ name: Build APK
 on:
   push:
     branches: [tv-live-vip]
+    paths-ignore: ['data/**']
   workflow_dispatch:
 permissions:
   contents: write
@@ -14,14 +15,22 @@ jobs:
         with: { distribution: temurin, java-version: '17' }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.7' }
+      - name: Signing key
+        env: { KS: '${{ secrets.KEYSTORE_B64 }}' }
+        run: |
+          if [ -n "$KS" ]; then echo "$KS" | base64 -d > "$RUNNER_TEMP/tv.jks"; echo "KEYSTORE_FILE=$RUNNER_TEMP/tv.jks" >> "$GITHUB_ENV"; echo "signed with release key"; else echo "::warning::KEYSTORE_B64 secret missing — debug signing, in-app updates will not install over older builds"; fi
       - name: Build
+        env:
+          KEYSTORE_PASS: ${{ secrets.KEYSTORE_PASS }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
         run: gradle assembleRelease --no-daemon
       - name: Rename
-        run: cp app/build/outputs/apk/release/app-release.apk TV-LIVE-VIP-v1.3.${{ github.run_number }}.apk
+        run: cp app/build/outputs/apk/release/app-release.apk TV-LIVE-VIP-v1.4.${{ github.run_number }}.apk
       - uses: actions/upload-artifact@v4
         with: { name: TV-LIVE-VIP-apk, path: 'TV-LIVE-VIP-*.apk' }
       - uses: softprops/action-gh-release@v2
         with:
-          tag_name: tv-live-vip-v1.3.${{ github.run_number }}
-          name: TV LIVE VIP v1.3.${{ github.run_number }}
+          tag_name: tv-live-vip-v1.4.${{ github.run_number }}
+          name: TV LIVE VIP v1.4.${{ github.run_number }}
+          body: ${{ github.event.head_commit.message }}
           files: 'TV-LIVE-VIP-*.apk'

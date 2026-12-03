@@ -1,7 +1,13 @@
 package com.ahmed.tvlivevip;
 
 import android.app.Activity;
+import android.content.Intent;
 import android.content.pm.ActivityInfo;
+import android.content.pm.PackageInfo;
+import android.provider.Settings;
+import androidx.core.content.FileProvider;
+import java.io.File;
+import java.io.FileOutputStream;
 import android.content.res.Configuration;
 import android.graphics.Color;
 import android.net.Uri;
@@ -193,7 +199,70 @@ public class MainActivity extends Activity {
         }
 
         @JavascriptInterface
-        public String version() { return "1.0.0"; }
+        public String version() {
+            try { return getPackageManager().getPackageInfo(getPackageName(), 0).versionName; } catch (Exception e) { return ""; }
+        }
+
+        @JavascriptInterface
+        public int versionCode() {
+            try {
+                PackageInfo p = getPackageManager().getPackageInfo(getPackageName(), 0);
+                return Build.VERSION.SDK_INT >= 28 ? (int) p.getLongVersionCode() : p.versionCode;
+            } catch (Exception e) { return 0; }
+        }
+
+        /** ينزّل التحديث ويفتح شاشة التثبيت. التقدّم يوصل للصفحة عبر updProgress(0..100) */
+        @JavascriptInterface
+        public void update(String url) {
+            new Thread(() -> {
+                try {
+                    if (Build.VERSION.SDK_INT >= 26 && !getPackageManager().canRequestPackageInstalls()) {
+                        js("updState('perm')");
+                        runOnUiThread(() -> startActivity(new Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
+                                Uri.parse("package:" + getPackageName()))));
+                        return;
+                    }
+                    File dir = new File(getCacheDir(), "updates");
+                    dir.mkdirs();
+                    File apk = new File(dir, "tvlive-update.apk");
+                    HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
+                    c.setInstanceFollowRedirects(true);
+                    c.setConnectTimeout(15000);
+                    c.setReadTimeout(30000);
+                    int code = c.getResponseCode();
+                    for (int hop = 0; code >= 300 && code < 400 && hop < 5; hop++) {
+                        String loc = c.getHeaderField("Location");
+                        c.disconnect();
+                        c = (HttpURLConnection) new URL(new URL(url), loc).openConnection();
+                        code = c.getResponseCode();
+                    }
+                    long total = c.getContentLength(), done = 0;
+                    int last = -1;
+                    try (InputStream in = c.getInputStream(); FileOutputStream out = new FileOutputStream(apk)) {
+                        byte[] buf = new byte[32768];
+                        int n;
+                        while ((n = in.read(buf)) > 0) {
+                            out.write(buf, 0, n);
+                            done += n;
+                            int p = total > 0 ? (int) (done * 100 / total) : -1;
+                            if (p != last) { last = p; js("updProgress(" + p + ")"); }
+                        }
+                    }
+                    js("updState('install')");
+                    Uri uri = FileProvider.getUriForFile(MainActivity.this, getPackageName() + ".files", apk);
+                    Intent i = new Intent(Intent.ACTION_VIEW);
+                    i.setDataAndType(uri, "application/vnd.android.package-archive");
+                    i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_ACTIVITY_NEW_TASK);
+                    runOnUiThread(() -> startActivity(i));
+                } catch (Exception e) {
+                    js("updState('error')");
+                }
+            }).start();
+        }
+    }
+
+    private void js(String code) {
+        runOnUiThread(() -> { if (web != null) web.evaluateJavascript("window." + code.substring(0, code.indexOf('(')) + "&&" + code, null); });
     }
 
     @Override
