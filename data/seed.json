@@ -7527,7 +7527,10 @@
 "n": "Abu Dhabi Sports 1",
 "u": "https://vo-live.cdb.cdn.orange.com/Content/Channel/AbuDhabiSportsChannel1/HLS/index.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Abu_Dhabi_Sports_logo_2023.svg/1920px-Abu_Dhabi_Sports_logo_2023.svg.png",
-"country": "United Arab Emirates"
+"country": "United Arab Emirates",
+"alt": [
+"https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv_enc/abudhabi_sports_1/abudhabi_sports_1_hls_nd/index.m3u8"
+]
 },
 {
 "cat": "UAE",
@@ -7535,7 +7538,10 @@
 "n": "Abu Dhabi Sports 2",
 "u": "https://vo-live.cdb.cdn.orange.com/Content/Channel/AbuDhabiSportsChannel2/HLS/index.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Abu_Dhabi_Sports_logo_2023.svg/1920px-Abu_Dhabi_Sports_logo_2023.svg.png",
-"country": "United Arab Emirates"
+"country": "United Arab Emirates",
+"alt": [
+"https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv_enc/abudhabi_sports_2/abudhabi_sports_2_hls_nd/index.m3u8"
+]
 },
 {
 "cat": "UAE",
@@ -7551,7 +7557,10 @@
 "n": "Dubai TV",
 "u": "https://dmisxthvll.cdn.mgmlcdn.com/dubaitvht/smil:dubaitv.stream.smil/playlist.m3u8",
 "logo": "https://i.imgur.com/wZMkKF7.png",
-"country": "United Arab Emirates"
+"country": "United Arab Emirates",
+"alt": [
+"https://dmisxthvll.cdn.mgmlcdn.com/dubaitv/smil:dubaitv.stream.smil/playlist.m3u8"
+]
 },
 {
 "cat": "UAE",
@@ -7559,7 +7568,10 @@
 "n": "Dubai One",
 "u": "https://dminnvll.cdn.mangomolo.com/dubaione/smil:dubaione.stream.smil/playlist.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Dubaione-logo.png",
-"country": "United Arab Emirates"
+"country": "United Arab Emirates",
+"alt": [
+"https://dminnvll.cdn.mgmlcdn.com/dubaione/smil:dubaione.stream.smil/playlist.m3u8"
+]
 },
 {
 "cat": "UAE",
@@ -7567,7 +7579,10 @@
 "n": "Dubai Sports 1",
 "u": "https://dmitnthfr.cdn.mgmlcdn.com/dubaisports/smil:dubaisports.stream.smil/chunklist.m3u8",
 "logo": "https://www.lyngsat.com/logo/tv/dd/dubai-sports-ae.png",
-"country": "United Arab Emirates"
+"country": "United Arab Emirates",
+"alt": [
+"https://dmisxthvll.cdn.mgmlcdn.com/dubaisports/smil:dubaisports.stream.smil/playlist.m3u8"
+]
 },
 {
 "cat": "UAE",
@@ -7623,7 +7638,10 @@
 "n": "Sama Dubai",
 "u": "https://dmieigthvll.cdn.mgmlcdn.com/samadubaiht/smil:samadubai.stream.smil/playlist.m3u8",
 "logo": "https://i.imgur.com/bF6I3N1.jpg",
-"country": "United Arab Emirates"
+"country": "United Arab Emirates",
+"alt": [
+"https://dmisxthvll.cdn.mgmlcdn.com/samadubai/smil:samadubai.stream.smil/playlist.m3u8"
+]
 },
 {
 "cat": "NEWS",
@@ -7864,6 +7882,38 @@
 "u": "https://amogonetworx-moconomy-2-us.tcl.wurl.tv/playlist.m3u8",
 "logo": "https://i.imgur.com/GvqbLZB.png",
 "country": "Business"
+},
+{
+"cat": "RELIGIOUS",
+"id": "karbala-main",
+"n": "Karbala TV",
+"u": "https://ktvlive.online/stream/hls/ch2.m3u8",
+"logo": "https://i.imgur.com/lqVwrAF.png",
+"ar": "كربلاء"
+},
+{
+"cat": "SPORTS",
+"id": "alkass-1",
+"n": "Al Kass 1",
+"u": "https://shoof.alkass.net/live/alkass1/master.m3u8",
+"logo": "https://i.imgur.com/8v7F1kL.png",
+"ar": "الكأس 1"
+},
+{
+"cat": "SPORTS",
+"id": "sharjah-sports",
+"n": "Sharjah Sports",
+"u": "https://svs.itworkscdn.net/smc4sportslive/smc4.smil/playlist.m3u8",
+"logo": "https://i.imgur.com/5T6vR3S.png",
+"ar": "الشارقة الرياضية"
+},
+{
+"cat": "KIDS",
+"id": "majid-tv",
+"n": "Majid Kids TV",
+"u": "https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv_enc/majid_tv/majid_tv_hls_nd/index.m3u8",
+"logo": "https://i.imgur.com/9X2wS4T.png",
+"ar": "ماجد للأطفال"
 }
 ]
 }
