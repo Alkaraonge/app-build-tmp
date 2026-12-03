@@ -302,6 +302,26 @@ button.vip{cursor:pointer;font:inherit}
 .nav button{min-width:0;font-size:11px}
 .nav [data-go="tab:vip"]{color:var(--acc)}
 @media (orientation:landscape){.wrap .player:first-of-type{margin-inline:auto}}
+
+/* ===== ثيم «شفق أحمد الزجاجي»: زجاج داكن + ألوان شفق متحركة (خاص بهذا الثيم فقط) ===== */
+[data-skin=aurora]{--bg:#07090f;--bg2:rgba(16,22,36,.78);--card:rgba(16,22,36,.55);--ink:#f3f7ff;--mute:#9fb0cc;--acc:#00f5d4;--acc2:#7b61ff;--line:rgba(255,255,255,.14);--on:#03231d}
+#rot[data-skin=aurora]{isolation:isolate;overflow:hidden;background:#07090f}
+#rot[data-skin=aurora]::before{content:"";position:absolute;inset:-25%;z-index:-2;pointer-events:none;
+ background:radial-gradient(circle at 18% 25%,rgba(0,245,212,.26),transparent 42%),radial-gradient(circle at 82% 20%,rgba(123,97,255,.30),transparent 45%),radial-gradient(circle at 70% 80%,rgba(255,78,205,.22),transparent 45%),radial-gradient(circle at 25% 80%,rgba(0,187,249,.22),transparent 42%);
+ filter:blur(48px);animation:auroraDrift 18s ease-in-out infinite alternate;will-change:transform}
+#rot[data-skin=aurora]::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(7,9,15,.45),rgba(7,9,15,.8))}
+@keyframes auroraDrift{0%{transform:translate3d(-2%,-2%,0) scale(1) rotate(0)}50%{transform:translate3d(3%,2%,0) scale(1.08) rotate(3deg)}100%{transform:translate3d(-3%,3%,0) scale(1.04) rotate(-2deg)}}
+[data-skin=aurora] #app{background:transparent}
+[data-skin=aurora] :is(.box,.ch,.match,.tiles button,.vkpi div,.vopt button,.vpk,.vpt button,.vrow,.vph,.nav){background:var(--card);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);border-color:var(--line);box-shadow:0 10px 30px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.10)}
+[data-skin=aurora] .nav{background:rgba(12,16,28,.62)}
+[data-skin=aurora] :is(.ch,.tiles button,.vpk):active{border-color:rgba(0,245,212,.55);box-shadow:0 0 0 1px rgba(0,245,212,.35),0 12px 30px rgba(0,245,212,.14)}
+[data-skin=aurora] .player{border-color:rgba(0,245,212,.55);box-shadow:0 0 0 1px rgba(123,97,255,.35),0 14px 40px rgba(0,0,0,.5),0 0 28px rgba(0,245,212,.12)}
+[data-skin=aurora] :is(.vbtn:not(.ghost),.btn.g,.vpt button[aria-pressed=true]){background:linear-gradient(120deg,#00f5d4,#7b61ff 60%,#ff4ecd);background-size:200% 200%;color:#fff;border-color:transparent;text-shadow:0 1px 2px rgba(0,0,0,.35);animation:auroraBtn 9s ease infinite}
+@keyframes auroraBtn{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+[data-skin=aurora] :is(input,select,textarea){background:rgba(10,14,24,.72);color:var(--ink);border-color:var(--line)}
+[data-skin=aurora] :is(input,select,textarea):focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px rgba(0,245,212,.18)}
+[data-skin=aurora] ::-webkit-scrollbar{width:8px;height:8px}[data-skin=aurora] ::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#00f5d4,#7b61ff);border-radius:999px}
+@media (prefers-reduced-motion:reduce){#rot[data-skin=aurora]::before,[data-skin=aurora] .vbtn,[data-skin=aurora] .btn.g{animation:none}}
 </style>
 <script src="hls.min.js"></script>
 </head>
@@ -324,7 +344,8 @@ const SKINS=[
  {id:'gold',n:'الأسود الذهبي',c:'#d9b25f',l:'phone'},
  {id:'cream',n:'الكريمي الفاتح',c:'#f7f2ea',l:'phone'},
  {id:'teal',n:'الفيروزي',c:'#7fd8c3',l:'phone'},
- {id:'copper',n:'النحاسي',c:'#e8a98a',l:'phone'}];
+ {id:'copper',n:'النحاسي',c:'#e8a98a',l:'phone'},
+ {id:'aurora',n:'شفق أحمد الزجاجي',c:'#7b61ff',l:'phone'}];
 
 const CATS={IRAQ:['قنوات العراق','home'],KURDISTAN:['كردستان','home'],NEWS:['الأخبار','tv'],SPORTS:['الرياضة','ball'],KIDS:['الأطفال','star'],RELIGIOUS:['الدينية','star'],VARIETY:['منوعات وأفلام','film'],SAUDI:['السعودية','sat'],UAE:['الإمارات','sat'],KUWAIT:['الكويت','sat'],QATAR:['قطر','sat'],BAHRAIN:['البحرين','sat'],OMAN:['عُمان','sat'],JORDAN:['الأردن','sat'],LEBANON:['لبنان','sat'],SYRIA:['سوريا','sat'],PALESTINE:['فلسطين','sat'],EGYPT:['مصر','sat'],MAGHREB:['المغرب العربي','sat'],YEMEN:['اليمن','sat'],SUDAN:['السودان','sat'],WNEWS:['أخبار عالمية','tv'],TURKEY:['تركيا','sat'],IRAN:['إيران','sat'],EUROPE:['أوروبا','sat'],AMERICAS:['الأمريكتين','sat'],ASIA:['آسيا','sat'],AFRICA:['أفريقيا','sat'],user:['قائمتي (M3U)','menu']};
 const RC={'Iraq':'العراق','Syria':'سوريا','Türkiye':'تركيا','Oman':'عُمان','Saudi Arabia':'السعودية','UAE':'الإمارات','Egypt':'مصر','Jordan':'الأردن','Lebanon':'لبنان','France':'فرنسا','Qatar':'قطر','United Kingdom':'بريطانيا','Switzerland':'سويسرا','Germany':'ألمانيا','Kuwait':'الكويت'};
@@ -338,7 +359,7 @@ const RA=DATA.radio.map((r,i)=>({id:i,n:r.n,u:r.u,c:r.country,l:lang(r.lang),col
 const RCS=[...new Set(RA.map(r=>r.c))];
 const favDef=CH.filter(c=>['Al Iraqia','Al Iraqia News','Al Sumaria','Al Sharqiya','Dijlah TV','Al Iraqia Sport'].includes(c.n)).map(c=>c.id);
 
-const S={skin:'green',tab:'live',g:'fav',cur:favDef[0]||0,fav:new Set(favDef),audio:0,mx:'2x2',rc:'Iraq',rcur:-1,v:2};
+const S={skin:'aurora',tab:'live',g:'fav',cur:favDef[0]||0,fav:new Set(favDef),audio:0,mx:'2x2',rc:'Iraq',rcur:-1,v:2};
 try{const o=JSON.parse(localStorage.getItem('tvlv_ui')||'{}');if(o.v===2){Object.assign(S,o);S.fav=new Set(o.fav||[])}else if(o.skin){S.skin=o.skin;S.rot=o.rot}}catch(e){}
 const chipKeys=['fav',...Object.keys(CATS).filter(k=>k!=='user'),'user'];
 if(!chipKeys.includes(S.g))S.g='fav';if(S.tab==='multi'){S.tab='live';S.multi=true}if(!['live','more','vip'].includes(S.tab))S.tab='live';
