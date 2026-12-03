@@ -106,7 +106,9 @@ public class MainActivity extends Activity {
 
         @Override
         public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest req) {
-            return !HOST.equals(req.getUrl().getHost());
+            if (HOST.equals(req.getUrl().getHost())) return false;
+            openExternal(req.getUrl().toString());
+            return true;
         }
     }
 
@@ -203,6 +205,10 @@ public class MainActivity extends Activity {
             try { return getPackageManager().getPackageInfo(getPackageName(), 0).versionName; } catch (Exception e) { return ""; }
         }
 
+        /** يفتح رابط خارجي (صفحة إرسال التقرير، واتساب…) بالمتصفح أو التطبيق المناسب */
+        @JavascriptInterface
+        public void open(String url) { runOnUiThread(() -> openExternal(url)); }
+
         @JavascriptInterface
         public int versionCode() {
             try {
@@ -259,6 +265,12 @@ public class MainActivity extends Activity {
                 }
             }).start();
         }
+    }
+
+    private void openExternal(String url) {
+        try {
+            startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+        } catch (Exception ignored) { }
     }
 
     private void js(String code) {
