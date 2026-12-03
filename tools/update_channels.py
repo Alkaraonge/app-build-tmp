@@ -205,8 +205,12 @@ def main():
     for t in tv:
         servers = [u for u in [t['u'], *t.get('alt', [])] if ok(u)]
         if not servers:
+            # لا نحذف أي قناة: الفحص من خارج العراق قد يفشل وهي شغالة عندكم.
+            # نبقيها بكل سيرفراتها مع علامة «قد لا تعمل» وتنزل لآخر القسم.
+            live_tv.append(dict(t, st='down'))
             continue
         t = dict(t, u=servers[0])
+        t.pop('st', None)
         if len(servers) > 1:
             t['alt'] = servers[1:]
         else:
@@ -217,7 +221,7 @@ def main():
            'radio': [r for r in radio if keep(r)][:400]}
     if not radio:
         out.pop('radio')
-    out['stats'] = {'tv': len(out['tv']), 'tv_total': len(tv)}
+    out['stats'] = {'tv': len(out['tv']), 'tv_total': len(tv), 'down': sum(1 for t in out['tv'] if t.get('st') == 'down')}
     json.dump(out, open('data/channels.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     json.dump(health, open('data/health.json', 'w', encoding='utf-8'), separators=(',', ':'))
     byid = {t['id']: t for t in tv}
