@@ -59,7 +59,7 @@ html.rot #rotBtn{left:auto;top:auto;transform:none;right:8px;bottom:8px;opacity:
 .dot.warn i{background:#f2c230;box-shadow:0 0 0 4px rgba(242,194,48,.2),0 0 10px rgba(242,194,48,.7)}
 .dot.err i{background:#ef4b4b;box-shadow:0 0 0 4px rgba(239,75,75,.2),0 0 10px rgba(239,75,75,.75);animation:blink 1.4s infinite}
 @keyframes blink{50%{opacity:.35}}
-.wrap>.player,.wrap .player:first-of-type{position:sticky;top:0;z-index:6;margin-inline:-12px;aspect-ratio:16/9;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.wrap>.player,.wrap .player:first-of-type{position:sticky;top:0;z-index:6;margin-inline:-12px;aspect-ratio:calc(1.7778 / var(--z-player,1));box-shadow:0 10px 24px rgba(0,0,0,.35)}
 .car .player{position:sticky;top:0;z-index:6}
 #dg{position:fixed;inset:0;z-index:55;display:grid;place-items:end center;background:rgba(0,0,0,.55)}
 #dg[hidden]{display:none}
@@ -91,27 +91,35 @@ html.rot #rotBtn{left:auto;top:auto;transform:none;right:8px;bottom:8px;opacity:
 .player:fullscreen video{object-fit:contain;background:#000}.player:-webkit-full-screen video{object-fit:contain;background:#000}
 .player:fullscreen .bar{inset-inline:max(16px,env(safe-area-inset-left));bottom:max(16px,env(safe-area-inset-bottom));max-width:620px;margin-inline:auto}
 .player:fullscreen:not(.show) .bar,.player:fullscreen:not(.show) .tag,.player:-webkit-full-screen:not(.show) .bar,.player:-webkit-full-screen:not(.show) .tag{opacity:0;pointer-events:none}
+.wrap,.car{zoom:var(--z-all,1)}
+.hd{zoom:var(--z-hd,1)}.chips{zoom:var(--z-chips,1)}.tiles{zoom:var(--z-tiles,1)}.list{zoom:var(--z-list,1)}.srch{zoom:var(--z-srch,1)}
+.bar{zoom:var(--z-bar,1)}.nav,.cnav{zoom:var(--z-nav,1)}.side{zoom:var(--z-side,1)}.set{zoom:var(--z-set,1)}
+.fc{zoom:var(--z-fc,1)}.ft{zoom:var(--z-ft,1)}.strip{zoom:var(--z-strip,1)}
+.zs{display:grid;gap:4px}.zr{display:grid;grid-template-columns:minmax(0,1fr) 52px;align-items:center;gap:4px 12px;padding:6px 0;border-bottom:1px solid var(--line)}
+.zr label{font-size:15px;font-weight:600}.zr output{font-size:14px;color:var(--acc);text-align:end;font-variant-numeric:tabular-nums}
+.zr input{grid-column:1/-1;width:100%;accent-color:var(--acc);height:28px}
+.qv{border-radius:12px;width:auto;padding:0 10px;font-size:13px}
 .fso{display:none}
 .player:fullscreen .tag,.player:-webkit-full-screen .tag{display:none}
 .player:fullscreen .bar,.player:-webkit-full-screen .bar{display:none}
 .player:fullscreen .fso,.player:-webkit-full-screen .fso{display:flex;flex-direction:column;justify-content:space-between;position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .25s;background:linear-gradient(rgba(0,0,0,.6),transparent 22%,transparent 55%,rgba(0,0,0,.8));color:#fff}
 .player:fullscreen.show .fso,.player:-webkit-full-screen.show .fso{opacity:1;pointer-events:auto}
 .ft{display:flex;align-items:center;gap:12px;padding:max(14px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) 0 max(18px,env(safe-area-inset-left))}
-.srvs{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.sl{font-size:14px;font-weight:700;margin-inline-end:2px}
-.srv{position:relative;width:46px;height:46px;border-radius:50%;border:2.5px solid rgba(255,255,255,.75);background:rgba(0,0,0,.3);color:#fff;font-size:18px;font-weight:700}
+.srvs{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.sl{font-size:12.5px;font-weight:700;margin-inline-end:2px}
+.srv{position:relative;width:38px;height:38px;border-radius:50%;border:2px solid rgba(255,255,255,.75);background:rgba(0,0,0,.3);color:#fff;font-size:15px;font-weight:700}
 .srv small{position:absolute;top:3px;left:0;right:0;font-size:9px;font-weight:600;line-height:1}
 .srv.on{border-color:var(--acc);box-shadow:0 0 0 2px color-mix(in srgb,var(--acc) 45%,transparent)}
-.fname{margin-inline-start:auto;font-size:17px;text-shadow:0 1px 4px #000;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40%}
+.fname{margin-inline-start:auto;font-size:15px;text-shadow:0 1px 4px #000;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40%}
 .fx{width:44px;height:44px;display:grid;place-items:center;color:#fff;border-radius:50%;background:rgba(0,0,0,.3)}
 .fc{display:flex;justify-content:center;align-items:center;gap:clamp(14px,4vw,34px)}
-.fc button{width:58px;height:58px;display:grid;place-items:center;color:#fff;border-radius:50%;background:rgba(0,0,0,.28)}.fc svg{width:30px;height:30px}
+.fc button{width:46px;height:46px;display:grid;place-items:center;color:#fff;border-radius:50%;background:rgba(0,0,0,.28)}.fc svg{width:23px;height:23px}
 .strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;padding:10px max(16px,env(safe-area-inset-left)) max(14px,env(safe-area-inset-bottom));background:rgba(0,0,0,.5);scrollbar-width:none}
 .strip::-webkit-scrollbar{display:none}
-.tile{flex:0 0 clamp(96px,14vw,136px);scroll-snap-align:center;display:grid;justify-items:center;gap:6px;padding:8px 6px;border-radius:14px;color:#fff}
+.tile{flex:0 0 clamp(80px,11vw,108px);scroll-snap-align:center;display:grid;justify-items:center;gap:6px;padding:8px 6px;border-radius:14px;color:#fff}
 .tile.on{background:color-mix(in srgb,var(--acc) 75%,transparent);color:#151515}
-.tl{position:relative;width:clamp(64px,9vw,92px);aspect-ratio:1;border-radius:16px;background:#fff;color:#333;display:grid;place-items:center;font-weight:800;font-size:15px;overflow:hidden}
+.tl{position:relative;width:clamp(52px,7vw,72px);aspect-ratio:1;border-radius:16px;background:#fff;color:#333;display:grid;place-items:center;font-weight:800;font-size:15px;overflow:hidden}
 .tl img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:8px;background:#fff}
-.tn{font-size:clamp(13px,1.6vw,16px);font-weight:600;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tn{font-size:clamp(11.5px,1.3vw,14px);font-weight:600;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .player:fullscreen{cursor:none}.player:fullscreen.show{cursor:auto}
 .bar .t{display:flex;align-items:center;gap:10px}
 .ctl{display:flex;align-items:center;gap:6px;margin-top:6px}
@@ -194,7 +202,7 @@ html.rot #rotBtn{left:auto;top:auto;transform:none;right:8px;bottom:8px;opacity:
 .panel .two button[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
 @container (max-width:900px){.mx{grid-template-columns:minmax(0,1fr)}}
 @container (max-width:520px){.m4{grid-template-columns:minmax(0,1fr)}.m4.big .cell:first-child{grid-row:auto}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.top .mid{min-width:0;flex-basis:100%;order:-1}.logo b{font-size:20px}.vip{font-size:12px;padding:4px 8px}}
-@container (min-width:820px){.wrap{max-width:1100px}.wrap .list{grid-template-columns:repeat(2,minmax(0,1fr))}.wrap .player{aspect-ratio:21/9}.wrap .tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@container (min-width:820px){.wrap{max-width:1100px}.wrap .list{grid-template-columns:repeat(2,minmax(0,1fr))}.wrap .player{aspect-ratio:calc(2.3333 / var(--z-player,1))}.wrap .tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @container (min-width:1400px){.wrap{max-width:1360px}.wrap .list{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .car .list{max-height:none}@container (min-width:1001px){.car .list{max-height:62vh}}
 
@@ -324,6 +332,7 @@ function matrix(){
 const sw=s=>`<button data-go="skin:${s.id}" aria-pressed="${s.id===S.skin}"><i style="background:${s.c}"></i>${s.n}</button>`;
 function settings(){
  return `<div class="sec"><h2>المزيد والإعدادات</h2></div><div class="set">
+ ${zBox()}
  <div class="box"><h3>كشف المشاكل</h3><p>يفحص الإنترنت والقناة الحالية وسيرفراتها، ويرسل التقرير للمطوّر حتى يصلّحها.</p><div class="row"><button class="btn" data-act="diag">افحص الآن</button></div></div>
  <div class="box"><h3>تحديث التطبيق</h3><p id="vinfo">${window.Android&&Android.version?'النسخة الحالية '+esc(Android.version()):'التحديث يشتغل داخل التطبيق.'}</p><div class="row"><button class="btn" data-act="upd">تحقق من التحديث</button></div></div>
  <div class="box"><h3>تغيير الثيم</h3><p>ثيمات الهاتف</p><div class="skins">${SKINS.filter(s=>s.l==='phone').map(sw).join('')}</div><p style="margin-top:12px">ثيمات السيارة</p><div class="skins">${SKINS.filter(s=>s.l!=='phone').map(sw).join('')}</div></div>
@@ -348,19 +357,24 @@ let hls;
 const BLOCK=/claude|anthropic/.test(location.hostname)||location.protocol==='blob:';
 function load(v,u,onFail){
  const native=()=>{v.src=u;v.play().catch(()=>{});v.onerror=()=>{ERRS.push({u,err:'Media error '+(v.error?v.error.code:'?')});onFail&&onFail()}};
- if(window.Hls&&Hls.isSupported()&&/\.m3u8|playlist|chunks|\/hls\//i.test(u)&&(window.Android||!v.canPlayType('application/vnd.apple.mpegurl'))){const h=new Hls({manifestLoadingMaxRetry:1});h.loadSource(u);h.attachMedia(v);h.on(Hls.Events.MANIFEST_PARSED,()=>v.play().catch(()=>{}));h.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal){ERRS.push({u,err:'HLS '+d.type+': '+d.details+(d.response&&d.response.code?' ('+d.response.code+')':'')});h.destroy();native()}});return h}
+ if(window.Hls&&Hls.isSupported()&&/\.m3u8|playlist|chunks|\/hls\//i.test(u)&&(window.Android||!v.canPlayType('application/vnd.apple.mpegurl'))){const h=new Hls({manifestLoadingMaxRetry:1});h.loadSource(u);h.attachMedia(v);h.on(Hls.Events.MANIFEST_PARSED,()=>{v.play().catch(()=>{});if(v.id==='vid'){QL=h.levels.map((l,i)=>({i,h:l.height||0,b:l.bitrate||0}));QCUR=-1;renderQ()}});h.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal){ERRS.push({u,err:'HLS '+d.type+': '+d.details+(d.response&&d.response.code?' ('+d.response.code+')':'')});h.destroy();native()}});return h}
  native();}
 let rh;function playR(i){const r=RA[i];S.rcur=i;if(rh){rh.destroy();rh=null}const m=()=>{const el=document.getElementById('rmsg');if(el)el.textContent=BLOCK?'معاينة Claude تحجب البث — يشتغل بعد رفع الموقع أو داخل التطبيق.':'تعذّر تشغيل هذه الإذاعة الآن.'};
  AU.onerror=m;if(window.Hls&&Hls.isSupported()&&/\.m3u8/i.test(r.u)){rh=new Hls();rh.loadSource(r.u);rh.attachMedia(AU);rh.on(Hls.Events.ERROR,(e,d)=>{if(d.fatal)m()})}else AU.src=r.u;AU.play().catch(()=>{});
  if('mediaSession' in navigator)try{navigator.mediaSession.metadata=new MediaMetadata({title:r.n,artist:'TV LIVE VIP — راديو'})}catch(e){}}
 AU.onplay=AU.onpause=()=>{if(S.tab==='radio'){const b=document.querySelector('[data-act=rpp]');if(b)b.innerHTML=ic(AU.paused?'play':'pause',30)}};
+let QL=[],QCUR=-1;
+const qName=h=>h>=2000?'4K':h>=1000?'FHD':h>=700?'HD':h>0?'SD':'';
+function qChips(){const L=QL.filter(l=>l.h>0);if(L.length<2)return '';const seen=new Set();const u=L.slice().sort((a,b)=>b.h-a.h).filter(l=>!seen.has(l.h)&&seen.add(l.h));
+ return '<span class="sl">الجودة</span>'+[`<button class="srv qv${QCUR<0?' on':''}" data-q="-1">تلقائي</button>`,...u.map(l=>`<button class="srv qv${QCUR===l.i?' on':''}" data-q="${l.i}">${qName(l.h)} ${l.h}</button>`)].join('')}
+function renderQ(){const f=document.getElementById('fq');if(f)f.innerHTML=qChips()}
 function srvs(c){return [c.u,...(c.alt||[])].filter(Boolean)}
 let srvManual=false;
 const qlab=u=>{const m=String(u).match(/(2160|1080|720|576|480|360)p?/);return m?({2160:'4K',1080:'FHD',720:'HD',576:'SD',480:'SD',360:'LD'})[m[1]]:''};
 function stripList(){const c=cur();let a=S.g==='fav'?byG('fav'):byG(S.g);if(!a.some(x=>x.id===c.id))a=byG(c.g);return a}
 function fso(c){
  const sv=srvs(c),a=stripList();
- return `<div class="ft"><div class="srvs">${sv.length>1?'<span class="sl">السيرفرات</span>'+sv.map((u,i)=>`<button class="srv${i===(S.srv||0)?' on':''}" data-srv="${i}" aria-label="سيرفر ${i+1}"><small>${qlab(u)}</small>${i+1}</button>`).join(''):''}</div><b class="fname">${esc(c.n)}</b><button class="fx" data-fsa="exit" aria-label="خروج من ملء الشاشة">${ic('full')}</button></div>
+ return `<div class="ft"><div class="srvs">${sv.length>1?'<span class="sl">السيرفرات</span>'+sv.map((u,i)=>`<button class="srv${i===(S.srv||0)?' on':''}" data-srv="${i}" aria-label="سيرفر ${i+1}"><small>${qlab(u)}</small>${i+1}</button>`).join(''):''}</div><div class="srvs" id="fq">${qChips()}</div><b class="fname">${esc(c.n)}</b><button class="fx" data-fsa="exit" aria-label="خروج من ملء الشاشة">${ic('full')}</button></div>
  <div class="fc"><button data-fsa="next" aria-label="القناة التالية">${ic('next')}</button><button data-fsa="mute" aria-label="الصوت">${ic('vol')}</button><button data-fsa="pp" aria-label="تشغيل/إيقاف">${ic('pause')}</button><button data-fsa="prev" aria-label="القناة السابقة">${ic('prev')}</button></div>
  <div class="strip">${a.map(x=>`<button class="tile${x.id===c.id?' on':''}" data-fsch="${x.id}"><span class="tl">${abbr(x.n)}${x.logo?`<img src="${esc(x.logo)}" alt="" loading="lazy" onerror="this.remove()">`:''}</span><span class="tn">${esc(x.n)}</span></button>`).join('')}</div>`}
 function markSrv(){document.querySelectorAll('.srv').forEach((b,i)=>b.classList.toggle('on',i===(S.srv||0)))}
@@ -373,7 +387,7 @@ function start(){
  if(!c.u){m.textContent='لا يوجد رابط بث لهذه القناة بعد — أضفه من «المزيد».';m.classList.add('on');return}
  const list=srvs(c);let i=Math.min(S.srv||0,list.length-1);m.classList.remove('on');
  const fail=()=>{if(hls){try{hls.destroy()}catch(e){}hls=null}if(!srvManual&&i+1<list.length){i++;S.srv=i;markSrv();one();return}setNet('err');m.textContent=BLOCK?'معاينة Claude تحجب البث الخارجي — يشتغل داخل التطبيق.':(list.length>1?'كل سيرفرات هذي القناة متوقفة حالياً. جرّب قناة ثانية.':'هذي القناة متوقفة حالياً. جرّب قناة ثانية.');m.classList.add('on')};
- const one=()=>{hls=load(v,list[i],fail)};ERRS.length=0;one();markSrv();
+ const one=()=>{QL=[];renderQ();hls=load(v,list[i],fail)};ERRS.length=0;one();markSrv();
  v.onplaying=()=>setNet('ok');let wt;v.onwaiting=()=>{clearTimeout(wt);wt=setTimeout(()=>{if(v.readyState<3&&NET!=='err')setNet('warn')},8000)};
 }
 function parseM3U(t){const out=[];let meta=null;for(const l of t.split(/\r?\n/).map(s=>s.trim())){if(l.startsWith('#EXTINF')){const n=l.split(',').slice(1).join(',').trim();const g=(l.match(/group-title="([^"]*)"/)||[])[1]||'';meta={n:n||'قناة',d:g||'قائمتي'}}else if(l&&!l.startsWith('#')&&meta){out.push({id:id++,g:'user',n:meta.n,d:meta.d,col:'#'+((out.length*2654435761)>>>8&0xffffff).toString(16).padStart(6,'4'),q:'HD',u:l});meta=null}}return out}
@@ -382,9 +396,10 @@ const persist=()=>{try{localStorage.setItem('tvlv_user',JSON.stringify(CH.filter
 const fsEl=()=>document.fullscreenElement||document.webkitFullscreenElement;
 let peekT;function peek(p){p.classList.add('show');clearTimeout(peekT);peekT=setTimeout(()=>p.classList.remove('show'),5000)}
 document.addEventListener('click',e=>{const pl=e.target.closest('.player');if(!pl||fsEl()!==pl)return;
- const b=e.target.closest('[data-fsch],[data-srv],[data-fsa]');
+ const b=e.target.closest('[data-fsch],[data-srv],[data-fsa],[data-q]');
  if(b){e.stopPropagation();e.preventDefault();const v=document.getElementById('vid');
-  if(b.dataset.fsch)tuneInPlace(+b.dataset.fsch);
+  if(b.dataset.q!==undefined){QCUR=+b.dataset.q;if(hls)hls.currentLevel=QCUR;renderQ()}
+  else if(b.dataset.fsch)tuneInPlace(+b.dataset.fsch);
   else if(b.dataset.srv){S.srv=+b.dataset.srv;srvManual=true;start()}
   else{const k=b.dataset.fsa;if(k==='exit'){(document.exitFullscreen||document.webkitExitFullscreen).call(document);return}
    if(k==='mute'&&v){v.muted=!v.muted;b.innerHTML=ic(v.muted?'mute':'vol')}
@@ -424,6 +439,13 @@ document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.tar
 addEventListener('resize',()=>{if(S.rot)document.documentElement.classList.add('rot')});
 document.getElementById('fileM3u').onchange=async e=>{const f=e.target.files[0];if(!f)return;CH.push(...parseM3U(await f.text()));persist();S.g='user';S.tab='live';render()};
 document.getElementById('fileVid').onchange=e=>{const f=e.target.files[0];if(!f)return;cur().u=URL.createObjectURL(f);S.tab='live';render()};
+const ZG=[['all','حجم التطبيق كله'],['player','ارتفاع شاشة التلفاز'],['hd','الشريط العلوي'],['bar','شريط المشغّل (اسم القناة والأزرار)'],['chips','أزرار الأقسام'],['tiles','مربعات الصفحة الرئيسية'],['srch','مربع البحث'],['list','قائمة القنوات'],['nav','الشريط السفلي'],['side','قائمة الأقسام (السيارة)'],['ft','ملء الشاشة: السيرفرات والجودة'],['fc','ملء الشاشة: أزرار التحكم'],['strip','ملء الشاشة: شريط القنوات'],['set','صفحة الإعدادات']];
+let Z={};try{Z=JSON.parse(localStorage.getItem('tvlv_z')||'{}')}catch(e){}
+function applyZ(){const r=document.getElementById('rot');ZG.forEach(([k])=>r.style.setProperty('--z-'+k,(Z[k]||100)/100))}
+applyZ();
+const zBox=()=>`<div class="box"><h3>الأحجام والتحكم</h3><p>كبّر أو صغّر كل جزء من التطبيق لحاله. التغيير يبيّن فوراً.</p><div class="zs">${ZG.map(([k,n])=>`<div class="zr"><label for="z-${k}">${n}</label><output id="zo-${k}">${Z[k]||100}%</output><input type="range" id="z-${k}" data-z="${k}" min="${k==='player'?70:50}" max="${k==='player'?140:160}" step="5" value="${Z[k]||100}"></div>`).join('')}</div><div class="row"><button class="btn g" data-act="zreset">رجّع الأحجام الأصلية</button></div></div>`;
+document.addEventListener('input',e=>{const k=e.target.dataset&&e.target.dataset.z;if(!k)return;Z[k]=+e.target.value;const o=document.getElementById('zo-'+k);if(o)o.textContent=Z[k]+'%';applyZ();try{localStorage.setItem('tvlv_z',JSON.stringify(Z))}catch(_){}});
+document.addEventListener('click',e=>{if(e.target.closest('[data-act=zreset]')){Z={};try{localStorage.removeItem('tvlv_z')}catch(_){}applyZ();render()}});
 let NET=navigator.onLine===false?'warn':'ok';const ERRS=[];
 function setNet(x){NET=x;document.querySelectorAll('.dot').forEach(d=>{d.classList.remove('ok','warn','err');d.classList.add(x)})}
 addEventListener('offline',()=>setNet('warn'));addEventListener('online',()=>{setNet('ok');start()});
