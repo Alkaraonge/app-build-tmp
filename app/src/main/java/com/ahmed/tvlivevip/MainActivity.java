@@ -91,6 +91,8 @@ public class MainActivity extends Activity {
     }
 
     /** وكيل: يجيب الطلب بنفسه ويضيف CORS. الصور والخطوط تمر مباشرة. */
+    static final java.util.concurrent.ConcurrentHashMap<String, String[]> HDR = new java.util.concurrent.ConcurrentHashMap<>();
+
     private class Client extends WebViewClient {
         /** إذا انهار محرك العرض (نفاد ذاكرة مثلاً) لا نطفّي التطبيق: نسجّل ونعيد فتح الشاشة */
         @Override
@@ -147,6 +149,15 @@ public class MainActivity extends Activity {
         if (host.endsWith("edgenextcdn.net") || host.endsWith("mbc.net")) {
             c.setRequestProperty("Referer", "https://shahid.mbc.net/");
             c.setRequestProperty("Origin", "https://shahid.mbc.net");
+        }
+        // ترويسات خاصة بالقناة (Referer / User-Agent) يحددها ملف القنوات لكل سيرفر
+        String[] hv = HDR.get(host);
+        if (hv != null) {
+            if (hv[0] != null && !hv[0].isEmpty()) c.setRequestProperty("User-Agent", hv[0]);
+            if (hv[1] != null && !hv[1].isEmpty()) {
+                c.setRequestProperty("Referer", hv[1]);
+                try { Uri r = Uri.parse(hv[1]); if (r.getScheme() != null && r.getHost() != null) c.setRequestProperty("Origin", r.getScheme() + "://" + r.getHost()); } catch (Exception ignore) {}
+            }
         }
         int code = c.getResponseCode();
         if (code >= 300 && code < 400 && hops < 5) {
@@ -237,6 +248,16 @@ public class MainActivity extends Activity {
                         ? ActivityInfo.SCREEN_ORIENTATION_SENSOR_PORTRAIT
                         : ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE);
             });
+        }
+
+        /** ترويسات سيرفر: host + User-Agent + Referer (قيم فارغة = افتراضي) */
+        @JavascriptInterface
+        public void setHeaders(String host, String ua, String ref) {
+            if (host == null || host.isEmpty() || host.length() > 200) return;
+            if (ua != null && ua.length() > 300) ua = ua.substring(0, 300);
+            if (ref != null && ref.length() > 300) ref = ref.substring(0, 300);
+            if ((ua == null || ua.isEmpty()) && (ref == null || ref.isEmpty())) HDR.remove(host);
+            else if (HDR.size() < 500) HDR.put(host, new String[]{ua, ref});
         }
 
         /** يرجّع آخر عطل محفوظ (سطرين: الرسالة ثم المكان) ويمسحه */

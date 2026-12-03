@@ -21,8 +21,17 @@ key = lambda s: re.sub(r'[^a-z0-9]', '', (s or '').lower())
 norm = lambda u: re.sub(r'^https?://', '', (u or '').strip().rstrip('/'))
 
 
-def get(url, n=None, timeout=12):
-    req = urllib.request.Request(url, headers={'User-Agent': UA})
+def hdr_for(t, u):
+    """ترويسات خاصة بسيرفر معيّن (Referer / User-Agent) حسب اسم المضيف."""
+    from urllib.parse import urlparse
+    return ((t or {}).get('hdr') or {}).get(urlparse(u).hostname or '', {})
+
+
+def get(url, n=None, timeout=12, hdr=None):
+    h = {'User-Agent': (hdr or {}).get('ua') or UA}
+    if (hdr or {}).get('ref'):
+        h['Referer'] = hdr['ref']
+    req = urllib.request.Request(url, headers=h)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.status, r.headers.get('Content-Type', ''), r.read(n) if n else r.read()
 
@@ -96,19 +105,31 @@ def iptv_candidates():
         for i, l in enumerate(lines[:-1]):
             if not l.startswith('#EXTINF'):
                 continue
-            u = lines[i + 1].strip()
             name = l.split(',', 1)[-1]
+            h = {}
+            m = re.search(r'http-referrer="([^"]*)"', l)
+            if m: h['ref'] = m.group(1)
+            m = re.search(r'http-user-agent="([^"]*)"', l)
+            if m: h['ua'] = m.group(1)
+            j = i + 1
+            while j < len(lines) and lines[j].startswith('#'):
+                if lines[j].startswith('#EXTVLCOPT:http-referrer='): h['ref'] = lines[j].split('=', 1)[1].strip()
+                if lines[j].startswith('#EXTVLCOPT:http-user-agent='): h['ua'] = lines[j].split('=', 1)[1].strip()
+                j += 1
+            if j >= len(lines):
+                continue
+            u = lines[j].strip()
             if not u.startswith('http') or '[Geo-blocked]' in name:
                 continue
             k = key(re.sub(r'\s*\((\d+p|\w+)\)|\s*\[[^]]*\]', '', name))
-            out.setdefault(k, []).append(u)
+            out.setdefault(k, []).append((u, h))
     return out
 
 
-def alive(u, radio=False):
+def alive(u, radio=False, hdr=None):
     for attempt in range(2):
         try:
-            code, ctype, body = get(u, n=4096, timeout=12)
+            code, ctype, body = get(u, n=4096, timeout=12, hdr=hdr)
             if code >= 400:
                 continue
             if radio:
@@ -141,9 +162,9 @@ def main():
             t.setdefault('ar', names.get(key(t['n'])))
         if '--radio' in sys.argv:
             radio = radio + radio_browser(radio)
-        items = [('tv', {'u': u}) for t in tv for u in [t['u'], *t.get('alt', [])]] + [('radio', r) for r in radio]
+        items = [('tv', {'u': u, 'h': hdr_for(t, u)}) for t in tv for u in [t['u'], *t.get('alt', [])]] + [('radio', r) for r in radio]
         with ThreadPoolExecutor(48) as ex:
-            res = list(ex.map(lambda it: alive(it[1]['u'], it[0] == 'radio'), items))
+            res = list(ex.map(lambda it: alive(it[1]['u'], it[0] == 'radio', it[1].get('h')), items))
         ok_ratio = sum(res) / max(1, len(res))
         print(f'alive {sum(res)}/{len(res)} ({ok_ratio:.0%})')
         for (kind, it), ok in zip(items, res):
@@ -160,8 +181,13 @@ def main():
                 cand = iptv_candidates()
                 for t in need:
                     known = {norm(u) for u in [t['u'], *t.get('alt', [])]}
-                    new = [u for u in cand.get(key(t['n']), []) if norm(u) not in known][:4]
-                    good = [u for u in new if alive(u)]
+                    new = [(u, h) for u, h in cand.get(key(t['n']), []) if norm(u) not in known][:4]
+                    goodh = [(u, h) for u, h in new if alive(u, hdr=h)]
+                    good = [u for u, h in goodh]
+                    from urllib.parse import urlparse
+                    for u, h in goodh:
+                        if h:
+                            t.setdefault('hdr', {})[urlparse(u).hostname or ''] = h
                     for u in good:
                         health[norm(u)] = 0
                     # السيرفر المُبلَّغ عنه والفاشل بالفحص الحالي ينشال فوراً

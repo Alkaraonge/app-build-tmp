@@ -1285,7 +1285,12 @@
 "n": "Spacetoon",
 "u": "https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png",
-"ar": null
+"ar": null,
+"hdr": {
+"live-uae-next.spacetoongo.com": {
+"ref": "https://spacetoon.com"
+}
+}
 },
 {
 "cat": "JORDAN",
@@ -1668,8 +1673,14 @@
 "logo": "https://s3.eu-central-1.amazonaws.com/rotana.website/channels/1688402500.webp",
 "ar": "إل بي سي",
 "alt": [
-"http://185.9.2.18/chid_327/index.m3u8"
-]
+"http://185.9.2.18/chid_327/index.m3u8",
+"https://rotana.hibridcdn.net/rotananet/lbc_net-7Y83PP5adWixDF93/playlist.m3u8"
+],
+"hdr": {
+"rotana.hibridcdn.net": {
+"ref": "https://rotana.net/"
+}
+}
 },
 {
 "cat": "SAUDI",
@@ -1720,7 +1731,15 @@
 "n": "Rotana Classic",
 "u": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8",
 "logo": "https://i.imgur.com/pMMUvkt.png",
-"ar": "روتانا كلاسيك"
+"ar": "روتانا كلاسيك",
+"alt": [
+"https://rotana.hibridcdn.net/rotananet/classical_net-7Y83PP5adWixDF93/playlist.m3u8"
+],
+"hdr": {
+"rotana.hibridcdn.net": {
+"ref": "https://rotana.net/"
+}
+}
 },
 {
 "cat": "SAUDI",
@@ -1728,7 +1747,15 @@
 "n": "Rotana Clip",
 "u": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8",
 "logo": "https://i.imgur.com/nhREk0o.png",
-"ar": "روتانا كليب"
+"ar": "روتانا كليب",
+"alt": [
+"https://rotana.hibridcdn.net/rotananet/clip_net-7Y83PP5adWixDF93/playlist.m3u8"
+],
+"hdr": {
+"rotana.hibridcdn.net": {
+"ref": "https://rotana.net/"
+}
+}
 },
 {
 "cat": "SAUDI",
@@ -1736,7 +1763,15 @@
 "n": "Rotana Music",
 "u": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8",
 "logo": "https://i.imgur.com/2zFQbQi.png",
-"ar": null
+"ar": null,
+"alt": [
+"https://rotana.hibridcdn.net/rotananet/music_net-7Y83PP5adWixDF93/playlist.m3u8"
+],
+"hdr": {
+"rotana.hibridcdn.net": {
+"ref": "https://rotana.net/"
+}
+}
 },
 {
 "cat": "SAUDI",
@@ -2067,9 +2102,15 @@
 "https://live-hls-apps-aje-v3-fa.getaj.net/AJE/index.m3u8",
 "https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8",
 "http://170.83.16.50/ALJAZEERA/index.m3u8",
-"https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/al_jazeera_english/live.livx/playlist.m3u8"
+"https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/al_jazeera_english/live.livx/playlist.m3u8",
+"https://fta.ektv.in/live/318/master.m3u8"
 ],
-"ar": null
+"ar": null,
+"hdr": {
+"fta.ektv.in": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "QATAR",
@@ -2513,7 +2554,15 @@
 "n": "Palestine Satellite Channel",
 "u": "https://cdn-globecast.akamaized.net/live/eds/palestinian_satellite_channel/hls_roku/palestinian_satellite_channel.m3u8",
 "logo": "https://i.imgur.com/4B5FvmX.png",
-"ar": null
+"ar": null,
+"alt": [
+"https://pbc.furrera.ps/palestinehd/index.m3u8"
+],
+"hdr": {
+"pbc.furrera.ps": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36"
+}
+}
 },
 {
 "cat": "PALESTINE",
@@ -7770,7 +7819,12 @@
 "u": "https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8",
 "logo": "https://i.imgur.com/IlT8U6S.png",
 "country": "Saudi Arabia",
-"ar": "روتانا كوميدي"
+"ar": "روتانا كوميدي",
+"hdr": {
+"rotana.hibridcdn.net": {
+"ref": "https://rotana.net/"
+}
+}
 },
 {
 "cat": "SAUDI",
@@ -7779,7 +7833,12 @@
 "u": "https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8",
 "logo": "https://i.imgur.com/6HMluzv.png",
 "country": "Saudi Arabia",
-"ar": "روتانا خليجية"
+"ar": "روتانا خليجية",
+"hdr": {
+"rotana.hibridcdn.net": {
+"ref": "https://rotana.net/"
+}
+}
 },
 {
 "cat": "SAUDI",
@@ -7788,7 +7847,12 @@
 "u": "https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8",
 "logo": "https://i.imgur.com/btnhPjZ.png",
 "country": "Saudi Arabia",
-"ar": "روتانا دراما"
+"ar": "روتانا دراما",
+"hdr": {
+"rotana.hibridcdn.net": {
+"ref": "https://rotana.net/"
+}
+}
 },
 {
 "cat": "SAUDI",
@@ -7797,7 +7861,12 @@
 "u": "https://rotana.hibridcdn.net/rotananet/clip_net-7Y83PP5adWixDF93/playlist.m3u8",
 "logo": "https://i.imgur.com/nhREk0o.png",
 "country": "Saudi Arabia",
-"ar": null
+"ar": null,
+"hdr": {
+"rotana.hibridcdn.net": {
+"ref": "https://rotana.net/"
+}
+}
 },
 {
 "cat": "AFRICA",
@@ -8502,6 +8571,167 @@
 "u": "https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv_enc/majid_tv/majid_tv_hls_nd/index.m3u8",
 "logo": "https://i.imgur.com/9X2wS4T.png",
 "ar": "ماجد للأطفال"
+},
+{
+"cat": "MAGHREB",
+"id": "nile-drama",
+"n": "Nile Drama",
+"u": "http://185.9.2.18/chid_352/index.m3u8",
+"logo": null,
+"ar": "نايل دراما",
+"hdr": {
+"185.9.2.18": {
+"ref": "https://entv.dz/",
+"ua": "Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36"
+}
+}
+},
+{
+"cat": "EGYPT",
+"id": "rotana-cinema-egypt",
+"n": "Rotana Cinema Egypt",
+"u": "https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8",
+"logo": null,
+"ar": "روتانا سينما مصر",
+"hdr": {
+"rotana.hibridcdn.net": {
+"ref": "https://rotana.net/"
+}
+}
+},
+{
+"cat": "IRAQ",
+"id": "anwar-tv2",
+"n": "Anwar TV2",
+"u": "https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8",
+"logo": null,
+"ar": "الأنوار 2",
+"hdr": {
+"cloud.odysee.live": {
+"ref": "https://odysee.com/"
+}
+}
+},
+{
+"cat": "KUWAIT",
+"id": "ch4teen",
+"n": "Ch4Teen",
+"u": "https://ch14.tv/live/ch4teen1/playlist.m3u8",
+"logo": null,
+"ar": "قناة 4 تين",
+"hdr": {
+"ch14.tv": {
+"ref": "https://ch14.tv"
+}
+},
+"alt": [
+"https://ch14.tv/live/ch4teenclip/playlist.m3u8"
+]
+},
+{
+"cat": "MAGHREB",
+"id": "wasat-tv",
+"n": "Wasat TV",
+"u": "https://alwasattv.hibridcdn.net/alwasattv/alwasat_abr/playlist.m3u8",
+"logo": null,
+"ar": "الوسط",
+"hdr": {
+"alwasattv.hibridcdn.net": {
+"ref": "https://alwasat.ly/"
+}
+}
+},
+{
+"cat": "MAGHREB",
+"id": "2m-monde",
+"n": "2M Monde",
+"u": "https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz257adfc/2m_monde.m3u8",
+"logo": null,
+"ar": "2M العالمية",
+"hdr": {
+"cdn-globecast.akamaized.net": {
+"ref": "http://www.radio2m.ma/",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:134.0) Gecko/20100101 Firefox/134.0"
+}
+}
+},
+{
+"cat": "PALESTINE",
+"id": "musawachannel",
+"n": "MusawaChannel",
+"u": "https://pbc.furrera.ps/musawahd/index.m3u8",
+"logo": null,
+"ar": "قناة مساواة",
+"hdr": {
+"pbc.furrera.ps": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36"
+}
+}
+},
+{
+"cat": "PALESTINE",
+"id": "palestine-mubasher",
+"n": "Palestine Mubasher",
+"u": "https://pbc.furrera.ps/palestinelivehd/index.m3u8",
+"logo": null,
+"ar": "فلسطين مباشر",
+"hdr": {
+"pbc.furrera.ps": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36"
+}
+}
+},
+{
+"cat": "PALESTINE",
+"id": "seraj-tv",
+"n": "Seraj TV",
+"u": "https://43869de4e1a0d641.servers.dvcloud.tv/hls/al_aqsa_channel/6udfi7v8a3eof6nlps6e9ovfrs65c7l7.m3u8",
+"logo": null,
+"ar": "سراج",
+"hdr": {
+"43869de4e1a0d641.servers.dvcloud.tv": {
+"ref": "https://www.alaqsanet.news/"
+}
+}
+},
+{
+"cat": "QATAR",
+"id": "libya-al-ahrar-tv",
+"n": "Libya Al Ahrar TV",
+"u": "https://stream-hls.castr.net/64490fcefe045f1b63012886/live_22d9a1f0c69c11ee9441219c2cc6d61f/index.fmp4.m3u8",
+"logo": null,
+"ar": "ليبيا الأحرار",
+"hdr": {
+"stream-hls.castr.net": {
+"ref": "https://player.castr.com"
+}
+}
+},
+{
+"cat": "SAUDI",
+"id": "al-resalah",
+"n": "Al Resalah",
+"u": "https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8",
+"logo": null,
+"ar": "الرسالة",
+"hdr": {
+"rotana.hibridcdn.net": {
+"ref": "https://rotana.net/"
+}
+}
+},
+{
+"cat": "SAUDI",
+"id": "rotana-cinema-ksa",
+"n": "Rotana Cinema KSA",
+"u": "https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8",
+"logo": null,
+"ar": "روتانا سينما السعودية",
+"hdr": {
+"rotana.hibridcdn.net": {
+"ref": "https://rotana.net/"
+}
+}
 }
 ]
 }
