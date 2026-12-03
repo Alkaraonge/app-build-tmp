@@ -1,0 +1,56 @@
+# زر التحكم بالتحديثات: من GitHub > Actions > Publish update > Run workflow
+# build: رقم النسخة (مثلاً 26) — rollout: نسبة الأجهزة اللي يوصلها الإشعار — paused: إيقاف الإشعار فوراً
+name: Publish update
+on:
+  workflow_dispatch:
+    inputs:
+      build:
+        description: 'رقم النسخة (اتركه فارغ = آخر نسخة مبنية)'
+        required: false
+      rollout:
+        description: 'نسبة المستخدمين'
+        type: choice
+        options: ['10', '50', '100']
+        default: '100'
+      paused:
+        description: 'إيقاف إشعار التحديث (للطوارئ)'
+        type: boolean
+        default: false
+      notes:
+        description: 'ملاحظة تظهر للمستخدم (اختياري)'
+        required: false
+permissions:
+  contents: write
+concurrency: publish-update
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: tv-live-vip }
+      - name: Write data/latest.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+          IN_BUILD: ${{ inputs.build }}
+          IN_ROLLOUT: ${{ inputs.rollout }}
+          IN_PAUSED: ${{ inputs.paused }}
+          IN_NOTES: ${{ inputs.notes }}
+          REPO: ${{ github.repository }}
+        run: |
+          B="$IN_BUILD"
+          if [ -z "$B" ]; then
+            B=$(gh release list -R "$REPO" -L 30 --json tagName -q '.[].tagName' | grep '^tv-live-vip-v1\.5\.' | sed 's/.*\.//' | sort -n | tail -1)
+          fi
+          case "$B" in ''|*[!0-9]*) echo "رقم نسخة غير صحيح: $B"; exit 1;; esac
+          TAG="tv-live-vip-v1.5.$B"
+          gh release view "$TAG" -R "$REPO" >/dev/null || { echo "النسخة $TAG غير موجودة"; exit 1; }
+          NOTES="$IN_NOTES"
+          [ -z "$NOTES" ] && NOTES=$(gh release view "$TAG" -R "$REPO" --json body -q .body | head -1 | sed 's/\[نشر\]//')
+          export B NOTES
+          python3 -c "import json,os;b=int(os.environ['B']);r=os.environ['REPO'];json.dump({'build':b,'version':'1.5.%d'%b,'url':'https://github.com/%s/releases/download/tv-live-vip-v1.5.%d/TV-LIVE-VIP-v1.5.%d.apk'%(r,b,b),'notes':os.environ['NOTES'][:200],'rollout':int(os.environ['IN_ROLLOUT']),'paused':os.environ['IN_PAUSED']=='true'},open('data/latest.json','w'),ensure_ascii=False)"
+          cat data/latest.json
+          git config user.name "tv-live-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/latest.json
+          git diff --cached --quiet || { git commit -m "publish: v1.5.$B rollout=$IN_ROLLOUT paused=$IN_PAUSED"; git push origin HEAD:tv-live-vip; }
+          curl -s "https://purge.jsdelivr.net/gh/$REPO@tv-live-vip/data/latest.json"

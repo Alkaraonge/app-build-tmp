@@ -2,6 +2,7 @@ name: Update TV channels
 on:
   schedule:
     - cron: '17 */2 * * *'
+    - cron: '47 1-23/2 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -24,4 +25,4 @@ jobs:
           git config user.name "tv-live-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/channels.json data/health.json data/reports.json data/seed.json
-          git diff --cached --quiet || (git commit -m "channels: auto update $(date -u +%F_%H:%M)" && git push origin HEAD:tv-live-vip)
+          git diff --cached --quiet || (git commit -m "channels: auto update $(date -u +%F_%H:%M)" && git push origin HEAD:tv-live-vip && curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@tv-live-vip/data/channels.json")
