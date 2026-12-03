@@ -432,7 +432,7 @@ const VIP={fee:0.02,mine:1,
      {id:'all',n:'الباقة الشاملة',pv:'كل المزوّدين',p:20,ch:['كل قنوات الرياضة','كل الأفلام','كل الأطفال','جودة 4K']}],
  one:[{id:'s1',n:'رياضة 1',pv:'مزوّد رياضي',p:4,ic:'ball'},{id:'s2',n:'رياضة 2',pv:'مزوّد رياضي',p:4,ic:'ball'},{id:'cl',n:'دوري أبطال',pv:'مزوّد رياضي',p:5,ic:'ball'},{id:'m1',n:'أفلام 1',pv:'مزوّد أفلام',p:3,ic:'film'},{id:'dr',n:'دراما عربية',pv:'مزوّد أفلام',p:3,ic:'film'},{id:'k1',n:'أطفال 1',pv:'مزوّد ترفيه',p:2,ic:'star'}],
  dur:[{m:1,n:'شهر',d:0},{m:3,n:'3 أشهر',d:.1},{m:12,n:'سنة',d:.2}],
- pay:[['zain','ZainCash','محفظة زين'],['qi','Qi Card','بطاقة كي'],['fast','FastPay','محفظة'],['card','بطاقة دولية','Visa / Mastercard']]};
+ pay:[['qi','Qi Card','بطاقة كي'],['fast','FastPay','محفظة'],['card','بطاقة دولية','Visa / Mastercard']]};
 const VST=()=>{S.vip=S.vip||{t:'pk',subs:[]};return S.vip};
 const usd=x=>'$'+(Math.round(x*100)/100).toFixed(x%1?2:0);
 function vItem(k,id){return (k==='pk'?VIP.pk:VIP.one).find(x=>x.id===id)}
@@ -465,7 +465,7 @@ function vSheet(){const el=document.getElementById('vsh');if(!VCO){el&&el.remove
  if(el)el.outerHTML=html;else (document.getElementById('rot')||document.body).insertAdjacentHTML('beforeend',html)}
 document.addEventListener('click',e=>{const t=e.target.closest('[data-vt],[data-vbuy],[data-vm],[data-vp],[data-vx],.vsh');if(!t)return;
  if(t.dataset.vt){VST().t=t.dataset.vt;save();render();return}
- if(t.dataset.vbuy){const [k,id]=t.dataset.vbuy.split(':');VCO={k,id,m:1,p:'zain'};vSheet();return}
+ if(t.dataset.vbuy){const [k,id]=t.dataset.vbuy.split(':');VCO={k,id,m:1,p:'qi'};vSheet();return}
  if(t.dataset.vm){VCO.ph=(document.getElementById('vph')||{}).value;VCO.m=+t.dataset.vm;vSheet();return}
  if(t.dataset.vp){VCO.ph=(document.getElementById('vph')||{}).value;VCO.p=t.dataset.vp;vSheet();return}
  if(t.dataset.vx){const a=t.dataset.vx;
