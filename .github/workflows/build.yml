@@ -45,7 +45,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           for t in 1 2 3; do
             git fetch -q origin tv-live-vip && git checkout -q -B tv-live-vip origin/tv-live-vip
-            python3 -c "import json,os;n=os.environ.get('NOTES','').split('\n')[0][:200].replace('[نشر]','').strip();r=os.environ['RUN'];json.dump({'build':int(r),'version':'1.5.'+r,'url':'https://github.com/'+os.environ['REPO']+'/releases/download/tv-live-vip-v1.5.'+r+'/TV-LIVE-VIP-v1.5.'+r+'.apk','notes':n},open('data/beta.json','w'),ensure_ascii=False)"
+            python3 -c "import json,os;n=os.environ.get('NOTES','').split('\n')[0][:200].replace('[نشر]','').strip();r=os.environ['RUN'];o=json.load(open('data/beta.json')) if os.path.exists('data/beta.json') else {};int(o.get('build',0))>int(r) and exit(0);json.dump({'build':int(r),'version':'1.5.'+r,'url':'https://github.com/'+os.environ['REPO']+'/releases/download/tv-live-vip-v1.5.'+r+'/TV-LIVE-VIP-v1.5.'+r+'.apk','notes':n},open('data/beta.json','w'),ensure_ascii=False)"  # GUARD
             git add data/beta.json
             git diff --cached --quiet && break
             git commit -qm "beta: v1.5.$RUN" && git push -q origin HEAD:tv-live-vip && curl -s "https://purge.jsdelivr.net/gh/${REPO}@tv-live-vip/data/beta.json" >/dev/null; break
@@ -64,7 +64,7 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           for t in 1 2 3; do
             git fetch -q origin tv-live-vip && git checkout -q -B tv-live-vip origin/tv-live-vip
-            python3 -c "import json,os;n=os.environ.get('NOTES','').split('\n')[0][:200];r=os.environ['RUN'];json.dump({'build':int(r),'version':'1.5.'+r,'url':'https://github.com/'+os.environ['REPO']+'/releases/download/tv-live-vip-v1.5.'+r+'/TV-LIVE-VIP-v1.5.'+r+'.apk','notes':n.replace('[نشر]','').strip(),'rollout':100,'paused':False},open('data/latest.json','w'),ensure_ascii=False)"
+            python3 -c "import json,os;n=os.environ.get('NOTES','').split('\n')[0][:200];r=os.environ['RUN'];o=json.load(open('data/latest.json')) if os.path.exists('data/latest.json') else {};int(o.get('build',0))>int(r) and exit(0);json.dump({'build':int(r),'version':'1.5.'+r,'url':'https://github.com/'+os.environ['REPO']+'/releases/download/tv-live-vip-v1.5.'+r+'/TV-LIVE-VIP-v1.5.'+r+'.apk','notes':n.replace('[نشر]','').strip(),'rollout':100,'paused':False},open('data/latest.json','w'),ensure_ascii=False)"  # GUARD
             git add data/latest.json
             git diff --cached --quiet && break
             git commit -qm "latest: v1.5.$RUN" && git push -q origin HEAD:tv-live-vip && curl -s "https://purge.jsdelivr.net/gh/${REPO}@tv-live-vip/data/latest.json" >/dev/null; break
