@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:02:26+00:00",
+ "updated": "2026-12-04T18:28:37+00:00",
  "reports_24h": [
   {
    "channel": "iraqia-news",
@@ -294,8 +294,8 @@
    "added_servers": 0
   },
   {
-   "id": "al-sahat-tv",
-   "name": "الساحات",
+   "id": "cna-cha-ne-nord-africaine",
+   "name": "CNA (Chaîne Nord Africaine)",
    "reported": false,
    "added_servers": 0
   },
@@ -492,12 +492,6 @@
    "added_servers": 0
   },
   {
-   "id": "baku-tv",
-   "name": "Baku TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "m-d-niyy-t-tv",
    "name": "Mədəniyyət TV",
    "reported": false,
@@ -582,8 +576,8 @@
    "added_servers": 0
   },
   {
-   "id": "rtrs-plus",
-   "name": "RTRS PLUS",
+   "id": "televizija-republike-srpske-rtrs",
+   "name": "Televizija Republike Srpske (RTRS)",
    "reported": false,
    "added_servers": 0
   },
@@ -1014,6 +1008,12 @@
    "added_servers": 0
   },
   {
+   "id": "trt-ocuk",
+   "name": "TRT Çocuk",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "trt-belgesel",
    "name": "TRT Belgesel",
    "reported": false,
@@ -1154,12 +1154,6 @@
   {
    "id": "sky-news-now-au",
    "name": "Sky News Now (AU)",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "cnbc-indonesia",
-   "name": "CNBC Indonesia",
    "reported": false,
    "added_servers": 0
   },
