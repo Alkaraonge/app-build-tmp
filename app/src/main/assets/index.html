@@ -384,6 +384,21 @@ input,textarea{-webkit-user-select:text;user-select:text}
 .tag.nm{display:none}
 @media (max-width:560px){.mainp .bar>.lg,.mainp .bar .bt{display:none}.mainp .bar .ctl{width:100%;justify-content:space-between}.mainp .tag.nm{display:block;top:44px;right:12px;left:auto;max-width:60%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:rgba(0,0,0,.55);color:#fff;font-weight:700}}
 .pipmode .mainp .tag.nm{display:none}
+
+/* أزرار داخل الشاشة مثل يوتيوب */
+.wrap .mainp .bar{zoom:var(--z-bar,1);inset:0;bottom:0;max-width:none;margin:0;padding:0;border-radius:0;background:linear-gradient(180deg,rgba(0,0,0,.0) 30%,rgba(0,0,0,.45));backdrop-filter:none;-webkit-backdrop-filter:none;justify-content:center;pointer-events:none;opacity:0;transition:opacity .25s}
+.wrap .mainp.show .bar,.wrap .mainp:focus-within .bar{opacity:1}
+.wrap .mainp .bar>.lg,.wrap .mainp .bar .bt{display:none}
+.wrap .mainp .bar .ctl{pointer-events:auto;width:auto;max-width:100%;justify-content:center;gap:clamp(6px,3.2vw,26px);overflow:visible}
+.wrap .mainp .bar .ctl .ib{width:clamp(36px,10vw,56px);height:clamp(36px,10vw,56px);min-width:0;background:transparent;border:0;color:#fff;filter:drop-shadow(0 1px 3px rgba(0,0,0,.8))}
+.wrap .mainp .bar .ctl .ib{padding:0}
+.wrap .mainp .bar .ctl .ib svg{width:clamp(22px,6.4vw,34px);height:clamp(22px,6.4vw,34px)}
+.wrap .mainp .bar .ctl [data-act=pp] svg{width:clamp(28px,8vw,42px);height:clamp(28px,8vw,42px)}
+.fc button svg{width:26px;height:26px}
+.wrap .mainp .tag.nm{display:block;top:auto;bottom:10px;right:12px;left:auto;max-width:70%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:rgba(0,0,0,.55);color:#fff;font-weight:700}
+.wrap .mainp.show .tag.nm{opacity:.0}
+.fc button{background:transparent;border:0;filter:drop-shadow(0 1px 3px rgba(0,0,0,.8))}
+.fc{gap:clamp(10px,3vw,30px)}
 </style>
 <script src="hls.min.js"></script>
 </head>
@@ -424,8 +439,9 @@ const favDef=CH.filter(c=>['Al Iraqia','Al Iraqia News','Al Sumaria','Al Sharqiy
 const S={skin:'aurora',tab:'live',g:'fav',cur:favDef[0]||0,fav:new Set(favDef),audio:0,mx:'2x2',rc:'Iraq',rcur:-1,v:2};
 try{const o=JSON.parse(localStorage.getItem('tvlv_ui')||'{}');if(o.v===2){Object.assign(S,o);S.fav=new Set(o.fav||[])}else if(o.skin){S.skin=o.skin;S.rot=o.rot}}catch(e){}
 const CCCATS=['SAUDI','UAE','KUWAIT','QATAR','BAHRAIN','OMAN','JORDAN','LEBANON','SYRIA','PALESTINE','EGYPT','MAGHREB','YEMEN','SUDAN','TURKEY','IRAN','EUROPE','AMERICAS','ASIA','AFRICA'];
-const chipKeys=['fav','countries',...Object.keys(CATS).filter(k=>k!=='user'&&!CCCATS.includes(k)),'user'];
-if(CCCATS.includes(S.g))S.g='countries';if(!chipKeys.includes(S.g)&&!/^cc:[A-Z]{2}$/.test(S.g))S.g='fav';if(S.tab==='multi'){S.tab='live';S.multi=true}if(!['live','more','vip'].includes(S.tab))S.tab='live';
+const CCCATS2=[...CCCATS,'IRAQ','KURDISTAN'];
+const chipKeys=['fav','countries','mbc',...Object.keys(CATS).filter(k=>k!=='user'&&!CCCATS2.includes(k)),'user'];
+if(S.g==='IRAQ'||S.g==='KURDISTAN')S.g='cc:IQ';if(CCCATS.includes(S.g))S.g='countries';if(!chipKeys.includes(S.g)&&!/^cc:[A-Z]{2}$/.test(S.g))S.g='fav';if(S.tab==='multi'){S.tab='live';S.multi=true}if(!['live','more','vip'].includes(S.tab))S.tab='live';
 const save=()=>{try{localStorage.setItem('tvlv_ui',JSON.stringify({...S,fav:[...S.fav]}))}catch(e){}};
 const app=document.getElementById('app'),rot=document.getElementById('rot'),navbox=document.getElementById('navbox');
 /* الدول: علم + اسم عربي + قنواتها */
@@ -434,7 +450,8 @@ let RN=null;try{RN=new Intl.DisplayNames(['ar'],{type:'region'})}catch(e){}
 const ccName=cc=>{try{return RN?RN.of(CCFIX[cc]||cc):cc}catch(e){return cc}};
 const ARABCC=['IQ','SA','AE','KW','QA','BH','OM','JO','LB','SY','PS','EG','YE','SD','LY','TN','DZ','MA','MR','SO','DJ','KM'];
 const countries=()=>{const m={};for(const c of CH)if(c.cc&&c.g!=='user')m[c.cc]=(m[c.cc]||0)+1;return Object.entries(m).sort((a,b)=>{const x=ARABCC.indexOf(a[0]),y=ARABCC.indexOf(b[0]);if(x>=0||y>=0)return (x<0?99:x)-(y<0?99:y);return b[1]-a[1]})};
-const byG=g=>g==='fav'?CH.filter(c=>S.fav.has(c.id)):g==='countries'?[]:(g.startsWith('cc:')?CH.filter(c=>c.cc===g.slice(3)&&c.g!=='user'):CH.filter(c=>c.g===g)).sort((a,b)=>(a.st==='down')-(b.st==='down'));
+const isMBC=c=>/\bmbc\b|ام بي سي|إم بي سي/i.test((c.en||'')+' '+c.n);
+const byG=g=>g==='fav'?CH.filter(c=>S.fav.has(c.id)):g==='countries'?[]:g==='mbc'?CH.filter(c=>c.g!=='user'&&isMBC(c)).sort((a,b)=>(a.st==='down')-(b.st==='down')):(g.startsWith('cc:')?CH.filter(c=>c.cc===g.slice(3)&&c.g!=='user'):CH.filter(c=>c.g===g)).sort((a,b)=>(a.st==='down')-(b.st==='down'));
 const cur=()=>(S.multi&&S.tab==='live'?CH.find(c=>c.id===(S.mxc||[])[S.audio||0]):null)||CH.find(c=>c.id===S.cur)||CH[0];
 const setCur=id=>{if(S.multi&&S.tab==='live'){const a=mxIds();a[S.audio||0]=id;S.mxc=a}else S.cur=id};
 const ini=n=>{const w=String(n).replace(/\b(HD|FHD|4K|TV|SD|Channel|Live)\b/gi,'').replace(/^(Al[ -]|ال)/i,'').trim().split(/\s+/).filter(Boolean);if(!w.length)return 'TV';const ar=/[\u0600-\u06FF]/.test(w[0]);return esc(ar?w[0].slice(0,2):(w.length>1?w[0][0]+w[1][0]:w[0].slice(0,2)).toUpperCase())};
@@ -444,10 +461,10 @@ const logo=c=>`<span class="lg" style="background:${grad(c.en||c.n)}"><i class="
 const sig=()=>`<span class="sig"><i style="height:5px"></i><i style="height:9px"></i><i style="height:13px"></i><i style="height:16px"></i></span>`;
 const row=c=>`<div class="ch${c.id===S.cur?' on':''}" data-ch="${c.id}" role="button" tabindex="0">${logo(c)}<span class="n"><b>${esc(c.n)}</b><small>${esc(c.d)} — ${c.st==='down'?'<span style="color:#e8a35a">قد لا تعمل حالياً</span>':'مباشر'}</small></span><span class="bd">${sig()}<span class="q">${esc(c.q)}</span><button class="fav${S.fav.has(c.id)?' on':''}" data-fav="${c.id}" aria-label="مفضلة">${ic('star',20)}</button></span></div>`;
 const list=g=>{if(g==='countries')return `<div class="ccg">${countries().map(([cc,n])=>`<button data-go="g:cc:${cc}"><span class="fl">${flag(cc)}</span><b>${esc(ccName(cc))}</b><small>${n} قناة</small></button>`).join('')}</div>`;const a=byG(g);return a.length?`<div class="list">${a.map(row).join('')}</div>`:`<div class="empty">${g==='fav'?'لا توجد قنوات مفضلة بعد. اضغط النجمة بجانب أي قناة.':'لا توجد قنوات هنا بعد. أضف قائمة M3U من «المزيد».'}</div>`};
-const gname=g=>g==='fav'?'المفضلة':g==='countries'?'🌍 الدول':g.startsWith('cc:')?flag(g.slice(3))+' '+ccName(g.slice(3)):(CATS[g]||[g])[0];
+const gname=g=>g==='fav'?'المفضلة':g==='countries'?'🌍 الدول':g==='mbc'?'MBC':g.startsWith('cc:')?flag(g.slice(3))+' '+ccName(g.slice(3)):(CATS[g]||[g])[0];
 const gic=g=>g==='fav'?'star':CATS[g][1];
 const player=(cls='')=>{const c=cur();return `<div class="player ${cls} mainp" style="--pw:${S.pw||1}"><video poster="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" id="vid" playsinline></video><span class="tag live">● مباشر</span><span class="tag q">${esc(c.q)}</span><span class="tag nm">${esc(c.n)}</span>
-<div class="bar">${logo(c)}<div class="bt"><h3>${esc(c.n)}</h3><p>${esc(c.d)}</p></div><div class="ctl"><button class="ib" data-act="rew" aria-label="رجوع 10 ثواني">${ic('rew')}</button><button class="ib" data-act="pp" aria-label="تشغيل/إيقاف">${ic('pause')}</button><button class="ib" data-act="fwd" aria-label="تقديم 10 ثواني">${ic('fwd')}</button><button class="ib" data-act="mute" aria-label="الصوت">${ic('vol')}</button><button class="ib" data-act="pset" aria-label="الجودة والسيرفرات">${ic('gear')}</button><button class="ib" data-act="pip" aria-label="شاشة عائمة فوق التطبيقات">${ic('pip')}</button><button class="ib" data-act="fs" aria-label="ملء الشاشة">${ic('full')}</button></div></div>
+<div class="bar">${logo(c)}<div class="bt"><h3>${esc(c.n)}</h3><p>${esc(c.d)}</p></div><div class="ctl"><button class="ib" data-act="fwd" aria-label="تقديم 10 ثواني">${ic('fwd')}</button><button class="ib" data-act="pip" aria-label="شاشة عائمة فوق التطبيقات">${ic('pip')}</button><button class="ib" data-act="fs" aria-label="ملء الشاشة">${ic('full')}</button><button class="ib" data-act="pp" aria-label="تشغيل/إيقاف">${ic('pause')}</button><button class="ib" data-act="pset" aria-label="الجودة والسيرفرات">${ic('gear')}</button><button class="ib" data-act="mute" aria-label="الصوت">${ic('vol')}</button><button class="ib" data-act="rew" aria-label="رجوع 10 ثواني">${ic('rew')}</button></div></div>
 <button class="golive" data-act="golive" hidden>عودة للمباشر ⏭</button><div class="msg" id="msg"></div><div class="fso" id="fso">${fso(c)}</div></div>`};
 const cellT=(c,i)=>{const act=i===(S.audio||0);return `<div class="player cellp${act?' au':''}" data-slot="${i}"><video${act?' id="vid"':''} playsinline${act?'':' muted'}></video><span class="tag live">● مباشر</span><span class="tag q">${act?'🔊':'🔇'}</span>
 <div class="bar">${logo(c)}<div class="bt"><h3>${esc(c.n)}</h3><p>${esc(c.d)}</p></div><button class="ib" data-act="pp" aria-label="تشغيل/إيقاف">${ic('pause')}</button><button class="ib" data-act="mute" aria-label="الصوت">${ic('vol')}</button><button class="ib" data-act="fs" aria-label="ملء الشاشة">${ic('full')}</button></div>
@@ -471,7 +488,7 @@ function phone(){
  let body='';
  if(S.tab==='live'){
   body=`${S.multi?grid4():player()}${chips()}
-  ${S.g==='fav'&&!S.multi?`<div class="tiles">${[['tv','الأخبار','g:NEWS'],['home','قنوات العراق','g:IRAQ'],['star','الأطفال','g:KIDS'],['ball','الرياضة','g:SPORTS'],['sat','الدول','g:countries']].map(t=>`<button data-go="${t[2]}">${ic(t[0],28)}<span>${t[1]}</span></button>`).join('')}</div>`:''}
+  ${S.g==='fav'&&!S.multi?`<div class="tiles">${[['tv','الأخبار','g:NEWS'],['home','قنوات العراق','g:cc:IQ'],['star','الأطفال','g:KIDS'],['ball','الرياضة','g:SPORTS'],['sat','الدول','g:countries']].map(t=>`<button data-go="${t[2]}">${ic(t[0],28)}<span>${t[1]}</span></button>`).join('')}</div>`:''}
   <div class="sec"><h2 id="lsth">${gname(S.g)}</h2><a data-go="g:fav">المفضلة</a></div><div id="lst">${list(S.g)}</div>`;
  } else if(S.tab==='radio')body=radio();
  else if(S.tab==='vip')body=vipPage();
@@ -577,7 +594,7 @@ setInterval(liveChk,3000);
 function pset(){const c=cur(),sv=srvs(c);document.getElementById('psh')?.remove();
  const html=`<div class="vsh" id="psh"><div role="dialog" aria-modal="true"><h2>إعدادات البث</h2>${QL.filter(l=>l.h>0).length>1?`<label>الجودة<div class="vopt">${[`<button data-pq="-1" aria-pressed="${QCUR<0}">تلقائي<small>حسب سرعة النت</small></button>`,...[...new Map(QL.filter(l=>l.h>0).sort((a,b)=>b.h-a.h).map(l=>[l.h,l])).values()].map(l=>`<button data-pq="${l.i}" aria-pressed="${QCUR===l.i}">${qName(l.h)}<small>${l.h}p</small></button>`)].join('')}</div></label>`:'<p style="margin:0;color:var(--mute)">هذه القناة بجودة واحدة.</p>'}
  <label>السيرفرات<div class="vopt">${sv.map((u,i)=>`<button data-psrv="${i}" aria-pressed="${i===(S.srv||0)}">سيرفر ${i+1}<small>${qlab(u)||''}</small></button>`).join('')}</div></label>
- <button class="vbtn ghost" data-pclose="1">إغلاق</button></div></div>`;(document.getElementById('rot')||document.body).insertAdjacentHTML('beforeend',html)}
+ <button class="vbtn ghost" data-pclose="1">إغلاق</button></div></div>`;(fsEl()||document.getElementById('rot')||document.body).insertAdjacentHTML('beforeend',html)}
 let inPip=false;window.setPip=on=>{inPip=!!on;document.documentElement.classList.toggle('pipmode',inPip)};
 async function goPip(){const v=document.getElementById('vid');if(!v)return;
  try{if(window.Android&&Android.pip){setPip(true);Android.pip();return}if(document.pictureInPictureEnabled){if(document.pictureInPictureElement)await document.exitPictureInPicture();else await v.requestPictureInPicture();return}}catch(e){}
@@ -605,6 +622,11 @@ document.addEventListener('click',e=>{
  document.addEventListener('touchstart',e=>{const p=e.target.closest('.mainp');if(!p||e.touches.length!==2||document.fullscreenElement)return;el=p;d0=dist(e.touches);w0=S.pw||1},{passive:true});
  document.addEventListener('touchmove',e=>{if(!el||e.touches.length!==2)return;e.preventDefault();const s=Math.max(.4,Math.min(1,w0*dist(e.touches)/d0));S.pw=Math.round(s*100)/100;el.style.setProperty('--pw',S.pw)},{passive:false});
  document.addEventListener('touchend',()=>{if(el){el=null;save()}});})();
+
+
+/* المشغّل العادي: الأزرار داخل الشاشة، تظهر باللمس وتختفي بعد 4 ثواني */
+let ipT=0;function ipeek(p){p.classList.add('show');clearTimeout(ipT);ipT=setTimeout(()=>{const v=document.getElementById('vid');if(v&&!v.paused)p.classList.remove('show')},4000)}
+document.addEventListener('click',e=>{const p=e.target.closest('.mainp');if(!p||fsEl()===p)return;if(e.target.closest('button'))ipeek(p);else{if(p.classList.contains('show')&&!e.target.closest('.ctl'))p.classList.remove('show');else ipeek(p)}});
 
 function settings(){
  if(S.sub==='sizes')return `<div class="sec"><button class="ib" data-act="subback" aria-label="رجوع" style="color:var(--acc);transform:scaleX(-1)">${ic('back')}</button><h2 style="margin-inline-start:4px">إعدادات التطبيق</h2></div><div class="set">${zBox()}</div>`;
@@ -660,7 +682,7 @@ function stripList(){const c=cur();let a=S.g==='fav'?byG('fav'):byG(S.g);if(!a.s
 function fso(c){
  const sv=srvs(c),a=stripList();
  return `<div class="ft"><div class="srvs">${sv.length>1?'<span class="sl">السيرفرات</span>'+sv.map((u,i)=>`<button class="srv${i===(S.srv||0)?' on':''}" data-srv="${i}" aria-label="سيرفر ${i+1}"><small>${qlab(u)}</small>${i+1}</button>`).join(''):''}</div><div class="srvs" id="fq">${qChips()}</div><b class="fname">${esc(c.n)}</b><button class="fx" data-fsa="exit" aria-label="خروج من ملء الشاشة">${ic('full')}</button></div>
- <div class="fc"><button data-fsa="next" aria-label="القناة التالية">${ic('next')}</button><button data-fsa="mute" aria-label="الصوت">${ic('vol')}</button><button data-fsa="pp" aria-label="تشغيل/إيقاف">${ic('pause')}</button><button data-fsa="prev" aria-label="القناة السابقة">${ic('prev')}</button></div>
+ <div class="fc"><button data-fsa="fwd" aria-label="تقديم 10 ثواني">${ic('fwd')}</button><button data-fsa="pip" aria-label="شاشة عائمة">${ic('pip')}</button><button data-fsa="exit" aria-label="خروج من ملء الشاشة">${ic('full')}</button><button data-fsa="pp" aria-label="تشغيل/إيقاف">${ic('pause')}</button><button data-fsa="gear" aria-label="الجودة والسيرفرات">${ic('gear')}</button><button data-fsa="mute" aria-label="الصوت">${ic('vol')}</button><button data-fsa="rew" aria-label="رجوع 10 ثواني">${ic('rew')}</button></div>
  <div class="strip">${a.map(x=>`<button class="tile${x.id===c.id?' on':''}" data-fsch="${x.id}"><span class="tl" style="background:${grad(x.en||x.n)}"><i class="ini">${ini(x.n)}</i>${x.logo?`<img src="${esc(x.logo)}" alt="" loading="lazy" onerror="this.remove()">`:''}</span><span class="tn">${esc(x.n)}</span></button>`).join('')}</div>`}
 function markSrv(){document.querySelectorAll('.srv').forEach((b,i)=>b.classList.toggle('on',i===(S.srv||0)))}
 function refreshFso(){const f=document.getElementById('fso');if(!f)return;f.innerHTML=fso(cur());const on=f.querySelector('.tile.on');if(on)on.scrollIntoView({inline:'center',block:'nearest'})}
@@ -712,7 +734,7 @@ document.addEventListener('click',e=>{const pl=e.target.closest('.player');if(!p
   if(b.dataset.q!==undefined){QCUR=+b.dataset.q;if(hls)hls.currentLevel=QCUR;renderQ()}
   else if(b.dataset.fsch)tuneInPlace(+b.dataset.fsch);
   else if(b.dataset.srv){S.srv=+b.dataset.srv;srvManual=true;start()}
-  else{const k=b.dataset.fsa;if(k==='exit'){(document.exitFullscreen||document.webkitExitFullscreen).call(document);return}
+  else{const k=b.dataset.fsa;if(k==='rew'){seekBy(-10);peek(pl);return}if(k==='fwd'){seekBy(10);peek(pl);return}if(k==='gear'){pset();return}if(k==='pip'){(document.exitFullscreen||document.webkitExitFullscreen).call(document);setTimeout(goPip,300);return}if(k==='exit'){(document.exitFullscreen||document.webkitExitFullscreen).call(document);return}
    if(k==='mute'&&v){v.muted=!v.muted;b.innerHTML=ic(v.muted?'mute':'vol')}
    if(k==='pp'&&v){v.paused?v.play().catch(()=>{}):v.pause();b.innerHTML=ic(v.paused?'play':'pause')}
    if(k==='next'||k==='prev'){const a=stripList(),i=a.findIndex(x=>x.id===S.cur),n=a[(i+(k==='next'?1:-1)+a.length)%a.length];if(n)tuneInPlace(n.id)}}
