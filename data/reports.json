@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:50:36+00:00",
+ "updated": "2026-12-04T17:02:26+00:00",
  "reports_24h": [
   {
    "channel": "iraqia-news",
@@ -9,34 +9,6 @@
    "reports": 4
   },
   {
-   "channel": "bein-sports-xtra",
-   "name": "بي إن سبورت إكسترا",
-   "server": 3,
-   "fails": 2,
-   "reports": 2
-  },
-  {
-   "channel": "bein-sports-xtra",
-   "name": "بي إن سبورت إكسترا",
-   "server": 2,
-   "fails": 2,
-   "reports": 2
-  },
-  {
-   "channel": "iraqia",
-   "name": "العراقيّة",
-   "server": 1,
-   "fails": 1,
-   "reports": 1
-  },
-  {
-   "channel": "dubai-racing-2",
-   "name": "دبي ريسينج 2",
-   "server": 1,
-   "fails": 1,
-   "reports": 1
-  },
-  {
    "channel": "sharjah-sports",
    "name": "الشارقة الرياضية",
    "server": 1,
@@ -44,36 +16,8 @@
    "reports": 1
   },
   {
-   "channel": "kanali-7",
-   "name": "Kanali 7",
-   "server": 1,
-   "fails": 1,
-   "reports": 1
-  },
-  {
-   "channel": "sharqiya",
-   "name": "الشرقية",
-   "server": 2,
-   "fails": 1,
-   "reports": 1
-  },
-  {
-   "channel": "abu-dhabi-sports-2",
-   "name": "أبو ظبي الرياضية 2",
-   "server": 2,
-   "fails": 1,
-   "reports": 1
-  },
-  {
-   "channel": "panorama-tv",
-   "name": "Panorama TV",
-   "server": 1,
-   "fails": 1,
-   "reports": 1
-  },
-  {
-   "channel": "alkass-1",
-   "name": "الكأس 1",
+   "channel": "al-naeem-tv",
+   "name": "النعيم",
    "server": 1,
    "fails": 1,
    "reports": 1
@@ -86,9 +30,23 @@
    "reports": 1
   },
   {
-   "channel": "abu-dhabi-sports-2",
-   "name": "أبو ظبي الرياضية 2",
+   "channel": "dubai-racing-2",
+   "name": "دبي ريسينج 2",
    "server": 1,
+   "fails": 1,
+   "reports": 1
+  },
+  {
+   "channel": "bein-sports-xtra",
+   "name": "بي إن سبورت إكسترا",
+   "server": 2,
+   "fails": 1,
+   "reports": 1
+  },
+  {
+   "channel": "bein-sports-xtra",
+   "name": "بي إن سبورت إكسترا",
+   "server": 3,
    "fails": 1,
    "reports": 1
   },
@@ -114,11 +72,18 @@
    "reports": 1
   },
   {
-   "channel": "rally-tv",
-   "name": "Rally TV",
+   "channel": "kanali-7",
+   "name": "Kanali 7",
    "server": 1,
-   "fails": 0,
-   "reports": 2
+   "fails": 1,
+   "reports": 1
+  },
+  {
+   "channel": "panorama-tv",
+   "name": "Panorama TV",
+   "server": 1,
+   "fails": 1,
+   "reports": 1
   },
   {
    "channel": "alhadath",
@@ -128,29 +93,8 @@
    "reports": 1
   },
   {
-   "channel": "sharqiya",
-   "name": "الشرقية",
-   "server": 1,
-   "fails": 0,
-   "reports": 1
-  },
-  {
-   "channel": "aflam",
-   "name": "أفلام",
-   "server": 1,
-   "fails": 0,
-   "reports": 1
-  },
-  {
    "channel": "bein-sports-xtra",
    "name": "بي إن سبورت إكسترا",
-   "server": 1,
-   "fails": 0,
-   "reports": 2
-  },
-  {
-   "channel": "alghadeer",
-   "name": "الغدير",
    "server": 1,
    "fails": 0,
    "reports": 1
@@ -164,15 +108,15 @@
    "added_servers": 0
   },
   {
-   "id": "afarin-baxcha",
-   "name": "Afarin Baxcha",
+   "id": "eman",
+   "name": "Eman TV",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "iraqia",
-   "name": "العراقيّة",
-   "reported": true,
+   "id": "afarin-baxcha",
+   "name": "Afarin Baxcha",
+   "reported": false,
    "added_servers": 0
   },
   {
@@ -185,12 +129,6 @@
    "id": "sumaria",
    "name": "السومرية",
    "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "sharqiya",
-   "name": "الشرقية",
-   "reported": true,
    "added_servers": 0
   },
   {
@@ -244,7 +182,7 @@
   {
    "id": "al-naeem-tv",
    "name": "النعيم",
-   "reported": false,
+   "reported": true,
    "added_servers": 0
   },
   {
@@ -278,8 +216,8 @@
    "added_servers": 0
   },
   {
-   "id": "elsharq-tv",
-   "name": "الشرق",
+   "id": "coptic-tv",
+   "name": "Coptic TV",
    "reported": false,
    "added_servers": 0
   },
@@ -326,6 +264,12 @@
    "added_servers": 0
   },
   {
+   "id": "unews",
+   "name": "UNews",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "alalam-news-channel-syria",
    "name": "Alalam News Channel Syria",
    "reported": false,
@@ -334,12 +278,6 @@
   {
    "id": "fajer-tv-1",
    "name": "Fajer TV 1",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "holy-quran-radio-nablus",
-   "name": "إذاعة القرآن الكريم نابلس",
    "reported": false,
    "added_servers": 0
   },
@@ -356,8 +294,8 @@
    "added_servers": 0
   },
   {
-   "id": "cna-cha-ne-nord-africaine",
-   "name": "CNA (Chaîne Nord Africaine)",
+   "id": "al-sahat-tv",
+   "name": "الساحات",
    "reported": false,
    "added_servers": 0
   },
@@ -380,21 +318,9 @@
    "added_servers": 0
   },
   {
-   "id": "makan-33",
-   "name": "Makan 33",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "qaf-tv",
    "name": "Qaf TV",
    "reported": true,
-   "added_servers": 0
-  },
-  {
-   "id": "hala-london",
-   "name": "Hala London",
-   "reported": false,
    "added_servers": 0
   },
   {
@@ -542,12 +468,6 @@
    "added_servers": 0
   },
   {
-   "id": "el-nueve",
-   "name": "El Nueve",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "nine",
    "name": "Nine",
    "reported": false,
@@ -594,12 +514,6 @@
    "name": "İctimai TV",
    "reported": false,
    "added_servers": 0
-  },
-  {
-   "id": "5",
-   "name": "Беларусь 5",
-   "reported": false,
-   "added_servers": 2
   },
   {
    "id": "8-kanal-vitebsk",
@@ -762,12 +676,6 @@
    "name": "Kanal Ri",
    "reported": false,
    "added_servers": 0
-  },
-  {
-   "id": "prima-max",
-   "name": "Prima MAX",
-   "reported": false,
-   "added_servers": 1
   },
   {
    "id": "joj-family",
@@ -974,12 +882,6 @@
    "added_servers": 0
   },
   {
-   "id": "kbc-tv",
-   "name": "KBC TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "tjb-tv",
    "name": "TJB TV",
    "reported": false,
@@ -988,12 +890,6 @@
   {
    "id": "jtv-tv",
    "name": "JTV TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "g1-tv",
-   "name": "G1 TV",
    "reported": false,
    "added_servers": 0
   },
@@ -1168,7 +1064,7 @@
   {
    "id": "abu-dhabi-sports-2",
    "name": "أبو ظبي الرياضية 2",
-   "reported": true,
+   "reported": false,
    "added_servers": 0
   },
   {
@@ -1282,7 +1178,7 @@
   {
    "id": "alkass-1",
    "name": "الكأس 1",
-   "reported": true,
+   "reported": false,
    "added_servers": 0
   },
   {
