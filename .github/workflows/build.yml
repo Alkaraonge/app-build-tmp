@@ -2,7 +2,7 @@ name: Build APK
 on:
   push:
     branches: [tv-live-vip]
-    paths-ignore: ['data/**']
+    paths-ignore: ['data/**', 'tools/**', '.github/workflows/add-channels.yml']
   workflow_dispatch:
 permissions:
   contents: write

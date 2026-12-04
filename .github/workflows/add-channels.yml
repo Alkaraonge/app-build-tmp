@@ -1,0 +1,31 @@
+name: Add free channels
+on:
+  workflow_dispatch:
+    inputs:
+      count: { description: 'كم قناة جديدة', default: '1000' }
+  push:
+    branches: [tv-live-vip]
+    paths: ['tools/add_channels.py', '.github/workflows/add-channels.yml']
+permissions:
+  contents: write
+concurrency: update-tv-channels
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Find, test and add working free channels
+        run: python tools/add_channels.py "${{ github.event.inputs.count || '1000' }}"
+      - name: Rebuild channels.json
+        run: python tools/update_channels.py
+      - name: Commit
+        run: |
+          git config user.name "tv-live-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/channels.json data/health.json data/reports.json data/seed.json
+          git commit -m "channels: +new free channels $(date -u +%F_%H:%M)"
+          for i in 1 2 3; do git pull --rebase -X theirs origin tv-live-vip && git push origin HEAD:tv-live-vip && break; sleep 10; done
+          curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@tv-live-vip/data/channels.json"
