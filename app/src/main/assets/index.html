@@ -327,6 +327,32 @@ button.vip{cursor:pointer;font:inherit}
 .ccg button{display:grid;justify-items:center;gap:4px;padding:12px 6px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit}
 .ccg .fl{font-size:34px;line-height:1}.ccg b{font-size:14px;text-align:center}.ccg small{color:var(--mute);font-size:11px}
 [data-skin=aurora] .ccg button{-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+
+/* ===== تصميم متجاوب لكل الأجهزة: هاتف بالطول/العرض، تابلت، شاشة سيارة، تلفاز ===== */
+@media (orientation:landscape) and (min-width:700px){
+ .wrap{max-width:1500px;padding-inline:20px}
+ .wrap.live{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(300px,1fr);column-gap:20px;align-items:start}
+ .wrap.live>*{grid-column:2;min-width:0}
+ .wrap.live>header.hd{grid-column:1 / -1}
+ .wrap.live>.player:first-of-type,.wrap.live>.m4{grid-column:1;grid-row:2 / span 60;position:sticky;top:10px;margin:0;width:100%;max-height:none}
+ .wrap.live>.player:first-of-type{aspect-ratio:16/9;max-height:calc(100vh - 130px);max-height:calc(100dvh - 130px)}
+ .wrap.live>.m4{z-index:6}
+ .wrap.live .tiles{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}
+ .wrap.live .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px}
+ .wrap.live .ccg{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}
+ .wrap:not(.live){max-width:960px}
+ /* بالعرض: الشريط السفلي تحت عمود القنوات حتى ما يغطي الشاشة */
+ .nav{left:20px;right:auto;transform:none;width:calc((100% - 60px) * 0.408);min-width:280px;max-width:560px}
+}
+@media (orientation:landscape) and (min-width:700px) and (max-height:480px){
+ .wrap{padding-top:6px}.wrap.live>.player:first-of-type{max-height:calc(100vh - 96px)}
+ header.hd{padding-block:2px}
+}
+/* تابلت بالطول: عمود أعرض */
+@media (orientation:portrait) and (min-width:700px){.wrap{max-width:760px}}
+/* أجهزة التلفاز والريموت: إطار واضح على العنصر المحدد */
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:12px}
+.ch:focus-visible,.ccg button:focus-visible,.chips button:focus-visible,.nav button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 </style>
 <script src="hls.min.js"></script>
 </head>
@@ -420,7 +446,7 @@ function phone(){
  else if(S.tab==='vip')body=vipPage();
  else body=settings();
  const nv=[['tab:live','tv','مباشر',S.tab==='live'&&!S.multi&&S.g!=='user'&&S.g!=='SPORTS'],['tab:vip','lock','VIP',S.tab==='vip'],['act:multi','grid','4 شاشات',S.tab==='live'&&!!S.multi],['tab:more','gear','المزيد',S.tab==='more']];
- return `<div class="wrap"><header class="hd"><div class="logo"><span class="ib">${ic('tv',38)}</span><div><b>TV LIVE VIP</b><small>تلفزيون مباشر</small></div></div><button class="dot ${NET}" data-act="diag" aria-label="حالة البث، اضغط لكشف المشاكل" title="كشف المشاكل"><i></i></button><button class="vip" data-go="tab:vip" aria-pressed="${S.tab==='vip'}">${ic('lock',16)} VIP</button><button class="ib" data-go="tab:more" aria-label="الإعدادات">${ic('gear')}</button></header>
+ return `<div class="wrap${S.tab==='live'?' live':''}"><header class="hd"><div class="logo"><span class="ib">${ic('tv',38)}</span><div><b>TV LIVE VIP</b><small>تلفزيون مباشر</small></div></div><button class="dot ${NET}" data-act="diag" aria-label="حالة البث، اضغط لكشف المشاكل" title="كشف المشاكل"><i></i></button><button class="vip" data-go="tab:vip" aria-pressed="${S.tab==='vip'}">${ic('lock',16)} VIP</button><button class="ib" data-go="tab:more" aria-label="الإعدادات">${ic('gear')}</button></header>
  ${body}</div>
  <nav class="nav">${nv.map(t=>`<button ${t[0].startsWith('act:')?'data-act="'+t[0].slice(4)+'"':'data-go="'+t[0]+'"'} aria-pressed="${t[3]}">${ic(t[1])}${t[2]}</button>`).join('')}</nav>`;
 }
