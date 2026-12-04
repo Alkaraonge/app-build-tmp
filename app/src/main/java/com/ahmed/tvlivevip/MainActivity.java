@@ -66,6 +66,10 @@ public class MainActivity extends Activity {
         web.setBackgroundColor(Color.parseColor("#0E2A24"));
         root.addView(web, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
         setContentView(root);
+        // منع قائمة النسخ/الترجمة عند الضغط المطوّل
+        web.setOnLongClickListener(v -> true);
+        web.setLongClickable(false);
+        web.setHapticFeedbackEnabled(false);
 
         assets = new WebViewAssetLoader.Builder()
                 .setDomain(HOST)
@@ -244,6 +248,12 @@ public class MainActivity extends Activity {
         }
     }
 
+    @Override
+    public void onPictureInPictureModeChanged(boolean inPip, android.content.res.Configuration cfg) {
+        super.onPictureInPictureModeChanged(inPip, cfg);
+        if (web != null) web.evaluateJavascript("window.setPip&&setPip(" + inPip + ")", null);
+    }
+
     /** واجهة JS: Android.rotate() */
     private class Bridge {
         @JavascriptInterface
@@ -253,6 +263,24 @@ public class MainActivity extends Activity {
                 setRequestedOrientation(land
                         ? ActivityInfo.SCREEN_ORIENTATION_SENSOR_PORTRAIT
                         : ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE);
+            });
+        }
+
+        /** شاشة عائمة فوق التطبيقات (Picture-in-Picture) */
+        @JavascriptInterface
+        public void pip() {
+            runOnUiThread(() -> {
+                if (Build.VERSION.SDK_INT >= 26) {
+                    try {
+                        android.app.PictureInPictureParams.Builder b = new android.app.PictureInPictureParams.Builder()
+                                .setAspectRatio(new android.util.Rational(16, 9));
+                        enterPictureInPictureMode(b.build());
+                    } catch (Exception e) {
+                        web.evaluateJavascript("window.setPip&&setPip(false)", null);
+                    }
+                } else {
+                    web.evaluateJavascript("window.setPip&&setPip(false)", null);
+                }
             });
         }
 
