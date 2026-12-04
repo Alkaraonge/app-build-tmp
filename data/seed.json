@@ -8,7 +8,10 @@
 "u": "https://bein-xtra-bein.amagi.tv/playlist.m3u8",
 "alt": [
 "https://bein-xtra-roku-us.amagi.tv/playlist.m3u8",
-"https://redbox-beinsports-xumo.amagi.tv/playlist.m3u8"
+"https://redbox-beinsports-xumo.amagi.tv/playlist.m3u8",
+"https://bein-beinxtrasports-firetv.amagi.tv/playlist.m3u8",
+"https://bein-xtra-xumo.amagi.tv/playlist.m3u8",
+"https://d9ssxzmclhfo4.cloudfront.net/bein_sports.m3u8"
 ],
 "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
 "cid": "beINSPORTSXTRA.us",
@@ -4834,7 +4837,11 @@
 "logo": "https://upload.wikimedia.org/wikipedia/en/7/74/Racer_Network.jpg",
 "ar": null,
 "cid": "RacerNetwork.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://amg00378-mavtv-amg00378c2-samsung-nz-1791.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-samsungnz/playlist.m3u8",
+"https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/mavtv-smn-xm/playlist.m3u8"
+]
 },
 {
 "cat": "SPORTS",
@@ -5841,7 +5848,12 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Belarus_1_logo.svg/960px-Belarus_1_logo.svg.png",
 "country": "Belarus",
 "ar": null,
-"cc": "BY"
+"cc": "BY",
+"alt": [
+"http://epg.112114.xyz/douyu/20415",
+"https://cdn.ntv.ru/ntv1/playlist.m3u8",
+"http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -6897,7 +6909,15 @@
 "country": "Croatia",
 "ar": null,
 "cid": "HRT3.hr",
-"cc": "HR"
+"cc": "HR",
+"hdr": {
+"webtvstream.bhtelecom.ba": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36"
+}
+},
+"alt": [
+"https://webtvstream.bhtelecom.ba/hrt3.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -7123,7 +7143,15 @@
 "country": "Czech Republic",
 "ar": null,
 "cid": "PrimaKrimi.cz",
-"cc": "CZ"
+"cc": "CZ",
+"hdr": {
+"88.212.15.50": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+}
+},
+"alt": [
+"http://88.212.15.50/live/test_prima_krimi_cz/playlist.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -8327,7 +8355,16 @@
 "country": "India",
 "ar": null,
 "cid": "News18Kannada.in",
-"cc": "IN"
+"cc": "IN",
+"hdr": {
+"n18syndication.akamaized.net": {
+"ref": "https://kannada.news18.com/",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0"
+}
+},
+"alt": [
+"https://n18syndication.akamaized.net/bpk-tv/News18_Kannada_NW18_MOB/output01/master.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -10156,7 +10193,15 @@
 "country": "Business",
 "ar": null,
 "cid": "CNBCIndonesia.id",
-"cc": "ID"
+"cc": "ID",
+"hdr": {
+"video.detik.com": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+}
+},
+"alt": [
+"https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8"
+]
 },
 {
 "cat": "WNEWS",
@@ -10416,7 +10461,8 @@
 "u": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-usa/fdac3a4fc0473f1f56e07ec1d63a4b7b/index.m3u8",
 "logo": "https://i.imgur.com/CiA3plN.png",
 "cid": "MBC1USA.us",
-"cc": "US"
+"cc": "US",
+"ar": null
 },
 {
 "cat": "PALESTINE",
@@ -10425,7 +10471,8 @@
 "u": "https://live.paltodaytv.com/paltv/live/playlist.m3u8",
 "logo": "https://i.imgur.com/BS8XXug.png",
 "cid": "PalestineToday.ps",
-"cc": "PS"
+"cc": "PS",
+"ar": null
 },
 {
 "cat": "RELIGIOUS",
@@ -10444,7 +10491,8 @@
 "u": "https://ap02.iqplay.tv:8082/iqb8002/alr114iapp/playlist.m3u8",
 "logo": "https://i.imgur.com/2tlFMXF.png",
 "cid": "ArlaadiTV.so",
-"cc": "SO"
+"cc": "SO",
+"ar": null
 },
 {
 "cat": "UAE",
@@ -10453,7 +10501,8 @@
 "u": "https://pmchls.wns.live/hls/stream.m3u8",
 "logo": "https://i.imgur.com/AbrHI7K.png",
 "cid": "PMC.ae",
-"cc": "AE"
+"cc": "AE",
+"ar": null
 },
 {
 "cat": "UAE",
@@ -10462,7 +10511,8 @@
 "u": "https://pmcrohls.wns.live/hls/stream.m3u8",
 "logo": null,
 "cid": "PMCRoyale.ae",
-"cc": "AE"
+"cc": "AE",
+"ar": null
 },
 {
 "cat": "KIDS",
@@ -10471,7 +10521,8 @@
 "u": "http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8",
 "logo": "https://i.imgur.com/E84jnP8.png",
 "cid": "NickelodeonArabia.ae",
-"cc": "AE"
+"cc": "AE",
+"ar": null
 },
 {
 "cat": "UAE",
