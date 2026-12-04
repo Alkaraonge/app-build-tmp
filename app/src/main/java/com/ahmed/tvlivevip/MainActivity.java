@@ -35,7 +35,7 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * TV LIVE VIP — واجهة الموقع داخل WebView.
+ * A-Live TV (by A-IM) — واجهة الموقع داخل WebView.
  * - الملفات من assets عبر https://appassets.androidplatform.net (حتى يشتغل localStorage).
  * - طلبات البث (m3u8 / ts / mp3 ...) تمر بوكيل داخلي يضيف ترويسات CORS،
  *   فتشتغل القنوات اللي المتصفح العادي يمنعها، ومعها روابط http.
@@ -61,9 +61,9 @@ public class MainActivity extends Activity {
         });
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         root = new FrameLayout(this);
-        root.setBackgroundColor(Color.parseColor("#0E2A24"));
+        root.setBackgroundColor(Color.parseColor("#E9B4D8"));
         web = new WebView(this);
-        web.setBackgroundColor(Color.parseColor("#0E2A24"));
+        web.setBackgroundColor(Color.parseColor("#E9B4D8"));
         root.addView(web, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
         setContentView(root);
         // منع قائمة النسخ/الترجمة عند الضغط المطوّل
@@ -92,6 +92,44 @@ public class MainActivity extends Activity {
         web.setWebChromeClient(new Chrome());
         if (b != null) web.restoreState(b);
         else web.loadUrl("https://" + HOST + "/index.html");
+        askPermsOnce();
+    }
+
+    /** كل الصلاحيات اللي يحتاجها التطبيق تُطلب مرة وحدة بأول تشغيل.
+     *  ميزة جديدة تحتاج صلاحية؟ أضفها هنا + في AndroidManifest، وتنطلب تلقائياً بأول تشغيل بعد التحديث. */
+    static final String[] PERMS = {
+            "android.permission.POST_NOTIFICATIONS"   // إشعارات التحديث والاشتراكات (أندرويد 13+)
+    };
+
+    private void askPermsOnce() {
+        if (Build.VERSION.SDK_INT < 23) return;
+        android.content.SharedPreferences p = getSharedPreferences("alive", MODE_PRIVATE);
+        java.util.ArrayList<String> need = new java.util.ArrayList<>();
+        for (String x : PERMS) {
+            if (x.endsWith("POST_NOTIFICATIONS") && Build.VERSION.SDK_INT < 33) continue;
+            if (p.getBoolean("asked:" + x, false)) continue;
+            if (checkSelfPermission(x) != android.content.pm.PackageManager.PERMISSION_GRANTED) need.add(x);
+            p.edit().putBoolean("asked:" + x, true).apply();
+        }
+        if (!need.isEmpty()) {
+            try { requestPermissions(need.toArray(new String[0]), 7); } catch (Exception ignore) {}
+        }
+    }
+
+    static final int VOICE = 41;
+
+    @Override
+    protected void onActivityResult(int req, int res, Intent data) {
+        super.onActivityResult(req, res, data);
+        if (req == VOICE) {
+            String t = "";
+            if (res == RESULT_OK && data != null) {
+                java.util.ArrayList<String> r = data.getStringArrayListExtra(android.speech.RecognizerIntent.EXTRA_RESULTS);
+                if (r != null && !r.isEmpty()) t = r.get(0);
+            }
+            if (t.length() > 120) t = t.substring(0, 120);
+            web.evaluateJavascript("window.onVoice&&onVoice(" + org.json.JSONObject.quote(t) + ")", null);
+        }
     }
 
     /** وكيل: يجيب الطلب بنفسه ويضيف CORS. الصور والخطوط تمر مباشرة. */
@@ -264,6 +302,18 @@ public class MainActivity extends Activity {
                         ? ActivityInfo.SCREEN_ORIENTATION_SENSOR_PORTRAIT
                         : ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE);
             });
+        }
+
+        /** بحث صوتي: يفتح مستمع الكلام بالعربي، والنتيجة ترجع لـ onVoice(نص) */
+        @JavascriptInterface
+        public boolean voice() {
+            Intent i = new Intent(android.speech.RecognizerIntent.ACTION_RECOGNIZE_SPEECH);
+            i.putExtra(android.speech.RecognizerIntent.EXTRA_LANGUAGE_MODEL, android.speech.RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);
+            i.putExtra(android.speech.RecognizerIntent.EXTRA_LANGUAGE, "ar");
+            i.putExtra(android.speech.RecognizerIntent.EXTRA_PROMPT, "قل اسم القناة");
+            if (i.resolveActivity(getPackageManager()) == null) return false;
+            runOnUiThread(() -> { try { startActivityForResult(i, VOICE); } catch (Exception e) { web.evaluateJavascript("window.onVoice&&onVoice('')", null); } });
+            return true;
         }
 
         /** شاشة عائمة فوق التطبيقات (Picture-in-Picture) */
