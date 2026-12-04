@@ -5891,7 +5891,17 @@
 "country": "Belarus",
 "ar": null,
 "cid": "5Plus.ch",
-"cc": "CH"
+"cc": "CH",
+"hdr": {
+"streaming.televizor-24-tochka.ru": {
+"ref": "https://televizor24tochka.ru/",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+}
+},
+"alt": [
+"https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5int.smil/playlist.m3u8",
+"https://streaming.televizor-24-tochka.ru/live/8.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -7162,7 +7172,15 @@
 "country": "Czech Republic",
 "ar": null,
 "cid": "PrimaMax.cz",
-"cc": "CZ"
+"cc": "CZ",
+"hdr": {
+"88.212.15.50": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+}
+},
+"alt": [
+"http://88.212.15.50/live/test_prima_max_cz/playlist.m3u8"
+]
 },
 {
 "cat": "EUROPE",

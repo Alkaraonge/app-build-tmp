@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:59:03+00:00",
+ "updated": "2026-12-04T08:50:36+00:00",
  "reports_24h": [
   {
    "channel": "iraqia-news",
@@ -161,12 +161,6 @@
    "id": "bein-sports-xtra",
    "name": "بي إن سبورت إكسترا",
    "reported": true,
-   "added_servers": 3
-  },
-  {
-   "id": "eman",
-   "name": "Eman TV",
-   "reported": false,
    "added_servers": 0
   },
   {
@@ -386,6 +380,12 @@
    "added_servers": 0
   },
   {
+   "id": "makan-33",
+   "name": "Makan 33",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "qaf-tv",
    "name": "Qaf TV",
    "reported": true,
@@ -455,7 +455,7 @@
    "id": "racer-network",
    "name": "Racer Network",
    "reported": true,
-   "added_servers": 2
+   "added_servers": 0
   },
   {
    "id": "one-golf",
@@ -542,6 +542,12 @@
    "added_servers": 0
   },
   {
+   "id": "el-nueve",
+   "name": "El Nueve",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "nine",
    "name": "Nine",
    "reported": false,
@@ -566,6 +572,12 @@
    "added_servers": 0
   },
   {
+   "id": "baku-tv",
+   "name": "Baku TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "m-d-niyy-t-tv",
    "name": "Mədəniyyət TV",
    "reported": false,
@@ -584,10 +596,10 @@
    "added_servers": 0
   },
   {
-   "id": "1",
-   "name": "Беларусь 1",
+   "id": "5",
+   "name": "Беларусь 5",
    "reported": false,
-   "added_servers": 3
+   "added_servers": 2
   },
   {
    "id": "8-kanal-vitebsk",
@@ -734,12 +746,6 @@
    "added_servers": 0
   },
   {
-   "id": "hrt-3",
-   "name": "HRT 3",
-   "reported": false,
-   "added_servers": 1
-  },
-  {
    "id": "rtl-2",
    "name": "RTL 2",
    "reported": false,
@@ -758,8 +764,8 @@
    "added_servers": 0
   },
   {
-   "id": "prima-krimi",
-   "name": "Prima Krimi",
+   "id": "prima-max",
+   "name": "Prima MAX",
    "reported": false,
    "added_servers": 1
   },
@@ -778,18 +784,6 @@
   {
    "id": "cs-mystery",
    "name": "CS Mystery",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "l-gr-origin-l",
-   "name": "Šlágr Originál",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "l-gr-muzika",
-   "name": "Šlágr Muzika",
    "reported": false,
    "added_servers": 0
   },
@@ -814,12 +808,6 @@
   {
    "id": "al-qahera-news",
    "name": "القاهرة الاخبارية",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "mtv-sub",
-   "name": "MTV Sub",
    "reported": false,
    "added_servers": 0
   },
@@ -932,12 +920,6 @@
    "added_servers": 0
   },
   {
-   "id": "news18-kannada",
-   "name": "News18 Kannada",
-   "reported": false,
-   "added_servers": 1
-  },
-  {
    "id": "news18-lokmat",
    "name": "News18 Lokmat",
    "reported": false,
@@ -992,6 +974,12 @@
    "added_servers": 0
   },
   {
+   "id": "kbc-tv",
+   "name": "KBC TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "tjb-tv",
    "name": "TJB TV",
    "reported": false,
@@ -1000,6 +988,12 @@
   {
    "id": "jtv-tv",
    "name": "JTV TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "g1-tv",
+   "name": "G1 TV",
    "reported": false,
    "added_servers": 0
   },
@@ -1271,7 +1265,7 @@
    "id": "cnbc-indonesia",
    "name": "CNBC Indonesia",
    "reported": false,
-   "added_servers": 1
+   "added_servers": 0
   },
   {
    "id": "ausbiz",
