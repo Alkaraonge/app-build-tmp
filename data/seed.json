@@ -5252,7 +5252,8 @@
 "u": "https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8",
 "logo": "https://i.imgur.com/TgO3Lzi.png",
 "country": "Albania",
-"ar": null
+"ar": null,
+"cc": "AL"
 },
 {
 "cat": "EUROPE",
@@ -5261,7 +5262,8 @@
 "u": "https://www.twitch.tv/abcnewsal",
 "logo": "https://i.imgur.com/aObcudw.png",
 "country": "Albania",
-"ar": null
+"ar": null,
+"cc": "AL"
 },
 {
 "cat": "EUROPE",
@@ -5292,7 +5294,8 @@
 "u": "https://tv.balkanweb.com/news24/livestream/playlist.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/News_24_%28Albania%29.svg/960px-News_24_%28Albania%29.svg.png",
 "country": "Albania",
-"ar": null
+"ar": null,
+"cc": "AL"
 },
 {
 "cat": "EUROPE",
@@ -5348,7 +5351,8 @@
 "ar": null,
 "alt": [
 "https://live.topnews.co.th/hls/topnews_a_720.m3u8"
-]
+],
+"cc": "AL"
 },
 {
 "cat": "EUROPE",
@@ -5357,7 +5361,8 @@
 "u": "https://live.prostream.al/al/smil:tropojatv.smil/playlist.m3u8",
 "logo": "https://i.imgur.com/D3hNOVS.png",
 "country": "Albania",
-"ar": null
+"ar": null,
+"cc": "AL"
 },
 {
 "cat": "EUROPE",
@@ -5443,7 +5448,8 @@
 "u": "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8",
 "logo": "https://i.imgur.com/5pAaVih.png",
 "country": "Argentina",
-"ar": null
+"ar": null,
+"cc": "AR"
 },
 {
 "cat": "AMERICAS",
@@ -5463,7 +5469,8 @@
 "u": "https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8",
 "logo": "https://i.imgur.com/gfX0hdB.png",
 "country": "Argentina",
-"ar": null
+"ar": null,
+"cc": "AR"
 },
 {
 "cat": "AMERICAS",
@@ -5472,7 +5479,8 @@
 "u": "https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8",
 "logo": "https://i.imgur.com/EWmshtx.png",
 "country": "Argentina",
-"ar": null
+"ar": null,
+"cc": "AR"
 },
 {
 "cat": "AMERICAS",
@@ -5481,7 +5489,8 @@
 "u": "https://stratus.stream.cespi.unlp.edu.ar/hls/tvunlp.m3u8",
 "logo": "https://i.imgur.com/tvLHiAT.png",
 "country": "Argentina",
-"ar": null
+"ar": null,
+"cc": "AR"
 },
 {
 "cat": "AMERICAS",
@@ -5529,7 +5538,8 @@
 "u": "https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8",
 "logo": "https://i.imgur.com/Jt7dOQm.png",
 "country": "Argentina",
-"ar": null
+"ar": null,
+"cc": "AR"
 },
 {
 "cat": "ASIA",
@@ -5571,7 +5581,8 @@
 "u": "https://i.mjh.nz/.r/channel-9-nsw.m3u8",
 "logo": "https://i.imgur.com/SMXwfr5.png",
 "country": "Australia",
-"ar": null
+"ar": null,
+"cc": "AU"
 },
 {
 "cat": "ASIA",
@@ -5624,7 +5635,8 @@
 "u": "https://c.mjh.nz/abc-news.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/d/df/ABC_News_Channel.svg/500px-ABC_News_Channel.svg.png",
 "country": "Australia",
-"ar": null
+"ar": null,
+"cc": "AU"
 },
 {
 "cat": "ASIA",
@@ -5688,7 +5700,8 @@
 "u": "https://oe24.mdn.ors.at/live/eds/oe24tv_hd/hls_nodrm/oe24tv_hd-nodrm.m3u8",
 "logo": "https://i.imgur.com/8UTkcPn.png",
 "country": "Austria",
-"ar": null
+"ar": null,
+"cc": "AT"
 },
 {
 "cat": "EUROPE",
@@ -5708,7 +5721,8 @@
 "u": "http://p3-6.mov.at:1935/live/weekstream/playlist.m3u8",
 "logo": "https://i.imgur.com/1sPhZ57.png",
 "country": "Austria",
-"ar": null
+"ar": null,
+"cc": "AT"
 },
 {
 "cat": "EUROPE",
@@ -5717,7 +5731,8 @@
 "u": "http://iptv.rtv-ooe.at/stream.m3u8",
 "logo": "https://i.imgur.com/oD7GQxT.png",
 "country": "Austria",
-"ar": null
+"ar": null,
+"cc": "AT"
 },
 {
 "cat": "EUROPE",
@@ -5774,7 +5789,8 @@
 "u": "https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8",
 "logo": "https://i.imgur.com/W0JBoSQ.png",
 "country": "Azerbaijan",
-"ar": null
+"ar": null,
+"cc": "AZ"
 },
 {
 "cat": "EUROPE",
@@ -5783,7 +5799,8 @@
 "u": "https://str.yodacdn.net/medeniyyettele/index.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fc/M%C9%99d%C9%99niyy%C9%99t_TV_logo.png",
 "country": "Azerbaijan",
-"ar": null
+"ar": null,
+"cc": "AZ"
 },
 {
 "cat": "EUROPE",
@@ -5792,7 +5809,8 @@
 "u": "https://www.xezerxeber.az/stream/index.m3u8",
 "logo": "https://i.imgur.com/AuB8bnq.png",
 "country": "Azerbaijan",
-"ar": null
+"ar": null,
+"cc": "AZ"
 },
 {
 "cat": "EUROPE",
@@ -5812,7 +5830,8 @@
 "u": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8",
 "logo": "https://smotret.tv/images/pervyj-informacionnyj.webp",
 "country": "Belarus",
-"ar": null
+"ar": null,
+"cc": "BY"
 },
 {
 "cat": "EUROPE",
@@ -5821,7 +5840,8 @@
 "u": "https://edge55.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Belarus_1_logo.svg/960px-Belarus_1_logo.svg.png",
 "country": "Belarus",
-"ar": null
+"ar": null,
+"cc": "BY"
 },
 {
 "cat": "EUROPE",
@@ -5833,7 +5853,8 @@
 "ar": null,
 "alt": [
 "http://epg.112114.xyz/douyu/2793084"
-]
+],
+"cc": "BY"
 },
 {
 "cat": "EUROPE",
@@ -5878,7 +5899,8 @@
 "u": "http://hz1.teleport.cc/HLS/HD.m3u8",
 "logo": "https://i.imgur.com/PozF9MT.png",
 "country": "Belarus",
-"ar": null
+"ar": null,
+"cc": "BY"
 },
 {
 "cat": "EUROPE",
@@ -5887,7 +5909,8 @@
 "u": "http://95.46.208.8:24433/art",
 "logo": "https://i.imgur.com/tjwBSTF.jpg",
 "country": "Belarus",
-"ar": null
+"ar": null,
+"cc": "BY"
 },
 {
 "cat": "EUROPE",
@@ -5907,7 +5930,8 @@
 "u": "https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8",
 "logo": "https://i.imgur.com/TW6Ap71.png",
 "country": "Belarus",
-"ar": null
+"ar": null,
+"cc": "BY"
 },
 {
 "cat": "EUROPE",
@@ -5916,7 +5940,8 @@
 "u": "http://95.46.208.8:26259/nashe",
 "logo": "https://i.imgur.com/HOb5m5f.jpg",
 "country": "Belarus",
-"ar": null
+"ar": null,
+"cc": "BY"
 },
 {
 "cat": "EUROPE",
@@ -5925,7 +5950,8 @@
 "u": "http://rtmp.one.by:1200",
 "logo": "https://i.imgur.com/7tFiG6S.jpg",
 "country": "Belarus",
-"ar": null
+"ar": null,
+"cc": "BY"
 },
 {
 "cat": "EUROPE",
@@ -5934,7 +5960,8 @@
 "u": "https://a3569455801-s26881.cdn.ngenix.net/live/smil:rtrp.smil/chunklist_b1600000.m3u8",
 "logo": "https://i.imgur.com/yqRuEJd.png",
 "country": "Belarus",
-"ar": null
+"ar": null,
+"cc": "BY"
 },
 {
 "cat": "EUROPE",
@@ -5943,7 +5970,8 @@
 "u": "http://hithd.camsh.orsk.ru/hls/hithd.m3u8",
 "logo": "https://i.imgur.com/e2RyN4r.jpg",
 "country": "Belarus",
-"ar": null
+"ar": null,
+"cc": "BY"
 },
 {
 "cat": "EUROPE",
@@ -5952,7 +5980,8 @@
 "u": "https://flu.vtv.by/tvt-non-by/tracks-v1a1/mono.m3u8",
 "logo": "https://i.imgur.com/FXAqELU.jpg",
 "country": "Belarus",
-"ar": null
+"ar": null,
+"cc": "BY"
 },
 {
 "cat": "EUROPE",
@@ -5961,7 +5990,8 @@
 "u": "https://tvi-live-hls.akamaized.net/hls/live/2038650/TVI-Live-HLS/master.m3u8",
 "logo": "https://i.imgur.com/xMhSvax.png",
 "country": "Belgium",
-"ar": null
+"ar": null,
+"cc": "BE"
 },
 {
 "cat": "EUROPE",
@@ -6042,7 +6072,8 @@
 "u": "https://live-vrt.rabah.net/groupc/live/8edf3bdf-7db3-41c3-a318-72cb7f82de66/live_aes.isml/playlist.m3u8",
 "logo": "https://i.imgur.com/66GQlc7.png",
 "country": "Belgium",
-"ar": null
+"ar": null,
+"cc": "BE"
 },
 {
 "cat": "EUROPE",
@@ -6062,7 +6093,8 @@
 "u": "https://parh.rtrs.tv/tv/live/playlist.m3u8",
 "logo": "https://i.imgur.com/2Sgs5gM.png",
 "country": "Bosnia and Herzegovina",
-"ar": null
+"ar": null,
+"cc": "BA"
 },
 {
 "cat": "EUROPE",
@@ -6093,7 +6125,8 @@
 "u": "https://stream2.rtvbn.tv:8080/live_1935/bnstream/index.m3u8",
 "logo": "https://i.imgur.com/DUBvfWb.png",
 "country": "Bosnia and Herzegovina",
-"ar": null
+"ar": null,
+"cc": "BA"
 },
 {
 "cat": "EUROPE",
@@ -6118,7 +6151,8 @@
 "http://iptv.supertv.ro:8000/play/a001/index.m3u8",
 "http://wms.shared.streamshow.it/supertv/mp4:supertv/playlist.m3u8",
 "https://59d7d6f47d7fc.streamlock.net/supertv/supertv/playlist.m3u8"
-]
+],
+"cc": "BA"
 },
 {
 "cat": "EUROPE",
@@ -6138,7 +6172,8 @@
 "u": "https://stream.rtvze.ba/live/123/123.m3u8",
 "logo": "https://i.imgur.com/TKUaflB.png",
 "country": "Bosnia and Herzegovina",
-"ar": null
+"ar": null,
+"cc": "BA"
 },
 {
 "cat": "AMERICAS",
@@ -6195,7 +6230,8 @@
 "alt": [
 "https://livefta.malimarcdn.com/ftaedge00/ichannel.sdp/playlist.m3u8",
 "https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8"
-]
+],
+"cc": "BR"
 },
 {
 "cat": "AMERICAS",
@@ -6215,7 +6251,8 @@
 "u": "https://stream3.camara.gov.br/tv1/manifest.m3u8",
 "logo": "https://i.imgur.com/UpV2PRk.png",
 "country": "Brazil",
-"ar": null
+"ar": null,
+"cc": "BR"
 },
 {
 "cat": "AMERICAS",
@@ -6246,7 +6283,8 @@
 "u": "http://stream.cammonitorplus.net/1712/index.m3u8",
 "logo": "https://i.imgur.com/qOutOWN.png",
 "country": "Canada",
-"ar": null
+"ar": null,
+"cc": "CA"
 },
 {
 "cat": "AMERICAS",
@@ -6272,7 +6310,8 @@
 "https://stream.pdtvhd.com/LiveApp/streams/ntvhd.m3u8",
 "https://protokolldns.xyz/ntv.l.i.v.e5547892023/index.m3u8",
 "https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8"
-]
+],
+"cc": "CA"
 },
 {
 "cat": "AMERICAS",
@@ -6281,7 +6320,8 @@
 "u": "http://152.89.62.111:8080/nXyAiP3DNp/QgOuvocpGv/222841",
 "logo": "https://i.imgur.com/jYSXaga.png",
 "country": "Canada",
-"ar": null
+"ar": null,
+"cc": "CA"
 },
 {
 "cat": "AMERICAS",
@@ -6295,7 +6335,8 @@
 "https://amg00788-cbc-amg00788c4-xumo-us-3045.playouts.now.amagi.tv/master.m3u8",
 "https://d2ny9lo79ujali.cloudfront.net/CBC_News_International.m3u8",
 "https://jmp2.uk/plu-6536725167bd1a00084481bc.m3u8"
-]
+],
+"cc": "CA"
 },
 {
 "cat": "AMERICAS",
@@ -6304,7 +6345,8 @@
 "u": "https://jmp2.uk/plu-62cbef9ebb857100072fc187.m3u8",
 "logo": "https://i.imgur.com/IpfmG93.png",
 "country": "Canada",
-"ar": null
+"ar": null,
+"cc": "CA"
 },
 {
 "cat": "AMERICAS",
@@ -6313,7 +6355,8 @@
 "u": "https://jmp2.uk/plu-62cc00359cb58900088dc840.m3u8",
 "logo": "https://i.imgur.com/IpfmG93.png",
 "country": "Canada",
-"ar": null
+"ar": null,
+"cc": "CA"
 },
 {
 "cat": "AMERICAS",
@@ -6322,7 +6365,8 @@
 "u": "https://jmp2.uk/plu-62cc0120880c890007191016.m3u8",
 "logo": "https://i.imgur.com/IpfmG93.png",
 "country": "Canada",
-"ar": null
+"ar": null,
+"cc": "CA"
 },
 {
 "cat": "AMERICAS",
@@ -6331,7 +6375,8 @@
 "u": "https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8",
 "logo": "https://i.imgur.com/AbdFD0S.png",
 "country": "Canada",
-"ar": null
+"ar": null,
+"cc": "CA"
 },
 {
 "cat": "AMERICAS",
@@ -6362,7 +6407,8 @@
 "u": "https://bcovlive-a.akamaihd.net/575d86160eb143458d51f7ab187a4e68/us-east-1/6101674910001/playlist.m3u8",
 "logo": "https://i.imgur.com/8grBWK9.png",
 "country": "Canada",
-"ar": null
+"ar": null,
+"cc": "CA"
 },
 {
 "cat": "AMERICAS",
@@ -6371,7 +6417,8 @@
 "u": "https://hls.savoir.media/live/stream.m3u8",
 "logo": "https://i.imgur.com/pa4wOVY.png",
 "country": "Canada",
-"ar": null
+"ar": null,
+"cc": "CA"
 },
 {
 "cat": "AMERICAS",
@@ -6380,7 +6427,8 @@
 "u": "https://bcsecurelivehls-i.akamaihd.net/hls/live/680604/1242843915001_3/master.m3u8",
 "logo": "https://i.imgur.com/AbdFD0S.png",
 "country": "Canada",
-"ar": null
+"ar": null,
+"cc": "CA"
 },
 {
 "cat": "AMERICAS",
@@ -6389,7 +6437,8 @@
 "u": "https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8",
 "logo": "https://i.imgur.com/Z1b2TJD.png",
 "country": "Canada",
-"ar": null
+"ar": null,
+"cc": "CA"
 },
 {
 "cat": "AMERICAS",
@@ -6409,7 +6458,8 @@
 "u": "https://unlimited1-cl-isp.dps.live/ucvtv2/ucvtv2.smil/playlist.m3u8",
 "logo": "https://i.imgur.com/2VL4Pts.png",
 "country": "Chile",
-"ar": null
+"ar": null,
+"cc": "CL"
 },
 {
 "cat": "AMERICAS",
@@ -6418,7 +6468,8 @@
 "u": "https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8",
 "logo": "https://i.imgur.com/NtuZIEJ.png",
 "country": "Chile",
-"ar": null
+"ar": null,
+"cc": "CL"
 },
 {
 "cat": "AMERICAS",
@@ -6438,7 +6489,8 @@
 "u": "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/pinguinotv/pinguinotv.smil/playlist.m3u8",
 "logo": "https://i.imgur.com/ohXs2NV.png",
 "country": "Chile",
-"ar": null
+"ar": null,
+"cc": "CL"
 },
 {
 "cat": "AMERICAS",
@@ -6450,7 +6502,8 @@
 "ar": null,
 "alt": [
 "https://sproxy.solotv.cl/hls/live/fhd.m3u8"
-]
+],
+"cc": "CL"
 },
 {
 "cat": "AMERICAS",
@@ -6473,7 +6526,8 @@
 "ar": null,
 "alt": [
 "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/24h/live.livx/playlist.m3u8"
-]
+],
+"cc": "CL"
 },
 {
 "cat": "AMERICAS",
@@ -6493,7 +6547,8 @@
 "u": "https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chvn/chvn.smil/playlist.m3u8",
 "logo": "https://i.imgur.com/Qh6d0A9.png",
 "country": "Chile",
-"ar": null
+"ar": null,
+"cc": "CL"
 },
 {
 "cat": "AMERICAS",
@@ -6502,7 +6557,8 @@
 "u": "https://redirector.dps.live/hls/13cl/playlist.m3u8",
 "logo": "https://i.imgur.com/JIo1HBs.png",
 "country": "Chile",
-"ar": null
+"ar": null,
+"cc": "CL"
 },
 {
 "cat": "AMERICAS",
@@ -6522,7 +6578,8 @@
 "u": "https://origin.dpsgo.com/ssai/event/BBp0VeP6QtOOlH8nu3bWTg/master.m3u8",
 "logo": "https://i.imgur.com/1vTno0m.png",
 "country": "Chile",
-"ar": null
+"ar": null,
+"cc": "CL"
 },
 {
 "cat": "AMERICAS",
@@ -6531,7 +6588,8 @@
 "u": "https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8",
 "logo": "https://i.imgur.com/49QkKWv.png",
 "country": "Chile",
-"ar": null
+"ar": null,
+"cc": "CL"
 },
 {
 "cat": "AMERICAS",
@@ -6540,7 +6598,8 @@
 "u": "https://origin.dpsgo.com/ssai/event/p4mmBxEzSmKAxY1GusOHrw/master.m3u8",
 "logo": "https://i.imgur.com/YwDFNxs.png",
 "country": "Chile",
-"ar": null
+"ar": null,
+"cc": "CL"
 },
 {
 "cat": "AMERICAS",
@@ -6571,7 +6630,8 @@
 "u": "https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8",
 "logo": "https://i.imgur.com/aJMBnse.png",
 "country": "Chile",
-"ar": null
+"ar": null,
+"cc": "CL"
 },
 {
 "cat": "AMERICAS",
@@ -6580,7 +6640,8 @@
 "u": "https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8",
 "logo": "https://i.imgur.com/CYdWSDb.png",
 "country": "Chile",
-"ar": null
+"ar": null,
+"cc": "CL"
 },
 {
 "cat": "AMERICAS",
@@ -6600,7 +6661,8 @@
 "u": "http://15.204.196.147:22880/MEGANOTICIA-MEGAMEDIA-EE.UU-PROVEEDOR/video.m3u8",
 "logo": "https://i.imgur.com/JCVEqTc.png",
 "country": "Chile",
-"ar": null
+"ar": null,
+"cc": "CL"
 },
 {
 "cat": "ASIA",
@@ -6609,7 +6671,8 @@
 "u": "http://74.91.26.218:82/live/cctv1hd.m3u8",
 "logo": "https://i.imgur.com/uHU6Vc0.png",
 "country": "China",
-"ar": null
+"ar": null,
+"cc": "CN"
 },
 {
 "cat": "ASIA",
@@ -6618,7 +6681,8 @@
 "u": "http://74.91.26.218:82/live/cctv2hd.m3u8",
 "logo": "https://i.imgur.com/6C9JEYt.png",
 "country": "China",
-"ar": null
+"ar": null,
+"cc": "CN"
 },
 {
 "cat": "ASIA",
@@ -6638,7 +6702,8 @@
 "u": "http://74.91.26.218:82/live/cctv4hd.m3u8",
 "logo": "https://i.imgur.com/ovUSVEQ.png",
 "country": "China",
-"ar": null
+"ar": null,
+"cc": "CN"
 },
 {
 "cat": "ASIA",
@@ -6669,7 +6734,8 @@
 "u": "http://74.91.26.218:82/live/cctv8hd.m3u8",
 "logo": "https://i.imgur.com/Qg1opg9.png",
 "country": "China",
-"ar": null
+"ar": null,
+"cc": "CN"
 },
 {
 "cat": "ASIA",
@@ -6689,7 +6755,8 @@
 "u": "http://74.91.26.218:82/live/cctv10hd.m3u8",
 "logo": "https://i.imgur.com/W8JNs1s.png",
 "country": "China",
-"ar": null
+"ar": null,
+"cc": "CN"
 },
 {
 "cat": "ASIA",
@@ -6764,7 +6831,8 @@
 "u": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
 "logo": "https://i.imgur.com/QvBxGw3.png",
 "country": "China",
-"ar": null
+"ar": null,
+"cc": "CN"
 },
 {
 "cat": "ASIA",
@@ -6773,7 +6841,8 @@
 "u": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
 "logo": "https://i.imgur.com/jt7CWDT.png",
 "country": "China",
-"ar": null
+"ar": null,
+"cc": "CN"
 },
 {
 "cat": "ASIA",
@@ -6782,7 +6851,8 @@
 "u": "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
 "logo": "https://i.imgur.com/J4WtNTX.png",
 "country": "China",
-"ar": null
+"ar": null,
+"cc": "CN"
 },
 {
 "cat": "ASIA",
@@ -6805,7 +6875,8 @@
 "ar": null,
 "alt": [
 "https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8"
-]
+],
+"cc": "HR"
 },
 {
 "cat": "EUROPE",
@@ -6814,7 +6885,8 @@
 "u": "http://176.61.157.250/NovaTV/index.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Nova_TV_Croatia_logo.png/500px-Nova_TV_Croatia_logo.png",
 "country": "Croatia",
-"ar": null
+"ar": null,
+"cc": "HR"
 },
 {
 "cat": "EUROPE",
@@ -6834,7 +6906,8 @@
 "u": "https://d1um9c09e0t5ag.cloudfront.net/rtl2/playlist.m3u8",
 "logo": "https://i.imgur.com/dQLaylJ.png",
 "country": "Croatia",
-"ar": null
+"ar": null,
+"cc": "HR"
 },
 {
 "cat": "EUROPE",
@@ -6865,7 +6938,8 @@
 "u": "https://edge2.livebroadcastsolutions.com/hls/stream.m3u8",
 "logo": "https://i.imgur.com/WJJNtQ3.jpg",
 "country": "Croatia",
-"ar": null
+"ar": null,
+"cc": "HR"
 },
 {
 "cat": "EUROPE",
@@ -6874,7 +6948,8 @@
 "u": "http://89.201.163.244:8080/hls/hdmi.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/hr/0/04/STV.PNG",
 "country": "Croatia",
-"ar": null
+"ar": null,
+"cc": "HR"
 },
 {
 "cat": "EUROPE",
@@ -6883,7 +6958,8 @@
 "u": "https://live.osjecka.com/live/index.m3u8",
 "logo": "https://i.imgur.com/o9JgEyG.png",
 "country": "Croatia",
-"ar": null
+"ar": null,
+"cc": "HR"
 },
 {
 "cat": "EUROPE",
@@ -6914,7 +6990,8 @@
 "u": "https://stream.agatin.hr:3727/live/tvnovalive.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/hr/c/c8/TVnova-logo.png",
 "country": "Croatia",
-"ar": null
+"ar": null,
+"cc": "HR"
 },
 {
 "cat": "EUROPE",
@@ -6945,7 +7022,8 @@
 "u": "https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1hrv&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8",
 "logo": "https://i.imgur.com/qcD1OOZ.png",
 "country": "Croatia",
-"ar": null
+"ar": null,
+"cc": "HR"
 },
 {
 "cat": "EUROPE",
@@ -6954,7 +7032,8 @@
 "u": "https://sktv.mxnticek.eu/new/stream.php?ch=CT_D",
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-d-cz.png",
 "country": "Czech Republic",
-"ar": null
+"ar": null,
+"cc": "CZ"
 },
 {
 "cat": "EUROPE",
@@ -6963,7 +7042,8 @@
 "u": "https://sktv.mxnticek.eu/new/stream.php?ch=%C4%8CT%20sport%20Plus",
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ct-sport-cz.png",
 "country": "Czech Republic",
-"ar": null
+"ar": null,
+"cc": "CZ"
 },
 {
 "cat": "EUROPE",
@@ -7096,7 +7176,8 @@
 "u": "https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist.m3u8",
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ocko-cz.png",
 "country": "Czech Republic",
-"ar": null
+"ar": null,
+"cc": "CZ"
 },
 {
 "cat": "EUROPE",
@@ -7105,7 +7186,8 @@
 "u": "https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist.m3u8",
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ocko-star-cz.png",
 "country": "Czech Republic",
-"ar": null
+"ar": null,
+"cc": "CZ"
 },
 {
 "cat": "EUROPE",
@@ -7114,7 +7196,8 @@
 "u": "https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist.m3u8",
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ocko-expres-cz.png",
 "country": "Czech Republic",
-"ar": null
+"ar": null,
+"cc": "CZ"
 },
 {
 "cat": "EUROPE",
@@ -7123,7 +7206,8 @@
 "u": "https://stream-13.mazana.tv/slagroriginal.m3u8s",
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/slagr-original-cz.png",
 "country": "Czech Republic",
-"ar": null
+"ar": null,
+"cc": "CZ"
 },
 {
 "cat": "EUROPE",
@@ -7132,7 +7216,8 @@
 "u": "https://stream-23.mazana.tv/slagrmuzika.m3u8s",
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/slagr-muzika-cz.png",
 "country": "Czech Republic",
-"ar": null
+"ar": null,
+"cc": "CZ"
 },
 {
 "cat": "EUROPE",
@@ -7141,7 +7226,8 @@
 "u": "https://stream-15.mazana.tv/slagrpremium.m3u",
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/slagr-premium-cz.png",
 "country": "Czech Republic",
-"ar": null
+"ar": null,
+"cc": "CZ"
 },
 {
 "cat": "EUROPE",
@@ -7172,7 +7258,8 @@
 "u": "https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8",
 "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/tv-v1-cz.png",
 "country": "Czech Republic",
-"ar": null
+"ar": null,
+"cc": "CZ"
 },
 {
 "cat": "EUROPE",
@@ -7181,7 +7268,8 @@
 "u": "https://cdnapi.kaltura.com/p/2158211/sp/327418300/playManifest/entryId/1_24gfa7qq/protocol/https/format/applehttp/a.m3u8",
 "logo": "https://i.imgur.com/RqQDUzX.png",
 "country": "Denmark",
-"ar": null
+"ar": null,
+"cc": "DK"
 },
 {
 "cat": "EUROPE",
@@ -7212,7 +7300,8 @@
 "u": "http://grevsen.dk/live/catchuptv/catchuptv/16.m3u8",
 "logo": "https://i.imgur.com/H9l6Ulw.png",
 "country": "Denmark",
-"ar": null
+"ar": null,
+"cc": "DK"
 },
 {
 "cat": "EUROPE",
@@ -7243,7 +7332,8 @@
 "u": "http://grevsen.dk/live/catchuptv/catchuptv/17.m3u8",
 "logo": "https://i.imgur.com/qEUXjHp.png",
 "country": "Denmark",
-"ar": null
+"ar": null,
+"cc": "DK"
 },
 {
 "cat": "EUROPE",
@@ -7329,7 +7419,8 @@
 "u": "https://live-fi.tvkaista.net/tv5/live.m3u8?src=freetv",
 "logo": "https://i.imgur.com/MoukyGs.png",
 "country": "Finland",
-"ar": null
+"ar": null,
+"cc": "FI"
 },
 {
 "cat": "EUROPE",
@@ -7371,7 +7462,8 @@
 "u": "https://live-fi.tvkaista.net/tlc/live.m3u8?src=freetv",
 "logo": "https://i.imgur.com/0d5hP3A.png",
 "country": "Finland",
-"ar": null
+"ar": null,
+"cc": "FI"
 },
 {
 "cat": "EUROPE",
@@ -7380,7 +7472,8 @@
 "u": "https://live-fi.tvkaista.net/star-channel/live.m3u8?src=freetv",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/500px-Star_Channel_2020.svg.png",
 "country": "Finland",
-"ar": null
+"ar": null,
+"cc": "FI"
 },
 {
 "cat": "EUROPE",
@@ -7400,7 +7493,8 @@
 "u": "https://live-fi.tvkaista.net/hero/live.m3u8?src=freetv",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Hero_color_RGB.png",
 "country": "Finland",
-"ar": null
+"ar": null,
+"cc": "FI"
 },
 {
 "cat": "EUROPE",
@@ -7420,7 +7514,8 @@
 "u": "https://irrtv2.digitacdn.net/live/ott/irrtv/playlist.m3u8?organizationId=229401409&suiteItemId=230439940",
 "logo": "https://upload.wikimedia.org/wikipedia/fi/9/93/IRR-TV-1.png",
 "country": "Finland",
-"ar": null
+"ar": null,
+"cc": "FI"
 },
 {
 "cat": "EUROPE",
@@ -7429,7 +7524,8 @@
 "u": "https://live-fi.tvkaista.net/tapahtumatv-eveo/live.m3u8?src=freetv",
 "logo": "https://i.imgur.com/sR8nA8w.png",
 "country": "Finland",
-"ar": null
+"ar": null,
+"cc": "FI"
 },
 {
 "cat": "EUROPE",
@@ -7438,7 +7534,8 @@
 "u": "https://live-fi.tvkaista.net/viaplay-tv/live.m3u8?src=freetv",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Viaplay_TV_logo.svg/500px-Viaplay_TV_logo.svg.png",
 "country": "Finland",
-"ar": null
+"ar": null,
+"cc": "FI"
 },
 {
 "cat": "EUROPE",
@@ -7480,7 +7577,8 @@
 "u": "https://live.streaming.a2d.tv/content/channels/uutiset/cmaf.m3u8",
 "logo": "https://i.imgur.com/IyB6mIb.png",
 "country": "Finland",
-"ar": null
+"ar": null,
+"cc": "FI"
 },
 {
 "cat": "EUROPE",
@@ -7500,7 +7598,8 @@
 "u": "https://streaming.nartv.fi/live/ngrp:NAR_TV.stream_all/playlist.m3u8",
 "logo": "https://i.imgur.com/Ht5yePq.png",
 "country": "Finland",
-"ar": null
+"ar": null,
+"cc": "FI"
 },
 {
 "cat": "EUROPE",
@@ -7509,7 +7608,8 @@
 "u": "https://ylestudiolive.akamaized.net/hls/live/2007826/ylestudiolive-YleX/master.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/YleX.svg/500px-YleX.svg.png",
 "country": "Finland",
-"ar": null
+"ar": null,
+"cc": "FI"
 },
 {
 "cat": "EUROPE",
@@ -7533,7 +7633,8 @@
 "u": "https://www.publicsenat.fr/direct",
 "logo": "https://i.imgur.com/bJOdFT1.png",
 "country": "France",
-"ar": null
+"ar": null,
+"cc": "FR"
 },
 {
 "cat": "EUROPE",
@@ -7557,7 +7658,8 @@
 "u": "https://news.cgtn.com/resource/live/french/cgtn-f.m3u8",
 "logo": "https://i.imgur.com/fMsJYzl.png",
 "country": "France",
-"ar": null
+"ar": null,
+"cc": "FR"
 },
 {
 "cat": "EUROPE",
@@ -7706,7 +7808,8 @@
 "u": "https://ott.tv5monde.com/Content/HLS/Live/channel(fbs)/index.m3u8",
 "logo": "https://i.imgur.com/uPmwTo9.png",
 "country": "France",
-"ar": null
+"ar": null,
+"cc": "FR"
 },
 {
 "cat": "EUROPE",
@@ -7784,7 +7887,8 @@
 "u": "http://99.27.51.147:8080/M6/index.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Logo_M6_%282020%2C_fond_clair%29.svg/40px-Logo_M6_%282020%2C_fond_clair%29.svg.png",
 "country": "France",
-"ar": null
+"ar": null,
+"cc": "FR"
 },
 {
 "cat": "EUROPE",
@@ -7793,7 +7897,8 @@
 "u": "https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Pirveli_Arkhi_Logo_2022.svg/500px-Pirveli_Arkhi_Logo_2022.svg.png",
 "country": "Georgia",
-"ar": null
+"ar": null,
+"cc": "GE"
 },
 {
 "cat": "EUROPE",
@@ -7802,7 +7907,8 @@
 "u": "https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/ka/c/c9/2_Tv_Logo.jpg",
 "country": "Georgia",
-"ar": null
+"ar": null,
+"cc": "GE"
 },
 {
 "cat": "EUROPE",
@@ -7844,7 +7950,8 @@
 "u": "http://31.146.5.178:8087/play/a00a/index.m3u8",
 "logo": "https://i.imgur.com/gv61tFf.png",
 "country": "Georgia",
-"ar": null
+"ar": null,
+"cc": "GE"
 },
 {
 "cat": "EUROPE",
@@ -7886,7 +7993,8 @@
 "u": "https://live20.bozztv.com/dvrfl05/gin-obieqtivitv/index.m3u8",
 "logo": "https://i.imgur.com/Kqc8H8X.png",
 "country": "Georgia",
-"ar": null
+"ar": null,
+"cc": "GE"
 },
 {
 "cat": "EUROPE",
@@ -7906,7 +8014,8 @@
 "u": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Deluxe_Dance_by_Kontor_Logo_2023.svg/500px-Deluxe_Dance_by_Kontor_Logo_2023.svg.png",
 "country": "Germany",
-"ar": null
+"ar": null,
+"cc": "DE"
 },
 {
 "cat": "EUROPE",
@@ -7915,7 +8024,8 @@
 "u": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Deluxe_Rap_Logo_2023.svg/500px-Deluxe_Rap_Logo_2023.svg.png",
 "country": "Germany",
-"ar": null
+"ar": null,
+"cc": "DE"
 },
 {
 "cat": "EUROPE",
@@ -7960,7 +8070,8 @@
 "u": "https://ndrint.akamaized.net/hls/live/2020766/ndr_int/index.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Logo_NDR_Fernsehen_2017.svg/500px-Logo_NDR_Fernsehen_2017.svg.png",
 "country": "Germany",
-"ar": null
+"ar": null,
+"cc": "DE"
 },
 {
 "cat": "EUROPE",
@@ -8027,7 +8138,8 @@
 "u": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports4/default/index.mpd",
 "logo": "https://i.imgur.com/gebWmAB.png",
 "country": "Greece",
-"ar": null
+"ar": null,
+"cc": "GR"
 },
 {
 "cat": "EUROPE",
@@ -8080,7 +8192,8 @@
 "u": "https://livestar.siliconweb.com/starvod/star4/star4.m3u8",
 "logo": "https://i.imgur.com/Hp0stVQ.png",
 "country": "Greece",
-"ar": null
+"ar": null,
+"cc": "GR"
 },
 {
 "cat": "EUROPE",
@@ -8089,7 +8202,8 @@
 "u": "https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8",
 "logo": "https://i.imgur.com/Hp0stVQ.png",
 "country": "Greece",
-"ar": null
+"ar": null,
+"cc": "GR"
 },
 {
 "cat": "EUROPE",
@@ -8255,7 +8369,8 @@
 "u": "https://ncdn.telewebion.ir/tv1/live/playlist.m3u8",
 "logo": "https://i.imgur.com/rad9Guw.png",
 "country": "Iran",
-"ar": null
+"ar": null,
+"cc": "IR"
 },
 {
 "cat": "IRAN",
@@ -8264,7 +8379,8 @@
 "u": "https://ncdn.telewebion.ir/tv2/live/playlist.m3u8",
 "logo": "https://i.imgur.com/FKiTd3O.png",
 "country": "Iran",
-"ar": null
+"ar": null,
+"cc": "IR"
 },
 {
 "cat": "IRAN",
@@ -8273,7 +8389,8 @@
 "u": "https://ncdn.telewebion.ir/tv3/live/playlist.m3u8",
 "logo": "https://i.imgur.com/6cIaH0c.png",
 "country": "Iran",
-"ar": null
+"ar": null,
+"cc": "IR"
 },
 {
 "cat": "IRAN",
@@ -8282,7 +8399,8 @@
 "u": "https://ncdn.telewebion.ir/tv4/live/playlist.m3u8",
 "logo": "https://i.imgur.com/fsdz81l.png",
 "country": "Iran",
-"ar": null
+"ar": null,
+"cc": "IR"
 },
 {
 "cat": "IRAN",
@@ -8291,7 +8409,8 @@
 "u": "https://ncdn.telewebion.ir/tehran/live/playlist.m3u8",
 "logo": "https://i.imgur.com/VdOFcN4.png",
 "country": "Iran",
-"ar": null
+"ar": null,
+"cc": "IR"
 },
 {
 "cat": "IRAN",
@@ -8311,7 +8430,8 @@
 "u": "https://ncdn.telewebion.ir/amouzesh/live/playlist.m3u8",
 "logo": "https://i.imgur.com/qox2azH.png",
 "country": "Iran",
-"ar": null
+"ar": null,
+"cc": "IR"
 },
 {
 "cat": "IRAN",
@@ -8320,7 +8440,8 @@
 "u": "https://ncdn.telewebion.ir/quran/live/playlist.m3u8",
 "logo": "https://i.imgur.com/nmOKBaK.png",
 "country": "Iran",
-"ar": null
+"ar": null,
+"cc": "IR"
 },
 {
 "cat": "IRAN",
@@ -8340,7 +8461,8 @@
 "u": "https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8",
 "logo": "https://i.imgur.com/Nq0pCGr.png",
 "country": "Iran",
-"ar": null
+"ar": null,
+"cc": "IR"
 },
 {
 "cat": "IRAN",
@@ -8349,7 +8471,8 @@
 "u": "https://ncdn.telewebion.ir/ofogh/live/playlist.m3u8",
 "logo": "https://i.imgur.com/fhqeYGb.png",
 "country": "Iran",
-"ar": null
+"ar": null,
+"cc": "IR"
 },
 {
 "cat": "IRAN",
@@ -8358,7 +8481,8 @@
 "u": "https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8",
 "logo": "https://i.imgur.com/tRLSrxa.png",
 "country": "Iran",
-"ar": null
+"ar": null,
+"cc": "IR"
 },
 {
 "cat": "IRAN",
@@ -8367,7 +8491,8 @@
 "u": "https://ncdn.telewebion.ir/pooya/live/playlist.m3u8",
 "logo": "https://i.imgur.com/hjeQUtg.png",
 "country": "Iran",
-"ar": null
+"ar": null,
+"cc": "IR"
 },
 {
 "cat": "IRAN",
@@ -8376,7 +8501,8 @@
 "u": "https://ncdn.telewebion.ir/salamat/live/playlist.m3u8",
 "logo": "https://i.imgur.com/K0YUhne.png",
 "country": "Iran",
-"ar": null
+"ar": null,
+"cc": "IR"
 },
 {
 "cat": "IRAN",
@@ -8385,7 +8511,8 @@
 "u": "https://ncdn.telewebion.ir/nasim/live/playlist.m3u8",
 "logo": "https://i.imgur.com/EqjQN83.png",
 "country": "Iran",
-"ar": null
+"ar": null,
+"cc": "IR"
 },
 {
 "cat": "IRAN",
@@ -8405,7 +8532,8 @@
 "u": "https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8",
 "logo": "https://i.imgur.com/YffSCWH.png",
 "country": "Iran",
-"ar": null
+"ar": null,
+"cc": "IR"
 },
 {
 "cat": "IRAN",
@@ -8414,7 +8542,8 @@
 "u": "https://ncdn.telewebion.ir/faratar/live/playlist.m3u8",
 "logo": "https://i.imgur.com/qZ98jaa.png",
 "country": "Iran",
-"ar": null
+"ar": null,
+"cc": "IR"
 },
 {
 "cat": "IRAN",
@@ -8529,7 +8658,8 @@
 "https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc1us/master.m3u8",
 "https://jmp2.uk/plu-5bdcdf1e851dd5632e2c11d1.m3u8",
 "https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8"
-]
+],
+"cc": "JP"
 },
 {
 "cat": "ASIA",
@@ -8543,7 +8673,8 @@
 "https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)",
 "https://cdnplay.peanutsquare.com/560828843292539228453915.m3u8",
 "https://mumt05.tangotv.in/87NeALx2GSTV/index.m3u8"
-]
+],
+"cc": "JP"
 },
 {
 "cat": "ASIA",
@@ -8585,7 +8716,8 @@
 "u": "https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8",
 "logo": "https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/104_ntvnews.png",
 "country": "日本 / Japan",
-"ar": null
+"ar": null,
+"cc": "JP"
 },
 {
 "cat": "ASIA",
@@ -8594,7 +8726,8 @@
 "u": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8",
 "logo": "https://channel.rakuten.co.jp/service/img/logo/chlogo-with-number/105_fnn.png",
 "country": "日本 / Japan",
-"ar": null
+"ar": null,
+"cc": "JP"
 },
 {
 "cat": "ASIA",
@@ -8625,7 +8758,8 @@
 "u": "https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/EBS_1TV_Logo.svg/500px-EBS_1TV_Logo.svg.png",
 "country": "Korea",
-"ar": null
+"ar": null,
+"cc": "KR"
 },
 {
 "cat": "ASIA",
@@ -8634,7 +8768,8 @@
 "u": "https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/EBS_2TV_Logo.svg/500px-EBS_2TV_Logo.svg.png",
 "country": "Korea",
-"ar": null
+"ar": null,
+"cc": "KR"
 },
 {
 "cat": "ASIA",
@@ -8643,7 +8778,8 @@
 "u": "https://allanf181.github.io/adaptive-streams/streams/kr/SBSTV.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/SBS_Korea_Logo_%28Word_Only%29.svg/500px-SBS_Korea_Logo_%28Word_Only%29.svg.png",
 "country": "Korea",
-"ar": null
+"ar": null,
+"cc": "KR"
 },
 {
 "cat": "ASIA",
@@ -8652,7 +8788,8 @@
 "u": "http://211.220.195.200:1935/live/mp4:KnnTV.sdp/playlist.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/KNN_logo.svg/500px-KNN_logo.svg.png",
 "country": "Korea",
-"ar": null
+"ar": null,
+"cc": "KR"
 },
 {
 "cat": "ASIA",
@@ -8661,7 +8798,8 @@
 "u": "https://vod.ikbc.co.kr/KBCTV/tv/playlist.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/KBC_Gwangju_Broadcasting_logo.svg/500px-KBC_Gwangju_Broadcasting_logo.svg.png",
 "country": "Korea",
-"ar": null
+"ar": null,
+"cc": "KR"
 },
 {
 "cat": "ASIA",
@@ -8670,7 +8808,8 @@
 "u": "http://1.245.74.5:1935/live/tv/.m3u8",
 "logo": "https://i.imgur.com/q9Nx801.png",
 "country": "Korea",
-"ar": null
+"ar": null,
+"cc": "KR"
 },
 {
 "cat": "ASIA",
@@ -8690,7 +8829,8 @@
 "u": "https://61ff3340258d2.streamlock.net/jtv_live/myStream/playlist.m3u8",
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Jtv_logo.svg/500px-Jtv_logo.svg.png",
 "country": "Korea",
-"ar": null
+"ar": null,
+"cc": "KR"
 },
 {
 "cat": "ASIA",
@@ -8699,7 +8839,8 @@
 "u": "http://1.222.207.80:1935/live/cjbtv/playlist.m3u8",
 "logo": "https://i.imgur.com/MvxdZhX.png",
 "country": "Korea",
-"ar": null
+"ar": null,
+"cc": "KR"
 },
 {
 "cat": "ASIA",
@@ -8708,7 +8849,8 @@
 "u": "http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8",
 "logo": "https://i.imgur.com/TYYffUe.png",
 "country": "Korea",
-"ar": null
+"ar": null,
+"cc": "KR"
 },
 {
 "cat": "ASIA",
@@ -8717,7 +8859,8 @@
 "u": "http://123.140.197.22/stream/1/play.m3u8",
 "logo": "https://i.imgur.com/RVWpBoz.png",
 "country": "Korea",
-"ar": null
+"ar": null,
+"cc": "KR"
 },
 {
 "cat": "ASIA",
@@ -8726,7 +8869,8 @@
 "u": "https://allanf181.github.io/adaptive-streams/streams/kr/OBSGyeonginTV.m3u8",
 "logo": "https://i.imgur.com/oWB3ApR.png",
 "country": "Korea",
-"ar": null
+"ar": null,
+"cc": "KR"
 },
 {
 "cat": "ASIA",
@@ -8735,7 +8879,8 @@
 "u": "http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
 "logo": "https://i.imgur.com/RuHZ6Dx.png",
 "country": "Korea",
-"ar": null
+"ar": null,
+"cc": "KR"
 },
 {
 "cat": "ASIA",
@@ -8832,7 +8977,8 @@
 "u": "http://wowzacontrol.com:1936/stream56/stream56/playlist.m3u8",
 "logo": "https://i.imgur.com/NefH5qZ.png",
 "country": "Mexico",
-"ar": null
+"ar": null,
+"cc": "MX"
 },
 {
 "cat": "AMERICAS",
@@ -8852,7 +8998,8 @@
 "u": "https://59e88b197fb16.streamlock.net:4443/live/canal4/playlist.m3u8",
 "logo": "https://i.imgur.com/IudKE0n.png",
 "country": "Mexico",
-"ar": null
+"ar": null,
+"cc": "MX"
 },
 {
 "cat": "AMERICAS",
@@ -8883,7 +9030,8 @@
 "u": "https://mdstrm.com/live-stream-playlist/5d56ed29c92dd106ff01543b.m3u8",
 "logo": "https://graph.facebook.com/multimediostv/picture?width=200&height=200",
 "country": "Mexico",
-"ar": null
+"ar": null,
+"cc": "MX"
 },
 {
 "cat": "AMERICAS",
@@ -8892,7 +9040,8 @@
 "u": "https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8",
 "logo": "https://graph.facebook.com/CANALONCETV/picture?width=200&height=200",
 "country": "Mexico",
-"ar": null
+"ar": null,
+"cc": "MX"
 },
 {
 "cat": "AMERICAS",
@@ -8912,7 +9061,8 @@
 "u": "https://5ca9af4645e15.streamlock.net/mexicotravel/videomexicotravel/playlist.m3u8",
 "logo": "https://graph.facebook.com/MexicoTravelChannelTV/picture?width=200&height=200",
 "country": "Mexico",
-"ar": null
+"ar": null,
+"cc": "MX"
 },
 {
 "cat": "ASIA",
@@ -8921,7 +9071,8 @@
 "u": "https://cdn4.skygo.mn/live/disk1/MNB/HLSv3-FTA/MNB.m3u8",
 "logo": "https://i.imgur.com/RdRd0to.png",
 "country": "Mongolia",
-"ar": null
+"ar": null,
+"cc": "MN"
 },
 {
 "cat": "ASIA",
@@ -8952,7 +9103,8 @@
 "u": "https://cdn4.skygo.mn/live/disk1/MNB_World/HLSv3-FTA/MNB_World.m3u8",
 "logo": null,
 "country": "Mongolia",
-"ar": null
+"ar": null,
+"cc": "MN"
 },
 {
 "cat": "ASIA",
@@ -8961,7 +9113,8 @@
 "u": "https://cdn4.skygo.mn/live/disk1/MN25/HLSv3-FTA/MN25.m3u8",
 "logo": "https://www.mongolsat.mn/assets/img/channel/5.png",
 "country": "Mongolia",
-"ar": null
+"ar": null,
+"cc": "MN"
 },
 {
 "cat": "ASIA",
@@ -8970,7 +9123,8 @@
 "u": "https://cdn4.skygo.mn/live/disk1/TV5HD/HLSv3-FTA/TV5HD.m3u8",
 "logo": "https://i.imgur.com/L2XfQG0.png",
 "country": "Mongolia",
-"ar": "الجزائرية الخامسة"
+"ar": "الجزائرية الخامسة",
+"cc": "MN"
 },
 {
 "cat": "ASIA",
@@ -8979,7 +9133,8 @@
 "u": "https://cdn4.skygo.mn/live/disk1/TV8HD/HLSv3-FTA/TV8HD.m3u8",
 "logo": "https://i.imgur.com/nM9iIYX.png",
 "country": "Mongolia",
-"ar": null
+"ar": null,
+"cc": "MN"
 },
 {
 "cat": "ASIA",
@@ -8988,7 +9143,8 @@
 "u": "https://cdn4.skygo.mn/live/disk1/TV9HD/HLSv3-FTA/TV9HD.m3u8",
 "logo": "https://i.imgur.com/fGO0WUa.png",
 "country": "Mongolia",
-"ar": "الجزائرية البرلمانية"
+"ar": "الجزائرية البرلمانية",
+"cc": "MN"
 },
 {
 "cat": "ASIA",
@@ -8997,7 +9153,8 @@
 "u": "https://cdn4.skygo.mn/live/disk1/Eagle/HLSv3-FTA/Eagle.m3u8",
 "logo": "https://www.mongolsat.mn/assets/img/channel/13.png",
 "country": "Mongolia",
-"ar": null
+"ar": null,
+"cc": "MN"
 },
 {
 "cat": "AFRICA",
@@ -9348,7 +9505,8 @@
 "u": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
 "logo": "https://i.imgur.com/QLFmD6d.png",
 "country": "Turkey",
-"ar": null
+"ar": null,
+"cc": "TR"
 },
 {
 "cat": "TURKEY",
@@ -9357,7 +9515,8 @@
 "u": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
 "logo": "https://i.imgur.com/fIVFCEd.png",
 "country": "Turkey",
-"ar": null
+"ar": null,
+"cc": "TR"
 },
 {
 "cat": "TURKEY",
@@ -9399,7 +9558,8 @@
 "u": "https://tv-trtturk.medya.trt.com.tr/master.m3u8",
 "logo": "https://i.imgur.com/OSTOQNw.png",
 "country": "Turkey",
-"ar": null
+"ar": null,
+"cc": "TR"
 },
 {
 "cat": "TURKEY",
@@ -9419,7 +9579,8 @@
 "u": "https://tv-e-okul01.medya.trt.com.tr/master.m3u8",
 "logo": "https://i.imgur.com/yfPTvRx.png",
 "country": "Turkey",
-"ar": null
+"ar": null,
+"cc": "TR"
 },
 {
 "cat": "TURKEY",
@@ -10033,7 +10194,11 @@
 "n": "Al Kass 1",
 "u": "https://shoof.alkass.net/live/alkass1/master.m3u8",
 "logo": "https://i.imgur.com/8v7F1kL.png",
-"ar": "الكأس 1"
+"ar": "الكأس 1",
+"alt": [
+"https://liveeu-gcp.alkassdigital.net/alkass1-p/main.m3u8"
+],
+"cc": "QA"
 },
 {
 "cat": "SPORTS",

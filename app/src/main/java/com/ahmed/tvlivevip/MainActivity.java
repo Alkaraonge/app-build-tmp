@@ -193,6 +193,12 @@ public class MainActivity extends Activity {
 
     /** ملء الشاشة للفيديو. */
     private class Chrome extends WebChromeClient {
+        /** إخفاء صورة التشغيل الرمادية الافتراضية للفيديو في WebView */
+        @Override
+        public android.graphics.Bitmap getDefaultVideoPoster() {
+            return android.graphics.Bitmap.createBitmap(1, 1, android.graphics.Bitmap.Config.ARGB_8888);
+        }
+
         @Override
         public void onShowCustomView(View view, CustomViewCallback cb) {
             if (fullView != null) { cb.onCustomViewHidden(); return; }
