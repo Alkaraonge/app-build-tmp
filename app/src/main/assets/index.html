@@ -501,6 +501,7 @@ input,textarea{-webkit-user-select:text;user-select:text}
 .pwf{min-height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--acc);font-weight:700;font-size:13px;white-space:nowrap}
 .pipmode .pwb{display:none}
 @media (orientation:landscape) and (min-width:700px){.wrap.live>.pwb{display:none}}
+.more{display:block;width:100%;min-height:48px;margin:12px 0;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--acc);font-weight:700}
 @media (orientation:landscape) and (min-width:700px){#rot:not([data-tab=live]) .nav{left:50%;right:auto;transform:translateX(-50%);width:min(560px,calc(100% - 24px));min-width:0}}
 @media (min-width:820px){.htiles{grid-template-columns:repeat(8,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.alogo,.alogo img,.hcard .live i{animation:none}}
@@ -636,7 +637,7 @@ const abbr=n=>esc(String(n).replace(/\b(HD|4K|TV)\b/gi,'').trim().split(/\s+/).s
 const logo=c=>`<span class="lg" style="background:${grad(c.en||c.n)}"><i class="ini">${ini(c.n)}</i>${c.logo?`<img src="${esc(c.logo)}" alt="" loading="lazy" onerror="this.remove()">`:''}</span>`;
 const sig=()=>`<span class="sig"><i style="height:5px"></i><i style="height:9px"></i><i style="height:13px"></i><i style="height:16px"></i></span>`;
 const row=c=>`<div class="ch${c.id===S.cur?' on':''}" data-ch="${c.id}" role="button" tabindex="0">${logo(c)}<span class="n"><b>${esc(c.n)}</b><small>${esc(c.d)} — ${c.st==='down'?'<span style="color:#e8a35a">قد لا تعمل حالياً</span>':'مباشر'}</small></span><span class="bd">${sig()}<span class="q">${esc(c.q)}</span><button class="fav${S.fav.has(c.id)?' on':''}" data-fav="${c.id}" aria-label="مفضلة">${ic('star',20)}</button></span></div>`;
-const list=g=>{if(g==='nets')return `<div class="ccg nets">${nets().map(([k,a])=>{const c=netLogo(a);return `<button data-go="g:nw:${k}"><span class="fl nl">${logo(c)}</span><b>${esc(NETN[k])}</b><small>${a.length} قناة</small></button>`}).join('')}</div>`;if(g==='countries')return `<div class="ccg">${countries().map(([cc,n])=>`<button data-go="g:cc:${cc}"><span class="fl">${flag(cc)}</span><b>${esc(ccName(cc))}</b><small>${n} قناة</small></button>`).join('')}</div>`;const a=byG(g);return a.length?`<div class="list">${a.map(row).join('')}</div>`:`<div class="empty">${g==='fav'?'لا توجد قنوات مفضلة بعد. اضغط النجمة بجانب أي قناة.':'لا توجد قنوات هنا بعد. أضف قائمة M3U من «المزيد».'}</div>`};
+const list=g=>{if(g==='nets')return `<div class="ccg nets">${nets().map(([k,a])=>{const c=netLogo(a);return `<button data-go="g:nw:${k}"><span class="fl nl">${logo(c)}</span><b>${esc(NETN[k])}</b><small>${a.length} قناة</small></button>`}).join('')}</div>`;if(g==='countries')return `<div class="ccg">${countries().map(([cc,n])=>`<button data-go="g:cc:${cc}"><span class="fl">${flag(cc)}</span><b>${esc(ccName(cc))}</b><small>${n} قناة</small></button>`).join('')}</div>`;const a=byG(g);return a.length?`<div class="list">${a.slice(0,PAGE).map(row).join('')}</div>${moreBtn(a.length,PAGE)}`:`<div class="empty">${g==='fav'?'لا توجد قنوات مفضلة بعد. اضغط النجمة بجانب أي قناة.':'لا توجد قنوات هنا بعد. أضف قائمة M3U من «المزيد».'}</div>`};
 const gname=g=>g==='fav'?'المفضلة':g==='countries'?'🌍 الدول':g==='nets'?'الشبكات والشركات':g.startsWith('nw:')?(NETN[g.slice(3)]||'شبكة'):g==='mbc'?'MBC':g==='series'?'المسلسلات':g.startsWith('cc:')?flag(g.slice(3))+' '+ccName(g.slice(3)):(CATS[g]||[g])[0];
 const gic=g=>g==='fav'?'star':g==='series'?'mask':(CATS[g]||['','sat'])[1];
 const player=(cls='')=>{const c=cur();return `<div class="player ${cls} mainp${S.fill?' fill':''}" style="--pw:${S.pw||1}"><video poster="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" id="vid" playsinline></video><span class="tag live">● مباشر</span><span class="tag q">${esc(c.q)}</span><span class="tag nm">${esc(c.n)}</span>
@@ -869,10 +870,18 @@ function setPw(v){S.pw=Math.max(.4,Math.min(1,v));const p=document.querySelector
 function syncPw(){const r=document.getElementById('pwr'),f=document.querySelector('.pwf');const v=Math.round((S.pw||1)*100);if(r&&+r.value!==v)r.value=v;if(f)f.textContent=v===100?'ملء العرض ✓':v+'%'}
 document.addEventListener('input',e=>{if(e.target.id==='pwr')setPw(e.target.value/100)});
 
+
+/* تحميل القوائم الطويلة على دفعات (سريع حتى مع آلاف القنوات) */
+const PAGE=120;
+const moreBtn=(tot,n)=>n<tot?`<button class="more" data-more="${n}">عرض المزيد (${tot-n} قناة)</button>`:'';
+function loadMore(b){const n=+b.dataset.more,a=byG(S.g),l=b.parentElement.querySelector('.list');if(!l)return;l.insertAdjacentHTML('beforeend',a.slice(n,n+PAGE).map(row).join(''));const nb=moreBtn(a.length,n+PAGE);if(nb){b.outerHTML=nb;watchMore()}else b.remove()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-more]');if(b){e.stopPropagation();loadMore(b)}},true);
+let MIO=null;function watchMore(){const b=document.querySelector('#lst [data-more]');if(!b||!('IntersectionObserver' in window))return;MIO&&MIO.disconnect();MIO=new IntersectionObserver(es=>{if(es[0].isIntersecting){MIO.disconnect();loadMore(es[0].target)}},{rootMargin:'600px'});MIO.observe(b)}
+
 function render(){
  if(!SKINS.some(s=>s.id===S.skin))S.skin={cargold:'gold',carglass:'green',matrix:'green'}[S.skin]||'green';
  const sk=SKINS.find(s=>s.id===S.skin);
- rot.dataset.skin=sk.id;rot.dataset.tab=S.tab;rot.dataset.mode=effMode();trackNav();document.documentElement.classList.remove('rot');
+ rot.dataset.skin=sk.id;rot.dataset.tab=S.tab;rot.dataset.mode=effMode();trackNav();setTimeout(watchMore,50);document.documentElement.classList.remove('rot');
  stopCells();
  const h=phone(),k=h.lastIndexOf('<nav class=');
  app.innerHTML=h.slice(0,k);navbox.innerHTML=h.slice(k);

@@ -2,7 +2,7 @@ name: Add free channels
 on:
   workflow_dispatch:
     inputs:
-      count: { description: 'كم قناة جديدة', default: '1000' }
+      count: { description: 'كم قناة جديدة', default: '10000' }
   push:
     branches: [tv-live-vip]
     paths: ['tools/add_channels.py', '.github/workflows/add-channels.yml']
@@ -12,13 +12,14 @@ concurrency: update-tv-channels
 jobs:
   add:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - name: Find, test and add working free channels
-        run: python tools/add_channels.py "${{ github.event.inputs.count || '1000' }}"
+        env: { CAPX: '40', THREADS: '128' }
+        run: python tools/add_channels.py "${{ github.event.inputs.count || '10000' }}"
       - name: Rebuild channels.json
         run: python tools/update_channels.py
       - name: Commit

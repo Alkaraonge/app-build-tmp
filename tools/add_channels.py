@@ -83,7 +83,7 @@ def main():
         return s
     order0 = sorted(cand, key=score); per = {}; order = []
     for k in order0:
-        cc = cand[k]['cc']; lim = 9999 if cc in ARAB and cc not in ('TR', 'IR') else CAP.get(cc, 35)
+        cc = cand[k]['cc']; lim = 9999 if cc in ARAB and cc not in ('TR', 'IR') else int(CAP.get(cc, 35) * float(os.environ.get('CAPX', '1')))
         if per.get(cc, 0) >= int(lim * 1.6): continue
         per[cc] = per.get(cc, 0) + 1; order.append(k)
     order = order[:int(WANT * 2.6)]
@@ -96,12 +96,12 @@ def main():
             if os.environ.get('DRY') or alive(u, hdr=h or None): good.append((u, h))
         return k, good
     added = []
-    with ThreadPoolExecutor(64) as ex:
+    with ThreadPoolExecutor(int(os.environ.get('THREADS', '64'))) as ex:
         for k, good in ex.map(check, order):
             if len(added) >= WANT: break
             if not good: continue
             c = cand[k]; cats = c['cats']; cc = c['cc']
-            lim = 9999 if cc in ARAB and cc not in ('TR', 'IR') else CAP.get(cc, 35)
+            lim = 9999 if cc in ARAB and cc not in ('TR', 'IR') else int(CAP.get(cc, 35) * float(os.environ.get('CAPX', '1')))
             if taken.get(cc, 0) >= lim: continue
             taken[cc] = taken.get(cc, 0) + 1
             if cc in ARAB: cat = ARAB[cc]
