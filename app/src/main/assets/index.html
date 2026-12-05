@@ -1201,8 +1201,31 @@ window.webState=s=>{webSt=s;if(s==='ready'){const v=document.getElementById('vid
 async function checkWeb(force){if(!(window.Android&&Android.webInfo))return;if(force)webState('checking');try{const info=JSON.parse(Android.webInfo());const m=await getJSON(isBeta()?'data/web-beta.json':'data/web.json',x=>x&&x.sha&&x.sig&&x.urls);if(m.sha===info.sha){webState('same');return}if(+m.min>info.vc){webState('needapp');return}Android.webUpdate(JSON.stringify(m))}catch(e){if(force)webState('error')}}
 setTimeout(()=>{try{window.Android&&Android.webOk&&Android.webOk()}catch(e){}},4000);
 /* ===== لوحة المطوّر المخفية: اضغط الشعار 5 مرات بسرعة ===== */
-let devT=[];document.addEventListener('click',e=>{if(!e.target.closest('.logo'))return;const n=Date.now();devT=devT.filter(x=>n-x<2500);devT.push(n);if(devT.length>=5){devT=[];devPanel()}},true);
-function devPanel(){const A=window.Android||{};let wi={};try{wi=JSON.parse(A.webInfo?A.webInfo():'{}')}catch(e){}
+let devT=[];document.addEventListener('click',e=>{if(!e.target.closest('.logo'))return;const n=Date.now();devT=devT.filter(x=>n-x<2500);devT.push(n);if(devT.length>=5){devT=[];devGate()}},true);
+
+/* قفل لوحة المطوّر برمز */
+const DEVH='08a25ee7b8a7a81cd0e5b5ea48f60f95637ec77cfd43e7ad0631054cb5476ca8';
+async function devHash(p){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('A-Live-dev:'+p));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+function devGate(){try{if(+sessionStorage.getItem('dev_ok')>Date.now()){devPanel();return}}catch(e){}
+ let lock=0;try{lock=+localStorage.getItem('dev_lock')||0}catch(e){}
+ const left=Math.ceil((lock-Date.now())/60000);
+ const html=`<div class="vsh" id="vsh"><div role="dialog" aria-modal="true" aria-label="رمز المطوّر" class="devp"><h3>لوحة المطوّر</h3>${left>0?`<p>محاولات كثيرة خاطئة. جرّب بعد ${left} دقيقة.</p>`:`<p>اكتب رمز المطوّر</p><input id="devpin" type="password" inputmode="numeric" maxlength="12" autocomplete="off" aria-label="رمز المطوّر" style="width:100%;font-size:24px;text-align:center;letter-spacing:8px;min-height:52px;border-radius:16px"><p id="devmsg" class="note"></p><button class="btn g" data-dev="pin" style="width:100%;margin-top:8px">فتح</button>`}<button class="btn" data-dev="close" style="width:100%;margin-top:8px">إغلاق</button></div></div>`;
+ const el=document.getElementById('vsh');if(el)el.outerHTML=html;else (document.getElementById('rot')||document.body).insertAdjacentHTML('beforeend',html);
+ setTimeout(()=>document.getElementById('devpin')?.focus(),50)}
+async function devTry(){const i=document.getElementById('devpin');if(!i)return;const ok=(await devHash(i.value.trim()))===DEVH;
+ if(ok){try{sessionStorage.setItem('dev_ok',String(Date.now()+30*60000));localStorage.removeItem('dev_bad')}catch(e){}devPanel();return}
+ let n=0;try{n=(+localStorage.getItem('dev_bad')||0)+1;localStorage.setItem('dev_bad',n);if(n>=5){localStorage.setItem('dev_lock',String(Date.now()+15*60000));localStorage.setItem('dev_bad','0')}}catch(e){}
+ if(n>=5){devGate();return}i.value='';const m=document.getElementById('devmsg');if(m)m.textContent='رمز غير صحيح ('+(5-n)+' محاولات متبقية)'}
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='devpin')devTry()});
+/* إحصائيات البث الحيّة */
+function devStats(){const v=document.getElementById('vid'),c=cur();const o={};
+ if(c){o['القناة']=c.n;o['السيرفر']=((S.srv||0)+1)+'/'+srvs(c).length;try{o['المضيف']=new URL(srvs(c)[S.srv||0]).hostname}catch(e){}}
+ if(v&&v.videoWidth){o['الدقة']=v.videoWidth+'×'+v.videoHeight;let b=0;try{const r=v.buffered;if(r.length)b=r.end(r.length-1)-v.currentTime}catch(e){}o['المخزن']=b.toFixed(1)+' ث';try{const q=v.getVideoPlaybackQuality();o['إطارات ضايعة']=q.droppedVideoFrames+' / '+q.totalVideoFrames}catch(e){}o['الحالة']=v.paused?'متوقف':v.readyState<3?'يحمّل…':'يشتغل'}
+ if(hls){const L=hls.levels&&hls.levels[hls.currentLevel];if(L)o['معدل البث']=Math.round(L.bitrate/1000)+' kbps';if(hls.bandwidthEstimate)o['سرعة تقديرية']=(hls.bandwidthEstimate/1e6).toFixed(1)+' Mbps';o['الجودة']=QCUR<0?'تلقائي':'يدوي'}
+ const cn=navigator.connection;if(cn)o['الشبكة']=(cn.effectiveType||'')+(cn.downlink?' · '+cn.downlink+' Mbps':'');
+ return Object.entries(o).map(([k,x])=>`<div class="dvr"><span>${k}</span><b dir="ltr">${esc(String(x))}</b></div>`).join('')||'<p class="note">ما أكو قناة شغّالة.</p>'}
+let devIv=null;
+function devPanel(){clearInterval(devIv);devIv=setInterval(()=>{const s=document.getElementById('devst');if(!s){clearInterval(devIv);return}s.innerHTML=devStats()},1000);const A=window.Android||{};let wi={};try{wi=JSON.parse(A.webInfo?A.webInfo():'{}')}catch(e){}
  const row=(k,v,id)=>`<div class="dvr"><span>${k}</span><b ${id?`id="${id}"`:''} dir="ltr">${esc(String(v))}</b></div>`;
  let crash='';try{crash=A.lastCrash?String(A.lastCrash()||''):''}catch(e){}
  const html=`<div class="vsh" id="vsh"><div role="dialog" aria-modal="true" aria-label="لوحة المطوّر" class="devp"><h3>لوحة المطوّر</h3>
@@ -1213,12 +1236,20 @@ function devPanel(){const A=window.Android||{};let wi={};try{wi=JSON.parse(A.web
  ${row('القنوات',CH.length+' قناة')}
  ${row('بيانات القنوات',(localStorage.getItem('tvlv_sha')||'مباشر').slice(0,10))}
  ${row('وضع التجربة',isBeta()?'مفعّل':'متوقف')}
- <div class="dvb"><button class="btn" data-dev="web">فحص تحديث الواجهة</button><button class="btn" data-dev="app">فحص تحديث التطبيق</button><button class="btn" data-dev="apply">تطبيق الواجهة الآن</button><button class="btn" data-dev="reset">رجوع للواجهة المدمجة</button><button class="btn" data-dev="ch">تحديث القنوات</button><button class="btn" data-dev="beta">${isBeta()?'إيقاف':'تفعيل'} وضع التجربة</button></div>
+ ${row('مجموعة النشر التدريجي',bucket()+'%')}
+ ${row('الجهاز',(navigator.userAgent.match(/Android [0-9.]+/)||['-'])[0]+' · '+screen.width+'×'+screen.height+' · '+(devicePixelRatio||1)+'x')}
+ ${row('WebView',(navigator.userAgent.match(/Chrome\/([0-9.]+)/)||[,'-'])[1])}
+ <h4 style="margin:14px 0 4px">البث الآن</h4><div id="devst">${devStats()}</div>
+ <h4 style="margin:14px 0 4px">آخر الأخطاء</h4>${ERRS.length?ERRS.slice(-6).reverse().map(e=>`<div class="dvr"><b dir="ltr" style="font-weight:400;font-size:12px">${esc(String(e.err||'').slice(0,90))}</b></div>`).join(''):'<p class="note">ما أكو أخطاء.</p>'}
+ <div class="dvb"><button class="btn" data-dev="web">فحص تحديث الواجهة</button><button class="btn" data-dev="app">فحص تحديث التطبيق</button><button class="btn" data-dev="apply">تطبيق الواجهة الآن</button><button class="btn" data-dev="reset">رجوع للواجهة المدمجة</button><button class="btn" data-dev="ch">تحديث القنوات</button><button class="btn" data-dev="clear">مسح ذاكرة القنوات</button><button class="btn" data-dev="lock">قفل اللوحة</button><button class="btn" data-dev="beta">${isBeta()?'إيقاف':'تفعيل'} وضع التجربة</button></div>
  ${crash?`<details><summary>آخر عطل مسجّل</summary><pre dir="ltr">${esc(crash.slice(0,1500))}</pre></details>`:''}
  <button class="btn g" data-dev="close">إغلاق</button></div></div>`;
  const el=document.getElementById('vsh');if(el)el.outerHTML=html;else (document.getElementById('rot')||document.body).insertAdjacentHTML('beforeend',html)}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-dev]');if(!b)return;e.stopPropagation();const k=b.dataset.dev,A=window.Android||{};
- if(k==='close'){document.getElementById('vsh')?.remove();return}
+ if(k==='close'){clearInterval(devIv);document.getElementById('vsh')?.remove();return}
+ if(k==='pin'){devTry();return}
+ if(k==='lock'){try{sessionStorage.removeItem('dev_ok')}catch(x){}clearInterval(devIv);document.getElementById('vsh')?.remove();toast('انقفلت لوحة المطوّر');return}
+ if(k==='clear'){(async()=>{try{await caches.delete(DCACHE);localStorage.removeItem('tvlv_sha')}catch(x){}fetchCH(true);toast('انمسحت الذاكرة، جارٍ تنزيل القنوات من جديد…')})();return}
  if(k==='web')checkWeb(true);else if(k==='app'){lastUpd=0;checkUpd(true);toast('جارٍ فحص تحديث التطبيق…')}else if(k==='apply'){A.webApply?A.webApply():location.reload()}else if(k==='reset'){A.webReset&&A.webReset()}else if(k==='ch'){fetchCH(true);toast('جارٍ تحديث القنوات…')}else if(k==='beta'){try{localStorage.setItem('tvlv_beta',isBeta()?'0':'1')}catch(x){}devPanel()}},true);
 
 let lastWeb=0;const webTick=()=>{if(Date.now()-lastWeb>30*60000){lastWeb=Date.now();checkWeb()}};setInterval(webTick,5*60000);
