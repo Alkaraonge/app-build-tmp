@@ -30,3 +30,4 @@ jobs:
           git commit -m "channels: +new free channels $(date -u +%F_%H:%M)"
           for i in 1 2 3; do git pull --rebase -X theirs origin tv-live-vip && git push origin HEAD:tv-live-vip && break; sleep 10; done
           curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@tv-live-vip/data/channels.json"
+          sh tools/write_ver.sh

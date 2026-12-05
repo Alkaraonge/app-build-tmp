@@ -84,6 +84,9 @@ public class MainActivity extends Activity {
         s.setLoadWithOverviewMode(true);
         s.setUseWideViewPort(true);
         s.setAllowFileAccess(false);
+        s.setAllowContentAccess(false);
+        s.setGeolocationEnabled(false);
+        if (Build.VERSION.SDK_INT >= 26) s.setSafeBrowsingEnabled(true);
         s.setMixedContentMode(WebSettings.MIXED_CONTENT_ALWAYS_ALLOW);
         s.setUserAgentString(s.getUserAgentString() + " TVLiveVIP/1.0");
 
@@ -386,6 +389,13 @@ public class MainActivity extends Activity {
         public void update(String url) {
             new Thread(() -> {
                 try {
+                    // التحديث يُقبل فقط من صفحة إصدارات المطوّر على GitHub
+                    Uri uu = Uri.parse(url);
+                    if (!"https".equals(uu.getScheme()) || !"github.com".equals(uu.getHost())
+                            || uu.getPath() == null || !uu.getPath().startsWith("/Alkaraonge/")) {
+                        js("updState('error')");
+                        return;
+                    }
                     if (Build.VERSION.SDK_INT >= 26 && !getPackageManager().canRequestPackageInstalls()) {
                         js("updState('perm')");
                         runOnUiThread(() -> startActivity(new Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
@@ -403,7 +413,13 @@ public class MainActivity extends Activity {
                     for (int hop = 0; code >= 300 && code < 400 && hop < 5; hop++) {
                         String loc = c.getHeaderField("Location");
                         c.disconnect();
-                        c = (HttpURLConnection) new URL(new URL(url), loc).openConnection();
+                        URL nu = new URL(new URL(url), loc);
+                        String nh = nu.getHost();
+                        if (!"https".equals(nu.getProtocol()) || !(nh.equals("github.com") || nh.endsWith(".githubusercontent.com"))) {
+                            js("updState('error')");
+                            return;
+                        }
+                        c = (HttpURLConnection) nu.openConnection();
                         code = c.getResponseCode();
                     }
                     long total = c.getContentLength(), done = 0;
@@ -418,6 +434,13 @@ public class MainActivity extends Activity {
                             if (p != last) { last = p; js("updProgress(" + p + ")"); }
                         }
                     }
+                    // تأكيد إن الملف هو نفس التطبيق (نفس الحزمة) قبل التثبيت
+                    PackageInfo pi = getPackageManager().getPackageArchiveInfo(apk.getAbsolutePath(), 0);
+                    if (pi == null || !getPackageName().equals(pi.packageName)) {
+                        apk.delete();
+                        js("updState('error')");
+                        return;
+                    }
                     js("updState('install')");
                     Uri uri = FileProvider.getUriForFile(MainActivity.this, getPackageName() + ".files", apk);
                     Intent i = new Intent(Intent.ACTION_VIEW);
@@ -431,8 +454,14 @@ public class MainActivity extends Activity {
         }
     }
 
+    /** يفتح فقط روابط آمنة (متصفح، واتساب، تيليغرام، بريد، متجر) — يمنع أي رابط نظام خطِر */
     private void openExternal(String url) {
         try {
+            String sc = Uri.parse(url).getScheme();
+            if (sc == null) return;
+            sc = sc.toLowerCase();
+            if (!(sc.equals("https") || sc.equals("http") || sc.equals("mailto") || sc.equals("tel")
+                    || sc.equals("whatsapp") || sc.equals("tg") || sc.equals("market"))) return;
             startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
         } catch (Exception ignored) { }
     }
