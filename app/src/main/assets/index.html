@@ -547,6 +547,9 @@ input,textarea{-webkit-user-select:text;user-select:text}
 #mini.on .player .tag.live{display:none!important}
 #mini .mbot button{width:32px;height:32px}
 @media (prefers-reduced-motion:reduce){#mini,#mini .mctl{transition:none}}
+*{-webkit-tap-highlight-color:transparent}
+.player,.player *,.vsh,.vsh *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.vsh input,.vsh textarea{-webkit-user-select:text;user-select:text}
 @media (orientation:landscape) and (min-width:700px){#rot:not([data-tab=live]) .nav{left:50%;right:auto;transform:translateX(-50%);width:min(560px,calc(100% - 24px));min-width:0}}
 @media (min-width:820px){.htiles{grid-template-columns:repeat(8,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.alogo,.alogo img,.hcard .live i{animation:none}}
@@ -1062,7 +1065,7 @@ const persist=()=>{try{localStorage.setItem('tvlv_user',JSON.stringify(CH.filter
 
 const fsEl=()=>document.fullscreenElement||document.webkitFullscreenElement;
 let peekT;function peek(p){p.classList.add('show');clearTimeout(peekT);peekT=setTimeout(()=>p.classList.remove('show'),5000)}
-document.addEventListener('click',e=>{const pl=e.target.closest('.player');if(!pl||fsEl()!==pl)return;
+document.addEventListener('click',e=>{const pl=e.target.closest('.player');if(!pl||fsEl()!==pl)return;if(e.target.closest('#psh,.vsh'))return;
  const b=e.target.closest('[data-fsch],[data-srv],[data-fsa],[data-q]');
  if(b){e.stopPropagation();e.preventDefault();const v=document.getElementById('vid');
   if(b.dataset.q!==undefined){QCUR=+b.dataset.q;if(hls)hls.currentLevel=QCUR;renderQ()}
