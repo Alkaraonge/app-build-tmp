@@ -967,6 +967,7 @@ function render(){
  const sk=SKINS.find(s=>s.id===S.skin);
  rot.dataset.skin=sk.id;rot.dataset.tab=S.tab;rot.dataset.mode=effMode();trackNav();setTimeout(watchMore,50);document.documentElement.classList.remove('rot');
  /* تسليم البث بين الشاشة الواحدة و4 شاشات بدون إعادة اتصال */
+ if(S.tab==='live')BG=true;
  const goingMulti=S.tab==='live'&&S.multi,cellV=document.querySelector('.cellp video#vid'),sl=S.audio||0;let keepV=null;
  if(cellV&&!goingMulti&&pc&&!PL){const id=(S.mxc||[])[sl];if(id!=null){S.cur=id;cellC[sl]=null;const t=document.createElement('div');t.innerHTML=player();PL=t.firstElementChild;cellV.muted=false;PL.querySelector('video').replaceWith(cellV);PLKEY=id;let hd=document.getElementById('phold');if(!hd){hd=document.createElement('div');hd.id='phold';hd.hidden=true;rot.appendChild(hd)}hd.appendChild(PL)}}
  if(goingMulti&&!cellV&&PL&&pc&&PLKEY!=null){const a=mxIds().slice();const j=a.indexOf(PLKEY);if(j>=0&&j!==sl)a[j]=a[sl];a[sl]=PLKEY;S.mxc=a;keepV=PL.querySelector('video');holdPlayer()}
