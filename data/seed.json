@@ -13707,7 +13707,11 @@
 "logo": "https://i.imgur.com/4BDJ5FT.png",
 "ar": null,
 "cid": "BabyTV.uk",
-"cc": "UK"
+"cc": "UK",
+"alt": [
+"http://138.121.15.230:9002/BABY-TV/index.m3u8",
+"http://181.78.12.119:16123/play/ch01/index.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -65907,7 +65911,10 @@
 "logo": "https://i.imgur.com/RmFg8BN.png",
 "ar": null,
 "cid": "A7TV.ro",
-"cc": "RO"
+"cc": "RO",
+"alt": [
+"https://183.giatvcdn.com/ssh101/ssh101/a7tvjarabacoa/playlist.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -69866,7 +69873,10 @@
 "logo": "https://i.imgur.com/V9Fpd3Y.png",
 "ar": null,
 "cid": "UNETV.hn",
-"cc": "HN"
+"cc": "HN",
+"alt": [
+"http://45.166.93.156:9999/play/a0jo/index.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -72763,7 +72773,17 @@
 "logo": "https://i.imgur.com/rcHZ1al.png",
 "ar": null,
 "cid": "BTV.ug",
-"cc": "UG"
+"cc": "UG",
+"hdr": {
+"213.91.179.28": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
+}
+},
+"alt": [
+"https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8",
+"http://85.11.189.178:8080/bTV/index.m3u8",
+"http://213.91.179.28:8000/play/a03w"
+]
 },
 {
 "cat": "AFRICA",
@@ -72783,7 +72803,15 @@
 "logo": "https://i.imgur.com/XRUDhqQ.png",
 "ar": null,
 "cid": "DreamTV.ug",
-"cc": "UG"
+"cc": "UG",
+"hdr": {
+"cdn4.skygo.mn": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+}
+},
+"alt": [
+"https://cdn4.skygo.mn/live/disk1/Dreambox/HLSv3-FTA/Dreambox.m3u8"
+]
 },
 {
 "cat": "AFRICA",
@@ -75079,7 +75107,10 @@
 "logo": "https://i.imgur.com/mmKWrWs.png",
 "ar": null,
 "cid": "Novoetelevidenie.kz",
-"cc": "KZ"
+"cc": "KZ",
+"alt": [
+"http://120.70.60.179:9901/tsfile/live/1010_1.m3u8?authid=0&key=txiptv&playlive=0"
+]
 },
 {
 "cat": "ASIA",
