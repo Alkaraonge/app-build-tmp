@@ -509,6 +509,11 @@ input,textarea{-webkit-user-select:text;user-select:text}
 .cg2 button{min-height:36px;font-size:13px;padding:4px 12px}
 @media (max-width:380px){.hd>.ib[data-go="tab:more"]{display:none}.hd .alogo{width:40px;height:40px}.logo small.by{font-size:11px}}
 @media (min-width:1200px){#rot:not([data-tab=live]) .wrap{max-width:1100px}}
+#toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:80;display:flex;align-items:center;gap:10px;max-width:calc(100% - 32px);padding:10px 12px 10px 16px;border-radius:999px;background:rgba(40,24,52,.92);color:#fff;font-size:14px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+#toast button{min-height:36px;padding:0 14px;border-radius:999px;background:linear-gradient(135deg,#e7a0b8,#b59be8);color:#fff;font-weight:700;white-space:nowrap}
+.devp .dvr{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.devp .dvb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}
+.devp pre{white-space:pre-wrap;font-size:11px;max-height:200px;overflow:auto}
 @media (orientation:landscape) and (min-width:700px){#rot:not([data-tab=live]) .nav{left:50%;right:auto;transform:translateX(-50%);width:min(560px,calc(100% - 24px));min-width:0}}
 @media (min-width:820px){.htiles{grid-template-columns:repeat(8,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.alogo,.alogo img,.hcard .live i{animation:none}}
@@ -1156,7 +1161,35 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-act=upd]'))chec
 render();
 fetchCH(false);
 /* فحص التحديث: عند الفتح ثم كل 6 ساعات (بدل كل 15 دقيقة) حتى ما نضغط على السيرفر مع آلاف المستخدمين */
-let lastUpd=0;const updTick=()=>{if(Date.now()-lastUpd>(isBeta()?15*60000:6*3600000)){lastUpd=Date.now();checkUpd(false)}};
+let lastUpd=0;
+/* ===== تحديث الواجهة الفوري (بدون تثبيت) ===== */
+let webSt='';const WEBMSG={ready:'واجهة جديدة جاهزة ✓',same:'الواجهة محدّثة',badsig:'رُفض: توقيع غير صحيح',needapp:'تحتاج تحديث التطبيق أولاً',error:'تعذّر التنزيل',checking:'جارٍ التحقق…'};
+function toast(msg,act,fn){let t=document.getElementById('toast');if(t)t.remove();t=document.createElement('div');t.id='toast';t.setAttribute('role','status');t.innerHTML=`<span>${esc(msg)}</span>${act?`<button>${esc(act)}</button>`:''}`;(document.getElementById('rot')||document.body).appendChild(t);if(act)t.querySelector('button').onclick=()=>{t.remove();fn&&fn()};setTimeout(()=>t.remove(),act?12000:3500)}
+window.webState=s=>{webSt=s;if(s==='ready'){const v=document.getElementById('vid');const busy=v&&!v.paused;if(!busy&&S.tab!=='live')toast('تحديث جديد للواجهة','طبّقه الآن',()=>Android.webApply());else toast('تحديث للواجهة جاهز — يتطبق بالفتحة الجاية')}const el=document.getElementById('devweb');if(el)el.textContent=WEBMSG[s]||s};
+async function checkWeb(force){if(!(window.Android&&Android.webInfo))return;if(force)webState('checking');try{const info=JSON.parse(Android.webInfo());const m=await getJSON(isBeta()?'data/web-beta.json':'data/web.json',x=>x&&x.sha&&x.sig&&x.urls);if(m.sha===info.sha){webState('same');return}if(+m.min>info.vc){webState('needapp');return}Android.webUpdate(JSON.stringify(m))}catch(e){if(force)webState('error')}}
+setTimeout(()=>{try{window.Android&&Android.webOk&&Android.webOk()}catch(e){}},4000);
+/* ===== لوحة المطوّر المخفية: اضغط الشعار 5 مرات بسرعة ===== */
+let devT=[];document.addEventListener('click',e=>{if(!e.target.closest('.logo'))return;const n=Date.now();devT=devT.filter(x=>n-x<2500);devT.push(n);if(devT.length>=5){devT=[];devPanel()}},true);
+function devPanel(){const A=window.Android||{};let wi={};try{wi=JSON.parse(A.webInfo?A.webInfo():'{}')}catch(e){}
+ const row=(k,v,id)=>`<div class="dvr"><span>${k}</span><b ${id?`id="${id}"`:''} dir="ltr">${esc(String(v))}</b></div>`;
+ let crash='';try{crash=A.lastCrash?String(A.lastCrash()||''):''}catch(e){}
+ const html=`<div class="vsh" id="vsh"><div role="dialog" aria-modal="true" aria-label="لوحة المطوّر" class="devp"><h3>لوحة المطوّر</h3>
+ ${row('نسخة التطبيق',(A.version?A.version():'web')+' ('+(wi.vc||'-')+')')}
+ ${row('الواجهة',wi.ota?'محدّثة فورياً v'+wi.v:'المدمجة بالتطبيق')}
+ ${row('بصمة الواجهة',(wi.sha||'-').slice(0,12))}
+ ${row('حالة التحديث الفوري',WEBMSG[webSt]||'—','devweb')}
+ ${row('القنوات',CH.length+' قناة')}
+ ${row('بيانات القنوات',(localStorage.getItem('tvlv_sha')||'مباشر').slice(0,10))}
+ ${row('وضع التجربة',isBeta()?'مفعّل':'متوقف')}
+ <div class="dvb"><button class="btn" data-dev="web">فحص تحديث الواجهة</button><button class="btn" data-dev="app">فحص تحديث التطبيق</button><button class="btn" data-dev="apply">تطبيق الواجهة الآن</button><button class="btn" data-dev="reset">رجوع للواجهة المدمجة</button><button class="btn" data-dev="ch">تحديث القنوات</button><button class="btn" data-dev="beta">${isBeta()?'إيقاف':'تفعيل'} وضع التجربة</button></div>
+ ${crash?`<details><summary>آخر عطل مسجّل</summary><pre dir="ltr">${esc(crash.slice(0,1500))}</pre></details>`:''}
+ <button class="btn g" data-dev="close">إغلاق</button></div></div>`;
+ const el=document.getElementById('vsh');if(el)el.outerHTML=html;else (document.getElementById('rot')||document.body).insertAdjacentHTML('beforeend',html)}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-dev]');if(!b)return;e.stopPropagation();const k=b.dataset.dev,A=window.Android||{};
+ if(k==='close'){document.getElementById('vsh')?.remove();return}
+ if(k==='web')checkWeb(true);else if(k==='app'){lastUpd=0;checkUpd(true);toast('جارٍ فحص تحديث التطبيق…')}else if(k==='apply'){A.webApply?A.webApply():location.reload()}else if(k==='reset'){A.webReset&&A.webReset()}else if(k==='ch'){fetchCH(true);toast('جارٍ تحديث القنوات…')}else if(k==='beta'){try{localStorage.setItem('tvlv_beta',isBeta()?'0':'1')}catch(x){}devPanel()}},true);
+
+const updTick=()=>{if(Date.now()-lastUpd>(isBeta()?15*60000:6*3600000)){lastUpd=Date.now();checkUpd(false);setTimeout(checkWeb,4000)}};
 setTimeout(updTick,2500);setInterval(()=>{updTick();if(Date.now()-(window._lastCH||0)>6*3600000)fetchCH(false)},10*60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)updTick()});
 setTimeout(crashFlush,8000);
 }

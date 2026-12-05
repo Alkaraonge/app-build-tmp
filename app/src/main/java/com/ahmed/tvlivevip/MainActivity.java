@@ -155,7 +155,13 @@ public class MainActivity extends Activity {
         @Override
         public WebResourceResponse shouldInterceptRequest(WebView v, WebResourceRequest req) {
             Uri u = req.getUrl();
-            if (HOST.equals(u.getHost())) return assets.shouldInterceptRequest(u);
+            if (HOST.equals(u.getHost())) {
+                if ("/index.html".equals(u.getPath()) || "/".equals(u.getPath())) {
+                    WebResourceResponse w = webOverride();
+                    if (w != null) return w;
+                }
+                return assets.shouldInterceptRequest(u);
+            }
             String scheme = u.getScheme();
             if (!"GET".equalsIgnoreCase(req.getMethod())) return null;
             if (!"http".equals(scheme) && !"https".equals(scheme)) return null;
@@ -305,6 +311,39 @@ public class MainActivity extends Activity {
                         ? ActivityInfo.SCREEN_ORIENTATION_SENSOR_PORTRAIT
                         : ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE);
             });
+        }
+
+        /** معلومات الواجهة الحالية: نسختها وبصمتها ونسخة التطبيق */
+        @JavascriptInterface
+        public String webInfo() {
+            try {
+                org.json.JSONObject o = new org.json.JSONObject();
+                o.put("v", wp().getLong("v", 0));
+                o.put("sha", currentWebSha());
+                o.put("vc", myVersionCode());
+                o.put("ota", webServedOnce);
+                return o.toString();
+            } catch (Exception e) { return "{}"; }
+        }
+
+        /** تنزيل واجهة جديدة موقّعة (تتطبق بالفتحة الجاية أو فوراً عبر webApply) */
+        @JavascriptInterface
+        public void webUpdate(String json) { new Thread(() -> webDownload(json)).start(); }
+
+        /** الواجهة اشتغلت بنجاح — نثبّتها */
+        @JavascriptInterface
+        public void webOk() { wp().edit().putBoolean("pending", false).apply(); }
+
+        /** تطبيق الواجهة الجديدة الآن */
+        @JavascriptInterface
+        public void webApply() { runOnUiThread(() -> { webServedOnce = false; web.reload(); }); }
+
+        /** الرجوع للواجهة المدمجة بالتطبيق */
+        @JavascriptInterface
+        public void webReset() {
+            new java.io.File(webDir(), "index.html").delete();
+            wp().edit().remove("sha").remove("v").putBoolean("pending", false).apply();
+            runOnUiThread(() -> { webServedOnce = false; web.reload(); });
         }
 
         /** بحث صوتي: يفتح مستمع الكلام بالعربي، والنتيجة ترجع لـ onVoice(نص) */
@@ -464,6 +503,134 @@ public class MainActivity extends Activity {
                     || sc.equals("whatsapp") || sc.equals("tg") || sc.equals("market"))) return;
             startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
         } catch (Exception ignored) { }
+    }
+
+
+    /* ================= التحديث الفوري للواجهة (بدون تثبيت) =================
+       الواجهة الجديدة تنزل موقّعة بمفتاح المطوّر (ECDSA P-256). أي ملف بدون توقيع صحيح يُرفض.
+       إذا الواجهة الجديدة ما اشتغلت (ما وصل تأكيد webOk) يرجع التطبيق تلقائياً للنسخة المدمجة. */
+    static final String WEB_PUB = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEBDIl99IZYfc30MyTPAa2VHOmUuQHBQ2Yr3anpLwy1lkmpjfgAeA7faSznLyvM7EDbHuU8zK9TJwtzhlQQr/nKQ==";
+    private java.io.File webDir() { java.io.File d = new java.io.File(getFilesDir(), "web"); d.mkdirs(); return d; }
+    private android.content.SharedPreferences wp() { return getSharedPreferences("webota", MODE_PRIVATE); }
+    private boolean webServedOnce = false;
+
+    private int myVersionCode() {
+        try {
+            PackageInfo p = getPackageManager().getPackageInfo(getPackageName(), 0);
+            return Build.VERSION.SDK_INT >= 28 ? (int) p.getLongVersionCode() : p.versionCode;
+        } catch (Exception e) { return 0; }
+    }
+
+    /** يقرر أي واجهة تشتغل: المحدّثة (إذا موجودة وسليمة) أو المدمجة بالتطبيق */
+    private synchronized WebResourceResponse webOverride() {
+        try {
+            android.content.SharedPreferences p = wp();
+            int vc = myVersionCode();
+            java.io.File f = new java.io.File(webDir(), "index.html");
+            if (p.getInt("vc", -1) != vc) {           // التطبيق نفسه تحدّث: نرجع للواجهة المدمجة الأحدث
+                f.delete();
+                p.edit().clear().putInt("vc", vc).apply();
+                return null;
+            }
+            if (!f.exists()) return null;
+            if (!webServedOnce && p.getBoolean("pending", false)) {   // التشغيلة السابقة ما تأكدت = خلل
+                f.delete();
+                p.edit().putString("bad", p.getString("sha", "")).remove("sha").remove("v").putBoolean("pending", false).apply();
+                return null;
+            }
+            String want = p.getString("sha", "");
+            if (!want.equals(sha256(f))) { f.delete(); return null; }  // الملف تغيّر/تلف
+            if (!webServedOnce) p.edit().putBoolean("pending", true).apply();
+            webServedOnce = true;
+            java.util.Map<String, String> h = new java.util.HashMap<>();
+            h.put("Cache-Control", "no-cache");
+            return new WebResourceResponse("text/html", "utf-8", 200, "OK", h, new java.io.FileInputStream(f));
+        } catch (Exception e) { return null; }
+    }
+
+    static String sha256(java.io.File f) throws Exception {
+        java.security.MessageDigest md = java.security.MessageDigest.getInstance("SHA-256");
+        try (java.io.InputStream in = new java.io.FileInputStream(f)) {
+            byte[] b = new byte[16384]; int n;
+            while ((n = in.read(b)) > 0) md.update(b, 0, n);
+        }
+        StringBuilder sb = new StringBuilder();
+        for (byte x : md.digest()) sb.append(String.format("%02x", x));
+        return sb.toString();
+    }
+
+    static boolean verifySig(String msg, String sigB64) {
+        try {
+            java.security.PublicKey k = java.security.KeyFactory.getInstance("EC").generatePublic(
+                    new java.security.spec.X509EncodedKeySpec(android.util.Base64.decode(WEB_PUB, android.util.Base64.NO_WRAP)));
+            java.security.Signature s = java.security.Signature.getInstance("SHA256withECDSA");
+            s.initVerify(k);
+            s.update(msg.getBytes("UTF-8"));
+            return s.verify(android.util.Base64.decode(sigB64, android.util.Base64.DEFAULT));
+        } catch (Exception e) { return false; }
+    }
+
+    private String assetSha = null;
+    private String currentWebSha() {
+        try {
+            java.io.File f = new java.io.File(webDir(), "index.html");
+            String s = wp().getString("sha", "");
+            if (f.exists() && !s.isEmpty() && webServedOnce) return s;
+            if (assetSha == null) {
+                java.security.MessageDigest md = java.security.MessageDigest.getInstance("SHA-256");
+                try (java.io.InputStream in = getAssets().open("index.html")) {
+                    byte[] b = new byte[16384]; int n;
+                    while ((n = in.read(b)) > 0) md.update(b, 0, n);
+                }
+                StringBuilder sb = new StringBuilder();
+                for (byte x : md.digest()) sb.append(String.format("%02x", x));
+                assetSha = sb.toString();
+            }
+            return assetSha;
+        } catch (Exception e) { return ""; }
+    }
+
+    private void webDownload(String json) {
+        try {
+            org.json.JSONObject m = new org.json.JSONObject(json);
+            long v = m.getLong("v");
+            String sha = m.getString("sha").toLowerCase();
+            int min = m.optInt("min", 0);
+            String sig = m.getString("sig");
+            org.json.JSONArray urls = m.getJSONArray("urls");
+            android.content.SharedPreferences p = wp();
+            if (!verifySig(v + "|" + sha + "|" + min, sig)) { js("webState('badsig')"); return; }
+            if (min > myVersionCode()) { js("webState('needapp')"); return; }
+            if (sha.equals(currentWebSha()) || sha.equals(p.getString("bad", "")) || v <= p.getLong("v", 0)) { js("webState('same')"); return; }
+            java.io.File tmp = new java.io.File(webDir(), "dl.tmp");
+            for (int i = 0; i < urls.length(); i++) {
+                String url = urls.getString(i);
+                Uri uu = Uri.parse(url);
+                String h = uu.getHost();
+                if (!"https".equals(uu.getScheme()) || h == null || !(h.equals("cdn.jsdelivr.net") || h.equals("fastly.jsdelivr.net") || h.equals("raw.githubusercontent.com"))) continue;
+                if (uu.getPath() == null || !uu.getPath().contains("Alkaraonge/app-build-tmp")) continue;
+                try {
+                    HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
+                    c.setConnectTimeout(15000); c.setReadTimeout(30000);
+                    if (c.getResponseCode() != 200) continue;
+                    long total = 0;
+                    try (java.io.InputStream in = c.getInputStream(); java.io.FileOutputStream out = new java.io.FileOutputStream(tmp)) {
+                        byte[] b = new byte[16384]; int n;
+                        while ((n = in.read(b)) > 0) { out.write(b, 0, n); total += n; if (total > 12_000_000) throw new Exception("too big"); }
+                    }
+                    if (!sha.equals(sha256(tmp))) { tmp.delete(); continue; }
+                    synchronized (this) {
+                        java.io.File f = new java.io.File(webDir(), "index.html");
+                        f.delete();
+                        if (!tmp.renameTo(f)) continue;
+                        p.edit().putString("sha", sha).putLong("v", v).putBoolean("pending", false).putInt("vc", myVersionCode()).apply();
+                    }
+                    js("webState('ready')");
+                    return;
+                } catch (Exception ignore) { tmp.delete(); }
+            }
+            js("webState('error')");
+        } catch (Exception e) { js("webState('error')"); }
     }
 
     private void js(String code) {

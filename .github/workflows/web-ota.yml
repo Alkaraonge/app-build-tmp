@@ -1,0 +1,40 @@
+# تحديث الواجهة الفوري: كل تعديل على index.html يتوقّع بمفتاح المطوّر ويوصل للأجهزة بدون تثبيت.
+# بدون [نشر] بالرسالة: يروح لأجهزة التجربة بس (web-beta.json). ويه [نشر]: لكل المستخدمين (web.json).
+name: Web OTA
+on:
+  push:
+    branches: [tv-live-vip]
+    paths: ['app/src/main/assets/index.html']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: web-ota
+jobs:
+  sign:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sign and publish
+        env:
+          KEY: ${{ secrets.WEB_SIGN_KEY }}
+          MSG: ${{ github.event.head_commit.message }}
+        run: |
+          if [ -z "$KEY" ]; then echo "::warning::أضف السر WEB_SIGN_KEY حتى يشتغل التحديث الفوري"; exit 0; fi
+          F=app/src/main/assets/index.html
+          SHA=$(sha256sum "$F" | cut -d' ' -f1)
+          V=$(date +%s)
+          MIN=$(tr -dc 0-9 < tools/web-min-native.txt); MIN=${MIN:-0}
+          umask 077; printf '%s\n' "$KEY" > /tmp/k.pem
+          SIG=$(printf '%s|%s|%s' "$V" "$SHA" "$MIN" | openssl dgst -sha256 -sign /tmp/k.pem | base64 -w0)
+          rm -f /tmp/k.pem
+          C="$GITHUB_SHA"
+          J="{\"v\":$V,\"sha\":\"$SHA\",\"min\":$MIN,\"sig\":\"$SIG\",\"urls\":[\"https://cdn.jsdelivr.net/gh/$GITHUB_REPOSITORY@$C/$F\",\"https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$C/$F\"]}"
+          echo "$J" > data/web-beta.json
+          case "$MSG" in *"[نشر]"*) echo "$J" > data/web.json;; esac
+          git config user.name "tv-live-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/web-beta.json data/web.json 2>/dev/null || git add data/web-beta.json
+          git commit -qm "web: v$V" || exit 0
+          for i in 1 2 3; do git pull -q --rebase -X theirs origin tv-live-vip && git push -q origin HEAD:tv-live-vip && break; sleep 5; done
+          curl -s "https://purge.jsdelivr.net/gh/$GITHUB_REPOSITORY@tv-live-vip/data/web.json" >/dev/null
+          curl -s "https://purge.jsdelivr.net/gh/$GITHUB_REPOSITORY@tv-live-vip/data/web-beta.json" >/dev/null
