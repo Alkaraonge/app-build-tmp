@@ -379,6 +379,11 @@ button.vip{cursor:pointer;font:inherit}
 .pipmode .mainp{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;max-height:none!important;margin:0!important;border:0!important;border-radius:0!important;z-index:9999}
 .pipmode .mainp video{width:100%;height:100%;object-fit:contain}
 .pipmode .mainp .bar,.pipmode .mainp .tag,.pipmode .mainp .golive{display:none}
+/* الشاشة العائمة من وضع 4 شاشات: تعرض القناة اللي صوتها شغّال */
+.pipmode .cellp.au,.pipmode .cellp.au video{visibility:visible}
+.pipmode .cellp.au{position:fixed!important;inset:0!important;width:100vw!important;height:100vh!important;max-height:none!important;margin:0!important;border:0!important;border-radius:0!important;z-index:9999;background:#000}
+.pipmode .cellp.au video{width:100%!important;height:100%!important;object-fit:contain}
+.pipmode .cellp.au :is(.bar,.tag,.msg,.fso){display:none!important}
 /* منع تحديد النصوص وقائمة النسخ عند الضغط المطوّل */
 html,body,#rot{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 input,textarea{-webkit-user-select:text;user-select:text}
