@@ -1197,7 +1197,7 @@ let lastUpd=0;
 /* ===== تحديث الواجهة الفوري (بدون تثبيت) ===== */
 let webSt='';const WEBMSG={ready:'واجهة جديدة جاهزة ✓',same:'الواجهة محدّثة',badsig:'رُفض: توقيع غير صحيح',needapp:'تحتاج تحديث التطبيق أولاً',error:'تعذّر التنزيل',checking:'جارٍ التحقق…'};
 function toast(msg,act,fn){let t=document.getElementById('toast');if(t)t.remove();t=document.createElement('div');t.id='toast';t.setAttribute('role','status');t.innerHTML=`<span>${esc(msg)}</span>${act?`<button>${esc(act)}</button>`:''}`;(document.getElementById('rot')||document.body).appendChild(t);if(act)t.querySelector('button').onclick=()=>{t.remove();fn&&fn()};setTimeout(()=>t.remove(),act?12000:3500)}
-window.webState=s=>{webSt=s;if(s==='ready'){const v=document.getElementById('vid');const busy=v&&!v.paused;if(!busy&&S.tab!=='live')toast('تحديث جديد للواجهة','طبّقه الآن',()=>Android.webApply());else toast('تحديث للواجهة جاهز — يتطبق بالفتحة الجاية')}const el=document.getElementById('devweb');if(el)el.textContent=WEBMSG[s]||s};
+window.webState=s=>{webSt=s;if(s==='ready'){const v=document.getElementById('vid');const busy=v&&!v.paused;toast('تحديث جديد للتطبيق جاهز','طبّقه الآن',()=>Android.webApply())}const el=document.getElementById('devweb');if(el)el.textContent=WEBMSG[s]||s};
 async function checkWeb(force){if(!(window.Android&&Android.webInfo))return;if(force)webState('checking');try{const info=JSON.parse(Android.webInfo());const m=await getJSON(isBeta()?'data/web-beta.json':'data/web.json',x=>x&&x.sha&&x.sig&&x.urls);if(m.sha===info.sha){webState('same');return}if(+m.min>info.vc){webState('needapp');return}Android.webUpdate(JSON.stringify(m))}catch(e){if(force)webState('error')}}
 setTimeout(()=>{try{window.Android&&Android.webOk&&Android.webOk()}catch(e){}},4000);
 /* ===== لوحة المطوّر المخفية: اضغط الشعار 5 مرات بسرعة ===== */
@@ -1221,7 +1221,9 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-dev]');if(
  if(k==='close'){document.getElementById('vsh')?.remove();return}
  if(k==='web')checkWeb(true);else if(k==='app'){lastUpd=0;checkUpd(true);toast('جارٍ فحص تحديث التطبيق…')}else if(k==='apply'){A.webApply?A.webApply():location.reload()}else if(k==='reset'){A.webReset&&A.webReset()}else if(k==='ch'){fetchCH(true);toast('جارٍ تحديث القنوات…')}else if(k==='beta'){try{localStorage.setItem('tvlv_beta',isBeta()?'0':'1')}catch(x){}devPanel()}},true);
 
-const updTick=()=>{if(Date.now()-lastUpd>(isBeta()?15*60000:6*3600000)){lastUpd=Date.now();checkUpd(false);setTimeout(checkWeb,4000)}};
+let lastWeb=0;const webTick=()=>{if(Date.now()-lastWeb>30*60000){lastWeb=Date.now();checkWeb()}};setInterval(webTick,5*60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){webTick();return}const v=document.getElementById('vid');if(webSt==='ready'&&!(v&&!v.paused)){try{Android.webApply()}catch(e){}}});
+const updTick=()=>{if(Date.now()-lastUpd>(isBeta()?15*60000:6*3600000)){lastUpd=Date.now();checkUpd(false)}setTimeout(webTick,4000)};
 setTimeout(updTick,2500);setInterval(()=>{updTick();if(Date.now()-(window._lastCH||0)>6*3600000)fetchCH(false)},10*60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)updTick()});
 setTimeout(crashFlush,8000);
 }
