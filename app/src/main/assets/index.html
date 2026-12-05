@@ -966,10 +966,18 @@ function render(){
  if(!SKINS.some(s=>s.id===S.skin))S.skin={cargold:'gold',carglass:'green',matrix:'green'}[S.skin]||'green';
  const sk=SKINS.find(s=>s.id===S.skin);
  rot.dataset.skin=sk.id;rot.dataset.tab=S.tab;rot.dataset.mode=effMode();trackNav();setTimeout(watchMore,50);document.documentElement.classList.remove('rot');
+ /* تسليم البث بين الشاشة الواحدة و4 شاشات بدون إعادة اتصال */
+ const goingMulti=S.tab==='live'&&S.multi,cellV=document.querySelector('.cellp video#vid'),sl=S.audio||0;let keepV=null;
+ if(cellV&&!goingMulti&&pc&&!PL){const id=(S.mxc||[])[sl];if(id!=null){S.cur=id;cellC[sl]=null;const t=document.createElement('div');t.innerHTML=player();PL=t.firstElementChild;cellV.muted=false;PL.querySelector('video').replaceWith(cellV);PLKEY=id;let hd=document.getElementById('phold');if(!hd){hd=document.createElement('div');hd.id='phold';hd.hidden=true;rot.appendChild(hd)}hd.appendChild(PL)}}
+ if(goingMulti&&!cellV&&PL&&pc&&PLKEY!=null){const a=mxIds().slice();const j=a.indexOf(PLKEY);if(j>=0&&j!==sl)a[j]=a[sl];a[sl]=PLKEY;S.mxc=a;keepV=PL.querySelector('video');holdPlayer()}
  stopCells();
  const h=phone(),k=h.lastIndexOf('<nav class=');
  holdPlayer();app.innerHTML=h.slice(0,k);navbox.innerHTML=h.slice(k);
- if(S.tab==='live'&&S.multi){killPlayer();hls=null;start();loadOthers()}
+ if(goingMulti){
+  const slotV=keepV&&document.querySelector('.m4 .cellp[data-slot="'+sl+'"] video');
+  if(slotV){keepV.id='vid';keepV.muted=false;slotV.replaceWith(keepV);cellC[sl]=pc;PL.remove();PL=null;PLKEY=null;const d=document.getElementById('mini');if(d)d.remove();loadOthers()}
+  else{killPlayer();hls=null;start();loadOthers()}
+ }
  else mountPlayer();
  save();
 }
