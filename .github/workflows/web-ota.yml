@@ -14,6 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
       - name: Sign and publish
         env:
           KEY: ${{ secrets.WEB_SIGN_KEY }}
@@ -28,7 +29,10 @@ jobs:
           SIG=$(printf '%s|%s|%s' "$V" "$SHA" "$MIN" | openssl dgst -sha256 -sign /tmp/k.pem | base64 -w0)
           rm -f /tmp/k.pem
           C="$GITHUB_SHA"
-          J="{\"v\":$V,\"sha\":\"$SHA\",\"min\":$MIN,\"sig\":\"$SIG\",\"urls\":[\"https://cdn.jsdelivr.net/gh/$GITHUB_REPOSITORY@$C/$F\",\"https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$C/$F\"]}"
+          BASE=$(cat tools/web-base.txt 2>/dev/null || true)
+          N=$( [ -n "$BASE" ] && git rev-list --count "$BASE..HEAD" -- "$F" || echo 0 )
+          export V SHA MIN SIG C F N MSG
+          J=$(python3 tools/web_manifest.py)
           echo "$J" > data/web-beta.json
           case "$MSG" in *"[نشر]"*) echo "$J" > data/web.json;; esac
           git config user.name "tv-live-bot"

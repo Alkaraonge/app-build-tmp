@@ -724,7 +724,7 @@ function homePage(){
  ${(()=>{const n=nets().slice(0,14);return n.length?`<div class="sec"><h2>الشبكات والشركات</h2><a data-go="g:nets">الكل (${nets().length})</a></div><div class="fvs nrow">${n.map(([k,a])=>`<button data-go="g:nw:${k}">${logo(netLogo(a))}<span>${esc(NETN[k])}</span></button>`).join('')}</div>`:''})()}
  <div class="htiles">${T.map(t=>`<button class="htile" data-go="${t[3]}"><span class="pearl">${t[0]==='MBC'?'MBC':ic(t[0])}</span><b>${t[1]}</b><small>${t[2]}</small></button>`).join('')}</div>
  ${fv.length?`<div class="sec"><h2>المفضلة</h2><a data-go="g:fav">الكل</a></div><div class="fvs">${fv.map(x=>`<button data-ch="${x.id}">${logo(x)}<span>${esc(x.n)}</span></button>`).join('')}</div>`:''}
- <div class="hver"><span>A-Live TV ${window.Android&&Android.version?'· '+esc(Android.version()):''}${(()=>{try{return JSON.parse(Android.webInfo()).ota?' · واجهة محدّثة فورياً ✓':''}catch(e){return ''}})()}</span><button data-act="upd">تحقق من التحديث</button></div>`;
+ <div class="hver"><span>A-Live TV ${window.Android&&Android.version?'· '+esc(fullVer()):''}${(()=>{try{return JSON.parse(Android.webInfo()).ota?' · واجهة محدّثة فورياً ✓':''}catch(e){return ''}})()}</span><button data-act="upd">تحقق من التحديث</button></div>`;
 }
 function voiceSearch(){if(window.Android&&Android.voice){try{if(Android.voice())return}catch(e){}}
  const R=window.SpeechRecognition||window.webkitSpeechRecognition;if(R){try{const r=new R();r.lang='ar';r.onresult=e=>onVoice(e.results[0][0].transcript);r.onerror=()=>onVoice('');r.start();return}catch(e){}}openSearch()}
@@ -881,7 +881,7 @@ function settings(){
  return `<div class="sec"><h2>الإعدادات</h2></div><div class="set">${modeBox()}${gauges()}
  <div class="box"><h3>إعدادات التطبيق</h3><p>الأحجام والتحكم بكل جزء من التطبيق: الشاشة، الأزرار، القوائم، وملء الشاشة.</p><div class="row"><button class="btn" data-act="sizes">${ic('gear',18)} افتح إعدادات التطبيق</button></div></div>
  <div class="box"><h3>كشف المشاكل</h3><p>يفحص الإنترنت والقناة الحالية وسيرفراتها، ويرسل تقريراً للمطوّر لإصلاحها.</p><div class="row"><button class="btn" data-act="diag">افحص الآن</button></div></div>
- <div class="box"><h3>تحديث التطبيق</h3><p id="vinfo">${window.Android&&Android.version?'النسخة الحالية '+esc(Android.version()):'التحديث يعمل داخل التطبيق فقط.'}</p><div class="row"><button class="btn" data-act="upd">تحقق من التحديث</button><button class="btn${isBeta()?' g':''}" data-act="beta">${isBeta()?'نسخ التجربة: مفعّلة ✓':'استلام نسخ التجربة'}</button></div><p class="note">نسخ التجربة توصل لجهازك أول بأول قبل ما تنشرها للمستخدمين (للمطوّر).</p></div>
+ <div class="box"><h3>تحديث التطبيق</h3><p id="vinfo">${window.Android&&Android.version?'النسخة الحالية '+esc(fullVer()):'التحديث يعمل داخل التطبيق فقط.'}</p><div class="row"><button class="btn" data-act="upd">تحقق من التحديث</button><button class="btn${isBeta()?' g':''}" data-act="beta">${isBeta()?'نسخ التجربة: مفعّلة ✓':'استلام نسخ التجربة'}</button></div><p class="note">نسخ التجربة توصل لجهازك أول بأول قبل ما تنشرها للمستخدمين (للمطوّر).</p></div>
  <div class="box"><h3>تغيير الثيم</h3><p>ألوان التطبيق</p><div class="skins">${SKINS.map(sw).join('')}</div></div>
  <div class="box"><h3>إضافة قائمة قنوات M3U</h3><p>الصق محتوى ملف M3U أو حمّل الملف، وستُضاف القنوات إلى قسم «قائمتي».</p>
  <textarea id="m3u" placeholder="#EXTM3U&#10;#EXTINF:-1 group-title=&quot;News&quot;,Channel name&#10;https://example.com/live.m3u8"></textarea>
@@ -1136,7 +1136,7 @@ const SB='https://zvpsqtojebktrhrfsbgg.supabase.co/rest/v1/tvlive_reports',SBK='
 let RPT=null;
 const clean=(x,re,n)=>String(x||'').replace(re,'').slice(0,n);
 function devModel(){const m=navigator.userAgent.match(/;\s*([^;)]+?)\s+Build\//);return clean(m?m[1]:'',/[^A-Za-z0-9 ._()-]/g,48)}
-function appVer(){const v=window.Android&&Android.version?String(Android.version()):'web';return /^(web|[0-9]{1,3}(\.[0-9]{1,4}){1,3})$/.test(v)?v:'web'}
+function appVer(){const v=window.Android&&Android.version?String(fullVer()):'web';return /^(web|[0-9]{1,3}(\.[0-9]{1,4}){1,3})$/.test(v)?v:'web'}
 async function sendReport(r){if(!r||!r.channel_id)return false;try{const x=await fetch(SB,{method:'POST',headers:{apikey:SBK,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify(r)});return x.ok}catch(e){return false}}
 function errCodes(){return ERRS.slice(-5).map(e=>clean(e.err,/[^A-Za-z0-9 :_().-]/g,60)).filter(Boolean)}
 async function autoReport(c0){const c=twin(c0)||c0;if(!c.sid)return;const k='tvlv_ar_'+c.sid,now=Date.now();try{if(now-(+localStorage.getItem(k)||0)<1800000)return;const dk='tvlv_ar_day',day=new Date().toDateString();let st=JSON.parse(localStorage.getItem(dk)||'{}');if(st.d!==day)st={d:day,n:0};if(st.n>=10)return;st.n++;localStorage.setItem(dk,JSON.stringify(st));localStorage.setItem(k,now)}catch(e){}
@@ -1149,7 +1149,7 @@ async function probe(u){const t0=performance.now();const ac=new AbortController(
 async function diag(){
  const L=document.getElementById('dgL'),Sx=document.getElementById('dgS');document.getElementById('dg').hidden=false;L.innerHTML='';Sx.textContent='جارٍ الفحص…';document.getElementById('dgN').textContent='';
  const rows=[];const add=(ok,t,sm)=>{rows.push((ok===true?'✓ ':ok===false?'✗ ':'• ')+t+(sm?' — '+sm:''));L.insertAdjacentHTML('beforeend',`<li><b>${ok===true?'✅':ok===false?'❌':'ℹ️'}</b><span>${esc(t)}${sm?`<small>${esc(sm)}</small>`:''}</span></li>`)};
- const c=cur(),ver=window.Android&&Android.version?Android.version():'web';
+ const c=cur(),ver=window.Android&&Android.version?fullVer():'web';
  add(null,'نسخة التطبيق '+ver,navigator.userAgent.replace(/.*Android/,'Android').slice(0,80));
  add(navigator.onLine!==false,navigator.onLine===false?'لا يوجد اتصال بالإنترنت':'الجهاز متصل بالإنترنت',(navigator.connection&&navigator.connection.effectiveType)||'');
  const net=await probe(DATA_URL);add(net.ok,net.ok?'سيرفر قائمة القنوات يستجيب ('+net.ms+'ms)':'تعذّر الوصول إلى سيرفر القنوات',net.ok?'':net.note);
@@ -1231,10 +1231,11 @@ async function checkUpd(manual){
  if(manual)vEl('جارٍ التحقق…');
  try{const rel=await latestRel(manual),mine=Android.versionCode();
   if(rel&&rel.build>mine){updRel=rel;showUpd();if(manual)vEl('توجد نسخة جديدة: '+rel.ver)}
-  else if(manual)vEl('لديك أحدث نسخة ('+Android.version()+').');
+  else if(manual)vEl('لديك أحدث نسخة ('+fullVer()+').');
  }catch(e){if(manual)vEl('تعذّر التحقق، تأكد من الإنترنت.')}
 }
-function showUpd(){const r=updRel;$u('updV').textContent='النسخة '+r.ver;
+function showWebUpd(){const m=webRel||{};webMode=true;$u('updV').textContent='النسخة '+(m.label||'الجديدة');$u('updN').textContent=m.notes||'تحسينات وإصلاحات.';$u('updP').hidden=true;$u('updGo').disabled=false;$u('updGo').textContent='حدّث الآن';$u('upd').hidden=false}
+function showUpd(){webMode=false;const r=updRel;$u('updV').textContent='النسخة '+r.ver;
  const notes=(r.notes||'').split(/\n\s*\n/)[0].replace(/Co-Authored-By.*$/gim,'').trim();$u('updN').textContent=notes||'تحسينات وإصلاحات.';$u('updN').hidden=!notes&&false;
  $u('updP').hidden=true;$u('updGo').disabled=false;$u('updGo').textContent='حدّث';$u('upd').hidden=false}
 window.updProgress=p=>{$u('updP').hidden=false;$u('updP').firstChild.style.width=(p<0?60:p)+'%';$u('updGo').textContent=p<0?'…':p+'%'};
@@ -1242,7 +1243,7 @@ window.updState=s=>{const g=$u('updGo');g.disabled=false;
  if(s==='perm'){g.textContent='اسمح ثم اضغط';$u('updV').textContent='اسمح بتثبيت التحديثات من الإعدادات'}
  else if(s==='install'){g.textContent='ثبّت';$u('updP').firstChild.style.width='100%'}
  else if(s==='error'){g.textContent='أعد';$u('updV').textContent='فشل التنزيل، تأكد من الإنترنت'}};
-$u('updGo').onclick=()=>{if(!updRel)return;$u('updGo').disabled=true;$u('updGo').textContent='…';Android.update(updRel.url)};
+$u('updGo').onclick=()=>{if(webMode){$u('updGo').disabled=true;$u('updGo').textContent='…';try{Android.webApply()}catch(e){}return}if(!updRel)return;$u('updGo').disabled=true;$u('updGo').textContent='…';Android.update(updRel.url)};
 $u('updLater').onclick=()=>{$u('upd').hidden=true;updHideUntil=Date.now()+20*60000};
 document.addEventListener('click',e=>{if(e.target.closest('[data-act=upd]'))checkUpd(true);if(e.target.closest('[data-act=beta]')){try{localStorage.setItem('tvlv_beta',isBeta()?'0':'1')}catch(x){}render();if(isBeta()){lastUpd=0;checkUpd(true)}}});
 render();
@@ -1250,10 +1251,12 @@ fetchCH(false);
 /* فحص التحديث: عند الفتح ثم كل 6 ساعات (بدل كل 15 دقيقة) حتى ما نضغط على السيرفر مع آلاف المستخدمين */
 let lastUpd=0;
 /* ===== تحديث الواجهة الفوري (بدون تثبيت) ===== */
+function fullVer(){let v='';try{v=String(Android.version())}catch(e){return 'web'}try{const i=JSON.parse(Android.webInfo());if(i.ota){const mm=JSON.parse(localStorage.getItem('web_meta_'+i.sha)||'null');if(mm&&mm.label)return mm.label}}catch(e){}return v}
+let webMode=false,webRel=null;
 let webSt='';const WEBMSG={ready:'واجهة جديدة جاهزة ✓',same:'الواجهة محدّثة',badsig:'رُفض: توقيع غير صحيح',needapp:'تحتاج تحديث التطبيق أولاً',error:'تعذّر التنزيل',checking:'جارٍ التحقق…'};
 function toast(msg,act,fn){let t=document.getElementById('toast');if(t)t.remove();t=document.createElement('div');t.id='toast';t.setAttribute('role','status');t.innerHTML=`<span>${esc(msg)}</span>${act?`<button>${esc(act)}</button>`:''}`;(document.getElementById('rot')||document.body).appendChild(t);if(act)t.querySelector('button').onclick=()=>{t.remove();fn&&fn()};setTimeout(()=>t.remove(),act?12000:3500)}
-window.webState=s=>{webSt=s;if(s==='ready'){const v=document.getElementById('vid');const busy=v&&!v.paused;toast('تحديث جديد للتطبيق جاهز','طبّقه الآن',()=>Android.webApply())}const el=document.getElementById('devweb');if(el)el.textContent=WEBMSG[s]||s};
-async function checkWeb(force){if(!(window.Android&&Android.webInfo))return;if(force)webState('checking');try{const info=JSON.parse(Android.webInfo());const m=await getJSON(isBeta()?'data/web-beta.json':'data/web.json',x=>x&&x.sha&&x.sig&&x.urls);if(m.sha===info.sha){webState('same');return}if(+m.min>info.vc){webState('needapp');return}Android.webUpdate(JSON.stringify(m))}catch(e){if(force)webState('error')}}
+window.webState=s=>{webSt=s;if(s==='ready'){showWebUpd()}const el=document.getElementById('devweb');if(el)el.textContent=WEBMSG[s]||s};
+async function checkWeb(force){if(!(window.Android&&Android.webInfo))return;if(force)webState('checking');try{const info=JSON.parse(Android.webInfo());const m=await getJSON(isBeta()?'data/web-beta.json':'data/web.json',x=>x&&x.sha&&x.sig&&x.urls);try{localStorage.setItem('web_meta_'+m.sha,JSON.stringify({label:String(m.label||'').slice(0,20),notes:String(m.notes||'').slice(0,160)}))}catch(e){}webRel=m;if(m.sha===info.sha){webState('same');return}if(+m.min>info.vc){webState('needapp');return}Android.webUpdate(JSON.stringify(m))}catch(e){if(force)webState('error')}}
 setTimeout(()=>{try{window.Android&&Android.webOk&&Android.webOk()}catch(e){}},4000);
 /* ===== لوحة المطوّر المخفية: اضغط الشعار 5 مرات بسرعة ===== */
 let devT=[];document.addEventListener('click',e=>{if(!e.target.closest('.logo'))return;const n=Date.now();devT=devT.filter(x=>n-x<2500);devT.push(n);if(devT.length>=5){devT=[];devGate()}},true);
@@ -1284,7 +1287,7 @@ function devPanel(){clearInterval(devIv);devIv=setInterval(()=>{const s=document
  const row=(k,v,id)=>`<div class="dvr"><span>${k}</span><b ${id?`id="${id}"`:''} dir="ltr">${esc(String(v))}</b></div>`;
  let crash='';try{crash=A.lastCrash?String(A.lastCrash()||''):''}catch(e){}
  const html=`<div class="vsh" id="vsh"><div role="dialog" aria-modal="true" aria-label="لوحة المطوّر" class="devp"><h3>لوحة المطوّر</h3>
- ${row('نسخة التطبيق',(A.version?A.version():'web')+' ('+(wi.vc||'-')+')')}
+ ${row('نسخة التطبيق',(A.version?fullVer():'web')+' ('+(wi.vc||'-')+')')}
  ${row('الواجهة',wi.ota?'محدّثة فورياً v'+wi.v:'المدمجة بالتطبيق')}
  ${row('بصمة الواجهة',(wi.sha||'-').slice(0,12))}
  ${row('حالة التحديث الفوري',WEBMSG[webSt]||'—','devweb')}
