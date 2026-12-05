@@ -26111,7 +26111,10 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
 "ar": null,
 "cid": "SonyMoviesLatinAmerica.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"http://15.204.246.24:8080/SonyMoviesHD/index.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -36345,7 +36348,10 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png",
 "ar": null,
 "cid": "DiscoveryScienceLatinAmerica.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"http://45.171.64.30:6060/play/a007/index.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -39302,7 +39308,12 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
 "ar": null,
 "cid": "DisneyChannel.fr",
-"cc": "FR"
+"cc": "FR",
+"alt": [
+"http://88.212.15.50/live/test_disney/playlist.m3u8",
+"https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/usergendx0k2rnd.m3u8",
+"http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun"
+]
 },
 {
 "cat": "EUROPE",
@@ -58917,7 +58928,12 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
 "ar": null,
 "cid": "DisneyChannelLatinAmerica.ar",
-"cc": "AR"
+"cc": "AR",
+"alt": [
+"http://15.204.246.24:8080/DisneyHD/index.m3u8",
+"http://45.171.108.253:8888/DISNEY_CHANNEL/index.m3u8",
+"http://45.185.163.75:8000/play/a02j/index.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -61016,7 +61032,18 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
 "ar": null,
 "cid": "MTV.nl",
-"cc": "NL"
+"cc": "NL",
+"hdr": {
+"da86m1sqpm3o0.cloudfront.net": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+}
+},
+"alt": [
+"https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8",
+"http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun",
+"https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8",
+"http://23.237.104.106:8080/USA_MTV/index.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -64390,7 +64417,10 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
 "ar": null,
 "cid": "AXN.pt",
-"cc": "PT"
+"cc": "PT",
+"alt": [
+"http://170.83.16.50/AXN/index.m3u8"
+]
 },
 {
 "cat": "WNEWS",
@@ -74029,7 +74059,10 @@
 "logo": "https://i.imgur.com/y2ppMnY.png",
 "ar": null,
 "cid": "Canal10.sv",
-"cc": "SV"
+"cc": "SV",
+"alt": [
+"https://ddycmnicl95kp.cloudfront.net/live/ja5k3h31wv9r/master.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -79804,7 +79837,11 @@
 "logo": "https://i.imgur.com/2emMRvf.jpeg",
 "ar": null,
 "cid": "OliTV.cl",
-"cc": "CL"
+"cc": "CL",
+"alt": [
+"https://hlslive.olidigital.in/olitv/olitv/index.m3u8",
+"https://live.olidigital.in/olitv/olitv/index.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -83866,7 +83903,10 @@
 "logo": "https://i.imgur.com/QX5DVUB.png",
 "ar": null,
 "cid": "TVes.ve",
-"cc": "VE"
+"cc": "VE",
+"alt": [
+"http://45.226.205.96:48000/play/a0dn/index.m3u8"
+]
 },
 {
 "cat": "ASIA",
