@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:46:16+00:00",
+ "updated": "2026-12-05T02:11:23+00:00",
  "reports_24h": [
   {
    "channel": "melody-fm-jordan",
@@ -135,6 +135,12 @@
   {
    "id": "fujairah-tv",
    "name": "الفجيرة",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "coptic-tv",
+   "name": "Coptic TV",
    "reported": false,
    "added_servers": 0
   },
@@ -577,12 +583,6 @@
    "added_servers": 0
   },
   {
-   "id": "cctv-6",
-   "name": "CCTV-6 电影",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "nova-tv",
    "name": "Nova TV",
    "reported": false,
@@ -603,6 +603,12 @@
   {
    "id": "kanal-ri",
    "name": "Kanal Ri",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tn-live",
+   "name": "TN Live",
    "reported": false,
    "added_servers": 0
   },
@@ -645,6 +651,12 @@
   {
    "id": "al-qahera-news",
    "name": "القاهرة الاخبارية",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mtv-sub",
+   "name": "MTV Sub",
    "reported": false,
    "added_servers": 0
   },
@@ -943,6 +955,12 @@
    "added_servers": 0
   },
   {
+   "id": "trt-belgesel",
+   "name": "TRT Belgesel",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "mbc-2",
    "name": "ام بي سي 2",
    "reported": false,
@@ -1081,12 +1099,6 @@
    "added_servers": 0
   },
   {
-   "id": "cnbc-indonesia",
-   "name": "CNBC Indonesia",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "ausbiz",
    "name": "Ausbiz",
    "reported": false,
@@ -1159,26 +1171,8 @@
    "added_servers": 0
   },
   {
-   "id": "7-televalencia",
-   "name": "7 TeleValencia",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "tele-1",
-   "name": "Tele 1",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "cox-meriden-public-access-channel-15",
-   "name": "Cox Meriden Public Access Channel 15",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "wfmz-pennst-camera",
-   "name": "WFMZ PennST camera",
+   "id": "wfmz-dorney-park-camera",
+   "name": "WFMZ Dorney Park Camera",
    "reported": false,
    "added_servers": 0
   },
@@ -1201,50 +1195,8 @@
    "added_servers": 0
   },
   {
-   "id": "50-canale",
-   "name": "50 Canale",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "tv-brasil-oeste",
-   "name": "TV Brasil Oeste",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "canal-pulpo-tv",
-   "name": "Canal Pulpo TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "qtv-5",
-   "name": "QTV-5",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "cnn-indonesia",
    "name": "CNN Indonesia",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "vtv",
-   "name": "VTV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "radar-lampung-tv",
-   "name": "Radar Lampung TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "balapan-international",
-   "name": "Balapan International",
    "reported": false,
    "added_servers": 0
   },
@@ -1267,10 +1219,16 @@
    "added_servers": 0
   },
   {
-   "id": "sol-tv-2",
-   "name": "Sol TV",
+   "id": "canal-trv",
+   "name": "Canal TRV",
    "reported": false,
-   "added_servers": 3
+   "added_servers": 0
+  },
+  {
+   "id": "unitel-santa-cruz",
+   "name": "Unitel Santa Cruz",
+   "reported": false,
+   "added_servers": 0
   },
   {
    "id": "desde-el-sur-tv",
@@ -1279,26 +1237,38 @@
    "added_servers": 0
   },
   {
-   "id": "ev-tele",
-   "name": "Ev-tele",
+   "id": "radio-tele-ginen",
+   "name": "Radio Tele Ginen",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "canal-chd",
-   "name": "Canal CHD",
+   "id": "panche-television",
+   "name": "Panche Television",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "mrtv-entertainment",
-   "name": "MRTV Entertainment",
+   "id": "tv-oasis-monay",
+   "name": "TV Oasis Monay",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "wclo-50-1",
+   "name": "WCLO 50.1",
    "reported": false,
    "added_servers": 0
   },
   {
    "id": "myanmar-international-tv",
    "name": "Myanmar International TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "atlantis-radio-tv",
+   "name": "Atlantis Radio TV",
    "reported": false,
    "added_servers": 0
   },
@@ -1645,12 +1615,6 @@
    "added_servers": 0
   },
   {
-   "id": "trans7-hd",
-   "name": "Trans7 HD",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "nw-info-2-en",
    "name": "NW Info 2 EN",
    "reported": false,
@@ -1659,6 +1623,18 @@
   {
    "id": "nw-info-fr",
    "name": "NW Info FR",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "lollywood-hd-tv",
+   "name": "Lollywood HD TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "genios-tv",
+   "name": "Genios TV",
    "reported": false,
    "added_servers": 0
   },
