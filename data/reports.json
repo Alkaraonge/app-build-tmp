@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T01:01:15+00:00",
+ "updated": "2026-12-05T01:25:30+00:00",
  "reports_24h": [
   {
    "channel": "melody-fm-jordan",
    "name": "Melody FM Jordan",
    "server": 1,
-   "fails": 1,
-   "reports": 1
+   "fails": 2,
+   "reports": 2
   },
   {
    "channel": "racer-network",
@@ -649,6 +649,12 @@
    "added_servers": 0
   },
   {
+   "id": "tapahtumatv-eveo",
+   "name": "TapahtumaTV Eveo",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "viaplay-tv",
    "name": "Viaplay TV",
    "reported": false,
@@ -1075,12 +1081,6 @@
    "added_servers": 0
   },
   {
-   "id": "cnbc-indonesia",
-   "name": "CNBC Indonesia",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "ausbiz",
    "name": "Ausbiz",
    "reported": false,
@@ -1153,17 +1153,65 @@
    "added_servers": 0
   },
   {
-   "id": "bharat-samachar",
-   "name": "Bharat Samachar",
-   "reported": false,
-   "added_servers": 2
-  },
-  {
    "id": "tv-a-folha",
    "name": "TV A Folha",
    "reported": false,
    "added_servers": 0
+  },
+  {
+   "id": "egnatia-tv",
+   "name": "Egnatia TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "marquee-sports-network",
+   "name": "Marquee Sports Network",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "wfmz-pennst-camera",
+   "name": "WFMZ PennST camera",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "wfmz-ppl-tower-camera",
+   "name": "WFMZ PPL Tower Camera",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "jalsha-movies",
+   "name": "Jalsha Movies",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tv-brasil-oeste",
+   "name": "TV Brasil Oeste",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "cnn-indonesia",
+   "name": "CNN Indonesia",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "radar-lampung-tv",
+   "name": "Radar Lampung TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "ananda-tv",
+   "name": "Ananda TV",
+   "reported": false,
+   "added_servers": 0
   }
  ],
- "channels_live": 1974
+ "channels_live": 7651
 }
