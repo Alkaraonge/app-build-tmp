@@ -34606,7 +34606,11 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://cdn.pishow.tv/ott/live/1391/master.m3u8",
+"https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -83168,6 +83172,706 @@
 "alt": [
 "https://7.innovatestream.pe:19360/zelevetv/zelevetv.m3u8"
 ]
+},
+{
+"cat": "WNEWS",
+"id": "bx-inform",
+"n": "BX Inform",
+"u": "https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8",
+"logo": "https://i.imgur.com/PF71rdZ.png",
+"ar": null,
+"cid": "BXInform.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "metaleitor-tv",
+"n": "Metaleitor TV",
+"u": "https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8",
+"logo": "https://new.opencaster.com/uploads/logos/logo_14_1752798826.png",
+"ar": null,
+"cid": "MetaleitorTV.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "access-4-pac",
+"n": "Access 4 PAC",
+"u": "https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-16/live/stream-4/live.m3u8",
+"logo": "https://i.imgur.com/DQu3gES.png",
+"ar": null,
+"cid": "Access4PAC.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "access-19",
+"n": "Access 19",
+"u": "https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8",
+"logo": "https://i.imgur.com/7F4LJMT.png",
+"ar": null,
+"cid": "Access19.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "big-civic-channel",
+"n": "BIG Civic Channel",
+"u": "https://reflect-brookline-interactive-group.cablecast.tv/live-5/live/stream-2/live.m3u8",
+"logo": "https://i.imgur.com/6HDMVBB.png",
+"ar": null,
+"cid": "BIGCivicChannel.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "big-community-channel",
+"n": "BIG Community Channel",
+"u": "https://reflect-brookline-interactive-group.cablecast.tv/live-4/live/stream-1/live.m3u8",
+"logo": "https://i.imgur.com/6HDMVBB.png",
+"ar": null,
+"cid": "BIGCommunityChannel.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "bx-arts",
+"n": "BX Arts",
+"u": "https://reflect-stream-bronxnet.cablecast.tv/live-19/live/stream-2/live.m3u8",
+"logo": "https://i.imgur.com/PF71rdZ.png",
+"ar": null,
+"cid": "BXArts.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "bx-culture",
+"n": "BX Culture",
+"u": "https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8",
+"logo": "https://i.imgur.com/PF71rdZ.png",
+"ar": null,
+"cid": "BXCulture.us",
+"cc": "US"
+},
+{
+"cat": "RELIGIOUS",
+"id": "bx-inspire",
+"n": "BX Inspire",
+"u": "https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8",
+"logo": "https://i.imgur.com/PF71rdZ.png",
+"ar": null,
+"cid": "BXInspire.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "bx-omni",
+"n": "BX Omni",
+"u": "https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8",
+"logo": "https://i.imgur.com/PF71rdZ.png",
+"ar": null,
+"cid": "BXOmni.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "ccx1",
+"n": "CCX1",
+"u": "http://reflect-ccx.cablecast.tv/live-9/live/stream-1/live.m3u8",
+"logo": "https://i.imgur.com/1hHW3IK.png",
+"ar": null,
+"cid": "CCX1.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "channel-18-gac",
+"n": "Channel 18 GAC",
+"u": "https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-13/live/stream-1/live.m3u8",
+"logo": "https://i.imgur.com/au07aLr.png",
+"ar": null,
+"cid": "Channel18GAC.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "city-of-monroe-government-channel",
+"n": "City of Monroe Government Channel",
+"u": "https://reflect-monroe-mi-ci.cablecast.tv/live-1/live/live.m3u8",
+"logo": "https://i.imgur.com/U5fZkCN.jpeg",
+"ar": null,
+"cid": "CityofMonroeGovernmentChannel.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "costv",
+"n": "COStv",
+"u": "https://irctv.cablecast.tv/live/stream-1/live.m3u8",
+"logo": "https://i.imgur.com/IVqjCRE.png",
+"ar": null,
+"cid": "COStv.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "detroit-channel-10",
+"n": "Detroit Channel 10",
+"u": "https://reflect-detroit-vod.cablecast.tv/live-2/live/stream-6/live.m3u8",
+"logo": "https://i.imgur.com/zAdcg9m.png",
+"ar": null,
+"cid": "DetroitChannel10.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "detroit-channel-21",
+"n": "Detroit Channel 21",
+"u": "https://reflect-detroit-vod.cablecast.tv/live-9/live/stream-4/live.m3u8",
+"logo": "https://i.imgur.com/yXXEGKg.png",
+"ar": null,
+"cid": "DetroitChannel21.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "detroit-channel-22",
+"n": "Detroit Channel 22",
+"u": "https://reflect-detroit-vod.cablecast.tv/live-3/live/stream-3/live.m3u8",
+"logo": "https://i.imgur.com/zAdcg9m.png",
+"ar": null,
+"cid": "DetroitChannel22.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "detroit-channel-68",
+"n": "Detroit Channel 68",
+"u": "https://reflect-detroit-vod.cablecast.tv/live-10/live/stream-5/live.m3u8",
+"logo": "https://i.imgur.com/zAdcg9m.png",
+"ar": null,
+"cid": "DetroitChannel68.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "hctv-educational-access-channel",
+"n": "HCTV Educational Access Channel",
+"u": "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8",
+"logo": "https://i.imgur.com/bVbpgiD.png",
+"ar": null,
+"cid": "HCTVEducationalAccessChannel.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "hctv-government-channel",
+"n": "HCTV Government Channel",
+"u": "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-2/live.m3u8",
+"logo": "https://i.imgur.com/bVbpgiD.png",
+"ar": null,
+"cid": "HCTVGovernmentChannel.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "hctv-public-access-channel",
+"n": "HCTV Public Access Channel",
+"u": "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8",
+"logo": "https://i.imgur.com/bVbpgiD.png",
+"ar": null,
+"cid": "HCTVPublicAccessChannel.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "monroe-community-media-education-channel",
+"n": "Monroe Community Media Education Channel",
+"u": "https://reflect-monroe-public-access.cablecast.tv/live-4/live/live.m3u8",
+"logo": "https://i.imgur.com/gS4x0uX.png",
+"ar": null,
+"cid": "MonroeCommunityMediaEducationChannel.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "monroe-community-media-public-access-channel",
+"n": "Monroe Community Media Public Access Channel",
+"u": "https://reflect-monroe-public-access.cablecast.tv/live-3/live/live.m3u8",
+"logo": "https://i.imgur.com/gS4x0uX.png",
+"ar": null,
+"cid": "MonroeCommunityMediaPublicAccessChannel.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "montgomery-channel",
+"n": "Montgomery Channel",
+"u": "https://reflect-montgomerycommunitymedia.cablecast.tv/live-11/live/stream-4/live.m3u8",
+"logo": "https://i.imgur.com/mU1Ixfj.png",
+"ar": null,
+"cid": "MontgomeryChannel.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "st-lucie-public-schools",
+"n": "St Lucie Public Schools",
+"u": "https://reflect-stlucie-ps-fl.cablecast.tv/live-1/live/stream-1/WIFI-1896k-720p.m3u8",
+"logo": "https://i.imgur.com/wnB0fWG.png",
+"ar": null,
+"cid": "StLuciePublicSchools.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "willamette-falls-media-center",
+"n": "Willamette Falls Media Center",
+"u": "https://reflect-greater-clackamas-county-tv.cablecast.tv/live-7/live/stream-4/live.m3u8",
+"logo": "https://i.imgur.com/KwlFyem.png",
+"ar": null,
+"cid": "WillametteFallsMediaCenter.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "aabc-tv",
+"n": "AABC TV",
+"u": "https://streamer1.connectto.com/AABC_WEB_1201/index.m3u8",
+"logo": "https://i.imgur.com/Spu4s89.png",
+"ar": null,
+"cid": "KIIOLD104.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "access-tuolumne",
+"n": "Access Tuolumne",
+"u": "https://reflect-tuolumne.cablecast.tv/live-3/live/stream-1/live.m3u8",
+"logo": "https://i.imgur.com/sYtDaQ1.png",
+"ar": null,
+"cid": "AccessTuolumne.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "auroratv",
+"n": "AuroraTV",
+"u": "https://reflect-aurora.cablecast.tv/live-8/live/live.m3u8",
+"logo": "https://i.imgur.com/g8Q1ASR.png",
+"ar": null,
+"cid": "AuroraTV.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "buena-park-television",
+"n": "Buena Park Television",
+"u": "https://buenapark.cablecast.tv/live/stream-1/live.m3u8",
+"logo": "https://i.imgur.com/ObNBL7L.png",
+"ar": null,
+"cid": "BPTV.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "champaign-government-television",
+"n": "Champaign Government Television",
+"u": "https://champaign-cablecast.cablecast.tv/live/stream-2/live.m3u8",
+"logo": "https://champaignil.gov/wp-content/uploads/2011/06/cgtv-page-logo.jpg",
+"ar": null,
+"cid": "CGTV.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "concord-tv",
+"n": "Concord TV",
+"u": "https://concordca.cablecast.tv/live/stream-2/live.m3u8",
+"logo": "https://i.imgur.com/1vh2a3H.png",
+"ar": null,
+"cid": "ConcordTV.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "creatv-bay-voice-tv-channel-27",
+"n": "CreaTV Bay Voice TV Channel 27",
+"u": "https://reflect-creatv.cablecast.tv/live-19/live/live.m3u8",
+"logo": "https://i.imgur.com/IYuv0RF.png",
+"ar": null,
+"cid": "CreaTVChannel27.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "creatv-classrooms-channel-28",
+"n": "CreaTV Classrooms Channel 28",
+"u": "https://reflect-creatv.cablecast.tv/live-14/live/live.m3u8",
+"logo": "https://i.imgur.com/rvQdzL1.png",
+"ar": null,
+"cid": "CreaTVChannel28.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "creatv-community-channel-15",
+"n": "CreaTV Community Channel 15",
+"u": "https://reflect-creatv.cablecast.tv/live-13/live/live.m3u8",
+"logo": "https://i.imgur.com/Lwzio0H.png",
+"ar": null,
+"cid": "CreaTVChannel15.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "creatv-the-outlet-channel-30",
+"n": "CreaTV The Outlet Channel 30",
+"u": "https://reflect-creatv.cablecast.tv/live-16/live/live.m3u8",
+"logo": "https://i.imgur.com/O5GXlmE.png",
+"ar": null,
+"cid": "CreaTVChannel30.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "fc-public-media",
+"n": "FC Public Media",
+"u": "https://reflect-fcpublicmedia.cablecast.tv/live-5/live/stream-1/live.m3u8",
+"logo": "https://i.imgur.com/naLbZuo.png",
+"ar": null,
+"cid": "FCPublicMedia.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "fort-collins-cable-tv",
+"n": "Fort Collins Cable TV",
+"u": "https://reflect-vod-fcgov.cablecast.tv/live-9/live/stream-1/live.m3u8",
+"logo": "https://i.imgur.com/N5Canf3.png",
+"ar": null,
+"cid": "FCTV.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "fresno-cmac-1-public-channel",
+"n": "Fresno CMAC 1 Public Channel",
+"u": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-1/live.m3u8",
+"logo": "https://i.imgur.com/PYhdQy9.png",
+"ar": null,
+"cid": "CMAC1.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "fresno-cmac-2-education-channel",
+"n": "Fresno CMAC 2 Education Channel",
+"u": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8",
+"logo": "https://i.imgur.com/O0sYOED.png",
+"ar": null,
+"cid": "CMAC2.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "fresno-cmac-3-government-channel",
+"n": "Fresno CMAC 3 Government Channel",
+"u": "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-3/live.m3u8",
+"logo": "https://i.imgur.com/ToZzguz.png",
+"ar": null,
+"cid": "CMAC3.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "huntington-beach-tv-channel-3",
+"n": "Huntington Beach TV Channel 3",
+"u": "https://reflect-huntingtonbeach.cablecast.tv/live-4/live/stream-1/live.m3u8",
+"logo": "https://i.imgur.com/xADoSqE.png",
+"ar": null,
+"cid": "HBTV.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "jacksonville-freedom-fountain-camera-live",
+"n": "Jacksonville Freedom Fountain Camera Live",
+"u": "https://reflect-jacksonville.cablecast.tv/live-7/live/live.m3u8",
+"logo": null,
+"ar": null,
+"cid": null,
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "jacksonville-onslow-government-television",
+"n": "Jacksonville Onslow Government Television",
+"u": "https://reflect-jacksonville.cablecast.tv/live-8/live/live.m3u8",
+"logo": "https://i.imgur.com/5VPgAxB.jpg",
+"ar": null,
+"cid": "G10TV.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "kbri-brighton-channel-8",
+"n": "KBRI Brighton Channel 8",
+"u": "https://brightonco.cablecast.tv/live-4/live/live.m3u8",
+"logo": "https://i.imgur.com/r8lLsyh.png",
+"ar": null,
+"cid": "KBRI8.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "kcat-public-media-tv",
+"n": "KCAT Public Media TV",
+"u": "https://reflect-kcat-live.cablecast.tv/live-2/live/live.m3u8",
+"logo": "https://i.imgur.com/ZAypRkk.png",
+"ar": null,
+"cid": "KCAT.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "los-angeles-local-television-channel-36",
+"n": "Los Angeles Local Television Channel 36",
+"u": "https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/live.m3u8",
+"logo": "https://i.imgur.com/JxTzUEq.png",
+"ar": null,
+"cid": "LA36.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "loveland-tv",
+"n": "Loveland TV",
+"u": "https://reflect-cityofloveland-co.cablecast.tv/live-3/live/live.m3u8",
+"logo": "https://i.imgur.com/K9eCdXD.png",
+"ar": null,
+"cid": "CityofLovelandTV.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "scvtv",
+"n": "SCVTV",
+"u": "https://reflect-scvtv.cablecast.tv/live-2/live/live.m3u8",
+"logo": "https://i.imgur.com/qEsZbZz.png",
+"ar": null,
+"cid": "SCVTV.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "sf-commons-channel-29",
+"n": "SF Commons Channel 29",
+"u": "https://reflect-bayarea.cablecast.tv/live-5/live/live.m3u8",
+"logo": "https://i.imgur.com/aVkJkgm.png",
+"ar": null,
+"cid": "SFCommons29.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "sf-commons-channel-76",
+"n": "SF Commons Channel 76",
+"u": "https://reflect-bayarea.cablecast.tv/live-6/live/live.m3u8",
+"logo": "https://i.imgur.com/7L53Gju.png",
+"ar": null,
+"cid": "SFCommons76.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "tampa-bay-communnity-network-tbcn",
+"n": "Tampa Bay Communnity Network TBCN",
+"u": "https://reflect-tampa-bay-community.cablecast.tv/live-16/live/live.m3u8",
+"logo": "https://i.imgur.com/nNxl3F4.png",
+"ar": null,
+"cid": "TBCN.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "temecula-tv",
+"n": "Temecula TV",
+"u": "https://reflect-temecula.cablecast.tv/live-2/live/stream-1/live.m3u8",
+"logo": "https://i.imgur.com/El16S4C.png",
+"ar": null,
+"cid": "TemeculaTV.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "thornton-government-access-channel-17",
+"n": "Thornton Government Access Channel 17",
+"u": "https://reflect-thornton.cablecast.tv/live-4/live/live.m3u8",
+"logo": "https://i.imgur.com/C013OWn.png",
+"ar": null,
+"cid": "Thornton8.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "valley-shore-community-television",
+"n": "Valley Shore Community Television",
+"u": "https://reflect-vsctv.cablecast.tv/live-3/live/live.m3u8",
+"logo": "https://i.imgur.com/cn6pAEZ.png",
+"ar": null,
+"cid": "VSCTV.us",
+"cc": "US"
+},
+{
+"cat": "AMERICAS",
+"id": "whittier-citytv",
+"n": "Whittier CityTV",
+"u": "https://whittier.cablecast.tv/live/stream-1/live.m3u8",
+"logo": "https://i.imgur.com/68n7ifH.png",
+"ar": null,
+"cid": "CityTVWhittier.us",
+"cc": "US"
+},
+{
+"cat": "ASIA",
+"id": "sun-surya-hd",
+"n": "Sun Surya HD",
+"u": "https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8",
+"logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Surya_HD.png",
+"ar": null,
+"cid": "SunSurya.in",
+"cc": "IN"
+},
+{
+"cat": "AMERICAS",
+"id": "canal-uol",
+"n": "Canal UOL",
+"u": "https://video24.mais.uol.com.br/live/6146.m3u8",
+"logo": "https://conteudo.imguol.com.br/c/play/logo_canaluol_2024.svg",
+"ar": null,
+"cid": "CanalUOL.br",
+"cc": "BR"
+},
+{
+"cat": "ASIA",
+"id": "trans7-hd",
+"n": "Trans7 HD",
+"u": "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8",
+"logo": "https://i.imgur.com/fAbGImS.png",
+"ar": null,
+"cid": "Trans7.id",
+"cc": "ID"
+},
+{
+"cat": "ASIA",
+"id": "trans-tv-hd",
+"n": "Trans TV HD",
+"u": "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8",
+"logo": "https://upload.wikimedia.org/wikipedia/en/thumb/6/62/Trans_TV_2013.svg/960px-Trans_TV_2013.svg.png",
+"ar": null,
+"cid": "TransTV.id",
+"cc": "ID"
+},
+{
+"cat": "WNEWS",
+"id": "nw-info-2-en",
+"n": "NW Info 2 EN",
+"u": "https://hls.newworldtv.com/nw-info-2/video/live.m3u8",
+"logo": "https://i.imgur.com/0W4GqFD.png",
+"ar": null,
+"cid": "NWInfo2.tg",
+"cc": "TG"
+},
+{
+"cat": "WNEWS",
+"id": "nw-info-fr",
+"n": "NW Info FR",
+"u": "https://hls.newworldtv.com/nw-info/video/live.m3u8",
+"logo": "https://i.imgur.com/UDEY91v.png",
+"ar": null,
+"cid": "NWInfo.tg",
+"cc": "TG"
+},
+{
+"cat": "AFRICA",
+"id": "lollywood-hd-tv",
+"n": "Lollywood HD TV",
+"u": "https://stream.berosat.live/hls/lollywood-hd/lollywood-hd.m3u8",
+"logo": "https://i.imgur.com/fQhrsdr.png",
+"ar": null,
+"cid": "LollywoodHDTV.cd",
+"cc": "CD"
+},
+{
+"cat": "WNEWS",
+"id": "a24-paraguay",
+"n": "A24 Paraguay",
+"u": "https://tv.mitvparaguay.com/hls?id=a24&type=hls",
+"logo": "https://i.imgur.com/XWBmjBk.png",
+"ar": null,
+"cid": "A24Paraguay.py",
+"cc": "PY"
+},
+{
+"cat": "AMERICAS",
+"id": "waldivision-internacional",
+"n": "Waldivision Internacional",
+"u": "https://media.streambrothers.com:19360/8308/8308.m3u8",
+"logo": "https://i.imgur.com/NB8pfpb.png",
+"ar": null,
+"cid": "WaldivisionInternacional.hn",
+"cc": "HN"
+},
+{
+"cat": "AMERICAS",
+"id": "genios-tv",
+"n": "Genios TV",
+"u": "https://sc3.wasidata.com/Genios2_1902/video.m3u8",
+"logo": "https://i.imgur.com/iH2Lx6E.png",
+"ar": null,
+"cid": "GeniosTV.pe",
+"cc": "PE"
+},
+{
+"cat": "AFRICA",
+"id": "nw-economie",
+"n": "NW Economie",
+"u": "https://hls.newworldtv.com/nw-economie/video/live.m3u8",
+"logo": "https://i.imgur.com/OmlFQa8.png",
+"ar": null,
+"cid": "NWEconomie.tg",
+"cc": "TG"
+},
+{
+"cat": "AFRICA",
+"id": "nw-magazine",
+"n": "NW Magazine",
+"u": "https://hls.newworldtv.com/nw-magazine/video/live.m3u8",
+"logo": "https://i.imgur.com/RZNJZYN.png",
+"ar": null,
+"cid": "NWMagazine.tg",
+"cc": "TG"
+},
+{
+"cat": "AMERICAS",
+"id": "tves",
+"n": "TVes",
+"u": "https://vs20.live.opencaster.com/tves_5fd18b1e/index.m3u8",
+"logo": "https://i.imgur.com/QX5DVUB.png",
+"ar": null,
+"cid": "TVes.ve",
+"cc": "VE"
+},
+{
+"cat": "ASIA",
+"id": "rtb-sukmaindera",
+"n": "RTB Sukmaindera",
+"u": "https://d1211whpimeups.cloudfront.net/smil:rtb1/playlist.m3u8",
+"logo": "https://i.imgur.com/WpMGnTr.png",
+"ar": null,
+"cid": "RTBSukmaindera.bn",
+"cc": "BN"
 }
 ]
 }

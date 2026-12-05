@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:25:30+00:00",
+ "updated": "2026-12-05T01:40:17+00:00",
  "reports_24h": [
   {
    "channel": "melody-fm-jordan",
@@ -51,6 +51,12 @@
   {
    "id": "aljanoub",
    "name": "الجنوب",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "samarra",
+   "name": "سامراء",
    "reported": false,
    "added_servers": 0
   },
@@ -135,12 +141,6 @@
   {
    "id": "fujairah-tv",
    "name": "الفجيرة",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "nogoumfmtv",
-   "name": "NogoumFMTV",
    "reported": false,
    "added_servers": 0
   },
@@ -577,6 +577,12 @@
    "added_servers": 0
   },
   {
+   "id": "cctv-6",
+   "name": "CCTV-6 电影",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "nova-tv",
    "name": "Nova TV",
    "reported": false,
@@ -627,6 +633,30 @@
   {
    "id": "tv-2-fyn",
    "name": "TV 2/Fyn",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tv-2-st",
+   "name": "TV 2/Øst",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tv-2-nord",
+   "name": "TV 2/Nord",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tv-midt-vest",
+   "name": "TV/Midt-Vest",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tv-2-stjylland",
+   "name": "TV 2/Østjylland",
    "reported": false,
    "added_servers": 0
   },
@@ -741,6 +771,12 @@
   {
    "id": "ert-sports-4",
    "name": "ERT Sports 4",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "rik-sat",
+   "name": "RIK Sat",
    "reported": false,
    "added_servers": 0
   },
@@ -1153,8 +1189,8 @@
    "added_servers": 0
   },
   {
-   "id": "tv-a-folha",
-   "name": "TV A Folha",
+   "id": "7-televalencia",
+   "name": "7 TeleValencia",
    "reported": false,
    "added_servers": 0
   },
@@ -1165,8 +1201,44 @@
    "added_servers": 0
   },
   {
-   "id": "marquee-sports-network",
-   "name": "Marquee Sports Network",
+   "id": "ant1-cyprus",
+   "name": "ANT1 Cyprus",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "omega-channel",
+   "name": "Omega Channel",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "wox-tv",
+   "name": "WOX TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "oceanside-community-television-community-channel-18",
+   "name": "Oceanside Community Television Community Channel 18",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "oceanside-community-television-education-and-government-channel-19",
+   "name": "Oceanside Community Television Education and Government Channel 19",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "yuma77",
+   "name": "Yuma77",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "wfmz-dorney-park-camera",
+   "name": "WFMZ Dorney Park Camera",
    "reported": false,
    "added_servers": 0
   },
@@ -1177,10 +1249,34 @@
    "added_servers": 0
   },
   {
-   "id": "wfmz-ppl-tower-camera",
-   "name": "WFMZ PPL Tower Camera",
+   "id": "atl-26",
+   "name": "ATL 26",
    "reported": false,
    "added_servers": 0
+  },
+  {
+   "id": "gillette-public-access-television-channel-189",
+   "name": "Gillette Public Access Television Channel 189",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "gillette-public-access-television-channel-190",
+   "name": "Gillette Public Access Television Channel 190",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "gillette-public-access-television-channel-192",
+   "name": "Gillette Public Access Television Channel 192",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "god-tv",
+   "name": "GOD TV",
+   "reported": false,
+   "added_servers": 2
   },
   {
    "id": "jalsha-movies",
@@ -1189,29 +1285,65 @@
    "added_servers": 0
   },
   {
-   "id": "tv-brasil-oeste",
-   "name": "TV Brasil Oeste",
+   "id": "n-vision",
+   "name": "N Vision",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "cnn-indonesia",
-   "name": "CNN Indonesia",
+   "id": "tv-bahia",
+   "name": "TV Bahia",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "radar-lampung-tv",
-   "name": "Radar Lampung TV",
+   "id": "telefe-salta",
+   "name": "Telefe Salta",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "ananda-tv",
-   "name": "Ananda TV",
+   "id": "kn-music-tv",
+   "name": "KN Music TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "balapan-international",
+   "name": "Balapan International",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "desde-el-sur-tv",
+   "name": "Desde El Sur TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "ev-tele",
+   "name": "Ev-tele",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "panche-television",
+   "name": "Panche Television",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "triunfo-96-9-fm-tv",
+   "name": "Triunfo 96.9 FM TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tvenlinea",
+   "name": "TVenLinea",
    "reported": false,
    "added_servers": 0
   }
  ],
- "channels_live": 7651
+ "channels_live": 7721
 }
