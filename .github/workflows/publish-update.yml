@@ -51,6 +51,8 @@ jobs:
           cat data/latest.json
           git config user.name "tv-live-bot"
           git config user.email "actions@users.noreply.github.com"
+          # نشر آخر واجهة مجرّبة (تحديث فوري) لكل المستخدمين ويه التحديث
+          if [ "$IN_PAUSED" != "true" ] && [ -f data/web-beta.json ]; then cp data/web-beta.json data/web.json; git add data/web.json; fi
           git add data/latest.json
           git diff --cached --quiet || { git commit -m "publish: v1.5.$B rollout=$IN_ROLLOUT paused=$IN_PAUSED"; git push origin HEAD:tv-live-vip; }
-          curl -s "https://purge.jsdelivr.net/gh/$REPO@tv-live-vip/data/latest.json"
+          curl -s "https://purge.jsdelivr.net/gh/$REPO@tv-live-vip/data/latest.json"; curl -s "https://purge.jsdelivr.net/gh/$REPO@tv-live-vip/data/web.json"
