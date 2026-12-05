@@ -688,7 +688,7 @@ function homePage(){
  ${(()=>{const n=nets().slice(0,14);return n.length?`<div class="sec"><h2>الشبكات والشركات</h2><a data-go="g:nets">الكل (${nets().length})</a></div><div class="fvs nrow">${n.map(([k,a])=>`<button data-go="g:nw:${k}">${logo(netLogo(a))}<span>${esc(NETN[k])}</span></button>`).join('')}</div>`:''})()}
  <div class="htiles">${T.map(t=>`<button class="htile" data-go="${t[3]}"><span class="pearl">${t[0]==='MBC'?'MBC':ic(t[0])}</span><b>${t[1]}</b><small>${t[2]}</small></button>`).join('')}</div>
  ${fv.length?`<div class="sec"><h2>المفضلة</h2><a data-go="g:fav">الكل</a></div><div class="fvs">${fv.map(x=>`<button data-ch="${x.id}">${logo(x)}<span>${esc(x.n)}</span></button>`).join('')}</div>`:''}
- <div class="hver"><span>A-Live TV ${window.Android&&Android.version?'· '+esc(Android.version()):''}</span><button data-act="upd">تحقق من التحديث</button></div>`;
+ <div class="hver"><span>A-Live TV ${window.Android&&Android.version?'· '+esc(Android.version()):''}${(()=>{try{return JSON.parse(Android.webInfo()).ota?' · واجهة محدّثة فورياً ✓':''}catch(e){return ''}})()}</span><button data-act="upd">تحقق من التحديث</button></div>`;
 }
 function voiceSearch(){if(window.Android&&Android.voice){try{if(Android.voice())return}catch(e){}}
  const R=window.SpeechRecognition||window.webkitSpeechRecognition;if(R){try{const r=new R();r.lang='ar';r.onresult=e=>onVoice(e.results[0][0].transcript);r.onerror=()=>onVoice('');r.start();return}catch(e){}}openSearch()}
