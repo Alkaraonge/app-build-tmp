@@ -316,6 +316,13 @@ public class MainActivity extends Activity {
             return true;
         }
 
+        /** الصفحة تبلّغ إذا القناة شغّالة (حتى تتصغّر تلقائياً عند الخروج) */
+        @JavascriptInterface
+        public void playing(boolean on) {
+            playing = on;
+            runOnUiThread(MainActivity.this::updatePipParams);
+        }
+
         /** شاشة عائمة فوق التطبيقات (Picture-in-Picture) */
         @JavascriptInterface
         public void pip() {
@@ -437,8 +444,42 @@ public class MainActivity extends Activity {
     @Override
     public void onBackPressed() {
         if (fullView != null) { new Chrome().onHideCustomView(); return; }
-        if (web.canGoBack()) web.goBack();
-        else super.onBackPressed();
+        // الرجوع داخل التطبيق: يرجع للصفحة السابقة. بالصفحة الرئيسية: ضغطتين للخروج.
+        web.evaluateJavascript("(window.goBack&&goBack())?'1':'0'", r -> {
+            if (r != null && r.contains("1")) return;
+            long now = android.os.SystemClock.elapsedRealtime();
+            if (now - lastBack < 2000) { finish(); return; }
+            lastBack = now;
+            android.widget.Toast.makeText(MainActivity.this, "اضغط رجوع مرة ثانية للخروج", android.widget.Toast.LENGTH_SHORT).show();
+        });
+    }
+
+    private long lastBack = 0;
+    private volatile boolean playing = false;
+
+    /** شاشة مصغّرة تلقائياً عند الخروج من التطبيق والقناة شغّالة */
+    private void updatePipParams() {
+        if (Build.VERSION.SDK_INT < 26) return;
+        try {
+            android.app.PictureInPictureParams.Builder b = new android.app.PictureInPictureParams.Builder()
+                    .setAspectRatio(new android.util.Rational(16, 9));
+            if (Build.VERSION.SDK_INT >= 31) b.setAutoEnterEnabled(playing).setSeamlessResizeEnabled(true);
+            setPictureInPictureParams(b.build());
+        } catch (Exception ignore) {}
+    }
+
+    @Override
+    protected void onUserLeaveHint() {
+        super.onUserLeaveHint();
+        if (playing && Build.VERSION.SDK_INT >= 26 && Build.VERSION.SDK_INT < 31) {
+            try {
+                web.evaluateJavascript("window.setPip&&setPip(true)", null);
+                enterPictureInPictureMode(new android.app.PictureInPictureParams.Builder()
+                        .setAspectRatio(new android.util.Rational(16, 9)).build());
+            } catch (Exception e) {
+                web.evaluateJavascript("window.setPip&&setPip(false)", null);
+            }
+        }
     }
 
     @Override
