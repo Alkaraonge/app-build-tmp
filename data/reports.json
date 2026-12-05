@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:42:41+00:00",
+ "updated": "2026-12-05T01:01:15+00:00",
  "reports_24h": [
   {
    "channel": "melody-fm-jordan",
@@ -51,6 +51,12 @@
   {
    "id": "aljanoub",
    "name": "الجنوب",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "farmoda",
+   "name": "Farmoda TV",
    "reported": false,
    "added_servers": 0
   },
@@ -243,12 +249,6 @@
   {
    "id": "qaf-tv",
    "name": "Qaf TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "hala-london",
-   "name": "Hala London",
    "reported": false,
    "added_servers": 0
   },
@@ -501,12 +501,6 @@
   {
    "id": "bruzz",
    "name": "Bruzz",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "televizija-republike-srpske-rtrs",
-   "name": "Televizija Republike Srpske (RTRS)",
    "reported": false,
    "added_servers": 0
   },
@@ -807,12 +801,6 @@
   {
    "id": "tjb-tv",
    "name": "TJB TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "ubc-tv",
-   "name": "UBC TV",
    "reported": false,
    "added_servers": 0
   },
@@ -1153,10 +1141,22 @@
    "added_servers": 0
   },
   {
-   "id": "now",
-   "name": "NOW",
+   "id": "rasoulallahtv",
+   "name": "RasoulallahTv",
    "reported": false,
    "added_servers": 0
+  },
+  {
+   "id": "wisehumantv",
+   "name": "WiseHumanTv",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "bharat-samachar",
+   "name": "Bharat Samachar",
+   "reported": false,
+   "added_servers": 2
   },
   {
    "id": "tv-a-folha",
