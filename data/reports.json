@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:39:56+00:00",
+ "updated": "2026-12-06T22:00:22+00:00",
  "reports_24h": [
   {
    "channel": "mbc1",
@@ -139,6 +139,12 @@
   {
    "id": "al-rayyan-tv",
    "name": "الريان",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "al-manar",
+   "name": "المنار",
    "reported": false,
    "added_servers": 0
   },
@@ -335,6 +341,12 @@
    "added_servers": 0
   },
   {
+   "id": "el-nueve",
+   "name": "El Nueve",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "nine",
    "name": "Nine",
    "reported": false,
@@ -439,6 +451,12 @@
   {
    "id": "bruzz",
    "name": "Bruzz",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "televizija-republike-srpske-rtrs",
+   "name": "Televizija Republike Srpske (RTRS)",
    "reported": false,
    "added_servers": 0
   },
@@ -607,6 +625,12 @@
   {
    "id": "tv5-monde-fbs",
    "name": "TV5 Monde FBS",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "m6",
+   "name": "M6",
    "reported": false,
    "added_servers": 0
   },
@@ -1073,12 +1097,6 @@
    "added_servers": 0
   },
   {
-   "id": "atv-alanya",
-   "name": "ATV Alanya",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "cartoon-network-western-europe-portugal",
    "name": "Cartoon Network Western Europe Portugal",
    "reported": false,
@@ -1091,12 +1109,6 @@
    "added_servers": 0
   },
   {
-   "id": "7-televalencia",
-   "name": "7 TeleValencia",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "etna-espresso-channel",
    "name": "Etna Espresso Channel",
    "reported": false,
@@ -1105,6 +1117,12 @@
   {
    "id": "paighan-tv",
    "name": "Paighan TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tv-a-folha",
+   "name": "TV A Folha",
    "reported": false,
    "added_servers": 0
   },
@@ -1133,6 +1151,12 @@
    "added_servers": 0
   },
   {
+   "id": "sony-movies-latin-america",
+   "name": "Sony Movies Latin America",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "charlotte-county-cc-tv",
    "name": "Charlotte County CC-TV",
    "reported": false,
@@ -1153,6 +1177,36 @@
   {
    "id": "west-hollywood-wehotv",
    "name": "West Hollywood WeHoTV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "cox-meriden-public-access-channel-15",
+   "name": "Cox Meriden Public Access Channel 15",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "wfmz-dorney-park-camera",
+   "name": "WFMZ Dorney Park Camera",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "wfmz-pennst-camera",
+   "name": "WFMZ PennST camera",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "wfmz-ppl-tower-camera",
+   "name": "WFMZ PPL Tower Camera",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tvs-comedy-network",
+   "name": "TVS Comedy Network",
    "reported": false,
    "added_servers": 0
   },
@@ -1205,12 +1259,6 @@
    "added_servers": 0
   },
   {
-   "id": "dmax-hd",
-   "name": "DMAX HD",
-   "reported": false,
-   "added_servers": 1
-  },
-  {
    "id": "prosieben-maxx",
    "name": "ProSieben Maxx",
    "reported": false,
@@ -1221,18 +1269,6 @@
    "name": "RTLup",
    "reported": false,
    "added_servers": 0
-  },
-  {
-   "id": "tele-5",
-   "name": "TELE 5",
-   "reported": false,
-   "added_servers": 1
-  },
-  {
-   "id": "tlc",
-   "name": "TLC",
-   "reported": false,
-   "added_servers": 3
   },
   {
    "id": "voxup",
@@ -1249,6 +1285,12 @@
   {
    "id": "medibiztv",
    "name": "MediBizTV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "raatdin-bangla",
+   "name": "Raatdin Bangla",
    "reported": false,
    "added_servers": 0
   },
@@ -1301,20 +1343,14 @@
    "added_servers": 0
   },
   {
-   "id": "50-canale",
-   "name": "50 Canale",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "la-tr3-marsala",
    "name": "La TR3 Marsala",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "odeon-24",
-   "name": "Odeon 24",
+   "id": "rai-gulp",
+   "name": "Rai Gulp",
    "reported": false,
    "added_servers": 0
   },
@@ -1373,6 +1409,12 @@
    "added_servers": 0
   },
   {
+   "id": "canal-pulpo-tv",
+   "name": "Canal Pulpo TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "radio-up",
    "name": "Radio UP",
    "reported": false,
@@ -1381,12 +1423,6 @@
   {
    "id": "nickelodeon-hd",
    "name": "Nickelodeon HD",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "choice",
-   "name": "Choice",
    "reported": false,
    "added_servers": 0
   },
@@ -1433,92 +1469,14 @@
    "added_servers": 0
   },
   {
+   "id": "dopa-channel",
+   "name": "Dopa Channel",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "stou-channel",
    "name": "STOU Channel",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "htv-sports",
-   "name": "HTV Sports",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "htvc-movies",
-   "name": "HTVC Movies",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "vinh-long-tv-1",
-   "name": "Vinh Long TV 1",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "vinh-long-tv-3",
-   "name": "Vinh Long TV 3",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "vinh-long-tv-4",
-   "name": "Vinh Long TV 4",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "vtv6",
-   "name": "VTV6",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "htvc-family",
-   "name": "HTVC Family",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "htvc-women",
-   "name": "HTVC Women",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "vinh-long-tv-2",
-   "name": "Vinh Long TV 2",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "vtv5-hd",
-   "name": "VTV5 HD",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "vtv5-tay-nam-bo-hd",
-   "name": "VTV5 Tay Nam Bo HD",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "vtv5-tay-nguyen-hd",
-   "name": "VTV5 Tay Nguyen HD",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "vtv10",
-   "name": "VTV10",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "binh-thuan-tv",
-   "name": "Binh Thuan TV",
    "reported": false,
    "added_servers": 0
   },
@@ -1535,8 +1493,44 @@
    "added_servers": 0
   },
   {
-   "id": "bihor-tv",
-   "name": "Bihor TV",
+   "id": "digi-sport-3",
+   "name": "Digi Sport 3",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "digi-sport-4",
+   "name": "Digi Sport 4",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "prima-ppv-3",
+   "name": "Prima PPV 3",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "prima-sport-4-hd",
+   "name": "Prima Sport 4 HD",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "prima-sport-5-hd",
+   "name": "Prima Sport 5 HD",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "prima-sport-ppv-1",
+   "name": "Prima Sport PPV 1",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "prima-sport-ppv-2",
+   "name": "Prima Sport PPV 2",
    "reported": false,
    "added_servers": 0
   },
@@ -1549,18 +1543,6 @@
   {
    "id": "m3u-world-4k",
    "name": "M3U World 4K",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "t-sports",
-   "name": "T Sports",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "balapan-international",
-   "name": "Balapan International",
    "reported": false,
    "added_servers": 0
   },
@@ -1613,8 +1595,20 @@
    "added_servers": 0
   },
   {
+   "id": "tdk-42",
+   "name": "TDK 42",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "pi-media-tv",
    "name": "PI MEDIA TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "radio-tv-mega",
+   "name": "Radio TV Mega",
    "reported": false,
    "added_servers": 0
   },
@@ -1623,18 +1617,6 @@
    "name": "Unitel Santa Cruz",
    "reported": false,
    "added_servers": 0
-  },
-  {
-   "id": "univalle-televisi-n",
-   "name": "Univalle Televisión",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "itv-hd",
-   "name": "iTV HD",
-   "reported": false,
-   "added_servers": 1
   },
   {
    "id": "la-nueva-radio-tv-97-7",
@@ -1679,8 +1661,8 @@
    "added_servers": 0
   },
   {
-   "id": "panche-television",
-   "name": "Panche Television",
+   "id": "canal-chd",
+   "name": "Canal CHD",
    "reported": false,
    "added_servers": 0
   },
@@ -1703,20 +1685,8 @@
    "added_servers": 0
   },
   {
-   "id": "radio-rancagua-fm",
-   "name": "Radio Rancagua FM",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "rtv-nuble",
    "name": "RTV Nuble",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "andorra-tv",
-   "name": "Andorra TV",
    "reported": false,
    "added_servers": 0
   },
@@ -1819,6 +1789,12 @@
   {
    "id": "bx-inform",
    "name": "BX Inform",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "metaleitor-tv",
+   "name": "Metaleitor TV",
    "reported": false,
    "added_servers": 0
   },
@@ -2153,12 +2129,6 @@
    "added_servers": 0
   },
   {
-   "id": "trans-tv-hd",
-   "name": "Trans TV HD",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "nw-info-2-en",
    "name": "NW Info 2 EN",
    "reported": false,
@@ -2167,12 +2137,6 @@
   {
    "id": "nw-info-fr",
    "name": "NW Info FR",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "lollywood-hd-tv",
-   "name": "Lollywood HD TV",
    "reported": false,
    "added_servers": 0
   },
