@@ -43884,7 +43884,10 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/DMAX_BLACK.svg/960px-DMAX_BLACK.svg.png",
 "ar": null,
 "cid": "DMAX.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"http://102.129.186.182:81/dmax/index.m3u8"
+]
 },
 {
 "cat": "RELIGIOUS",
@@ -44457,7 +44460,10 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Tele_5_Logo_2021.svg/500px-Tele_5_Logo_2021.svg.png",
 "ar": null,
 "cid": "TELE5.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"http://92.114.85.87:8012/play/a005/index.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -44477,7 +44483,12 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
 "ar": null,
 "cid": "TLC.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8",
+"http://91.235.165.117:8001/play/a08f/index.m3u8",
+"http://88.212.7.14/live/tlc_hungary/index.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -76168,7 +76179,10 @@
 "logo": "https://i.imgur.com/qIPvw8N.jpg",
 "ar": null,
 "cid": "iTVHD.kh",
-"cc": "KH"
+"cc": "KH",
+"alt": [
+"http://cdn10.live-tv.od.ua:8081/itvrv/abr/playlist.m3u8"
+]
 },
 {
 "cat": "ASIA",
