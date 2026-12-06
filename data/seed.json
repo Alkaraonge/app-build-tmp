@@ -25977,7 +25977,10 @@
 "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png",
 "ar": null,
 "cid": "NBATV.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"http://23.237.104.106:8080/USA_NBA/index.m3u8"
+]
 },
 {
 "cat": "WNEWS",
@@ -26490,7 +26493,10 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png",
 "ar": null,
 "cid": "WarnerChannel.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"http://181.78.197.59:8000/play/a07s/index.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -73009,7 +73015,10 @@
 "logo": "https://i.imgur.com/LIUtEgD.png",
 "ar": null,
 "cid": "TVAS.rs",
-"cc": "RS"
+"cc": "RS",
+"alt": [
+"https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -81659,7 +81668,12 @@
 "logo": "https://i.imgur.com/RUIyD9a.png",
 "ar": null,
 "cid": "OndaTV.do",
-"cc": "DO"
+"cc": "DO",
+"alt": [
+"https://5926fc9c7c5b2.streamlock.net/9040/9040/chunklist_w1373908906.m3u8",
+"https://v4.tustreaming.cl:2020/hls/ondatv/ondatv.m3u8",
+"https://live-evg5.tv360.bitel.com.pe/bitel/onda/playlist.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -83154,7 +83168,10 @@
 "logo": "https://i.imgur.com/JFBpDJ1.jpeg",
 "ar": null,
 "cid": "TVMAX.pe",
-"cc": "PE"
+"cc": "PE",
+"alt": [
+"http://186.33.57.100:8000/play/a27a/index.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
