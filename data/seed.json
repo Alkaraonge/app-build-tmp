@@ -25766,7 +25766,10 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Golf_Channel_logo_2025.svg/960px-Golf_Channel_logo_2025.svg.png",
 "ar": null,
 "cid": "GolfChannel.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8"
+]
 },
 {
 "cat": "RELIGIOUS",
@@ -56503,7 +56506,10 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/0/00/Channel4_logo.jpg",
 "ar": null,
 "cid": "Channel4.ru",
-"cc": "RU"
+"cc": "RU",
+"alt": [
+"https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -56967,7 +56973,10 @@
 "logo": "https://i.imgur.com/EMmGnjV.png",
 "ar": null,
 "cid": "ShoppingLive.ru",
-"cc": "RU"
+"cc": "RU",
+"alt": [
+"http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8"
+]
 },
 {
 "cat": "ASIA",
