@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:00:09+00:00",
+ "updated": "2026-12-07T03:36:45+00:00",
  "reports_24h": [
   {
    "channel": "mbc1",
@@ -13,6 +13,12 @@
   {
    "id": "avar",
    "name": "Avar TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mixkurdy",
+   "name": "Mix Kurdy",
    "reported": false,
    "added_servers": 0
   },
@@ -49,6 +55,12 @@
   {
    "id": "farmoda",
    "name": "Farmoda TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "aljawadain",
+   "name": "Al-Jawadain TV",
    "reported": false,
    "added_servers": 0
   },
@@ -205,6 +217,12 @@
   {
    "id": "radio-albalad-tv",
    "name": "Radio Albalad TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "wattan-tv",
+   "name": "Wattan TV",
    "reported": false,
    "added_servers": 0
   },
@@ -641,6 +659,12 @@
    "added_servers": 0
   },
   {
+   "id": "mtv-sub",
+   "name": "MTV Sub",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "star-channel-finland",
    "name": "Star Channel Finland",
    "reported": false,
@@ -679,6 +703,12 @@
   {
    "id": "tv5-monde-fbs",
    "name": "TV5 Monde FBS",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "m6",
+   "name": "M6",
    "reported": false,
    "added_servers": 0
   },
@@ -1163,14 +1193,14 @@
    "added_servers": 0
   },
   {
-   "id": "cartoon-network-western-europe-portugal",
-   "name": "Cartoon Network Western Europe Portugal",
-   "reported": false,
-   "added_servers": 2
-  },
-  {
    "id": "onda-15-tv",
    "name": "Onda 15 TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "7-televalencia",
+   "name": "7 TeleValencia",
    "reported": false,
    "added_servers": 0
   },
@@ -1199,20 +1229,20 @@
    "added_servers": 0
   },
   {
+   "id": "psn",
+   "name": "PSN",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "psn-canal-45-2",
+   "name": "PSN Canal 45.2",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "radio-conexion-web-tv",
    "name": "Radio Conexion Web TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "5tv",
-   "name": "5tv",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "egnatia-tv",
-   "name": "Egnatia TV",
    "reported": false,
    "added_servers": 0
   },
@@ -1241,20 +1271,38 @@
    "added_servers": 0
   },
   {
-   "id": "cox-meriden-public-access-channel-15",
-   "name": "Cox Meriden Public Access Channel 15",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "wfmz-dorney-park-camera",
    "name": "WFMZ Dorney Park Camera",
    "reported": false,
    "added_servers": 0
   },
   {
+   "id": "wfmz-pennst-camera",
+   "name": "WFMZ PennST camera",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "wfmz-ppl-tower-camera",
    "name": "WFMZ PPL Tower Camera",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "wfmz-traffic",
+   "name": "WFMZ Traffic",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tvs-television-network",
+   "name": "TVS Television Network",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "latest-tv",
+   "name": "Latest TV",
    "reported": false,
    "added_servers": 0
   },
@@ -1313,8 +1361,20 @@
    "added_servers": 0
   },
   {
+   "id": "mojo-tv",
+   "name": "Mojo TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "tv7-bharat",
    "name": "TV7 Bharat",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "zb-cartoon",
+   "name": "ZB Cartoon",
    "reported": false,
    "added_servers": 0
   },
@@ -1337,8 +1397,26 @@
    "added_servers": 0
   },
   {
+   "id": "hstv",
+   "name": "HSTV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "n-vision",
+   "name": "N Vision",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "newstar",
    "name": "NewStar",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "thendral-tv",
+   "name": "Thendral TV",
    "reported": false,
    "added_servers": 0
   },
@@ -1379,12 +1457,6 @@
    "added_servers": 0
   },
   {
-   "id": "tv-brasil-oeste",
-   "name": "TV Brasil Oeste",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "tv-sul-bahia",
    "name": "TV Sul Bahia",
    "reported": false,
@@ -1403,32 +1475,8 @@
    "added_servers": 0
   },
   {
-   "id": "canal-9-link",
-   "name": "Canal 9 Link",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "canal-9-resistencia",
-   "name": "Canal 9 Resistencia",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "ciudad-tv-resistencia",
-   "name": "Ciudad TV Resistencia",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "corrientes-tv",
-   "name": "Corrientes TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "ng-federal",
-   "name": "NG Federal",
+   "id": "canal-pulpo-tv",
+   "name": "Canal Pulpo TV",
    "reported": false,
    "added_servers": 0
   },
@@ -1439,8 +1487,20 @@
    "added_servers": 0
   },
   {
-   "id": "nactv",
-   "name": "NACTV",
+   "id": "sicardi-tv",
+   "name": "Sicardi TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "kn-music-tv",
+   "name": "KN Music TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "bn-channel",
+   "name": "BN Channel",
    "reported": false,
    "added_servers": 0
   },
@@ -1453,6 +1513,12 @@
   {
    "id": "pktv",
    "name": "PKTV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "dopa-channel",
+   "name": "Dopa Channel",
    "reported": false,
    "added_servers": 0
   },
@@ -1471,6 +1537,18 @@
   {
    "id": "m3u-world-4k",
    "name": "M3U World 4K",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "t-sports",
+   "name": "T Sports",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "balapan-international",
+   "name": "Balapan International",
    "reported": false,
    "added_servers": 0
   },
@@ -1505,8 +1583,20 @@
    "added_servers": 0
   },
   {
+   "id": "radio-uno-tacna",
+   "name": "Radio Uno Tacna",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "alpha-digital",
    "name": "Alpha Digital",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "glorious-times-tv",
+   "name": "Glorious Times TV",
    "reported": false,
    "added_servers": 0
   },
@@ -1519,6 +1609,12 @@
   {
    "id": "canal-trv",
    "name": "Canal TRV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tv-centro-27-2-hd",
+   "name": "TV Centro 27.2 HD",
    "reported": false,
    "added_servers": 0
   },
@@ -1553,6 +1649,12 @@
    "added_servers": 0
   },
   {
+   "id": "tv-color-canal-36",
+   "name": "TV Color Canal 36",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "agr-fm-tv",
    "name": "AGR FM TV",
    "reported": false,
@@ -1561,6 +1663,12 @@
   {
    "id": "alt-media-tv",
    "name": "Alt Media TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tv-canindeyu",
+   "name": "TV Canindeyu",
    "reported": false,
    "added_servers": 0
   },
@@ -1589,6 +1697,12 @@
    "added_servers": 0
   },
   {
+   "id": "panche-television",
+   "name": "Panche Television",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "chiloe-red-25",
    "name": "Chiloe Red 25",
    "reported": false,
@@ -1607,6 +1721,12 @@
    "added_servers": 0
   },
   {
+   "id": "mrtv",
+   "name": "MRTV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "amenuveve-tv",
    "name": "Amenuveve TV",
    "reported": false,
@@ -1621,12 +1741,6 @@
   {
    "id": "teleradionorte",
    "name": "TeleRadioNorte",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "kan-11",
-   "name": "Kan 11",
    "reported": false,
    "added_servers": 0
   },
@@ -2027,12 +2141,6 @@
    "added_servers": 0
   },
   {
-   "id": "trans-tv-hd",
-   "name": "Trans TV HD",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "nw-info-2-en",
    "name": "NW Info 2 EN",
    "reported": false,
@@ -2047,12 +2155,6 @@
   {
    "id": "waldivision-internacional",
    "name": "Waldivision Internacional",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "genios-tv",
-   "name": "Genios TV",
    "reported": false,
    "added_servers": 0
   },
