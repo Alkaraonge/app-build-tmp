@@ -6206,7 +6206,10 @@
 "country": "Brazil",
 "ar": null,
 "cid": "COMBrasil.br",
-"cc": "BR"
+"cc": "BR",
+"alt": [
+"https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/NewCo/New_Brasil_BR/New_Brasil.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -6736,7 +6739,10 @@
 "country": "China",
 "ar": null,
 "cid": "CCTV6.cn",
-"cc": "CN"
+"cc": "CN",
+"alt": [
+"http://198.204.240.250:82/live/cctv6.m3u8"
+]
 },
 {
 "cat": "ASIA",
