@@ -5302,7 +5302,11 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/News_24_%28Albania%29.svg/960px-News_24_%28Albania%29.svg.png",
 "country": "Albania",
 "ar": null,
-"cc": "AL"
+"cc": "AL",
+"alt": [
+"https://stream.ottlive.co.in/news24/index.m3u8",
+"https://cdn.pishow.tv/ott/live/253/master.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -49011,7 +49015,10 @@
 "fta.ektv.in": {
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
 }
-}
+},
+"alt": [
+"https://samitaorigin.tangotv.in/ASIANETMIDDLEEAST/SAMITAORIGIN/index.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -50436,7 +50443,12 @@
 "fta.ektv.in": {
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
 }
-}
+},
+"alt": [
+"https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/JaihindTV.m3u8",
+"https://samitaorigin.tangotv.in/JAIHIND/SAMITAORIGIN/index.m3u8",
+"https://yuppnimrestreammum.akamaized.net/260723/smil:jaihind1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
+]
 },
 {
 "cat": "ASIA",
@@ -56492,7 +56504,11 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/2x2_TV_Logo.svg/1920px-2x2_TV_Logo.svg.png",
 "ar": null,
 "cid": "2x2.ru",
-"cc": "RU"
+"cc": "RU",
+"alt": [
+"http://185.23.80.23:8080/2x2/index.m3u8",
+"https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https"
+]
 },
 {
 "cat": "ASIA",
