@@ -391,6 +391,15 @@ public class MainActivity extends Activity {
             return true;
         }
 
+        /** الصفحة تبلّغ أبعاد الفيديو، فتطلع الشاشة المصغّرة بنفس مقاسه */
+        @JavascriptInterface
+        public void pipAspect(int w, int h) {
+            if (w < 16 || h < 16) return;
+            if (w == arW && h == arH) return;
+            arW = w; arH = h;
+            runOnUiThread(MainActivity.this::updatePipParams);
+        }
+
         /** الصفحة تبلّغ إذا القناة شغّالة (حتى تتصغّر تلقائياً عند الخروج) */
         @JavascriptInterface
         public void playing(boolean on) {
@@ -687,11 +696,21 @@ public class MainActivity extends Activity {
     private volatile boolean playing = false;
 
     /** شاشة مصغّرة تلقائياً عند الخروج من التطبيق والقناة شغّالة */
+    /** أبعاد الفيديو الحقيقية، حتى تطلع الشاشة المصغّرة بنفس مقاسه بدون حواف سوداء */
+    private volatile int arW = 16, arH = 9;
+
+    private android.util.Rational pipRatio() {
+        float r = (arH > 0 ? (float) arW / arH : 16f / 9f);
+        if (r < 0.42f) r = 0.42f;        // حدود أندرويد: 0.418 إلى 2.39
+        if (r > 2.38f) r = 2.38f;
+        return new android.util.Rational(Math.round(r * 1000), 1000);
+    }
+
     private void updatePipParams() {
         if (Build.VERSION.SDK_INT < 26) return;
         try {
             android.app.PictureInPictureParams.Builder b = new android.app.PictureInPictureParams.Builder()
-                    .setAspectRatio(new android.util.Rational(16, 9));
+                    .setAspectRatio(pipRatio());
             if (Build.VERSION.SDK_INT >= 31) b.setAutoEnterEnabled(playing).setSeamlessResizeEnabled(true);
             setPictureInPictureParams(b.build());
         } catch (Exception ignore) {}
@@ -704,7 +723,7 @@ public class MainActivity extends Activity {
             try {
                 web.evaluateJavascript("window.setPip&&setPip(true)", null);
                 enterPictureInPictureMode(new android.app.PictureInPictureParams.Builder()
-                        .setAspectRatio(new android.util.Rational(16, 9)).build());
+                        .setAspectRatio(pipRatio()).build());
             } catch (Exception e) {
                 web.evaluateJavascript("window.setPip&&setPip(false)", null);
             }

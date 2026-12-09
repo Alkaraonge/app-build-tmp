@@ -568,6 +568,9 @@ input,textarea{-webkit-user-select:text;user-select:text}
 .lgl[open] summary::after{content:'▴'}
 .lgl h4{margin:14px 0 2px;font-size:15px}
 .lgl p{margin:0 0 6px;font-size:13.5px;line-height:1.75;color:var(--mute)}
+.pipmode .mainp video,.pipmode .cellp.au video,.pipmode #mini .player.mini video{object-fit:cover!important}
+.pipmode .mainp,.pipmode #mini,.pipmode #mini .player.mini{background:#000}
+.pipmode #mini .mctl,.pipmode #mini .mx,.pipmode #mini .mopen{display:none!important}
 @media (orientation:landscape) and (min-width:700px){#rot:not([data-tab=live]) .nav{left:50%;right:auto;transform:translateX(-50%);width:min(560px,calc(100% - 24px));min-width:0}}
 @media (min-width:820px){.htiles{grid-template-columns:repeat(8,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.alogo,.alogo img,.hcard .live i{animation:none}}
@@ -933,6 +936,17 @@ window.goBack=()=>{
  while(HIST.length){const p=JSON.parse(HIST.pop());if(JSON.stringify(p)===lastNS)continue;[S.tab,S.g,S.sub,S.multi]=p;backing=true;try{save();render();app.scrollTop=0}finally{backing=false}return true}
  if(S.tab!=='home'){backing=true;S.tab='home';S.sub='';S.multi=false;try{save();render()}finally{backing=false}return true}
  return false};
+
+/* أبعاد الفيديو الحقيقية → الشاشة المصغّرة تطلع بنفس المقاس بدون حواف سوداء */
+let ARW=0,ARH=0;
+function reportAspect(){const v=document.getElementById('vid')||document.querySelector('.cellp.au video');
+ if(!v||!v.videoWidth||!v.videoHeight)return;
+ if(v.videoWidth===ARW&&v.videoHeight===ARH)return;
+ ARW=v.videoWidth;ARH=v.videoHeight;
+ try{window.Android&&Android.pipAspect&&Android.pipAspect(ARW,ARH)}catch(e){}}
+setInterval(reportAspect,2000);
+document.addEventListener('loadedmetadata',reportAspect,true);
+document.addEventListener('resize',reportAspect,true);
 /* تبليغ التطبيق إذا القناة شغّالة — حتى تتصغّر تلقائياً عند الخروج */
 let PLAYREP=null;setInterval(()=>{const v=document.getElementById('vid');const on=!!(v&&!v.paused&&!v.ended&&v.readyState>2);if(on!==PLAYREP){PLAYREP=on;try{window.Android&&Android.playing&&Android.playing(on)}catch(e){}}},1500);
 
