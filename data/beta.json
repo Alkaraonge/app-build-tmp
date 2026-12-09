@@ -1,1 +1,1 @@
-{"build": 4, "version": "1.0.4", "url": "https://github.com/Alkaraonge/app-build-tmp/releases/download/a-radio-v1.0.4/A-Radio-v1.0.4.apk", "notes": "إصلاح قص البطاقات وخروج التصميم عن الشاشة، حرف المحطة بدل المربع الفارغ، وضبط تصنيف الجهاز (الهاتف الأفقي لم يعد يُعتبر شاشة سيارة)"}
+{"build": 5, "version": "1.0.5", "url": "https://github.com/Alkaraonge/app-build-tmp/releases/download/a-radio-v1.0.5/A-Radio-v1.0.5.apk", "notes": "استماع حقيقي بدون إنترنت: تسجيل المحطات وتبويب «بدون إنترنت» مع تشغيل التسجيلات، ورسائل واضحة عند انقطاع الإنترنت، ومنع النجمة من تغطية اسم المحطة"}
