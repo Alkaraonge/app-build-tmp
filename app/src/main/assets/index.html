@@ -571,6 +571,29 @@ input,textarea{-webkit-user-select:text;user-select:text}
 .pipmode .mainp video,.pipmode .cellp.au video,.pipmode #mini .player.mini video{object-fit:cover!important}
 .pipmode .mainp,.pipmode #mini,.pipmode #mini .player.mini{background:#000}
 .pipmode #mini .mctl,.pipmode #mini .mx,.pipmode #mini .mopen{display:none!important}
+
+/* زر التحديث: يمتلئ مثل الماء مع نسبة التنزيل */
+.uc .btn.ubtn{position:relative;overflow:hidden;isolation:isolate;min-width:64px;padding:7px 12px;display:grid;place-items:center}
+.ubtn .lbl{position:relative;z-index:2;display:inline-flex;align-items:center;gap:6px;line-height:1}
+.ubtn .lbl svg{width:19px;height:19px;display:block}
+.ubtn .lbl svg[hidden]{display:none!important}
+.ubtn .pct{font-size:13px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:.3px}
+.ubtn .pct[hidden]{display:none!important}
+.ubtn .liq{position:absolute;left:0;right:0;bottom:0;height:calc(var(--p,0) * 1%);z-index:1;background:linear-gradient(180deg,#59c6f5,#1f8fd0);transition:height .45s cubic-bezier(.4,0,.2,1);pointer-events:none}
+.ubtn .liq i{position:absolute;left:0;bottom:100%;width:200%;height:9px;background:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 9" preserveAspectRatio="none"><path d="M0 5.4 Q 7.5 0.6 15 5.4 T 30 5.4 T 45 5.4 T 60 5.4 V9 H0 Z" fill="%2359c6f5"/></svg>') repeat-x;background-size:30px 9px}
+.ubtn .liq i:nth-child(2){opacity:.5;height:7px;background-size:22px 7px}
+.ubtn:not(.filling) .liq{display:none}
+.uc .pb{display:none}
+.ubtn.filling .lbl{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.ubtn.done .liq{background:linear-gradient(180deg,#5fd6a4,#1f9f72)}
+.ubtn.done .liq i{filter:hue-rotate(-40deg)}
+@media (prefers-reduced-motion:no-preference){
+ .ubtn.filling .liq i{animation:uwv 2.3s linear infinite}
+ .ubtn.filling .liq i:nth-child(2){animation:uwv 3.4s linear infinite reverse}
+ .ubtn.done{animation:upop .4s ease-out}
+}
+@keyframes uwv{to{transform:translateX(-50%)}}
+@keyframes upop{40%{transform:scale(1.07)}}
 @media (orientation:landscape) and (min-width:700px){#rot:not([data-tab=live]) .nav{left:50%;right:auto;transform:translateX(-50%);width:min(560px,calc(100% - 24px));min-width:0}}
 @media (min-width:820px){.htiles{grid-template-columns:repeat(8,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.alogo,.alogo img,.hcard .live i{animation:none}}
@@ -583,7 +606,7 @@ input,textarea{-webkit-user-select:text;user-select:text}
  const close=()=>{s.classList.add('out');setTimeout(()=>s.remove(),600);try{sessionStorage.setItem('alv_spl','1')}catch(e){}};
  if(seen){s.remove();return}document.getElementById('splGo').onclick=close;s.addEventListener('click',e=>{if(e.target===s)close()});setTimeout(close,3200)})();</script>
 
-<div id="upd" hidden role="status" aria-live="polite"><div class="uc"><div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 19h14"/></svg></div><div><h3 id="updT">تحديث جديد متوفّر</h3><p class="ver" id="updV"></p><p class="notes" id="updN"></p></div><button class="btn" id="updGo">حدّث</button><button class="x" id="updLater" aria-label="لاحقاً">✕</button><div class="pb" id="updP" hidden><i></i></div></div></div></div>
+<div id="upd" hidden role="status" aria-live="polite"><div class="uc"><div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 19h14"/></svg></div><div><h3 id="updT">تحديث جديد متوفّر</h3><p class="ver" id="updV"></p><p class="notes" id="updN"></p></div><button class="btn ubtn" id="updGo" aria-label="حدّث"><span class="liq" aria-hidden="true"><i></i><i></i></span><span class="lbl"><svg class="dli" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11M7.5 9.5l4.5 4.5 4.5-4.5"/><path d="M5 19h14"/></svg><svg class="dok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M4 12.5l5.2 5.2L20 7"/></svg><b class="pct" hidden>0%</b></span></button><button class="x" id="updLater" aria-label="لاحقاً">✕</button><div class="pb" id="updP" hidden><i></i></div></div></div></div>
 <div id="dg" hidden role="dialog" aria-modal="true" aria-labelledby="dgT"><div class="dgc"><h3 id="dgT">كشف المشاكل</h3><p id="dgS">جارٍ الفحص…</p><ul class="dgl" id="dgL"></ul><div class="row"><button class="btn" id="dgSend">أرسل للمطوّر</button><button class="btn g" id="dgCopy">انسخ التقرير</button><button class="btn g" id="dgClose">إغلاق</button></div><p class="note" id="dgN"></p></div></div>
 <div id="rot" data-skin="green"><div id="app"></div><div id="navbox"></div></div>
 <input type="file" id="fileVid" accept="video/*" hidden>
@@ -1399,16 +1422,29 @@ async function checkUpd(manual){
   else if(manual)vEl('لديك أحدث نسخة ('+fullVer()+').');
  }catch(e){if(manual)vEl('تعذّر التحقق، تأكد من الإنترنت.')}
 }
-function showWebUpd(){const m=webRel||{};webMode=true;$u('updV').textContent='النسخة '+((m.n&&window.Android&&Android.version?Android.version()+'.'+m.n:m.label)||'الجديدة');$u('updN').textContent=m.notes||'تحسينات وإصلاحات.';$u('updP').hidden=true;$u('updGo').disabled=false;$u('updGo').textContent='حدّث الآن';$u('upd').hidden=false}
+
+/* حالة زر التحديث: أيقونة ← نسبة مع امتلاء ← ✓ */
+function updBtn(mode,p){const g=$u('updGo');if(!g)return;
+ const dl=g.querySelector('.dli'),ok=g.querySelector('.dok'),pc=g.querySelector('.pct');
+ const sh=(e,v)=>{if(v)e.setAttribute('hidden','');else e.removeAttribute('hidden')};
+ if(!dl||!ok||!pc){g.textContent=mode==='done'?'ثبّت':mode==='pct'?(p+'%'):'حدّث';return}
+ if(mode==='idle'){g.classList.remove('filling','done');g.style.setProperty('--p',0);sh(dl,false);sh(ok,true);sh(pc,true);g.disabled=false;g.setAttribute('aria-label','حدّث')}
+ else if(mode==='pct'){g.classList.add('filling');g.classList.remove('done');g.style.setProperty('--p',Math.max(0,Math.min(100,p)));sh(dl,true);sh(ok,true);sh(pc,false);pc.textContent=Math.round(p)+'%';g.setAttribute('aria-label','جارٍ التنزيل '+Math.round(p)+'%')}
+ else if(mode==='wait'){g.classList.add('filling');g.style.setProperty('--p',35);sh(dl,true);sh(ok,true);sh(pc,false);pc.textContent='…'}
+ else if(mode==='done'){g.classList.add('filling','done');g.style.setProperty('--p',100);sh(dl,true);sh(pc,true);sh(ok,false);g.disabled=false;g.setAttribute('aria-label','ثبّت التحديث')}}
+
+function showWebUpd(){const m=webRel||{};webMode=true;$u('updV').textContent='النسخة '+((m.n&&window.Android&&Android.version?Android.version()+'.'+m.n:m.label)||'الجديدة');$u('updN').textContent=m.notes||'تحسينات وإصلاحات.';$u('updP').hidden=true;updBtn('idle');$u('upd').hidden=false}
 function showUpd(){webMode=false;const r=updRel;$u('updV').textContent='النسخة '+r.ver;
  const notes=(r.notes||'').split(/\n\s*\n/)[0].replace(/Co-Authored-By.*$/gim,'').trim();$u('updN').textContent=notes||'تحسينات وإصلاحات.';$u('updN').hidden=!notes&&false;
- $u('updP').hidden=true;$u('updGo').disabled=false;$u('updGo').textContent='حدّث';$u('upd').hidden=false}
-window.updProgress=p=>{$u('updP').hidden=false;$u('updP').firstChild.style.width=(p<0?60:p)+'%';$u('updGo').textContent=p<0?'…':p+'%'};
+ $u('updP').hidden=true;updBtn('idle');$u('upd').hidden=false}
+window.updProgress=p=>{$u('updP').hidden=false;$u('updP').firstChild.style.width=(p<0?60:p)+'%';if(p<0)updBtn('wait');else updBtn('pct',p)};
 window.updState=s=>{const g=$u('updGo');g.disabled=false;
- if(s==='perm'){g.textContent='اسمح ثم اضغط';$u('updV').textContent='اسمح بتثبيت التحديثات من الإعدادات'}
- else if(s==='install'){g.textContent='ثبّت';$u('updP').firstChild.style.width='100%'}
- else if(s==='error'){g.textContent='أعد';$u('updV').textContent='فشل التنزيل، تأكد من الإنترنت'}};
-$u('updGo').onclick=()=>{if(webMode){$u('updGo').disabled=true;$u('updGo').textContent='…';try{Android.webApply()}catch(e){}return}if(!updRel)return;$u('updGo').disabled=true;$u('updGo').textContent='…';Android.update(updRel.url)};
+ if(s==='perm'){updBtn('idle');$u('updV').textContent='اسمح بتثبيت التحديثات من الإعدادات'}
+ else if(s==='install'){updBtn('done');$u('updP').firstChild.style.width='100%'}
+ else if(s==='error'){updBtn('idle');$u('updV').textContent='فشل التنزيل، تأكد من الإنترنت'}};
+$u('updGo').onclick=()=>{
+ if(webMode){$u('updGo').disabled=true;updBtn('pct',15);let p=15;const t=setInterval(()=>{p=Math.min(100,p+17);updBtn('pct',p);if(p>=100){clearInterval(t);updBtn('done');setTimeout(()=>{try{Android.webApply()}catch(e){}},420)}},110);return}
+ if(!updRel)return;$u('updGo').disabled=true;updBtn('wait');Android.update(updRel.url)};
 $u('updLater').onclick=()=>{$u('upd').hidden=true;updHideUntil=Date.now()+20*60000};
 document.addEventListener('click',e=>{if(e.target.closest('[data-act=upd]'))checkUpd(true);if(e.target.closest('[data-act=beta]')){try{localStorage.setItem('tvlv_beta',isBeta()?'0':'1')}catch(x){}render();if(isBeta()){lastUpd=0;checkUpd(true)}}});
 render();
