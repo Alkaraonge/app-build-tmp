@@ -220,12 +220,25 @@ public class MainActivity extends Activity {
             });
         }
 
+        /** نوع الجهاز بمقياس أندرويد الرسمي: uiMode ثم smallestScreenWidthDp */
         @JavascriptInterface
         public String deviceHint() {
-            Configuration c = getResources().getConfiguration();
-            if ((c.uiMode & Configuration.UI_MODE_TYPE_MASK) == Configuration.UI_MODE_TYPE_TELEVISION) return "tv";
-            if ((c.uiMode & Configuration.UI_MODE_TYPE_MASK) == Configuration.UI_MODE_TYPE_CAR) return "car";
-            return "";
+            try {
+                Configuration c = getResources().getConfiguration();
+                int type = c.uiMode & Configuration.UI_MODE_TYPE_MASK;
+                if (type == Configuration.UI_MODE_TYPE_TELEVISION) return "tv";
+                if (type == Configuration.UI_MODE_TYPE_CAR) return "car";
+                int sw = c.smallestScreenWidthDp;          // 320-480 هاتف، 600+ لوحي
+                boolean land = c.orientation == Configuration.ORIENTATION_LANDSCAPE;
+                int wdp = c.screenWidthDp, hdp = c.screenHeightDp;
+                // شاشة سيارة: عريضة جداً وقصيرة بالعرض الأفقي
+                if (land && wdp >= 900 && hdp <= 560) return "car";
+                if (sw >= 720) return "tablet";
+                if (sw >= 600) return "tablet";
+                return "phone";
+            } catch (Exception e) {
+                return "";
+            }
         }
     }
 

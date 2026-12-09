@@ -20,9 +20,9 @@
   --tap:2.6rem; --player-h:7.2rem;
 }
 html{font-size:16px;-webkit-text-size-adjust:100%}
-html[data-dev="tablet"]{font-size:17.5px}
-html[data-dev="car"]{font-size:19px}
-html[data-dev="tv"]{font-size:22px}
+html[data-dev="tablet"]{font-size:17px}
+html[data-dev="car"]{font-size:18px}
+html[data-dev="tv"]{font-size:21px}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0;min-height:100%}
 body{
@@ -159,12 +159,12 @@ html[data-dev="car"] .tabs .tab, html[data-dev="tv"] .tabs .tab{
 <!-- ============ بطاقات المحطات ============ -->
 <style>
 .status{margin:.8rem 0;padding:.9rem 1rem;font-size:.85rem;color:var(--txt-dim);text-align:center;line-height:1.8}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));margin:.6rem 0}
-.grid>*{margin:.35rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));margin:.6rem 0;
+  grid-gap:.6rem;gap:.6rem;min-width:0;max-width:100%}
 html[data-dev="car"] .grid{grid-template-columns:repeat(auto-fill,minmax(18rem,1fr))}
 html[data-dev="tv"] .grid{grid-template-columns:repeat(auto-fill,minmax(19rem,1fr))}
 .card{padding:.7rem;display:flex;align-items:center;cursor:pointer;position:relative;
-  min-height:var(--tap);transition:transform .14s ease}
+  min-height:var(--tap);min-width:0;overflow:hidden;transition:transform .14s ease}
 .card>*+*{margin-right:.6rem}
 .card:active{transform:scale(.985)}
 .card.playing{border-color:var(--accent);background:var(--glass-2)}
@@ -176,7 +176,10 @@ html[data-dev="tv"] .grid{grid-template-columns:repeat(auto-fill,minmax(19rem,1f
 .sub{font-size:.7rem;color:var(--txt-dim);margin-top:.15rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bd{display:flex;flex-wrap:wrap;margin-top:.3rem}
 .bd s{font-size:.6rem;padding:.1rem .4rem;border-radius:.4rem;border:1px solid var(--stroke);
-  background:var(--glass-2);color:var(--txt-dim);text-decoration:none;margin-left:.25rem}
+  background:var(--glass-2);color:var(--txt-dim);text-decoration:none;margin-left:.25rem;
+  margin-top:.18rem;unicode-bidi:isolate}
+.sub,.nm{unicode-bidi:isolate}
+#app,#main,#chipbar{min-width:0;max-width:100%;overflow-x:hidden}
 .fav{position:absolute;top:.45rem;right:.45rem;width:1.9rem;height:1.9rem;border-radius:.6rem;
   border:1px solid var(--stroke);background:var(--glass-2);display:grid;place-items:center;font-size:.8rem;cursor:pointer}
 html[dir="rtl"] .fav{right:auto;left:.45rem}
@@ -331,22 +334,35 @@ var S={region:'arab',country:'IQ',q:'',page:1,per:24,list:[],view:[],cur:-1,hls:
 
 /* ---------- وضع الجهاز ---------- */
 function detectDev(){
-  var ua=navigator.userAgent||'',w=window.innerWidth,h=window.innerHeight;
-  var coarse=window.matchMedia&&matchMedia('(pointer:coarse)').matches;
+  /* 1) التطبيق الأصلي يعرف نوع الجهاز بدقّة (smallestScreenWidthDp + uiMode) */
+  try{
+    var n=window.ARadio;
+    if(n&&n.deviceHint){var hint=n.deviceHint();
+      if(hint==='phone'||hint==='tablet'||hint==='car'||hint==='tv')return hint}
+  }catch(e){}
+  /* 2) المتصفح: نستعمل أبعاد الشاشة الحقيقية مقسومة على كثافة البكسل */
+  var ua=navigator.userAgent||'';
   var noptr=window.matchMedia&&matchMedia('(pointer:none)').matches;
+  var coarse=window.matchMedia&&matchMedia('(pointer:coarse)').matches;
   if(/\b(TV|SmartTV|GoogleTV|AndroidTV|BRAVIA|AFT[A-Z]|Tizen|Web0S|WebOS|HbbTV|NetCast)\b/i.test(ua)||noptr)return 'tv';
-  if(/\b(Automotive|Android Automotive|DiLink|CarPlay|AAOS)\b/i.test(ua))return 'car';
-  var min=Math.min(w,h),max=Math.max(w,h);
-  if(coarse&&max>=1024&&min<=760&&w>h)return 'car';      /* شاشة عريضة قصيرة باللمس */
-  if(max>=1800&&!coarse)return 'tv';
-  if(min>=600)return 'tablet';
+  if(/(Automotive|DiLink|CarPlay|AAOS)/i.test(ua))return 'car';
+  var w=window.innerWidth,h=window.innerHeight,land=w>h;
+  var dpr=window.devicePixelRatio||1;
+  /* عرض تقريبي بوحدات dp (كما يحسبها أندرويد): نضبط الشاشات التي تبلّغ بكسلات فعلية */
+  var mn=Math.min(w,h),mx=Math.max(w,h);
+  if(dpr<=1.1&&mn>=700){mn=mn/2;mx=mx/2}   /* جهاز يبلّغ بالبكسل الفعلي */
+  if(coarse&&land&&mx>=900&&mn<=560)return 'car';  /* شاشة عريضة قصيرة باللمس */
+  if(!coarse&&mx>=1600&&mn>=900)return 'tv';
+  if(mn>=720)return 'tablet';
   return 'phone';
 }
 function applyDev(){
   var m=get(LS.dev,'auto');
   H.dataset.dev=(m==='auto')?detectDev():m;
   var lbl={phone:'هاتف',tablet:'جهاز لوحي',car:'شاشة سيارة',tv:'تلفاز'}[H.dataset.dev];
-  var d=$('devInfo');if(d)d.textContent=(m==='auto'?'تلقائي → ':'يدوي → ')+lbl+' • '+window.innerWidth+'×'+window.innerHeight;
+  var hint='';try{if(window.ARadio&&window.ARadio.deviceHint)hint=window.ARadio.deviceHint()}catch(e){}
+  var d=$('devInfo');if(d)d.textContent=(m==='auto'?'تلقائي → ':'يدوي → ')+lbl+' • '+window.innerWidth+'×'
+    +window.innerHeight+' • كثافة '+(window.devicePixelRatio||1)+(hint?' • النظام: '+hint:'');
   var r=$('devRow');if(r){var ch=r.children;for(var i=0;i<ch.length;i++)ch[i].setAttribute('aria-pressed',ch[i].dataset.d===m)}
 }
 $('devRow').innerHTML=DEVS.map(function(d){return '<button class="sbtn nav" data-d="'+d[0]+'">'+d[1]+'</button>'}).join('');
