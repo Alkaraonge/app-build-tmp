@@ -25222,7 +25222,10 @@
 "logo": "https://i.imgur.com/FmtTbNY.png",
 "ar": null,
 "cid": "CBSNewsPhilly.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-5eb1b05ea168cc000767ba67.m3u8"
+]
 },
 {
 "cat": "SPORTS",
@@ -51377,7 +51380,8 @@
 "cid": "PasandTV.in",
 "cc": "IN",
 "alt": [
-"https://fta.ektv.in/live/708/master.m3u8"
+"https://fta.ektv.in/live/708/master.m3u8",
+"https://mumt01.tangotv.in/O5aw8Zn3PASANDTV/index.m3u8"
 ],
 "hdr": {
 "fta.ektv.in": {
@@ -76923,7 +76927,10 @@
 "copacotf.desdeparaguay.net": {
 "ref": "https://www.latele.com.py/en-vivo"
 }
-}
+},
+"alt": [
+"http://190.93.224.42/LA-TELE/index.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -77088,7 +77095,10 @@
 "copacotf.desdeparaguay.net": {
 "ref": "https://www.telefuturo.com.py"
 }
-}
+},
+"alt": [
+"http://158.172.217.18:8000/play/a0ns/index.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -77098,7 +77108,11 @@
 "logo": "https://media.trece.com.py/sites/2/2025/09/logotrece_2025.webp",
 "ar": null,
 "cid": "Trece.py",
-"cc": "PY"
+"cc": "PY",
+"alt": [
+"http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8",
+"http://190.60.46.228:8888/play/a030/index.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -78827,7 +78841,10 @@
 "logo": "https://i.imgur.com/UPlfzFx.png",
 "ar": null,
 "cid": "One.mt",
-"cc": "MT"
+"cc": "MT",
+"alt": [
+"https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8"
+]
 },
 {
 "cat": "EUROPE",
