@@ -1245,7 +1245,15 @@
 "logo": "https://prime1tv.com/wp-content/uploads/2025/12/7-1.png",
 "ar": "برايم",
 "cid": "Prime.sy",
-"cc": "SY"
+"cc": "SY",
+"hdr": {
+"88.212.7.14": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+}
+},
+"alt": [
+"http://88.212.7.14/live/prime/index.m3u8"
+]
 },
 {
 "cat": "SYRIA",
@@ -71180,8 +71188,14 @@
 "hdr": {
 "shift03.isp.bg": {
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+},
+"88.212.15.50": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 }
-}
+},
+"alt": [
+"http://88.212.15.50/live/test_viasat_explore_atk_tv/playlist.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -71195,8 +71209,15 @@
 "hdr": {
 "shift03.isp.bg": {
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+},
+"88.212.15.50": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 }
-}
+},
+"alt": [
+"http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8",
+"http://193.33.39.108:9007/play/a00p"
+]
 },
 {
 "cat": "EUROPE",
@@ -71210,8 +71231,15 @@
 "hdr": {
 "shift03.isp.bg": {
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+},
+"88.212.15.50": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 }
-}
+},
+"alt": [
+"http://88.212.15.50/live/test_viasat_nature_atk_tv/playlist.m3u8",
+"http://193.33.39.108:9000/play/a05r"
+]
 },
 {
 "cat": "SPORTS",
@@ -76050,7 +76078,10 @@
 "logo": "https://i.imgur.com/8GzjELt.jpeg",
 "ar": null,
 "cid": "SPCCanal15.bo",
-"cc": "BO"
+"cc": "BO",
+"alt": [
+"https://tv.centaurychile.com/magicatv/streams/22AdscM3Y6Un17Zo4747081346569358.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -78571,7 +78602,16 @@
 "logo": "https://i.imgur.com/7JU9b5j.png",
 "ar": null,
 "cid": "BNT1.bg",
-"cc": "BG"
+"cc": "BG",
+"hdr": {
+"213.91.179.28": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
+}
+},
+"alt": [
+"http://213.91.179.28:8000/play/a046",
+"https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI0NzYiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5OF8yM18yMTNfMTYzXzg4ODgiLCJ0cyI6MTc5NjYwMDk5Mjk4OH0"
+]
 },
 {
 "cat": "EUROPE",
@@ -78581,7 +78621,15 @@
 "logo": "https://i.imgur.com/pPpSJ4u.png",
 "ar": null,
 "cid": "BNT3.bg",
-"cc": "BG"
+"cc": "BG",
+"hdr": {
+"213.91.179.28": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
+}
+},
+"alt": [
+"http://213.91.179.28:8000/play/a03x"
+]
 },
 {
 "cat": "EUROPE",
@@ -78591,7 +78639,15 @@
 "logo": "https://i.imgur.com/Lw8b3yu.png",
 "ar": null,
 "cid": "BNT4.bg",
-"cc": "BG"
+"cc": "BG",
+"hdr": {
+"213.91.179.28": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
+}
+},
+"alt": [
+"http://213.91.179.28:8000/play/a04u"
+]
 },
 {
 "cat": "EUROPE",
