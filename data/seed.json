@@ -16885,7 +16885,10 @@
 "logo": "https://i.imgur.com/hu56Ya5.png",
 "ar": null,
 "cid": "SportitaliaSolocalcio.it",
-"cc": "IT"
+"cc": "IT",
+"alt": [
+"https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -18045,7 +18048,10 @@
 "logo": "https://match-images.icdb.tv/5913207f2494844101287828e87625eb.jpg",
 "ar": null,
 "cid": "AztecaDeportesNetwork.mx",
-"cc": "MX"
+"cc": "MX",
+"alt": [
+"http://186.33.57.100:8000/play/a1x4/index.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -45252,7 +45258,10 @@
 "logo": "https://i.imgur.com/WBRh4FJ.jpeg",
 "ar": null,
 "cid": "HindiHits.in",
-"cc": "IN"
+"cc": "IN",
+"alt": [
+"http://146.59.253.52:8080/hindihitshd/index.m3u8"
+]
 },
 {
 "cat": "WNEWS",
@@ -48975,7 +48984,10 @@
 "logo": "https://www.apnapunjab.tv/images/logo.png",
 "ar": null,
 "cid": "ApnaPunjabTV.in",
-"cc": "IN"
+"cc": "IN",
+"alt": [
+"https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8"
+]
 },
 {
 "cat": "RELIGIOUS",
@@ -59712,7 +59724,10 @@
 "logo": "https://i.imgur.com/Xtu85tb.png",
 "ar": null,
 "cid": "NeoTV.ar",
-"cc": "AR"
+"cc": "AR",
+"alt": [
+"https://live-evg7.tv360.bitel.com.pe/bitel/neotvSRT/playlist.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -65531,7 +65546,10 @@
 "logo": "https://i.imgur.com/Knj9I6f.png",
 "ar": null,
 "cid": "DigiSport4.ro",
-"cc": "RO"
+"cc": "RO",
+"alt": [
+"http://92.83.151.161:8808/play/a04d/index.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -65541,7 +65559,11 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
 "ar": null,
 "cid": "DisneyChannel.ro",
-"cc": "RO"
+"cc": "RO",
+"alt": [
+"http://88.212.15.50/live/test_disney/playlist.m3u8",
+"http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun"
+]
 },
 {
 "cat": "KIDS",
@@ -65551,7 +65573,15 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
 "ar": null,
 "cid": "DisneyJunior.ro",
-"cc": "RO"
+"cc": "RO",
+"hdr": {
+"88.212.15.50": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+}
+},
+"alt": [
+"http://88.212.15.50/live/test_disney_junior/playlist.m3u8"
+]
 },
 {
 "cat": "WNEWS",
@@ -65692,7 +65722,19 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
 "ar": null,
 "cid": "NationalGeographic.ro",
-"cc": "RO"
+"cc": "RO",
+"hdr": {
+"88.212.15.50": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+},
+"88.212.7.14": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+}
+},
+"alt": [
+"http://88.212.15.50/live/test_ngc/playlist.m3u8",
+"http://88.212.7.14/live/ngc_hun/index.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -65991,7 +66033,16 @@
 "logo": "https://static.wikia.nocookie.net/logopedia/images/0/0f/Viasat_Kino_2025.svg/revision/latest?cb=20250506205346",
 "ar": null,
 "cid": "ViasatKino.ro",
-"cc": "RO"
+"cc": "RO",
+"hdr": {
+"138.201.201.47": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+}
+},
+"alt": [
+"http://91.235.165.117:8001/play/a055/index.m3u8",
+"http://138.201.201.47/playlist.php?id=viasat_kino"
+]
 },
 {
 "cat": "EUROPE",
@@ -66001,7 +66052,10 @@
 "logo": "https://static.wikia.nocookie.net/logopedia/images/3/37/C%26I_logo.svg/revision/latest?cb=20190613183256",
 "ar": null,
 "cid": "CrimePlusInvestigation.ro",
-"cc": "RO"
+"cc": "RO",
+"alt": [
+"http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -66282,7 +66336,12 @@
 "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8f/HGTV_2015_Blue.svg/revision/latest?cb=20170704124128",
 "ar": null,
 "cid": "HGTV.ro",
-"cc": "RO"
+"cc": "RO",
+"alt": [
+"http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8",
+"http://88.212.7.14/live/hgtv_hun/index.m3u8",
+"https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -66648,7 +66707,19 @@
 "logo": "https://i.imgur.com/3fuXBHT.png",
 "ar": null,
 "cid": "TVPaprika.ro",
-"cc": "RO"
+"cc": "RO",
+"hdr": {
+"88.212.15.50": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+},
+"88.212.7.14": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+}
+},
+"alt": [
+"http://88.212.15.50/live/test_parpika_tv_sd_hevc/playlist.m3u8",
+"http://88.212.7.14/live/parpika_hun/index.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -66771,7 +66842,13 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
 "ar": null,
 "cid": "FoodNetwork.ro",
-"cc": "RO"
+"cc": "RO",
+"alt": [
+"http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8",
+"http://88.212.7.14/live/fn_hungary/index.m3u8",
+"https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8",
+"http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -73202,7 +73279,11 @@
 "logo": "https://i.ibb.co/YXYv8sf/logo-soltv2.png",
 "ar": null,
 "cid": "SolTV.gt",
-"cc": "GT"
+"cc": "GT",
+"alt": [
+"https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8",
+"https://stream.solmediaeg.com/soltv/soltv.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -73902,7 +73983,10 @@
 "logo": "https://i.imgur.com/FSkYLPK.png",
 "ar": null,
 "cid": "1TV.ge",
-"cc": "GE"
+"cc": "GE",
+"alt": [
+"https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -83073,7 +83157,9 @@
 "cid": "OndaTV.pe",
 "cc": "PE",
 "alt": [
-"https://live-evg5.tv360.bitel.com.pe/bitel/onda/playlist.m3u8"
+"https://live-evg5.tv360.bitel.com.pe/bitel/onda/playlist.m3u8",
+"https://5926fc9c7c5b2.streamlock.net/9040/9040/chunklist_w1373908906.m3u8",
+"https://cnn.hostlagarto.com/ondatv/index.m3u8"
 ]
 },
 {
