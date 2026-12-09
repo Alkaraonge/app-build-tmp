@@ -1,7 +1,10 @@
+# بناء A-Radio: كل push يصنع APK موقّعًا + إصدارًا.
+# بدون [نشر] بالرسالة: يروح لأجهزة التجربة فقط (beta.json). ومع [نشر]: لكل المستخدمين (latest.json).
 name: Build A-Radio APK
 on:
   push:
     branches: [a-radio]
+    paths-ignore: ['data/**', 'tools/**', '.github/workflows/web-ota-a-radio.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -37,7 +40,48 @@ jobs:
         with:
           tag_name: a-radio-v1.0.${{ github.run_number }}
           name: A-Radio v1.0.${{ github.run_number }}
-          body: |
-            راديو A-Radio — مقسّم على الدول العربية وآسيا وأفريقيا وأوروبا، 8 ثيمات زجاجية،
-            يعمل أون لاين وأوف لاين، ويشتغل على الهاتف واللوحي وشاشة السيارة والتلفاز.
+          body: ${{ github.event.head_commit.message }}
           files: 'A-Radio-*.apk'
+
+      # نسخة التجربة: تُنشر دائمًا (تصل فقط للأجهزة المفعّل عليها «استلام نسخ التجربة»)
+      - name: Publish beta info
+        env:
+          NOTES: ${{ github.event.head_commit.message }}
+          RUN: ${{ github.run_number }}
+          REPO: ${{ github.repository }}
+        run: |
+          git config user.name "a-radio-bot"
+          git config user.email "actions@users.noreply.github.com"
+          mkdir -p data
+          for t in 1 2 3; do
+            git fetch -q origin a-radio && git checkout -q -B a-radio origin/a-radio
+            mkdir -p data
+            python3 tools/pub_info.py beta
+            git add data/beta.json
+            git diff --cached --quiet && break
+            git commit -qm "beta: v1.0.$RUN" && git push -q origin HEAD:a-radio && \
+              curl -s "https://purge.jsdelivr.net/gh/${REPO}@a-radio/data/beta.json" >/dev/null; break
+            sleep 5
+          done
+
+      # النشر لكل المستخدمين: فقط إذا كانت رسالة التعديل فيها [نشر]
+      - name: Publish latest info
+        if: contains(github.event.head_commit.message, '[نشر]')
+        env:
+          NOTES: ${{ github.event.head_commit.message }}
+          RUN: ${{ github.run_number }}
+          REPO: ${{ github.repository }}
+          ROLLOUT: '100'
+        run: |
+          git config user.name "a-radio-bot"
+          git config user.email "actions@users.noreply.github.com"
+          for t in 1 2 3; do
+            git fetch -q origin a-radio && git checkout -q -B a-radio origin/a-radio
+            mkdir -p data
+            python3 tools/pub_info.py latest
+            git add data/latest.json
+            git diff --cached --quiet && break
+            git commit -qm "latest: v1.0.$RUN" && git push -q origin HEAD:a-radio && \
+              curl -s "https://purge.jsdelivr.net/gh/${REPO}@a-radio/data/latest.json" >/dev/null; break
+            sleep 5
+          done

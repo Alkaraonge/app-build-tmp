@@ -1,0 +1,44 @@
+# تحديث الواجهة الفوري لـ A-Radio: كل تعديل على index.html يُوقّع ويصل للأجهزة بدون تثبيت.
+# بدون [نشر]: لأجهزة التجربة فقط (web-beta.json). ومع [نشر]: لكل المستخدمين (web.json).
+name: Web OTA A-Radio
+on:
+  push:
+    branches: [a-radio]
+    paths: ['app/src/main/assets/index.html']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: web-ota-a-radio
+jobs:
+  sign:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Sign and publish
+        env:
+          KEY: ${{ secrets.WEB_SIGN_KEY }}
+          MSG: ${{ github.event.head_commit.message }}
+        run: |
+          if [ -z "$KEY" ]; then echo "::warning::WEB_SIGN_KEY مفقود"; exit 0; fi
+          F=app/src/main/assets/index.html
+          SHA=$(sha256sum "$F" | cut -d' ' -f1)
+          V=$(date +%s)
+          MIN=$(tr -dc 0-9 < tools/web-min-native.txt); MIN=${MIN:-0}
+          umask 077; printf '%s\n' "$KEY" > /tmp/k.pem
+          SIG=$(printf '%s|%s|%s' "$V" "$SHA" "$MIN" | openssl dgst -sha256 -sign /tmp/k.pem | base64 -w0)
+          rm -f /tmp/k.pem
+          C="$GITHUB_SHA"
+          N=$(git rev-list --count HEAD -- "$F")
+          export V SHA MIN SIG C F N MSG
+          mkdir -p data
+          J=$(python3 tools/web_manifest.py)
+          echo "$J" > data/web-beta.json
+          case "$MSG" in *"[نشر]"*) echo "$J" > data/web.json;; esac
+          git config user.name "a-radio-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/web-beta.json data/web.json 2>/dev/null || git add data/web-beta.json
+          git commit -qm "web: v$V" || exit 0
+          for i in 1 2 3; do git pull -q --rebase -X theirs origin a-radio && git push -q origin HEAD:a-radio && break; sleep 5; done
+          curl -s "https://purge.jsdelivr.net/gh/$GITHUB_REPOSITORY@a-radio/data/web.json" >/dev/null
+          curl -s "https://purge.jsdelivr.net/gh/$GITHUB_REPOSITORY@a-radio/data/web-beta.json" >/dev/null

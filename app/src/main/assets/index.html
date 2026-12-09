@@ -300,9 +300,49 @@ html[data-dev="car"] .sheet, html[data-dev="tv"] .sheet{align-items:center}
       <button class="sbtn nav" id="btnRetry">مفعّل</button></div>
     <div class="sr"><div><b>عدد المحطات لكل دولة</b><small id="limInfo">150</small></div>
       <button class="sbtn nav" id="btnLim">تغيير</button></div>
+    <div class="sr"><div style="flex:1"><b>تحديث التطبيق</b><small id="vinfo">—</small>
+      <div class="devgrid">
+        <button class="sbtn nav" id="btnUpd">تحقق من التحديث</button>
+        <button class="sbtn nav" id="btnBeta">استلام نسخ التجربة</button>
+      </div></div></div>
+
+    <div class="sr"><div style="flex:1"><b>تحديث الواجهة الفوري</b><small id="winfo">—</small>
+      <div class="devgrid">
+        <button class="sbtn nav" id="btnWeb">فحص الواجهة</button>
+        <button class="sbtn nav" id="btnWebApply">تطبيق الآن</button>
+        <button class="sbtn nav" id="btnWebReset">رجوع للمدمجة</button>
+      </div></div></div>
+
     <div class="sr"><div><b>المصدر</b><small>دليل radio-browser العام + قائمتك الخاصة</small></div>
       <button class="sbtn nav" id="btnClose">إغلاق</button></div>
   </div>
+</div>
+
+<!-- ============ إشعار التحديث ============ -->
+<style>
+.upd{position:fixed;left:.6rem;right:.6rem;bottom:calc(var(--player-h) + env(safe-area-inset-bottom) + .6rem);
+  z-index:80;padding:.7rem .8rem;display:none}
+.upd[data-show="1"]{display:block}
+.updrow{display:flex;align-items:center}
+.updrow>*+*{margin-right:.6rem}
+.updi{width:2.4rem;height:2.4rem;flex:0 0 auto;border-radius:.8rem;display:grid;place-items:center;font-size:1.1rem;
+  background:linear-gradient(145deg,var(--accent),var(--accent2));color:#04121d}
+.updtx{flex:1;min-width:0}
+.updtx b{font-size:.88rem;display:block}
+.updtx small{display:block;color:var(--txt-dim);font-size:.7rem;margin-top:.12rem;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.updp{height:.3rem;border-radius:999px;background:var(--glass-2);overflow:hidden;margin-top:.5rem;display:none}
+.upd[data-busy="1"] .updp{display:block}
+.updp i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .2s}
+</style>
+<div class="upd g" id="upd">
+  <div class="updrow">
+    <div class="updi">⬇</div>
+    <div class="updtx"><b id="updT">تحديث جديد متوفّر</b><small id="updN"></small></div>
+    <button class="sbtn nav" id="updGo">حدّث</button>
+    <button class="ib nav" id="updX" title="لاحقًا">✕</button>
+  </div>
+  <div class="updp"><i id="updBar"></i></div>
 </div>
 
 <audio id="au" preload="none"></audio>
@@ -700,8 +740,96 @@ function alertBar(t){
   b.innerHTML='<div class="g" style="padding:.6rem 1rem;font-size:.8rem;max-width:90%">'+esc(t)+'</div>';
   clearTimeout(b._t);b._t=setTimeout(function(){b.innerHTML=''},2600)}
 
+/* ================= التحديثات ================= */
+var REPO='Alkaraonge/app-build-tmp', BRANCH='a-radio';
+function dataUrls(f){return['https://cdn.jsdelivr.net/gh/'+REPO+'@'+BRANCH+'/data/'+f,
+  'https://raw.githubusercontent.com/'+REPO+'/'+BRANCH+'/data/'+f]}
+async function getJSON(f,ok){
+  var u=dataUrls(f);
+  for(var i=0;i<u.length;i++){
+    try{var r=await fetch(u[i]+'?t='+Date.now(),{cache:'no-store'});
+      if(!r.ok)continue;var j=await r.json();if(ok(j))return j}catch(e){}
+  }
+  return null;
+}
+function isBeta(){return get('ar_beta',false)}
+function bucket(){var b=get('ar_bucket',null);
+  if(b==null){b=Math.floor(Math.random()*100);set('ar_bucket',b)}return b}
+function vinfo(t){var e=$('vinfo');if(e)e.textContent=t}
+function winfo(t){var e=$('winfo');if(e)e.textContent=t}
+var UPD=null,lastUpd=0;
+
+async function checkUpd(manual){
+  var n=NB();
+  if(!n||!n.versionCode){if(manual)vinfo('التحديث يعمل داخل التطبيق فقط');return}
+  var cur=n.versionCode(),name=n.version?n.version():'';
+  if(manual)vinfo('جارٍ الفحص… (النسخة الحالية '+name+')');
+  var d=null;
+  if(isBeta())d=await getJSON('beta.json',function(x){return x&&x.build&&x.url});
+  if(!d)d=await getJSON('latest.json',function(x){return x&&x.build&&x.url});
+  if(!d){if(manual)vinfo('تعذّر الفحص — تحقّق من الإنترنت (النسخة '+name+')');return}
+  if(d.paused&&!isBeta()){if(manual)vinfo('النشر موقوف مؤقتًا (النسخة '+name+')');return}
+  if(!manual&&!isBeta()&&bucket()>=(d.rollout==null?100:+d.rollout))return;
+  if(+d.build<=cur){vinfo('أنت على أحدث نسخة ('+name+')');return}
+  UPD=d;
+  $('updT').textContent='تحديث جديد: '+(d.version||d.build)+(isBeta()?' (تجربة)':'');
+  $('updN').textContent=d.notes||'اضغط «حدّث» للتثبيت';
+  $('upd').dataset.show='1';
+  vinfo('متوفّر تحديث '+(d.version||d.build)+' — نسختك '+name);
+}
+window.updProgress=function(p){
+  $('upd').dataset.busy='1';
+  $('updBar').style.width=(p<0?60:p)+'%';
+  $('updGo').textContent=p<0?'…':p+'%'};
+window.updState=function(s){
+  var g=$('updGo');g.disabled=false;
+  if(s==='perm'){g.textContent='اسمح ثم أعد';$('updN').textContent='اسمح بتثبيت التطبيقات من هذا المصدر ثم اضغط حدّث'}
+  else if(s==='install'){g.textContent='تثبيت';$('updN').textContent='جارٍ فتح شاشة التثبيت…'}
+  else if(s==='error'){g.textContent='أعد المحاولة';$('updN').textContent='تعذّر التنزيل';$('upd').dataset.busy='0'}};
+$('updGo').onclick=function(){
+  var n=NB();if(!n||!n.update||!UPD)return;
+  this.disabled=true;this.textContent='…';$('upd').dataset.busy='1';
+  n.update(UPD.url)};
+$('updX').onclick=function(){$('upd').dataset.show='0'};
+$('btnUpd').onclick=function(){lastUpd=0;checkUpd(true)};
+$('btnBeta').onclick=function(){
+  var v=!isBeta();set('ar_beta',v);
+  this.textContent=v?'نسخ التجربة: مفعّلة ✓':'استلام نسخ التجربة';
+  lastUpd=0;checkUpd(true);checkWeb(true)};
+
+/* ---------- تحديث الواجهة الفوري (بدون تثبيت) ---------- */
+var WEBMSG={ready:'واجهة جديدة جاهزة ✓ — اضغط «تطبيق الآن»',same:'الواجهة محدّثة',
+  badsig:'مرفوض: توقيع غير صحيح',needapp:'يحتاج تحديث التطبيق أولًا',
+  error:'تعذّر تنزيل الواجهة',checking:'جارٍ التحقق…'};
+window.webState=function(s){winfo(WEBMSG[s]||s)};
+async function checkWeb(force){
+  var n=NB();
+  if(!n||!n.webInfo){if(force)winfo('يعمل داخل التطبيق فقط');return}
+  if(force)winfo(WEBMSG.checking);
+  try{
+    var info=JSON.parse(n.webInfo());
+    var m=await getJSON(isBeta()?'web-beta.json':'web.json',function(x){return x&&x.sha&&x.sig&&x.urls});
+    if(!m){if(force)winfo('لا توجد واجهة منشورة بعد');return}
+    if(m.sha===info.sha){winfo(WEBMSG.same+(info.ota?' (محدّثة فوريًا)':''));return}
+    if(+m.min>info.vc){winfo(WEBMSG.needapp);return}
+    n.webUpdate(JSON.stringify(m));
+  }catch(e){if(force)winfo(WEBMSG.error)}
+}
+$('btnWeb').onclick=function(){checkWeb(true)};
+$('btnWebApply').onclick=function(){var n=NB();if(n&&n.webApply)n.webApply();else location.reload()};
+$('btnWebReset').onclick=function(){var n=NB();if(n&&n.webReset)n.webReset()};
+
+function updBoot(){
+  var n=NB();
+  $('btnBeta').textContent=isBeta()?'نسخ التجربة: مفعّلة ✓':'استلام نسخ التجربة';
+  if(n&&n.version)vinfo('النسخة الحالية '+n.version());else vinfo('التحديث يعمل داخل التطبيق فقط');
+  if(n&&n.webOk)setTimeout(function(){try{n.webOk()}catch(e){}},4000);  /* الواجهة اشتغلت بسلام */
+  setTimeout(function(){checkUpd(false);checkWeb(false)},3000);
+  setInterval(function(){checkUpd(false);checkWeb(false)},6*60*60*1000);  /* كل 6 ساعات */
+}
+
 /* ---------- الإقلاع ---------- */
-drawChips();load();cacheInfo();
+drawChips();load();cacheInfo();updBoot();
 </script>
 </body>
 </html>
