@@ -594,6 +594,30 @@ input,textarea{-webkit-user-select:text;user-select:text}
 }
 @keyframes uwv{to{transform:translateX(-50%)}}
 @keyframes upop{40%{transform:scale(1.07)}}
+
+/* ===== تنسيق التابلت والشاشات العريضة ===== */
+@media (min-width:820px){
+ .htile{padding:18px 8px 16px}
+ .htile b{font-size:16px}
+ .pearl{width:64px;height:64px}
+ .pearl svg{width:32px;height:32px}
+ .fvs button{width:104px}
+ .hsr{max-width:720px}
+ .hcard{max-width:760px}
+ /* الإعدادات: عمودين بدل عمود طويل */
+ .set{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:14px}
+ .set>.lgl,.set>.box:has(textarea),.set>.note,.set>.row{grid-column:1/-1}
+ .set .skins{flex-wrap:wrap}
+ /* باقات VIP: عمودين */
+ .vpw{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+ .vpw>.vph,.vpw>.vpt,.vpw>table,.vpw>.vkpi,.vpw>h2,.vpw>p,.vpw>.vrow{grid-column:1/-1}
+ .vpw>*{min-width:0}
+}
+@media (min-width:1280px){
+ .set{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .vpw{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (min-width:1000px){.wrap.live{grid-template-columns:minmax(0,1.7fr) minmax(320px,1fr)}}
 @media (orientation:landscape) and (min-width:700px){#rot:not([data-tab=live]) .nav{left:50%;right:auto;transform:translateX(-50%);width:min(560px,calc(100% - 24px));min-width:0}}
 @media (min-width:820px){.htiles{grid-template-columns:repeat(8,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.alogo,.alogo img,.hcard .live i{animation:none}}
