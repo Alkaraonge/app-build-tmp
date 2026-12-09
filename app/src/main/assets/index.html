@@ -550,6 +550,9 @@ input,textarea{-webkit-user-select:text;user-select:text}
 *{-webkit-tap-highlight-color:transparent}
 .player,.player *,.vsh,.vsh *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .vsh input,.vsh textarea{-webkit-user-select:text;user-select:text}
+.acc .accr{display:flex;align-items:center;gap:12px}.acc .accr img{width:48px;height:48px;border-radius:50%}.acc .accr div{flex:1;display:grid}.acc .accr small{color:var(--mute);font-size:12px}
+.gbtn{display:inline-flex;align-items:center;gap:10px;background:#fff!important;color:#3c4043!important;border:1px solid #dadce0!important;font-weight:700}
+.tgl{display:flex;align-items:flex-start;gap:10px;margin-top:12px;font-size:14px;line-height:1.5}.tgl input{width:22px;height:22px;margin-top:2px;flex:none}.tgl small{display:block;color:var(--mute);font-size:12px}
 @media (orientation:landscape) and (min-width:700px){#rot:not([data-tab=live]) .nav{left:50%;right:auto;transform:translateX(-50%);width:min(560px,calc(100% - 24px));min-width:0}}
 @media (min-width:820px){.htiles{grid-template-columns:repeat(8,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.alogo,.alogo img,.hcard .live i{animation:none}}
@@ -878,7 +881,7 @@ document.addEventListener('click',e=>{const p=e.target.closest('.mainp');if(!p||
 
 function settings(){
  if(S.sub==='sizes')return `<div class="sec"><button class="ib" data-act="subback" aria-label="رجوع" style="color:var(--acc);transform:scaleX(-1)">${ic('back')}</button><h2 style="margin-inline-start:4px">إعدادات التطبيق</h2></div><div class="set">${zBox()}</div>`;
- return `<div class="sec"><h2>الإعدادات</h2></div><div class="set">${modeBox()}${gauges()}
+ return `<div class="sec"><h2>الإعدادات</h2></div><div class="set">${accBox()}${modeBox()}${gauges()}
  <div class="box"><h3>إعدادات التطبيق</h3><p>الأحجام والتحكم بكل جزء من التطبيق: الشاشة، الأزرار، القوائم، وملء الشاشة.</p><div class="row"><button class="btn" data-act="sizes">${ic('gear',18)} افتح إعدادات التطبيق</button></div></div>
  <div class="box"><h3>كشف المشاكل</h3><p>يفحص الإنترنت والقناة الحالية وسيرفراتها، ويرسل تقريراً للمطوّر لإصلاحها.</p><div class="row"><button class="btn" data-act="diag">افحص الآن</button></div></div>
  <div class="box"><h3>تحديث التطبيق</h3><p id="vinfo">${window.Android&&Android.version?'النسخة الحالية '+esc(fullVer()):'التحديث يعمل داخل التطبيق فقط.'}</p><div class="row"><button class="btn" data-act="upd">تحقق من التحديث</button><button class="btn${isBeta()?' g':''}" data-act="beta">${isBeta()?'نسخ التجربة: مفعّلة ✓':'استلام نسخ التجربة'}</button></div><p class="note">نسخ التجربة توصل لجهازك أول بأول قبل ما تنشرها للمستخدمين (للمطوّر).</p></div>
@@ -969,11 +972,43 @@ function mountPlayer(){
  if(live)BG=true;
  if(fresh||PLKEY!==c.id)start();else plLabels();
 }
+
+/* ===== الحساب (Google) والإحصائيات المجهولة ===== */
+const SBU='https://zvpsqtojebktrhrfsbgg.supabase.co';
+const GCID=''; /* Web Client ID من Google Cloud — ينضاف بعد الإعداد */
+let SES=null;try{SES=JSON.parse(localStorage.getItem('alv_ses')||'null')}catch(e){}
+const saveSes=()=>{try{SES?localStorage.setItem('alv_ses',JSON.stringify(SES)):localStorage.removeItem('alv_ses')}catch(e){}};
+async function authPost(q,body){const r=await fetch(SBU+'/auth/v1/token?grant_type='+q,{method:'POST',headers:{apikey:SBK,'Content-Type':'application/json'},body:JSON.stringify(body)});const j=await r.json();if(!r.ok||!j.access_token)throw new Error(j.error_description||j.msg||'auth');return j}
+function setSes(j){const u=j.user||{},m=u.user_metadata||{};SES={at:j.access_token,rt:j.refresh_token,exp:Date.now()+(j.expires_in||3600)*1000-60000,uid:u.id,email:u.email||'',name:m.full_name||m.name||'',pic:m.avatar_url||m.picture||''};saveSes()}
+async function sesToken(){if(!SES)return null;if(Date.now()<SES.exp)return SES.at;try{setSes(await authPost('refresh_token',{refresh_token:SES.rt}));return SES.at}catch(e){return null}}
+window.onGoogle=async(tok,err)=>{if(!tok){toast(err==='GetCredentialCancellationException'?'انلغى تسجيل الدخول':'تعذّر تسجيل الدخول ('+esc(err||'')+')');return}
+ try{setSes(await authPost('id_token',{provider:'google',id_token:tok}));toast('أهلاً '+(SES.name||SES.email));track('feature',{val:'login'});render()}catch(e){toast('تعذّر تسجيل الدخول، حاول مرة ثانية')}};
+function signIn(){if(!GCID){toast('تسجيل الدخول بـ Google قيد التجهيز');return}if(!(window.Android&&Android.googleSignIn)){toast('حدّث التطبيق حتى يشتغل تسجيل الدخول');return}Android.googleSignIn(GCID)}
+function signOut(){SES=null;saveSes();render();toast('تم تسجيل الخروج')}
+const anaOn=()=>{try{return localStorage.getItem('alv_ana')!=='0'}catch(e){return true}};
+const accBox=()=>`<div class="box acc"><h3>الحساب</h3>${!GCID&&!SES?'':SES?`<div class="accr">${SES.pic?`<img src="${esc(SES.pic)}" alt="" referrerpolicy="no-referrer">`:''}<div><b>${esc(SES.name||'حسابي')}</b><small dir="ltr">${esc(SES.email)}</small></div><button class="btn" data-act="signout">خروج</button></div>`:`<p>سجّل دخولك حتى تنحفظ مفضلتك واشتراكاتك على كل أجهزتك.</p><button class="btn g gbtn" data-act="signin"><svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg> تسجيل الدخول بحساب Google</button>`}
+ <label class="tgl"><input type="checkbox" data-act="ana" ${anaOn()?'checked':''}> مشاركة إحصائيات استخدام مجهولة <small>(أي قنوات تنشاف أكثر ووين تصير المشاكل — بدون أسماء أو أرقام)</small></label></div>`;
+/* الإحصائيات: تتجمع وترسل دفعة وحدة كل دقيقة */
+let DID='';try{DID=localStorage.getItem('alv_did')||'';if(!DID){DID=(crypto.randomUUID?crypto.randomUUID():String(Math.random()).slice(2)+Date.now()).replace(/-/g,'').slice(0,32);localStorage.setItem('alv_did',DID)}}catch(e){DID='x'+Date.now()}
+const EVQ=[];const TZ=(()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){return ''}})();
+function track(ev,o){if(!window.Android||!anaOn())return;EVQ.push(Object.assign({did:DID,ev,ver:String(appVer()).slice(0,20),tz:TZ.slice(0,40),lang:String(navigator.language||'').slice(0,12),dev:String(devModel()||'').slice(0,60)},o||{}));if(EVQ.length>40)flushEv()}
+async function flushEv(keep){if(!EVQ.length)return;const b=EVQ.splice(0,EVQ.length);const t=await sesToken();
+ try{await fetch(SBU+'/rest/v1/tvlive_events',{method:'POST',keepalive:!!keep,headers:{apikey:SBK,Authorization:'Bearer '+(t||SBK),'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify(b.map(x=>{if(!t)delete x.uid;return x}))})}catch(e){}}
+setInterval(()=>flushEv(),60000);window.trackFlush=()=>flushEv(true);
+/* وقت المشاهدة لكل قناة */
+let W={ch:null,sec:0};
+setInterval(()=>{const v=document.getElementById('vid');if(!v||v.paused||v.readyState<3||document.hidden&&!window.inPip)return;const c=CH.find(x=>x.id===(PLKEY!=null?PLKEY:S.cur))||cur();const n=c?(c.en||c.n).slice(0,80):null;if(n!==W.ch){wFlush();W.ch=n}W.sec+=5;if(W.sec>=300)wFlush()},5000);
+function wFlush(){if(W.ch&&W.sec>=20)track('watch',{ch:W.ch,sec:W.sec});W.sec=0}
+document.addEventListener('visibilitychange',()=>{if(document.hidden){wFlush();flushEv(true)}});
+let lastTabEv='';function trackTab(){const k=S.tab==='live'?'live:'+(S.multi?'multi':S.g):S.tab;if(k!==lastTabEv){lastTabEv=k;track('tab',{val:k.slice(0,60)})}}
+const seenF=new Set();document.addEventListener('click',e=>{const b=e.target.closest('[data-act],[data-mini],[data-fsa],[data-dev]');if(!b)return;const k=(b.dataset.act||(b.dataset.mini?'mini:'+b.dataset.mini:'')||(b.dataset.fsa?'fs:'+b.dataset.fsa:'')||'').split(':').slice(0,2).join(':');if(!k||seenF.has(k))return;seenF.add(k);track('feature',{val:k.slice(0,60)})},true);
+setTimeout(()=>{track('open',{});if(!localStorage.getItem('alv_ana_note')&&window.Android){try{localStorage.setItem('alv_ana_note','1')}catch(e){}toast('نستخدم إحصائيات مجهولة لتحسين التطبيق — تگدر توقفها من الإعدادات')}},3000);
+
 function render(){
  if(fsEl()&&PL&&fsEl()===PL){fsPending=true;return}
  if(!SKINS.some(s=>s.id===S.skin))S.skin={cargold:'gold',carglass:'green',matrix:'green'}[S.skin]||'green';
  const sk=SKINS.find(s=>s.id===S.skin);
- rot.dataset.skin=sk.id;rot.dataset.tab=S.tab;rot.dataset.mode=effMode();trackNav();setTimeout(watchMore,50);document.documentElement.classList.remove('rot');
+ rot.dataset.skin=sk.id;rot.dataset.tab=S.tab;rot.dataset.mode=effMode();trackNav();try{trackTab()}catch(e){}setTimeout(watchMore,50);document.documentElement.classList.remove('rot');
  /* تسليم البث بين الشاشة الواحدة و4 شاشات بدون إعادة اتصال */
  if(S.tab==='live')BG=true;
  const goingMulti=S.tab==='live'&&S.multi,cellV=document.querySelector('.cellp video#vid'),sl=S.audio||0;let keepV=null;
@@ -1047,7 +1082,7 @@ function start(){
   onH:h=>{hls=h;if(multi)cellH[slot]=h},
   ok:()=>{setNet('ok');m.classList.remove('on')},
   wait:()=>{if(NET!=='err')setNet('warn')},
-  fail:()=>{setNet('err');if(!BLOCK&&navigator.onLine!==false)autoReport(c);m.innerHTML=esc(BLOCK?'البث لا يعمل في المعاينة، ويعمل داخل التطبيق.':(list.length>1?'جميع سيرفرات هذه القناة متوقفة حالياً. جرّب قناة أخرى.':'هذه القناة متوقفة حالياً. جرّب قناة أخرى.'))+(c.g==='user'?'<br><button class="btn g" data-act="deluser" style="margin-top:8px">احذفها من قائمتي</button>':'');m.classList.add('on')}});
+  fail:()=>{setNet('err');try{track('fail',{ch:(c.en||c.n).slice(0,80)})}catch(e){}if(!BLOCK&&navigator.onLine!==false)autoReport(c);m.innerHTML=esc(BLOCK?'البث لا يعمل في المعاينة، ويعمل داخل التطبيق.':(list.length>1?'جميع سيرفرات هذه القناة متوقفة حالياً. جرّب قناة أخرى.':'هذه القناة متوقفة حالياً. جرّب قناة أخرى.'))+(c.g==='user'?'<br><button class="btn g" data-act="deluser" style="margin-top:8px">احذفها من قائمتي</button>':'');m.classList.add('on')}});
  if(multi)cellC[slot]=pc;
 }
 function parseM3U(t){const out=[];let meta=null;const hostOf=u=>{try{return new URL(u).hostname}catch(e){return ''}};
@@ -1098,6 +1133,8 @@ document.addEventListener('click',e=>{
  if(a==='mute'&&v)v.muted=!v.muted;
  if(a==='refresh'){fetchCH(true)}
  if(a==='voice'){voiceSearch();return}
+ if(a==='signin'){signIn();return}if(a==='signout'){signOut();return}
+ if(a==='ana'){try{localStorage.setItem('alv_ana',t.checked?'1':'0')}catch(x){}return}
  if(a==='miniclose'){BG=false;killPlayer();return}
  if(a==='pw:full'){setPw(1);return}if(a==='pw:min'){setPw(.5);return}
  if(a==='mode'){setMode(effMode()==='night'?'day':'night');return}

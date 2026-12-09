@@ -346,6 +346,39 @@ public class MainActivity extends Activity {
             runOnUiThread(() -> { webServedOnce = false; web.reload(); });
         }
 
+        /** تسجيل الدخول بحساب Google (Credential Manager) — النتيجة ترجع لـ onGoogle(idToken, خطأ) */
+        @JavascriptInterface
+        public void googleSignIn(String webClientId) {
+            runOnUiThread(() -> {
+                try {
+                    androidx.credentials.CredentialManager cm = androidx.credentials.CredentialManager.create(MainActivity.this);
+                    com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption opt =
+                            new com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption.Builder(webClientId).build();
+                    androidx.credentials.GetCredentialRequest req = new androidx.credentials.GetCredentialRequest.Builder()
+                            .addCredentialOption(opt).build();
+                    cm.getCredentialAsync(MainActivity.this, req, new android.os.CancellationSignal(),
+                            java.util.concurrent.Executors.newSingleThreadExecutor(),
+                            new androidx.credentials.CredentialManagerCallback<androidx.credentials.GetCredentialResponse, androidx.credentials.exceptions.GetCredentialException>() {
+                                @Override
+                                public void onResult(androidx.credentials.GetCredentialResponse r) {
+                                    try {
+                                        androidx.credentials.Credential c = r.getCredential();
+                                        if (c instanceof androidx.credentials.CustomCredential && com.google.android.libraries.identity.googleid.GoogleIdTokenCredential.TYPE_GOOGLE_ID_TOKEN_CREDENTIAL.equals(c.getType())) {
+                                            com.google.android.libraries.identity.googleid.GoogleIdTokenCredential g =
+                                                    com.google.android.libraries.identity.googleid.GoogleIdTokenCredential.createFrom(((androidx.credentials.CustomCredential) c).getData());
+                                            js("onGoogle(" + org.json.JSONObject.quote(g.getIdToken()) + ",'')");
+                                        } else js("onGoogle('','type')");
+                                    } catch (Exception e) { js("onGoogle('','parse')"); }
+                                }
+                                @Override
+                                public void onError(androidx.credentials.exceptions.GetCredentialException e) {
+                                    js("onGoogle(''," + org.json.JSONObject.quote(e.getClass().getSimpleName()) + ")");
+                                }
+                            });
+                } catch (Throwable t) { js("onGoogle('','init')"); }
+            });
+        }
+
         /** بحث صوتي: يفتح مستمع الكلام بالعربي، والنتيجة ترجع لـ onVoice(نص) */
         @JavascriptInterface
         public boolean voice() {
