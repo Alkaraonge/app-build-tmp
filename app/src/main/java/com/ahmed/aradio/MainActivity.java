@@ -248,8 +248,7 @@ public class MainActivity extends Activity {
                 int type = c.uiMode & Configuration.UI_MODE_TYPE_MASK;
                 if (type == Configuration.UI_MODE_TYPE_TELEVISION) return "tv";
                 if (type == Configuration.UI_MODE_TYPE_CAR) return "car";
-                boolean land = c.orientation == Configuration.ORIENTATION_LANDSCAPE;
-                if (land && c.screenWidthDp >= 900 && c.screenHeightDp <= 560) return "car";
+                // لا نخمّن «سيارة» من المقاس: الهاتف الأفقي يشبهها. تُضبط يدويًا أو من uiMode
                 if (c.smallestScreenWidthDp >= 600) return "tablet";
                 return "phone";
             } catch (Exception e) { return ""; }

@@ -68,19 +68,23 @@ html[data-dev="tv"] .nav.foc{outline-width:.24rem}
 
 <!-- ============ الهيكل المتكيّف ============ -->
 <style>
-#app{display:grid;grid-template-columns:1fr;
+#app{display:grid;grid-template-columns:minmax(0,1fr);
   grid-template-areas:"top" "rail" "chips" "main";
-  min-height:100vh;padding-top:env(safe-area-inset-top)}
-#top{grid-area:top}#rail{grid-area:rail}#chipbar{grid-area:chips}#main{grid-area:main}
+  min-height:100vh;align-content:start;   /* بلا هذا تتباعد الأشرطة على الشاشات الطويلة */
+  padding-top:env(safe-area-inset-top);max-width:100%;overflow-x:hidden}
+/* مهم: بلا min-width:0 يتمدّد أي شريط أعرض من الشاشة ويقصّ المحتوى */
+#top,#rail,#chipbar,#main{min-width:0;max-width:100%}
 
-/* واسع (سيارة/تلفاز/سطح مكتب): عمود تنقّل جانبي */
+/* واسع (سيارة/تلفاز): عمود تنقّل جانبي — بأرقام الخطوط حتى يحترم اتجاه RTL */
 html[data-dev="car"] #app, html[data-dev="tv"] #app{
-  grid-template-columns:19rem 1fr;
-  grid-template-areas:"rail top" "rail chips" "rail main"}
-@media (min-width:62rem) and (orientation:landscape){
-  html[data-dev="tablet"] #app{grid-template-columns:17rem 1fr;
-    grid-template-areas:"rail top" "rail chips" "rail main"}
-}
+  grid-template-columns:18rem minmax(0,1fr);
+  grid-template-rows:auto auto minmax(0,1fr);
+  grid-template-areas:none;height:100vh;overflow:hidden}
+html[data-dev="car"] #rail, html[data-dev="tv"] #rail{grid-area:1/1/4/2;overflow:hidden}
+html[data-dev="car"] #top,  html[data-dev="tv"] #top {grid-area:1/2/2/3}
+html[data-dev="car"] #chipbar,html[data-dev="tv"] #chipbar{grid-area:2/2/3/3}
+html[data-dev="car"] #main, html[data-dev="tv"] #main{grid-area:3/2/4/3;overflow-y:auto}
+html[data-dev="car"] .rail, html[data-dev="tv"] .rail{height:100%;overflow-y:auto}
 html[data-dev="tv"] #app{padding:1.2rem 2.4rem 0}      /* هامش آمن للتلفاز */
 
 #main{padding:0 .7rem;padding-bottom:calc(var(--player-h) + env(safe-area-inset-bottom) + 1.2rem)}
@@ -178,8 +182,10 @@ html[data-dev="tv"] .grid{grid-template-columns:repeat(auto-fill,minmax(19rem,1f
 .bd s{font-size:.6rem;padding:.1rem .4rem;border-radius:.4rem;border:1px solid var(--stroke);
   background:var(--glass-2);color:var(--txt-dim);text-decoration:none;margin-left:.25rem;
   margin-top:.18rem;unicode-bidi:isolate}
-.sub,.nm{unicode-bidi:isolate}
-#app,#main,#chipbar{min-width:0;max-width:100%;overflow-x:hidden}
+.sub,.nm,.ptitle{unicode-bidi:plaintext}   /* الاسم اللاتيني يُقصّ من آخره لا من أوله */
+.art{position:relative}
+.art .ini{position:absolute;left:0;top:0;right:0;bottom:0;display:grid;place-items:center}
+.art img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
 .fav{position:absolute;top:.45rem;right:.45rem;width:1.9rem;height:1.9rem;border-radius:.6rem;
   border:1px solid var(--stroke);background:var(--glass-2);display:grid;place-items:center;font-size:.8rem;cursor:pointer}
 html[dir="rtl"] .fav{right:auto;left:.45rem}
@@ -386,14 +392,10 @@ function detectDev(){
   var coarse=window.matchMedia&&matchMedia('(pointer:coarse)').matches;
   if(/\b(TV|SmartTV|GoogleTV|AndroidTV|BRAVIA|AFT[A-Z]|Tizen|Web0S|WebOS|HbbTV|NetCast)\b/i.test(ua)||noptr)return 'tv';
   if(/(Automotive|DiLink|CarPlay|AAOS)/i.test(ua))return 'car';
-  var w=window.innerWidth,h=window.innerHeight,land=w>h;
-  var dpr=window.devicePixelRatio||1;
-  /* عرض تقريبي بوحدات dp (كما يحسبها أندرويد): نضبط الشاشات التي تبلّغ بكسلات فعلية */
-  var mn=Math.min(w,h),mx=Math.max(w,h);
-  if(dpr<=1.1&&mn>=700){mn=mn/2;mx=mx/2}   /* جهاز يبلّغ بالبكسل الفعلي */
-  if(coarse&&land&&mx>=900&&mn<=560)return 'car';  /* شاشة عريضة قصيرة باللمس */
+  /* لا نخمّن «سيارة» من المقاس: الهاتف بالوضع الأفقي يشبهها — تُضبط يدويًا أو من uiMode */
+  var mn=Math.min(window.innerWidth,window.innerHeight),mx=Math.max(window.innerWidth,window.innerHeight);
   if(!coarse&&mx>=1600&&mn>=900)return 'tv';
-  if(mn>=720)return 'tablet';
+  if(mn>=700)return 'tablet';
   return 'phone';
 }
 function applyDev(){
@@ -498,7 +500,8 @@ function render(msg){
     var fav=favIds.indexOf(s.id)>-1;
     return '<div class="card g nav" tabindex="0" data-i="'+i+'"'+(curId===s.id?' data-on="1"':'')+'>'
       +'<button class="fav nav'+(fav?' on':'')+'" data-f="'+i+'">'+(fav?'★':'☆')+'</button>'
-      +'<div class="art">'+(s.logo?'<img src="'+esc(s.logo)+'" alt="" loading="lazy" onerror="this.style.display=\'none\'">':esc(s.name.slice(0,1)))+'</div>'
+      +'<div class="art"><span class="ini">'+esc(s.name.slice(0,1))+'</span>'
+      +(s.logo?'<img src="'+esc(s.logo)+'" alt="" loading="lazy" onerror="this.style.display=\'none\'">':'')+'</div>'
       +'<div class="meta"><div class="nm">'+esc(s.name)+'</div>'
       +'<div class="sub">'+esc(flagOf(s.cc))+((s.tags&&s.tags.length)?' • '+esc(s.tags.join(' • ')):'')+'</div>'
       +'<div class="bd">'+(s.codec?'<s>'+esc(s.codec)+'</s>':'')+(s.bitrate?'<s>'+s.bitrate+'k</s>':'')
@@ -553,7 +556,8 @@ async function play(i){
   var s=S.view[i];if(!s||!s.url)return;
   S.cur=i;S.tries=0;
   $('pTitle').textContent=s.name;setStat('جارٍ الاتصال… '+flagOf(s.cc));
-  $('pArt').innerHTML=s.logo?'<img src="'+esc(s.logo)+'" alt="" onerror="this.style.display=\'none\'">':esc(s.name.slice(0,1));
+  $('pArt').innerHTML='<span class="ini">'+esc(s.name.slice(0,1))+'</span>'
+    +(s.logo?'<img src="'+esc(s.logo)+'" alt="" onerror="this.style.display=\'none\'">':'');
   pushRecent(s);syncFav();render('');
   await start(s.url);
 }
