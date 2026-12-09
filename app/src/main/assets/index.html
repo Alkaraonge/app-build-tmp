@@ -1330,8 +1330,8 @@ function toast(msg,act,fn){let t=document.getElementById('toast');if(t)t.remove(
 window.webState=s=>{webSt=s;if(s==='ready'){showWebUpd()}const el=document.getElementById('devweb');if(el)el.textContent=WEBMSG[s]||s};
 async function checkWeb(force){if(!(window.Android&&Android.webInfo))return;if(force)webState('checking');try{const info=JSON.parse(Android.webInfo());const m=await getJSON(isBeta()?'data/web-beta.json':'data/web.json',x=>x&&x.sha&&x.sig&&x.urls);try{localStorage.setItem('web_meta_'+m.sha,JSON.stringify({label:String(m.label||'').slice(0,20),n:+m.n||0,notes:String(m.notes||'').slice(0,160)}))}catch(e){}webRel=m;if(m.sha===info.sha){webState('same');return}if(+m.min>info.vc){webState('needapp');return}Android.webUpdate(JSON.stringify(m))}catch(e){if(force)webState('error')}}
 setTimeout(()=>{try{window.Android&&Android.webOk&&Android.webOk()}catch(e){}},4000);
-/* ===== لوحة المطوّر المخفية: اضغط الشعار 5 مرات بسرعة ===== */
-let devT=[];document.addEventListener('click',e=>{if(!e.target.closest('.logo'))return;const n=Date.now();devT=devT.filter(x=>n-x<2500);devT.push(n);if(devT.length>=5){devT=[];devGate()}},true);
+/* ===== لوحة المطوّر المخفية: اضغط الشعار 10 مرات بسرعة ===== */
+let devT=[];document.addEventListener('click',e=>{if(!e.target.closest('.logo'))return;const n=Date.now();devT=devT.filter(x=>n-x<5000);devT.push(n);if(devT.length>=10){devT=[];devGate()}},true);
 
 
 async function loadAppStats(){const box=()=>document.getElementById('devapp');
