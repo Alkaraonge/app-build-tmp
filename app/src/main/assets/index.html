@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="night" data-dev="phone">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A-Radio</title>
+<meta name="claude:search" content="A-Radio is an Arabic right-to-left internet radio player. Stations are grouped into Arab, Asian, African and European countries with search, favorites, recents, a bottom player bar, sleep timer and eight glass themes. The layout adapts to phone, tablet, car screen, TV and desktop, supports D-pad remote navigation, loads stations from the public radio-browser directory, caches them for offline browsing and imports M3U or JSON lists.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+/* ===== A-Radio =====
+   التصميم: زجاج ضبابي على تدرّج متحرك + 8 ثيمات (html[data-theme])
+   الأجهزة: html[data-dev] = phone | tablet | car | tv  — المقاسات بـ rem فيتضخّم كل شيء معًا
+   التوافق: بلا color-mix / inset / :is — لتعمل على WebView القديم في شاشات السيارات ======== */
+:root{
+  --bg1:#071a2f; --bg2:#0b2b4a; --bg3:#02101d; --accent:#36c8ff; --accent2:#0d6efd;
+  --glow:rgba(54,200,255,.38);
+  --glass:rgba(255,255,255,.08); --glass-2:rgba(255,255,255,.14); --stroke:rgba(255,255,255,.18);
+  --txt:#eaf4ff; --txt-dim:#9fb6cc; --rad:1.2rem; --blur:16px; --shadow:0 .6rem 2rem rgba(0,0,0,.45);
+  --tap:2.6rem; --player-h:7.2rem;
+}
+html{font-size:16px;-webkit-text-size-adjust:100%}
+html[data-dev="tablet"]{font-size:17.5px}
+html[data-dev="car"]{font-size:19px}
+html[data-dev="tv"]{font-size:22px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;min-height:100%}
+body{
+  font-family:Cairo,"Noto Kufi Arabic","Segoe UI",system-ui,sans-serif;color:var(--txt);background:var(--bg3);
+  background-image:radial-gradient(120% 90% at 85% -10%,var(--bg2) 0,transparent 60%),
+                   radial-gradient(110% 80% at 10% 0%,var(--accent2) 0,transparent 55%),
+                   linear-gradient(180deg,var(--bg1) 0%,var(--bg3) 100%);
+  background-attachment:fixed;overflow-x:hidden
+}
+button,input,select,a{font-family:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ============ الثيمات + الزجاج ============ -->
+<style>
+html[data-theme="night"]  {--bg1:#071a2f;--bg2:#0b2b4a;--bg3:#02101d;--accent:#36c8ff;--accent2:#0d6efd;--glow:rgba(54,200,255,.38)}
+html[data-theme="emerald"]{--bg1:#04231c;--bg2:#0a3d2f;--bg3:#01130f;--accent:#3ce6a8;--accent2:#0f9b6c;--glow:rgba(60,230,168,.36)}
+html[data-theme="violet"] {--bg1:#1b0f33;--bg2:#331a5c;--bg3:#0d0719;--accent:#c08cff;--accent2:#7b3ff2;--glow:rgba(192,140,255,.36)}
+html[data-theme="gold"]   {--bg1:#2a1c05;--bg2:#4a3209;--bg3:#150e02;--accent:#ffcb45;--accent2:#c98a09;--glow:rgba(255,203,69,.34)}
+html[data-theme="teal"]   {--bg1:#02232a;--bg2:#06414e;--bg3:#011417;--accent:#2ee4e4;--accent2:#0a93a8;--glow:rgba(46,228,228,.34)}
+html[data-theme="rose"]   {--bg1:#2c0a1c;--bg2:#4f0f31;--bg3:#170410;--accent:#ff8ab5;--accent2:#d6246e;--glow:rgba(255,138,181,.34)}
+html[data-theme="snow"]   {--bg1:#dbe7f3;--bg2:#ffffff;--bg3:#c9d8e8;--accent:#0a74d8;--accent2:#1595ff;--glow:rgba(10,116,216,.3);
+  --glass:rgba(255,255,255,.58);--glass-2:rgba(255,255,255,.8);--stroke:rgba(10,40,70,.16);
+  --txt:#0c2338;--txt-dim:#5a7591;--shadow:0 .6rem 1.6rem rgba(20,50,90,.18)}
+html[data-theme="carbon"] {--bg1:#0a0a0a;--bg2:#141414;--bg3:#000;--accent:#d6d6d6;--accent2:#5c5c5c;--glow:rgba(255,255,255,.2);
+  --glass:rgba(255,255,255,.06);--glass-2:rgba(255,255,255,.11);--stroke:rgba(255,255,255,.14)}
+
+.g{background:var(--glass);border:1px solid var(--stroke);border-radius:var(--rad);
+  -webkit-backdrop-filter:blur(var(--blur)) saturate(140%);backdrop-filter:blur(var(--blur)) saturate(140%);
+  box-shadow:var(--shadow)}
+/* بديل للأجهزة التي لا تدعم الضباب (شاشات سيارات/تلفاز قديمة) */
+@supports not ((-webkit-backdrop-filter:blur(2px)) or (backdrop-filter:blur(2px))){
+  .g{background:rgba(10,20,34,.72)}
+  html[data-theme="snow"] .g{background:rgba(255,255,255,.88)}
+}
+/* التركيز بالريموت/لوحة المفاتيح */
+.nav:focus{outline:none}
+.nav.foc{outline:.18rem solid var(--accent);outline-offset:.12rem;box-shadow:0 0 0 .4rem var(--glow)}
+html[data-dev="tv"] .nav.foc{outline-width:.24rem}
+</style>
+
+<!-- ============ الهيكل المتكيّف ============ -->
+<style>
+#app{display:grid;grid-template-columns:1fr;
+  grid-template-areas:"top" "rail" "chips" "main";
+  min-height:100vh;padding-top:env(safe-area-inset-top)}
+#top{grid-area:top}#rail{grid-area:rail}#chipbar{grid-area:chips}#main{grid-area:main}
+
+/* واسع (سيارة/تلفاز/سطح مكتب): عمود تنقّل جانبي */
+html[data-dev="car"] #app, html[data-dev="tv"] #app{
+  grid-template-columns:19rem 1fr;
+  grid-template-areas:"rail top" "rail chips" "rail main"}
+@media (min-width:62rem) and (orientation:landscape){
+  html[data-dev="tablet"] #app{grid-template-columns:17rem 1fr;
+    grid-template-areas:"rail top" "rail chips" "rail main"}
+}
+html[data-dev="tv"] #app{padding:1.2rem 2.4rem 0}      /* هامش آمن للتلفاز */
+
+#main{padding:0 .7rem;padding-bottom:calc(var(--player-h) + env(safe-area-inset-bottom) + 1.2rem)}
+.topbar{margin:.5rem .6rem;display:flex;align-items:center;padding:.5rem .6rem}
+.topbar>*+*{margin-right:.5rem}            /* بديل gap لـ WebView القديم */
+.logo{display:flex;align-items:center;font-weight:900;font-size:1.15rem;white-space:nowrap}
+.logo b{width:2.1rem;height:2.1rem;border-radius:.7rem;display:grid;place-items:center;margin-left:.4rem;
+  background:linear-gradient(145deg,var(--accent),var(--accent2));color:#041018;font-size:1.1rem}
+.search{flex:1;min-width:0;display:flex;align-items:center;height:var(--tap);padding:0 .7rem;
+  border-radius:.8rem;border:1px solid var(--stroke);background:var(--glass-2)}
+.search input{flex:1;min-width:0;border:0;background:transparent;outline:none;font-size:.85rem}
+.ib{width:var(--tap);height:var(--tap);flex:0 0 auto;border-radius:.8rem;border:1px solid var(--stroke);
+  background:var(--glass-2);display:grid;place-items:center;font-size:1.05rem;cursor:pointer}
+.ib:active{transform:scale(.94)}
+.net{font-size:.65rem;padding:.25rem .55rem;border-radius:999px;border:1px solid var(--stroke);
+  background:var(--glass-2);color:var(--txt-dim);white-space:nowrap}
+.net.on{color:#39e67f}.net.off{color:#ff8d8d}
+
+/* عمود/شريط التنقّل */
+.rail{margin:0 .6rem .4rem;padding:.5rem}
+.railsw{display:flex;flex-wrap:wrap;margin-bottom:.4rem}
+.railsw .sw{width:1.7rem;height:1.7rem;border-radius:50%;cursor:pointer;border:.14rem solid var(--stroke);
+  margin:.18rem;padding:0}
+.railsw .sw[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 .18rem var(--glow)}
+.tabs{display:flex;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs .tab{flex:0 0 auto;padding:.55rem 1rem;border-radius:999px;border:1px solid var(--stroke);
+  background:var(--glass);font-size:.85rem;font-weight:600;cursor:pointer;color:var(--txt-dim);
+  white-space:nowrap;margin-left:.4rem}
+.tabs .tab[aria-selected="true"]{color:#04121d;background:linear-gradient(145deg,var(--accent),var(--accent2));border-color:transparent}
+html[data-theme="carbon"] .tabs .tab[aria-selected="true"]{color:#000}
+/* في الوضع الواسع: قائمة عمودية */
+html[data-dev="car"] .tabs, html[data-dev="tv"] .tabs{flex-direction:column;overflow:visible}
+html[data-dev="car"] .tabs .tab, html[data-dev="tv"] .tabs .tab{
+  width:100%;text-align:right;margin:.2rem 0;border-radius:.9rem;padding:.75rem 1rem;font-size:.95rem}
+@media (min-width:62rem) and (orientation:landscape){
+  html[data-dev="tablet"] .tabs{flex-direction:column;overflow:visible}
+  html[data-dev="tablet"] .tabs .tab{width:100%;text-align:right;margin:.2rem 0;border-radius:.9rem;padding:.7rem 1rem}
+}
+.chips{display:flex;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:0 .6rem .5rem}
+.chips::-webkit-scrollbar{display:none}
+.chips .chip{flex:0 0 auto;padding:.45rem .7rem;border-radius:.7rem;border:1px solid var(--stroke);
+  background:var(--glass);font-size:.78rem;cursor:pointer;color:var(--txt-dim);white-space:nowrap;margin-left:.35rem}
+.chips .chip[aria-pressed="true"]{color:var(--txt);border-color:var(--accent);background:var(--glass-2)}
+</style>
+
+<div id="app">
+
+  <div id="top">
+    <div class="topbar g">
+      <div class="logo"><b>◉</b>A-Radio</div>
+      <div class="search"><span style="margin-left:.4rem">🔎</span>
+        <input id="q" class="nav" type="search" placeholder="ابحث باسم المحطة أو النوع…" autocomplete="off"></div>
+      <span id="net" class="net">—</span>
+      <button class="ib nav" id="btnDev" title="وضع الجهاز">🖥</button>
+      <button class="ib nav" id="btnSettings" title="الإعدادات">⚙️</button>
+    </div>
+  </div>
+
+  <aside id="rail">
+    <div class="rail g">
+      <div class="railsw" id="themeRow" role="group" aria-label="الثيمات"></div>
+      <div class="tabs" id="tabs" role="tablist"></div>
+    </div>
+  </aside>
+
+  <nav id="chipbar"><div class="chips" id="chips"></div></nav>
+
+  <main id="main">
+    <div id="status" class="status g">جارٍ التحميل…</div>
+    <div id="grid" class="grid"></div>
+    <button id="more" class="more g nav" hidden>عرض المزيد</button>
+  </main>
+</div>
+
+<!-- ============ بطاقات المحطات ============ -->
+<style>
+.status{margin:.8rem 0;padding:.9rem 1rem;font-size:.85rem;color:var(--txt-dim);text-align:center;line-height:1.8}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));margin:.6rem 0}
+.grid>*{margin:.35rem}
+html[data-dev="car"] .grid{grid-template-columns:repeat(auto-fill,minmax(18rem,1fr))}
+html[data-dev="tv"] .grid{grid-template-columns:repeat(auto-fill,minmax(19rem,1fr))}
+.card{padding:.7rem;display:flex;align-items:center;cursor:pointer;position:relative;
+  min-height:var(--tap);transition:transform .14s ease}
+.card>*+*{margin-right:.6rem}
+.card:active{transform:scale(.985)}
+.card.playing{border-color:var(--accent);background:var(--glass-2)}
+.art{width:3.1rem;height:3.1rem;flex:0 0 auto;border-radius:.85rem;overflow:hidden;display:grid;place-items:center;
+  background:linear-gradient(145deg,var(--accent),var(--accent2));color:#04121d;font-weight:900;font-size:1.15rem}
+.art img{width:100%;height:100%;display:block;object-fit:cover}
+.meta{min-width:0;flex:1}
+.nm{font-weight:700;font-size:.88rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sub{font-size:.7rem;color:var(--txt-dim);margin-top:.15rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bd{display:flex;flex-wrap:wrap;margin-top:.3rem}
+.bd s{font-size:.6rem;padding:.1rem .4rem;border-radius:.4rem;border:1px solid var(--stroke);
+  background:var(--glass-2);color:var(--txt-dim);text-decoration:none;margin-left:.25rem}
+.fav{position:absolute;top:.45rem;right:.45rem;width:1.9rem;height:1.9rem;border-radius:.6rem;
+  border:1px solid var(--stroke);background:var(--glass-2);display:grid;place-items:center;font-size:.8rem;cursor:pointer}
+html[dir="rtl"] .fav{right:auto;left:.45rem}
+.fav.on{color:#ffd34d;border-color:rgba(255,211,77,.45)}
+.more{display:block;width:100%;margin:.4rem 0 1.4rem;padding:.85rem;border-radius:1rem;
+  border:1px solid var(--stroke);background:var(--glass);font-weight:700;cursor:pointer;font-size:.9rem}
+.eq{display:inline-flex;align-items:flex-end;height:.8rem}
+.eq i{width:.16rem;background:var(--accent);border-radius:.1rem;margin-left:.1rem;animation:eqa .9s ease-in-out infinite}
+.eq i:nth-child(2){animation-delay:.15s}.eq i:nth-child(3){animation-delay:.3s}.eq i:nth-child(4){animation-delay:.45s}
+@keyframes eqa{0%,100%{height:.22rem}50%{height:.8rem}}
+</style>
+
+<!-- ============ المشغّل ============ -->
+<style>
+.player{position:fixed;left:0;right:0;bottom:0;z-index:60;
+  padding:0 .6rem calc(env(safe-area-inset-bottom) + .5rem)}
+.pbox{margin:0 auto;max-width:78rem;padding:.6rem .7rem;display:flex;flex-direction:column}
+.pbox>*+*{margin-top:.5rem}
+.prow{display:flex;align-items:center}
+.prow>*+*{margin-right:.6rem}
+.pinfo{min-width:0;flex:1}
+.ptitle{font-weight:800;font-size:.92rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pstat{font-size:.7rem;color:var(--txt-dim);margin-top:.12rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.play{width:3.3rem;height:3.3rem;flex:0 0 auto;border-radius:1.1rem;border:0;cursor:pointer;font-size:1.35rem;
+  background:linear-gradient(145deg,var(--accent),var(--accent2));color:#04121d;box-shadow:0 .45rem 1.2rem var(--glow)}
+.play:active{transform:scale(.95)}
+.pctl{display:flex;align-items:center}
+.pctl>*+*{margin-right:.5rem}
+.pctl input[type=range]{flex:1;min-width:3rem;height:1.4rem;accent-color:var(--accent)}
+.sel{height:var(--tap);border-radius:.7rem;border:1px solid var(--stroke);background:var(--glass-2);
+  font-size:.75rem;padding:0 .4rem}
+/* سيارة/تلفاز: صف واحد عريض وأزرار أكبر */
+html[data-dev="car"] .pbox, html[data-dev="tv"] .pbox{flex-direction:row;align-items:center;max-width:none}
+html[data-dev="car"] .pbox>*+*, html[data-dev="tv"] .pbox>*+*{margin-top:0;margin-right:.8rem}
+html[data-dev="car"] .prow, html[data-dev="tv"] .prow{flex:1}
+html[data-dev="car"] .play, html[data-dev="tv"] .play{width:4rem;height:4rem;font-size:1.6rem}
+html[data-dev="car"]{--tap:3.2rem;--player-h:8.4rem}
+html[data-dev="tv"]{--tap:3rem;--player-h:8.6rem}
+html[data-dev="tablet"]{--tap:2.9rem;--player-h:7.6rem}
+</style>
+
+<div class="player">
+  <div class="pbox g">
+    <div class="prow">
+      <div class="art" id="pArt">◉</div>
+      <div class="pinfo">
+        <div class="ptitle" id="pTitle">لم تُختر محطة</div>
+        <div class="pstat" id="pStat">اختر محطة للبدء</div>
+      </div>
+      <button class="ib nav" id="pPrev" title="السابق">⏮</button>
+      <button class="play nav" id="pPlay">▶</button>
+      <button class="ib nav" id="pNext" title="التالي">⏭</button>
+    </div>
+    <div class="pctl">
+      <button class="ib nav" id="pMute" title="كتم">🔊</button>
+      <input id="pVol" class="nav" type="range" min="0" max="100" value="90" aria-label="الصوت">
+      <select class="sel nav" id="pSleep" aria-label="مؤقت النوم">
+        <option value="0">⏱ بدون مؤقت</option><option value="15">15 دقيقة</option>
+        <option value="30">30 دقيقة</option><option value="60">60 دقيقة</option><option value="120">ساعتان</option>
+      </select>
+      <button class="ib nav" id="pFav" title="مفضلة">☆</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ الإعدادات ============ -->
+<style>
+.sheet{position:fixed;top:0;left:0;right:0;bottom:0;z-index:90;display:none;
+  align-items:flex-end;justify-content:center;background:rgba(0,0,0,.55)}
+.sheet[data-open="1"]{display:flex}
+.scard{width:100%;max-width:38rem;max-height:88vh;overflow:auto;padding:1rem;
+  border-radius:1.4rem 1.4rem 0 0;margin:0 .5rem}
+html[data-dev="car"] .scard, html[data-dev="tv"] .scard{max-width:48rem;margin-bottom:auto;margin-top:auto;
+  border-radius:1.4rem}
+html[data-dev="car"] .sheet, html[data-dev="tv"] .sheet{align-items:center}
+.sr{display:flex;align-items:center;justify-content:space-between;padding:.65rem 0;border-bottom:1px solid var(--stroke)}
+.sr>*+*{margin-right:.5rem}
+.sr:last-child{border-bottom:0}
+.sr b{font-size:.85rem;display:block}
+.sr small{display:block;color:var(--txt-dim);font-size:.68rem;margin-top:.15rem;font-weight:400;line-height:1.6}
+.sbtn{padding:.5rem .8rem;border-radius:.7rem;border:1px solid var(--stroke);background:var(--glass-2);
+  font-size:.78rem;font-weight:600;cursor:pointer;white-space:nowrap;min-height:var(--tap)}
+.sinput{width:100%;margin-top:.4rem;height:var(--tap);border-radius:.7rem;border:1px solid var(--stroke);
+  background:var(--glass-2);padding:0 .6rem;font-size:.72rem;outline:none}
+.prog{height:.4rem;border-radius:999px;background:var(--glass-2);overflow:hidden;margin:.5rem 0}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .25s}
+.scard h3{margin:.2rem 0 .8rem;font-size:1.05rem}
+.devgrid{display:flex;flex-wrap:wrap;margin-top:.3rem}
+.devgrid .sbtn{margin:.2rem}
+.devgrid .sbtn[aria-pressed="true"]{border-color:var(--accent);color:var(--txt);background:var(--glass-2);
+  box-shadow:0 0 0 .14rem var(--glow)}
+</style>
+
+<div class="sheet" id="sheet">
+  <div class="scard g">
+    <h3>الإعدادات والبيانات</h3>
+
+    <div class="sr"><div style="flex:1"><b>وضع الجهاز</b>
+      <small id="devInfo">تلقائي — يتعرّف على الهاتف والجهاز اللوحي وشاشة السيارة والتلفاز</small>
+      <div class="devgrid" id="devRow"></div></div></div>
+
+    <div class="sr"><div><b>العمل أوف لاين</b><small>نزّل قاعدة المحطات مرة واحدة لتُفتح بدون إنترنت</small></div>
+      <button class="sbtn nav" id="btnCacheAll">تنزيل الكل</button></div>
+    <div class="prog"><i id="cacheBar"></i></div>
+    <div class="sr"><div><b>حالة التخزين</b><small id="cacheInfo">—</small></div>
+      <button class="sbtn nav" id="btnClear">تفريغ</button></div>
+
+    <div class="sr"><div style="flex:1"><b>قائمتي الخاصة (JSON / M3U)</b>
+      <small>استورد روابطك — تُحفظ داخل التطبيق وتعمل أوف لاين</small>
+      <input class="sinput nav" id="srcUrl" placeholder="https://raw.githubusercontent.com/.../radio.json"></div></div>
+    <div class="sr">
+      <button class="sbtn nav" id="btnLoadUrl">تحميل من الرابط</button>
+      <button class="sbtn nav" id="btnPickFile">اختيار ملف</button>
+      <button class="sbtn nav" id="btnExport">تصدير المفضلة</button>
+      <input id="file" type="file" accept=".json,.m3u,.m3u8,.txt" hidden></div>
+
+    <div class="sr"><div><b>إعادة الاتصال التلقائي</b><small>يعيد المحاولة عند تقطّع البث</small></div>
+      <button class="sbtn nav" id="btnRetry">مفعّل</button></div>
+    <div class="sr"><div><b>عدد المحطات لكل دولة</b><small id="limInfo">150</small></div>
+      <button class="sbtn nav" id="btnLim">تغيير</button></div>
+    <div class="sr"><div><b>المصدر</b><small>دليل radio-browser العام + قائمتك الخاصة</small></div>
+      <button class="sbtn nav" id="btnClose">إغلاق</button></div>
+  </div>
+</div>
+
+<audio id="au" preload="none"></audio>
+
+<script>
+/* ================= A-Radio — المنطق ================= */
+var LS={fav:'ar_fav',rec:'ar_rec',theme:'ar_theme',custom:'ar_custom',srcUrl:'ar_srcurl',
+        lim:'ar_lim',retry:'ar_retry',vol:'ar_vol',dev:'ar_dev',cache:'ar_c_'};
+function get(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}}
+function set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var H=document.documentElement;
+function $(id){return document.getElementById(id)}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){
+  return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]})}
+
+var MIRRORS=['https://de1.api.radio-browser.info','https://nl1.api.radio-browser.info','https://at1.api.radio-browser.info'];
+
+var REGIONS={
+ arab:{name:'🕌 الدول العربية',c:[['IQ','العراق','🇮🇶'],['SA','السعودية','🇸🇦'],['EG','مصر','🇪🇬'],['AE','الإمارات','🇦🇪'],['KW','الكويت','🇰🇼'],['QA','قطر','🇶🇦'],['BH','البحرين','🇧🇭'],['OM','عُمان','🇴🇲'],['YE','اليمن','🇾🇪'],['JO','الأردن','🇯🇴'],['LB','لبنان','🇱🇧'],['SY','سوريا','🇸🇾'],['PS','فلسطين','🇵🇸'],['MA','المغرب','🇲🇦'],['DZ','الجزائر','🇩🇿'],['TN','تونس','🇹🇳'],['LY','ليبيا','🇱🇾'],['SD','السودان','🇸🇩'],['MR','موريتانيا','🇲🇷'],['SO','الصومال','🇸🇴'],['DJ','جيبوتي','🇩🇯'],['KM','جزر القمر','🇰🇲']]},
+ asia:{name:'🌏 آسيا',c:[['TR','تركيا','🇹🇷'],['IR','إيران','🇮🇷'],['PK','باكستان','🇵🇰'],['IN','الهند','🇮🇳'],['BD','بنغلاديش','🇧🇩'],['ID','إندونيسيا','🇮🇩'],['MY','ماليزيا','🇲🇾'],['SG','سنغافورة','🇸🇬'],['TH','تايلاند','🇹🇭'],['VN','فيتنام','🇻🇳'],['PH','الفلبين','🇵🇭'],['CN','الصين','🇨🇳'],['JP','اليابان','🇯🇵'],['KR','كوريا الجنوبية','🇰🇷'],['KZ','كازاخستان','🇰🇿'],['UZ','أوزبكستان','🇺🇿'],['AZ','أذربيجان','🇦🇿'],['AF','أفغانستان','🇦🇫'],['LK','سريلانكا','🇱🇰'],['NP','نيبال','🇳🇵']]},
+ africa:{name:'🌍 أفريقيا',c:[['NG','نيجيريا','🇳🇬'],['KE','كينيا','🇰🇪'],['ET','إثيوبيا','🇪🇹'],['GH','غانا','🇬🇭'],['ZA','جنوب أفريقيا','🇿🇦'],['TZ','تنزانيا','🇹🇿'],['UG','أوغندا','🇺🇬'],['SN','السنغال','🇸🇳'],['CI','ساحل العاج','🇨🇮'],['CM','الكاميرون','🇨🇲'],['ML','مالي','🇲🇱'],['NE','النيجر','🇳🇪'],['BF','بوركينا فاسو','🇧🇫'],['TD','تشاد','🇹🇩'],['ZW','زيمبابوي','🇿🇼'],['ZM','زامبيا','🇿🇲'],['MZ','موزمبيق','🇲🇿'],['AO','أنغولا','🇦🇴'],['CD','الكونغو الد.','🇨🇩'],['MG','مدغشقر','🇲🇬'],['RW','رواندا','🇷🇼'],['GN','غينيا','🇬🇳']]},
+ europe:{name:'🏰 أوروبا',c:[['GB','بريطانيا','🇬🇧'],['FR','فرنسا','🇫🇷'],['DE','ألمانيا','🇩🇪'],['IT','إيطاليا','🇮🇹'],['ES','إسبانيا','🇪🇸'],['NL','هولندا','🇳🇱'],['BE','بلجيكا','🇧🇪'],['SE','السويد','🇸🇪'],['NO','النرويج','🇳🇴'],['DK','الدنمارك','🇩🇰'],['FI','فنلندا','🇫🇮'],['PL','بولندا','🇵🇱'],['RU','روسيا','🇷🇺'],['UA','أوكرانيا','🇺🇦'],['RO','رومانيا','🇷🇴'],['GR','اليونان','🇬🇷'],['PT','البرتغال','🇵🇹'],['CH','سويسرا','🇨🇭'],['AT','النمسا','🇦🇹'],['CZ','التشيك','🇨🇿'],['HU','المجر','🇭🇺'],['IE','أيرلندا','🇮🇪'],['RS','صربيا','🇷🇸'],['BG','بلغاريا','🇧🇬']]}
+};
+var THEMES=[['night','#0d6efd'],['emerald','#0f9b6c'],['violet','#7b3ff2'],['gold','#c98a09'],
+            ['teal','#0a93a8'],['rose','#d6246e'],['snow','#e8f0f8'],['carbon','#2a2a2a']];
+var DEVS=[['auto','تلقائي'],['phone','📱 هاتف'],['tablet','📟 لوحي'],['car','🚗 شاشة سيارة'],['tv','📺 تلفاز']];
+
+var S={region:'arab',country:'IQ',q:'',page:1,per:24,list:[],view:[],cur:-1,hls:null,tries:0};
+
+/* ---------- وضع الجهاز ---------- */
+function detectDev(){
+  var ua=navigator.userAgent||'',w=window.innerWidth,h=window.innerHeight;
+  var coarse=window.matchMedia&&matchMedia('(pointer:coarse)').matches;
+  var noptr=window.matchMedia&&matchMedia('(pointer:none)').matches;
+  if(/\b(TV|SmartTV|GoogleTV|AndroidTV|BRAVIA|AFT[A-Z]|Tizen|Web0S|WebOS|HbbTV|NetCast)\b/i.test(ua)||noptr)return 'tv';
+  if(/\b(Automotive|Android Automotive|DiLink|CarPlay|AAOS)\b/i.test(ua))return 'car';
+  var min=Math.min(w,h),max=Math.max(w,h);
+  if(coarse&&max>=1024&&min<=760&&w>h)return 'car';      /* شاشة عريضة قصيرة باللمس */
+  if(max>=1800&&!coarse)return 'tv';
+  if(min>=600)return 'tablet';
+  return 'phone';
+}
+function applyDev(){
+  var m=get(LS.dev,'auto');
+  H.dataset.dev=(m==='auto')?detectDev():m;
+  var lbl={phone:'هاتف',tablet:'جهاز لوحي',car:'شاشة سيارة',tv:'تلفاز'}[H.dataset.dev];
+  var d=$('devInfo');if(d)d.textContent=(m==='auto'?'تلقائي → ':'يدوي → ')+lbl+' • '+window.innerWidth+'×'+window.innerHeight;
+  var r=$('devRow');if(r){var ch=r.children;for(var i=0;i<ch.length;i++)ch[i].setAttribute('aria-pressed',ch[i].dataset.d===m)}
+}
+$('devRow').innerHTML=DEVS.map(function(d){return '<button class="sbtn nav" data-d="'+d[0]+'">'+d[1]+'</button>'}).join('');
+$('devRow').onclick=function(e){var b=e.target.closest?e.target.closest('.sbtn'):null;if(!b)return;
+  set(LS.dev,b.dataset.d);applyDev();render('')};
+$('btnDev').onclick=function(){
+  var order=['auto','phone','tablet','car','tv'],i=order.indexOf(get(LS.dev,'auto'));
+  set(LS.dev,order[(i+1)%order.length]);applyDev();
+  alertBar('وضع الجهاز: '+(DEVS[(i+1)%order.length][1]));render('')};
+window.addEventListener('resize',function(){if(get(LS.dev,'auto')==='auto')applyDev()});
+applyDev();
+
+/* ---------- الثيمات ---------- */
+H.dataset.theme=get(LS.theme,'night');
+$('themeRow').innerHTML=THEMES.map(function(t){
+  return '<button class="sw nav" data-t="'+t[0]+'" style="background:'+t[1]+'" aria-pressed="'+(t[0]===H.dataset.theme)+'"></button>'}).join('');
+$('themeRow').onclick=function(e){var b=e.target.closest?e.target.closest('.sw'):null;if(!b)return;
+  H.dataset.theme=b.dataset.t;set(LS.theme,b.dataset.t);
+  var ch=$('themeRow').children;for(var i=0;i<ch.length;i++)ch[i].setAttribute('aria-pressed',ch[i]===b)};
+
+/* ---------- التبويبات والدول ---------- */
+var TABS=[['arab',REGIONS.arab.name],['asia',REGIONS.asia.name],['africa',REGIONS.africa.name],
+          ['europe',REGIONS.europe.name],['fav','⭐ المفضلة'],['rec','🕘 الأخيرة'],['mine','📁 قائمتي']];
+$('tabs').innerHTML=TABS.map(function(t){
+  return '<button class="tab nav" role="tab" data-k="'+t[0]+'" aria-selected="'+(t[0]===S.region)+'">'+t[1]+'</button>'}).join('');
+$('tabs').onclick=function(e){var b=e.target.closest?e.target.closest('.tab'):null;if(!b)return;
+  S.region=b.dataset.k;S.page=1;
+  var ch=$('tabs').children;for(var i=0;i<ch.length;i++)ch[i].setAttribute('aria-selected',ch[i]===b);
+  drawChips();load()};
+function drawChips(){
+  var R=REGIONS[S.region];
+  if(!R){$('chips').innerHTML='';return}
+  var has=false;for(var i=0;i<R.c.length;i++)if(R.c[i][0]===S.country)has=true;
+  if(!has)S.country=R.c[0][0];
+  $('chips').innerHTML=R.c.map(function(c){
+    return '<button class="chip nav" data-cc="'+c[0]+'" aria-pressed="'+(c[0]===S.country)+'">'+c[2]+' '+c[1]+'</button>'}).join('');
+}
+$('chips').onclick=function(e){var b=e.target.closest?e.target.closest('.chip'):null;if(!b)return;
+  S.country=b.dataset.cc;S.page=1;drawChips();load()};
+function flagOf(cc){for(var r in REGIONS){var a=REGIONS[r].c;for(var i=0;i<a.length;i++)if(a[i][0]===cc)return a[i][2]+' '+a[i][1]}return cc||''}
+
+/* ---------- جلب المحطات ---------- */
+function limit(){return get(LS.lim,150)}
+function normalize(s){
+  return{id:s.stationuuid||s.url_resolved||s.url,name:(s.name||'').trim()||'محطة',
+    url:s.url_resolved||s.url,logo:s.favicon||'',cc:s.countrycode||'',
+    tags:(s.tags||'').split(',').filter(function(x){return!!x}).slice(0,3),
+    codec:(s.codec||'').toUpperCase(),bitrate:s.bitrate||0,votes:s.votes||0,lang:s.language||''}
+}
+async function apiStations(cc){
+  var path='/json/stations/bycountrycodeexact/'+cc+'?hidebroken=true&order=votes&reverse=true&limit='+limit();
+  for(var i=0;i<MIRRORS.length;i++){
+    try{
+      var r=await fetch(MIRRORS[i]+path);
+      if(!r.ok)continue;
+      var j=await r.json();
+      if(j&&j.length)return j.map(normalize);
+    }catch(e){}
+  }
+  return null;
+}
+async function load(){
+  $('grid').innerHTML='';$('more').hidden=true;
+  if(S.region==='fav'){S.list=get(LS.fav,[]);return render(S.list.length?'':'لا توجد محطات في المفضلة بعد.')}
+  if(S.region==='rec'){S.list=get(LS.rec,[]);return render(S.list.length?'':'لا يوجد سجل تشغيل بعد.')}
+  if(S.region==='mine'){S.list=get(LS.custom,[]);return render(S.list.length?'':'لم تستورد قائمة خاصة. افتح ⚙️ ← استيراد JSON/M3U.')}
+
+  var key=LS.cache+S.country,cached=get(key,null);
+  if(cached&&cached.v){S.list=cached.v;render('')}
+  else{var st=$('status');st.hidden=false;st.textContent='جارٍ تحميل محطات '+flagOf(S.country)+' …'}
+
+  if(navigator.onLine){
+    var fresh=await apiStations(S.country);
+    if(fresh){S.list=fresh;set(key,{t:Date.now(),v:fresh});render('');cacheInfo()}
+    else if(!cached)render('تعذّر الوصول إلى الدليل. تحقّق من الإنترنت أو استخدم قائمتك الخاصة.');
+  }else if(!cached){
+    render('أنت أوف لاين ولا توجد نسخة محفوظة لهذه الدولة. نزّل قاعدة المحطات من ⚙️ عند توفّر الإنترنت.');
+  }
+}
+
+/* ---------- العرض ---------- */
+function render(msg){
+  var q=S.q.trim().toLowerCase();
+  S.view=S.list.filter(function(s){
+    if(!q)return true;
+    return (s.name+' '+(s.tags||[]).join(' ')+' '+(s.lang||'')).toLowerCase().indexOf(q)>-1});
+  var st=$('status');
+  if(msg||!S.view.length){st.hidden=false;st.textContent=msg||'لا نتائج مطابقة لبحثك.'}else st.hidden=true;
+  var favIds=get(LS.fav,[]).map(function(x){return x.id});
+  var shown=S.view.slice(0,S.page*S.per);
+  var curId=(S.cur>-1&&S.view[S.cur])?S.view[S.cur].id:null;
+  $('grid').innerHTML=shown.map(function(s,i){
+    var fav=favIds.indexOf(s.id)>-1;
+    return '<div class="card g nav" tabindex="0" data-i="'+i+'"'+(curId===s.id?' data-on="1"':'')+'>'
+      +'<button class="fav nav'+(fav?' on':'')+'" data-f="'+i+'">'+(fav?'★':'☆')+'</button>'
+      +'<div class="art">'+(s.logo?'<img src="'+esc(s.logo)+'" alt="" loading="lazy" onerror="this.style.display=\'none\'">':esc(s.name.slice(0,1)))+'</div>'
+      +'<div class="meta"><div class="nm">'+esc(s.name)+'</div>'
+      +'<div class="sub">'+esc(flagOf(s.cc))+((s.tags&&s.tags.length)?' • '+esc(s.tags.join(' • ')):'')+'</div>'
+      +'<div class="bd">'+(s.codec?'<s>'+esc(s.codec)+'</s>':'')+(s.bitrate?'<s>'+s.bitrate+'k</s>':'')
+      +(s.votes?'<s>👍 '+s.votes+'</s>':'')+(s.lang?'<s>'+esc(String(s.lang).split(',')[0])+'</s>':'')
+      +'</div></div></div>'}).join('');
+  var cards=$('grid').children;
+  for(var i=0;i<cards.length;i++)if(cards[i].dataset.on)cards[i].className+=' playing';
+  $('more').hidden=shown.length>=S.view.length;
+}
+$('grid').onclick=function(e){
+  var f=e.target.closest?e.target.closest('.fav'):null;
+  if(f){toggleFav(S.view[+f.dataset.f]);return}
+  var c=e.target.closest?e.target.closest('.card'):null;if(c)play(+c.dataset.i)};
+$('more').onclick=function(){S.page++;render('')};
+$('q').oninput=function(e){S.q=e.target.value;S.page=1;render('')};
+
+/* ---------- المفضلة والسجل ---------- */
+function toggleFav(s){
+  if(!s)return;var f=get(LS.fav,[]),i=-1;
+  for(var k=0;k<f.length;k++)if(f[k].id===s.id)i=k;
+  if(i>-1)f.splice(i,1);else f.unshift(s);
+  set(LS.fav,f.slice(0,500));render('');syncFav()}
+function pushRecent(s){
+  var r=get(LS.rec,[]).filter(function(x){return x.id!==s.id});r.unshift(s);set(LS.rec,r.slice(0,40))}
+function syncFav(){
+  var s=S.view[S.cur],on=false,f=get(LS.fav,[]);
+  if(s)for(var i=0;i<f.length;i++)if(f[i].id===s.id)on=true;
+  $('pFav').textContent=on?'★':'☆';$('pFav').style.color=on?'#ffd34d':''}
+$('pFav').onclick=function(){toggleFav(S.view[S.cur])};
+
+/* ---------- المشغّل ---------- */
+var au=$('au');
+au.volume=get(LS.vol,.9);$('pVol').value=Math.round(au.volume*100);
+function setStat(t,eq){
+  $('pStat').innerHTML=eq?'<span class="eq"><i></i><i></i><i></i><i></i></span> '+esc(t):esc(t)}
+function inject(src){return new Promise(function(ok,no){
+  var s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=no;document.head.appendChild(s)})}
+async function start(url){
+  try{au.pause()}catch(e){}
+  if(S.hls){try{S.hls.destroy()}catch(e){}S.hls=null}
+  var isHls=/\.m3u8(\?|$)/i.test(url);
+  if(isHls&&!au.canPlayType('application/vnd.apple.mpegurl')){
+    try{
+      if(!window.Hls)await inject('https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js');
+      S.hls=new window.Hls({lowLatencyMode:true});S.hls.loadSource(url);S.hls.attachMedia(au);
+    }catch(e){au.src=url}
+  }else au.src=url;
+  try{await au.play();$('pPlay').textContent='⏸';setStat('قيد البث',1)}
+  catch(e){setStat('اضغط ▶ للتشغيل')}
+}
+async function play(i){
+  var s=S.view[i];if(!s||!s.url)return;
+  S.cur=i;S.tries=0;
+  $('pTitle').textContent=s.name;setStat('جارٍ الاتصال… '+flagOf(s.cc));
+  $('pArt').innerHTML=s.logo?'<img src="'+esc(s.logo)+'" alt="" onerror="this.style.display=\'none\'">':esc(s.name.slice(0,1));
+  pushRecent(s);syncFav();render('');
+  await start(s.url);
+}
+$('pPlay').onclick=async function(){
+  if(S.cur<0){if(S.view.length)return play(0);return}
+  if(au.paused){try{await au.play();$('pPlay').textContent='⏸';setStat('قيد البث',1)}catch(e){setStat('تعذّر التشغيل')}}
+  else{au.pause();$('pPlay').textContent='▶';setStat('متوقف مؤقتًا')}};
+$('pNext').onclick=function(){if(S.view.length)play((S.cur+1)%S.view.length)};
+$('pPrev').onclick=function(){if(S.view.length)play((S.cur-1+S.view.length)%S.view.length)};
+$('pVol').oninput=function(e){au.volume=e.target.value/100;set(LS.vol,au.volume);au.muted=false;
+  $('pMute').textContent=au.volume?'🔊':'🔇'};
+$('pMute').onclick=function(){au.muted=!au.muted;$('pMute').textContent=au.muted?'🔇':'🔊'};
+function NB(){return window.ARadio}  /* جسر التطبيق الأصلي (أندرويد) */
+function notifyNative(on){
+  var n=NB();if(!n||!n.setPlaying)return;
+  var s=S.view[S.cur];
+  try{n.setPlaying(!!on,s?s.name:'A-Radio',s?flagOf(s.cc):'')}catch(e){}}
+au.onplaying=function(){$('pPlay').textContent='⏸';setStat('قيد البث',1);mediaSession();notifyNative(true)};
+au.onwaiting=function(){setStat('تحميل المخزن المؤقت…')};
+au.onpause=function(){$('pPlay').textContent='▶';notifyNative(false)};
+au.onerror=function(){
+  if(get(LS.retry,true)&&S.tries<3&&S.cur>-1){S.tries++;setStat('إعادة المحاولة ('+S.tries+'/3)…');
+    setTimeout(function(){start(S.view[S.cur].url)},1200*S.tries)}
+  else setStat(navigator.onLine?'البث غير متاح حاليًا — جرّب محطة أخرى':'لا يوجد اتصال بالإنترنت')};
+var sleepT=null;
+$('pSleep').onchange=function(e){
+  if(sleepT)clearTimeout(sleepT);var m=+e.target.value;if(!m)return;
+  sleepT=setTimeout(function(){au.pause();$('pPlay').textContent='▶';setStat('انتهى مؤقت النوم');e.target.value='0'},m*60000);
+  setStat('سيتوقف بعد '+m+' دقيقة')};
+function mediaSession(){
+  var s=S.view[S.cur];if(!s||!('mediaSession'in navigator))return;
+  try{
+    navigator.mediaSession.metadata=new MediaMetadata({title:s.name,artist:'A-Radio',album:flagOf(s.cc)});
+    navigator.mediaSession.setActionHandler('play',function(){$('pPlay').click()});
+    navigator.mediaSession.setActionHandler('pause',function(){$('pPlay').click()});
+    navigator.mediaSession.setActionHandler('nexttrack',function(){$('pNext').click()});
+    navigator.mediaSession.setActionHandler('previoustrack',function(){$('pPrev').click()});
+  }catch(e){}
+}
+
+/* ---------- تنقّل الريموت / لوحة المفاتيح (D-pad) ---------- */
+function focusables(){
+  var all=document.querySelectorAll('.nav'),out=[];
+  for(var i=0;i<all.length;i++){
+    var el=all[i],r=el.getBoundingClientRect();
+    if(r.width&&r.height&&el.offsetParent!==null){
+      if($('sheet').dataset.open==='1'&&!$('sheet').contains(el))continue;
+      out.push(el)}
+  }
+  return out;
+}
+function markFocus(el){
+  var f=document.querySelectorAll('.nav.foc');
+  for(var i=0;i<f.length;i++)f[i].className=f[i].className.replace(' foc','');
+  if(el){el.className+=' foc';try{el.focus({preventScroll:false})}catch(e){try{el.focus()}catch(_){}}
+    if(el.scrollIntoView)el.scrollIntoView({block:'nearest',inline:'nearest'})}
+}
+function moveFocus(dx,dy){
+  var list=focusables(),cur=document.activeElement;
+  if(!cur||cur.className.indexOf('nav')<0){markFocus(list[0]);return}
+  var cr=cur.getBoundingClientRect(),cx=cr.left+cr.width/2,cy=cr.top+cr.height/2,best=null,bestD=1e9;
+  for(var i=0;i<list.length;i++){
+    var el=list[i];if(el===cur)continue;
+    var r=el.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,ox=x-cx,oy=y-cy;
+    if(dx&&(ox*dx<=6))continue;
+    if(dy&&(oy*dy<=6))continue;
+    var d=dx?Math.abs(ox)+Math.abs(oy)*2.4:Math.abs(oy)+Math.abs(ox)*2.4;
+    if(d<bestD){bestD=d;best=el}
+  }
+  if(best)markFocus(best);
+}
+document.addEventListener('keydown',function(e){
+  var k=e.key,tag=(document.activeElement&&document.activeElement.tagName)||'';
+  if(k==='Escape'||k==='Backspace'||k==='BrowserBack'||k==='GoBack'){
+    if($('sheet').dataset.open==='1'){$('sheet').dataset.open='0';e.preventDefault()}return}
+  if(tag==='INPUT'&&k!=='ArrowUp'&&k!=='ArrowDown'&&k!=='Enter')return;
+  if(k==='MediaPlayPause'||k==='MediaPlay'||k==='MediaPause'){$('pPlay').click();e.preventDefault();return}
+  if(k==='MediaTrackNext'){$('pNext').click();e.preventDefault();return}
+  if(k==='MediaTrackPrevious'){$('pPrev').click();e.preventDefault();return}
+  if(k==='ArrowRight'){moveFocus(-1,0);e.preventDefault()}      /* RTL: يمين = السابق بصريًا */
+  else if(k==='ArrowLeft'){moveFocus(1,0);e.preventDefault()}
+  else if(k==='ArrowDown'){moveFocus(0,1);e.preventDefault()}
+  else if(k==='ArrowUp'){moveFocus(0,-1);e.preventDefault()}
+  else if(k==='Enter'||k===' '){var a=document.activeElement;
+    if(a&&a.className.indexOf('nav')>-1&&tag!=='INPUT'&&tag!=='SELECT'){a.click();e.preventDefault()}}
+});
+document.addEventListener('focusin',function(e){
+  if(e.target&&e.target.className&&String(e.target.className).indexOf('nav')>-1)markFocus(e.target)});
+
+/* ---------- الشبكة ---------- */
+function netUI(){var on=navigator.onLine,n=$('net');
+  n.textContent=on?'● أون لاين':'● أوف لاين';n.className='net '+(on?'on':'off')}
+window.addEventListener('online',function(){netUI();load()});
+window.addEventListener('offline',netUI);netUI();
+
+/* ---------- الإعدادات ---------- */
+var sheet=$('sheet');
+$('btnSettings').onclick=function(){sheet.dataset.open='1';cacheInfo();applyDev()};
+$('btnClose').onclick=function(){sheet.dataset.open='0'};
+sheet.onclick=function(e){if(e.target===sheet)sheet.dataset.open='0'};
+$('srcUrl').value=get(LS.srcUrl,'');
+$('btnRetry').textContent=get(LS.retry,true)?'مفعّل':'موقوف';
+$('btnRetry').onclick=function(e){var v=!get(LS.retry,true);set(LS.retry,v);e.target.textContent=v?'مفعّل':'موقوف'};
+$('limInfo').textContent=limit();
+$('btnLim').onclick=function(){
+  var v=null;try{v=window.prompt('عدد المحطات لكل دولة (50 - 400)',limit())}catch(e){}
+  if(v){set(LS.lim,Math.max(50,Math.min(400,+v||150)));$('limInfo').textContent=limit();load()}};
+function cacheInfo(){
+  var n=0,bytes=0;
+  for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);
+    if(k&&k.indexOf(LS.cache)===0){n++;bytes+=(localStorage.getItem(k)||'').length}}
+  $('cacheInfo').textContent=(n?n+' دولة محفوظة • '+(bytes/1024).toFixed(0)+' ك.ب':'لا شيء محفوظ')
+    +' • قائمتي: '+get(LS.custom,[]).length+' محطة'}
+$('btnClear').onclick=function(){
+  var del=[];for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&k.indexOf(LS.cache)===0)del.push(k)}
+  for(var j=0;j<del.length;j++)localStorage.removeItem(del[j]);
+  cacheInfo();load()};
+$('btnCacheAll').onclick=async function(){
+  if(!navigator.onLine)return alertBar('تحتاج اتصالًا بالإنترنت لتنزيل القاعدة.');
+  var all=[];for(var r in REGIONS)for(var i=0;i<REGIONS[r].c.length;i++)all.push(REGIONS[r].c[i][0]);
+  var done=0;$('btnCacheAll').textContent='جارٍ…';
+  for(var n=0;n<all.length;n++){
+    var v=await apiStations(all[n]);if(v)set(LS.cache+all[n],{t:Date.now(),v:v});
+    done++;$('cacheBar').style.width=(done/all.length*100)+'%';
+    $('cacheInfo').textContent='تنزيل '+done+' / '+all.length+' دولة…'}
+  $('btnCacheAll').textContent='تنزيل الكل';cacheInfo();load()};
+
+/* استيراد/تصدير */
+function parseList(txt){
+  txt=txt.trim();
+  if(txt.charAt(0)==='['||txt.charAt(0)==='{'){
+    try{
+      var j=JSON.parse(txt),arr=(j instanceof Array)?j:(j.stations||j.channels||j.radio||[]);
+      return arr.map(function(s,i){
+        return{id:s.id||s.url||('x'+i),name:s.name||s.title||('محطة '+(i+1)),
+          url:s.url||s.stream||s.link||'',logo:s.logo||s.favicon||s.image||'',cc:s.cc||s.country||'',
+          tags:[].concat(s.tags||s.genre||[]).slice(0,3),codec:(s.codec||'').toUpperCase(),
+          bitrate:s.bitrate||0,votes:0,lang:s.lang||''}}).filter(function(s){return!!s.url});
+    }catch(e){return[]}
+  }
+  var out=[],lines=txt.split(/\r?\n/),nm='',logo='',cc='';
+  for(var i=0;i<lines.length;i++){
+    var l=lines[i].trim();
+    if(l.indexOf('#EXTINF')===0){
+      nm=(l.split(',').slice(1).join(',')||'').trim()||'محطة';
+      var lg=l.match(/tvg-logo="([^"]+)"/);logo=lg?lg[1]:'';
+      var gr=l.match(/group-title="([^"]+)"/);cc=gr?gr[1]:'';
+    }else if(l&&l.charAt(0)!=='#'){
+      out.push({id:l,name:nm||l.slice(0,40),url:l,logo:logo,cc:cc,tags:[],codec:'',bitrate:0,votes:0,lang:''});
+      nm='';logo='';cc=''}
+  }
+  return out;
+}
+function saveCustom(arr){
+  if(!arr.length)return alertBar('لم يُعرف أي رابط في الملف.');
+  var old=get(LS.custom,[]),ids={},i;
+  for(i=0;i<old.length;i++)ids[old[i].id]=1;
+  var add=arr.filter(function(x){return!ids[x.id]});
+  set(LS.custom,old.concat(add).slice(0,3000));cacheInfo();
+  alertBar('تمت إضافة '+add.length+' محطة إلى «قائمتي».')}
+$('btnLoadUrl').onclick=async function(){
+  var u=$('srcUrl').value.trim();if(!u)return;set(LS.srcUrl,u);
+  try{var r=await fetch(u);saveCustom(parseList(await r.text()))}catch(e){alertBar('تعذّر تحميل الرابط.')}};
+$('btnPickFile').onclick=function(){$('file').click()};
+$('file').onchange=function(e){var f=e.target.files[0];if(!f)return;
+  var fr=new FileReader();fr.onload=function(){saveCustom(parseList(String(fr.result)))};fr.readAsText(f)};
+$('btnExport').onclick=async function(){
+  var data=JSON.stringify(get(LS.fav,[]),null,1),n=NB();
+  if(n&&n.saveFile){try{return alertBar(n.saveFile('A-Radio-favorites.json',data))}catch(e){}}
+  try{
+    var a=document.createElement('a');
+    a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));
+    a.download='A-Radio-favorites.json';a.click();alertBar('تم تصدير المفضلة.')
+  }catch(e){
+    try{await navigator.clipboard.writeText(data);alertBar('تم نسخ المفضلة إلى الحافظة.')}
+    catch(_){alertBar('تعذّر التصدير.')}}};
+
+/* تنبيه بسيط */
+function alertBar(t){
+  var b=$('toast');
+  if(!b){b=document.createElement('div');b.id='toast';
+    b.style.cssText='position:fixed;left:0;right:0;z-index:99;display:flex;justify-content:center;pointer-events:none;bottom:calc(var(--player-h) + 1rem)';
+    document.body.appendChild(b)}
+  b.innerHTML='<div class="g" style="padding:.6rem 1rem;font-size:.8rem;max-width:90%">'+esc(t)+'</div>';
+  clearTimeout(b._t);b._t=setTimeout(function(){b.innerHTML=''},2600)}
+
+/* ---------- الإقلاع ---------- */
+drawChips();load();cacheInfo();
+</script>
+</body>
+</html>
