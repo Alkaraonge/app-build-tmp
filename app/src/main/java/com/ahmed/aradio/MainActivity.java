@@ -99,6 +99,7 @@ public class MainActivity extends Activity {
                 Uri u = req.getUrl();
                 if (HOST.equals(u.getHost())) {
                     String p = u.getPath() == null ? "" : u.getPath();
+                    if (p.startsWith("/rec/")) return recResponse(p, req);
                     if (p.equals("/assets/index.html") || p.equals("/assets/") || p.equals("/")) {
                         WebResourceResponse w = webOverride();
                         if (w != null) return w;
@@ -254,6 +255,74 @@ public class MainActivity extends Activity {
             } catch (Exception e) { return ""; }
         }
 
+        /* ---------- التسجيل ---------- */
+        @JavascriptInterface
+        public String startRecord(final String url, final String title) {
+            if (recThread != null) return "يوجد تسجيل جارٍ";
+            if (url == null || !(url.startsWith("http://") || url.startsWith("https://"))) return "رابط غير صالح";
+            recStop = false;
+            recName = title == null ? "محطة" : title;
+            recThread = new Thread(new Runnable() { public void run() { recordStream(url, recName); } });
+            recThread.start();
+            try {
+                Intent i = new Intent(MainActivity.this, PlayerService.class);
+                i.setAction(PlayerService.ACTION_START);
+                i.putExtra("title", "جارٍ التسجيل: " + recName);
+                i.putExtra("sub", "A-Radio");
+                if (Build.VERSION.SDK_INT >= 26) startForegroundService(i); else startService(i);
+            } catch (Exception ignored) { }
+            return "بدأ التسجيل";
+        }
+
+        @JavascriptInterface
+        public void stopRecord() { recStop = true; }
+
+        @JavascriptInterface
+        public String recInfo() {
+            try {
+                org.json.JSONObject o = new org.json.JSONObject();
+                o.put("rec", recThread != null);
+                o.put("name", recName);
+                o.put("bytes", recBytes);
+                return o.toString();
+            } catch (Exception e) { return "{}"; }
+        }
+
+        @JavascriptInterface
+        public String listRecordings() {
+            org.json.JSONArray a = new org.json.JSONArray();
+            try {
+                File[] fs = recDir().listFiles();
+                if (fs != null) {
+                    java.util.Arrays.sort(fs, new java.util.Comparator<File>() {
+                        public int compare(File x, File y) { return Long.compare(y.lastModified(), x.lastModified()); }
+                    });
+                    for (File f : fs) {
+                        if (f.isDirectory() || f.length() < 8000) continue;
+                        org.json.JSONObject o = new org.json.JSONObject();
+                        String n = f.getName();
+                        int u = n.lastIndexOf('_');
+                        String disp = u > 0 ? n.substring(0, u).replace('_', ' ') : n;
+                        o.put("file", n);
+                        o.put("name", disp);
+                        o.put("size", f.length());
+                        o.put("time", f.lastModified());
+                        a.put(o);
+                    }
+                }
+            } catch (Exception ignored) { }
+            return a.toString();
+        }
+
+        @JavascriptInterface
+        public boolean deleteRecording(String name) {
+            try {
+                if (name == null || name.contains("/") || name.contains("..")) return false;
+                File f = new File(recDir(), name);
+                return f.exists() && f.delete();
+            } catch (Exception e) { return false; }
+        }
+
         @JavascriptInterface
         public String version() {
             try {
@@ -313,6 +382,129 @@ public class MainActivity extends Activity {
             runOnUiThread(new Runnable() { public void run() { openExternal(url); } });
         }
     }
+
+    /* ================= التسجيل للاستماع بدون إنترنت ================= */
+    private volatile Thread recThread;
+    private volatile boolean recStop = false;
+    private volatile String recName = "", recFileName = "";
+    private volatile long recBytes = 0;
+
+    private File recDir() { File d = new File(getFilesDir(), "rec"); d.mkdirs(); return d; }
+
+    private static String safeName(String s) {
+        if (s == null) s = "";
+        StringBuilder b = new StringBuilder();
+        for (int i = 0; i < s.length() && b.length() < 40; i++) {
+            char c = s.charAt(i);
+            if (Character.isLetterOrDigit(c) || c == ' ' || c == '-' || c == '_') b.append(c == ' ' ? '_' : c);
+        }
+        String r = b.toString().trim();
+        return r.isEmpty() ? "radio" : r;
+    }
+
+    private static String mimeOf(String f) {
+        String l = f.toLowerCase();
+        if (l.endsWith(".aac")) return "audio/aac";
+        if (l.endsWith(".ogg") || l.endsWith(".opus")) return "audio/ogg";
+        if (l.endsWith(".m4a")) return "audio/mp4";
+        if (l.endsWith(".wav")) return "audio/wav";
+        return "audio/mpeg";
+    }
+
+    /** يخدم ملفات التسجيل للصفحة مع دعم Range حتى يعمل التقديم والترجيع */
+    private WebResourceResponse recResponse(String path, WebResourceRequest req) {
+        try {
+            String n = Uri.decode(path.substring("/rec/".length()));
+            if (n.contains("/") || n.contains("..")) return null;
+            File f = new File(recDir(), n);
+            if (!f.exists() || !f.getCanonicalPath().startsWith(recDir().getCanonicalPath())) return null;
+            long len = f.length(), start = 0, end = len - 1;
+            String range = null;
+            if (req != null && req.getRequestHeaders() != null) {
+                range = req.getRequestHeaders().get("Range");
+                if (range == null) range = req.getRequestHeaders().get("range");
+            }
+            boolean partial = false;
+            if (range != null && range.startsWith("bytes=")) {
+                String[] parts = range.substring(6).split("-", 2);
+                try {
+                    if (!parts[0].isEmpty()) start = Long.parseLong(parts[0].trim());
+                    if (parts.length > 1 && !parts[1].trim().isEmpty()) end = Long.parseLong(parts[1].trim());
+                } catch (Exception ignored) { }
+                if (start < 0 || start >= len) { start = 0; }
+                if (end >= len) end = len - 1;
+                partial = true;
+            }
+            final long remain = end - start + 1;
+            FileInputStream fis = new FileInputStream(f);
+            fis.skip(start);
+            InputStream limited = new InputStream() {
+                long left = remain;
+                public int read() throws java.io.IOException {
+                    if (left <= 0) return -1;
+                    int b = fis.read(); if (b >= 0) left--; return b;
+                }
+                public int read(byte[] b, int off, int l) throws java.io.IOException {
+                    if (left <= 0) return -1;
+                    int n2 = fis.read(b, off, (int) Math.min(l, left));
+                    if (n2 > 0) left -= n2;
+                    return n2;
+                }
+                public void close() throws java.io.IOException { fis.close(); }
+            };
+            Map<String, String> h = new HashMap<String, String>();
+            h.put("Accept-Ranges", "bytes");
+            h.put("Content-Length", String.valueOf(remain));
+            h.put("Cache-Control", "no-store");
+            if (partial) h.put("Content-Range", "bytes " + start + "-" + end + "/" + len);
+            return new WebResourceResponse(mimeOf(n), null, partial ? 206 : 200,
+                    partial ? "Partial Content" : "OK", h, limited);
+        } catch (Exception e) { return null; }
+    }
+
+    private void recordStream(String url, String title) {
+        FileOutputStream out = null;
+        File f = null;
+        try {
+            HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
+            c.setInstanceFollowRedirects(true);
+            c.setConnectTimeout(15000);
+            c.setReadTimeout(30000);
+            c.setRequestProperty("User-Agent", "A-Radio/1.0");
+            if (c.getResponseCode() >= 400) { jsFn("recState('error')"); return; }
+            String ct = String.valueOf(c.getContentType()).toLowerCase();
+            String ext = ct.contains("aac") ? ".aac" : ct.contains("ogg") || ct.contains("opus") ? ".ogg"
+                    : ct.contains("mp4") ? ".m4a" : ".mp3";
+            recFileName = safeName(title) + "_" + System.currentTimeMillis() + ext;
+            f = new File(recDir(), recFileName);
+            out = new FileOutputStream(f);
+            InputStream in = c.getInputStream();
+            byte[] buf = new byte[32768];
+            int n;
+            long tick = 0;
+            recBytes = 0;
+            jsFn("recState('rec')");
+            while (!recStop && (n = in.read(buf)) > 0) {
+                out.write(buf, 0, n);
+                recBytes += n;
+                if (recBytes - tick > 400000) { tick = recBytes; jsFn("recTick(" + recBytes + ")"); }
+                if (recBytes > 400L * 1024 * 1024) break;     // سقف 400 ميغابايت
+            }
+            out.close(); out = null;
+            in.close();
+            jsFn("recState('done')");
+        } catch (Exception e) {
+            jsFn("recState('error')");
+        } finally {
+            try { if (out != null) out.close(); } catch (Exception ignored) { }
+            if (f != null && f.exists() && f.length() < 8000) f.delete();   // تسجيل فارغ
+            recThread = null;
+            recStop = false;
+            recBytes = 0;
+        }
+    }
+
+    private class RecBridge { }   // (مكان محجوز)
 
     /* ================= تحديث التطبيق (APK) ================= */
     private void downloadApk(String url) {

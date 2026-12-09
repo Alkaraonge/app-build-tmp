@@ -162,7 +162,8 @@ html[data-dev="car"] .tabs .tab, html[data-dev="tv"] .tabs .tab{
 
 <!-- ============ بطاقات المحطات ============ -->
 <style>
-.status{margin:.8rem 0;padding:.9rem 1rem;font-size:.85rem;color:var(--txt-dim);text-align:center;line-height:1.8}
+.status{margin:.8rem 0;padding:.9rem 1rem;font-size:.85rem;color:var(--txt-dim);text-align:center;
+  line-height:1.8;white-space:pre-line}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));margin:.6rem 0;
   grid-gap:.6rem;gap:.6rem;min-width:0;max-width:100%}
 html[data-dev="car"] .grid{grid-template-columns:repeat(auto-fill,minmax(18rem,1fr))}
@@ -190,6 +191,8 @@ html[data-dev="tv"] .grid{grid-template-columns:repeat(auto-fill,minmax(19rem,1f
   border:1px solid var(--stroke);background:var(--glass-2);display:grid;place-items:center;font-size:.8rem;cursor:pointer}
 html[dir="rtl"] .fav{right:auto;left:.45rem}
 .fav.on{color:#ffd34d;border-color:rgba(255,211,77,.45)}
+html[dir="rtl"] .card{padding-left:2.8rem}   /* مكان محجوز للنجمة حتى لا تغطّي الاسم */
+#recBtn.on{background:#e23b3b;color:#fff;border-color:#ff8d8d;width:auto;padding:0 .5rem;font-size:.7rem}
 .more{display:block;width:100%;margin:.4rem 0 1.4rem;padding:.85rem;border-radius:1rem;
   border:1px solid var(--stroke);background:var(--glass);font-weight:700;cursor:pointer;font-size:.9rem}
 .eq{display:inline-flex;align-items:flex-end;height:.8rem}
@@ -235,6 +238,7 @@ html[data-dev="tablet"]{--tap:2.9rem;--player-h:7.6rem}
         <div class="ptitle" id="pTitle">لم تُختر محطة</div>
         <div class="pstat" id="pStat">اختر محطة للبدء</div>
       </div>
+      <button class="ib nav" id="recBtn" title="تسجيل للاستماع بدون إنترنت">🎙</button>
       <button class="ib nav" id="pPrev" title="السابق">⏮</button>
       <button class="play nav" id="pPlay">▶</button>
       <button class="ib nav" id="pNext" title="التالي">⏭</button>
@@ -427,7 +431,8 @@ $('themeRow').onclick=function(e){var b=e.target.closest?e.target.closest('.sw')
 
 /* ---------- التبويبات والدول ---------- */
 var TABS=[['arab',REGIONS.arab.name],['asia',REGIONS.asia.name],['africa',REGIONS.africa.name],
-          ['europe',REGIONS.europe.name],['fav','⭐ المفضلة'],['rec','🕘 الأخيرة'],['mine','📁 قائمتي']];
+          ['europe',REGIONS.europe.name],['fav','⭐ المفضلة'],['rec','🕘 الأخيرة'],
+          ['offline','🎙 بدون إنترنت'],['mine','📁 قائمتي']];
 $('tabs').innerHTML=TABS.map(function(t){
   return '<button class="tab nav" role="tab" data-k="'+t[0]+'" aria-selected="'+(t[0]===S.region)+'">'+t[1]+'</button>'}).join('');
 $('tabs').onclick=function(e){var b=e.target.closest?e.target.closest('.tab'):null;if(!b)return;
@@ -471,6 +476,8 @@ async function load(){
   if(S.region==='fav'){S.list=get(LS.fav,[]);return render(S.list.length?'':'لا توجد محطات في المفضلة بعد.')}
   if(S.region==='rec'){S.list=get(LS.rec,[]);return render(S.list.length?'':'لا يوجد سجل تشغيل بعد.')}
   if(S.region==='mine'){S.list=get(LS.custom,[]);return render(S.list.length?'':'لم تستورد قائمة خاصة. افتح ⚙️ ← استيراد JSON/M3U.')}
+  if(S.region==='offline'){S.list=recList();
+    return render(S.list.length?'':'لا توجد تسجيلات بعد.\nشغّل أي محطة واضغط 🎙 في المشغّل لتسجيلها، ثم استمع لها هنا بدون إنترنت.')}
 
   var key=LS.cache+S.country,cached=get(key,null);
   if(cached&&cached.v){S.list=cached.v;render('')}
@@ -499,12 +506,14 @@ function render(msg){
   $('grid').innerHTML=shown.map(function(s,i){
     var fav=favIds.indexOf(s.id)>-1;
     return '<div class="card g nav" tabindex="0" data-i="'+i+'"'+(curId===s.id?' data-on="1"':'')+'>'
-      +'<button class="fav nav'+(fav?' on':'')+'" data-f="'+i+'">'+(fav?'★':'☆')+'</button>'
+      +(s.rec?'<button class="fav nav del" data-d="'+i+'" title="حذف">🗑</button>'
+             :'<button class="fav nav'+(fav?' on':'')+'" data-f="'+i+'">'+(fav?'★':'☆')+'</button>')
       +'<div class="art"><span class="ini">'+esc(s.name.slice(0,1))+'</span>'
       +(s.logo?'<img src="'+esc(s.logo)+'" alt="" loading="lazy" onerror="this.style.display=\'none\'">':'')+'</div>'
       +'<div class="meta"><div class="nm">'+esc(s.name)+'</div>'
       +'<div class="sub">'+esc(flagOf(s.cc))+((s.tags&&s.tags.length)?' • '+esc(s.tags.join(' • ')):'')+'</div>'
       +'<div class="bd">'+(s.codec?'<s>'+esc(s.codec)+'</s>':'')+(s.bitrate?'<s>'+s.bitrate+'k</s>':'')
+      +(s.size?'<s>'+mb(s.size)+'</s>':'')
       +(s.votes?'<s>👍 '+s.votes+'</s>':'')+(s.lang?'<s>'+esc(String(s.lang).split(',')[0])+'</s>':'')
       +'</div></div></div>'}).join('');
   var cards=$('grid').children;
@@ -513,7 +522,14 @@ function render(msg){
 }
 $('grid').onclick=function(e){
   var f=e.target.closest?e.target.closest('.fav'):null;
-  if(f){toggleFav(S.view[+f.dataset.f]);return}
+  if(f){
+    if(f.dataset.d!=null){   /* حذف تسجيل */
+      var r=S.view[+f.dataset.d],n=NB();
+      if(r&&n&&n.deleteRecording&&n.deleteRecording(r.file)){
+        if(S.cur>-1&&S.view[S.cur]&&S.view[S.cur].id===r.id){au.pause();S.cur=-1}
+        alertBar('حُذف التسجيل');load()}
+      return}
+    toggleFav(S.view[+f.dataset.f]);return}
   var c=e.target.closest?e.target.closest('.card'):null;if(c)play(+c.dataset.i)};
 $('more').onclick=function(){S.page++;render('')};
 $('q').oninput=function(e){S.q=e.target.value;S.page=1;render('')};
@@ -531,6 +547,7 @@ function syncFav(){
   if(s)for(var i=0;i<f.length;i++)if(f[i].id===s.id)on=true;
   $('pFav').textContent=on?'★':'☆';$('pFav').style.color=on?'#ffd34d':''}
 $('pFav').onclick=function(){toggleFav(S.view[S.cur])};
+$('recBtn').onclick=toggleRec;
 
 /* ---------- المشغّل ---------- */
 var au=$('au');
@@ -552,8 +569,48 @@ async function start(url){
   try{await au.play();$('pPlay').textContent='⏸';setStat('قيد البث',1)}
   catch(e){setStat('اضغط ▶ للتشغيل')}
 }
+/* ---------- التسجيلات (استماع بدون إنترنت) ---------- */
+function recList(){
+  var n=NB();if(!n||!n.listRecordings)return[];
+  try{
+    var a=JSON.parse(n.listRecordings());
+    return a.map(function(r){
+      var d=new Date(r.time);
+      return{id:'rec:'+r.file,file:r.file,rec:true,name:r.name,
+        url:'/rec/'+encodeURIComponent(r.file),logo:'',cc:'',
+        tags:[d.getFullYear()+'/'+(d.getMonth()+1)+'/'+d.getDate()+' '
+             +('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)],
+        codec:'مسجّل',bitrate:0,votes:0,lang:'',size:r.size}})
+  }catch(e){return[]}
+}
+function mb(b){return (b/1048576).toFixed(1)+' م.ب'}
+window.recTick=function(b){
+  var e=$('recBtn');if(e)e.textContent='■ '+mb(b)};
+window.recState=function(s){
+  var e=$('recBtn');if(!e)return;
+  if(s==='rec'){e.textContent='■ 0.0 م.ب';e.classList.add('on')}
+  else{e.textContent='🎙';e.classList.remove('on');
+    if(s==='done')alertBar('حُفظ التسجيل — افتح تبويب «بدون إنترنت»');
+    if(s==='error')alertBar('تعذّر التسجيل من هذه المحطة');
+    if(S.region==='offline')load()}};
+function toggleRec(){
+  var n=NB();
+  if(!n||!n.startRecord)return alertBar('التسجيل يعمل داخل التطبيق فقط');
+  var info={};try{info=JSON.parse(n.recInfo())}catch(e){}
+  if(info.rec){n.stopRecord();return}
+  var s=S.view[S.cur];
+  if(!s||s.rec)return alertBar('شغّل محطة مباشرة أولًا ثم اضغط 🎙');
+  if(!navigator.onLine)return alertBar('التسجيل يحتاج إنترنت');
+  alertBar(n.startRecord(s.url,s.name));
+}
+
 async function play(i){
   var s=S.view[i];if(!s||!s.url)return;
+  if(!navigator.onLine&&!s.rec){
+    setStat('لا يوجد اتصال — البث المباشر يحتاج إنترنت');
+    alertBar('بدون إنترنت: افتح تبويب 🎙 «بدون إنترنت» للاستماع لتسجيلاتك');
+    return;
+  }
   S.cur=i;S.tries=0;
   $('pTitle').textContent=s.name;setStat('جارٍ الاتصال… '+flagOf(s.cc));
   $('pArt').innerHTML='<span class="ini">'+esc(s.name.slice(0,1))+'</span>'
@@ -825,6 +882,7 @@ $('btnWebReset').onclick=function(){var n=NB();if(n&&n.webReset)n.webReset()};
 
 function updBoot(){
   var n=NB();
+  if(n&&n.recInfo){try{var ri=JSON.parse(n.recInfo());if(ri.rec)recState('rec')}catch(e){}}
   $('btnBeta').textContent=isBeta()?'نسخ التجربة: مفعّلة ✓':'استلام نسخ التجربة';
   if(n&&n.version)vinfo('النسخة الحالية '+n.version());else vinfo('التحديث يعمل داخل التطبيق فقط');
   if(n&&n.webOk)setTimeout(function(){try{n.webOk()}catch(e){}},4000);  /* الواجهة اشتغلت بسلام */
