@@ -1271,7 +1271,7 @@ async function checkUpd(manual){
   else if(manual)vEl('لديك أحدث نسخة ('+fullVer()+').');
  }catch(e){if(manual)vEl('تعذّر التحقق، تأكد من الإنترنت.')}
 }
-function showWebUpd(){const m=webRel||{};webMode=true;$u('updV').textContent='النسخة '+(m.label||'الجديدة');$u('updN').textContent=m.notes||'تحسينات وإصلاحات.';$u('updP').hidden=true;$u('updGo').disabled=false;$u('updGo').textContent='حدّث الآن';$u('upd').hidden=false}
+function showWebUpd(){const m=webRel||{};webMode=true;$u('updV').textContent='النسخة '+((m.n&&window.Android&&Android.version?Android.version()+'.'+m.n:m.label)||'الجديدة');$u('updN').textContent=m.notes||'تحسينات وإصلاحات.';$u('updP').hidden=true;$u('updGo').disabled=false;$u('updGo').textContent='حدّث الآن';$u('upd').hidden=false}
 function showUpd(){webMode=false;const r=updRel;$u('updV').textContent='النسخة '+r.ver;
  const notes=(r.notes||'').split(/\n\s*\n/)[0].replace(/Co-Authored-By.*$/gim,'').trim();$u('updN').textContent=notes||'تحسينات وإصلاحات.';$u('updN').hidden=!notes&&false;
  $u('updP').hidden=true;$u('updGo').disabled=false;$u('updGo').textContent='حدّث';$u('upd').hidden=false}
@@ -1288,12 +1288,12 @@ fetchCH(false);
 /* فحص التحديث: عند الفتح ثم كل 6 ساعات (بدل كل 15 دقيقة) حتى ما نضغط على السيرفر مع آلاف المستخدمين */
 let lastUpd=0;
 /* ===== تحديث الواجهة الفوري (بدون تثبيت) ===== */
-function fullVer(){let v='';try{v=String(Android.version())}catch(e){return 'web'}try{const i=JSON.parse(Android.webInfo());if(i.ota){const mm=JSON.parse(localStorage.getItem('web_meta_'+i.sha)||'null');if(mm&&mm.label)return mm.label}}catch(e){}return v}
+function fullVer(){let v='';try{v=String(Android.version())}catch(e){return 'web'}try{const i=JSON.parse(Android.webInfo());if(i.ota){const mm=JSON.parse(localStorage.getItem('web_meta_'+i.sha)||'null');if(mm&&mm.n)return v+'.'+mm.n;if(mm&&mm.label)return mm.label}}catch(e){}return v}
 let webMode=false,webRel=null;
 let webSt='';const WEBMSG={ready:'واجهة جديدة جاهزة ✓',same:'الواجهة محدّثة',badsig:'رُفض: توقيع غير صحيح',needapp:'تحتاج تحديث التطبيق أولاً',error:'تعذّر التنزيل',checking:'جارٍ التحقق…'};
 function toast(msg,act,fn){let t=document.getElementById('toast');if(t)t.remove();t=document.createElement('div');t.id='toast';t.setAttribute('role','status');t.innerHTML=`<span>${esc(msg)}</span>${act?`<button>${esc(act)}</button>`:''}`;(document.getElementById('rot')||document.body).appendChild(t);if(act)t.querySelector('button').onclick=()=>{t.remove();fn&&fn()};setTimeout(()=>t.remove(),act?12000:3500)}
 window.webState=s=>{webSt=s;if(s==='ready'){showWebUpd()}const el=document.getElementById('devweb');if(el)el.textContent=WEBMSG[s]||s};
-async function checkWeb(force){if(!(window.Android&&Android.webInfo))return;if(force)webState('checking');try{const info=JSON.parse(Android.webInfo());const m=await getJSON(isBeta()?'data/web-beta.json':'data/web.json',x=>x&&x.sha&&x.sig&&x.urls);try{localStorage.setItem('web_meta_'+m.sha,JSON.stringify({label:String(m.label||'').slice(0,20),notes:String(m.notes||'').slice(0,160)}))}catch(e){}webRel=m;if(m.sha===info.sha){webState('same');return}if(+m.min>info.vc){webState('needapp');return}Android.webUpdate(JSON.stringify(m))}catch(e){if(force)webState('error')}}
+async function checkWeb(force){if(!(window.Android&&Android.webInfo))return;if(force)webState('checking');try{const info=JSON.parse(Android.webInfo());const m=await getJSON(isBeta()?'data/web-beta.json':'data/web.json',x=>x&&x.sha&&x.sig&&x.urls);try{localStorage.setItem('web_meta_'+m.sha,JSON.stringify({label:String(m.label||'').slice(0,20),n:+m.n||0,notes:String(m.notes||'').slice(0,160)}))}catch(e){}webRel=m;if(m.sha===info.sha){webState('same');return}if(+m.min>info.vc){webState('needapp');return}Android.webUpdate(JSON.stringify(m))}catch(e){if(force)webState('error')}}
 setTimeout(()=>{try{window.Android&&Android.webOk&&Android.webOk()}catch(e){}},4000);
 /* ===== لوحة المطوّر المخفية: اضغط الشعار 5 مرات بسرعة ===== */
 let devT=[];document.addEventListener('click',e=>{if(!e.target.closest('.logo'))return;const n=Date.now();devT=devT.filter(x=>n-x<2500);devT.push(n);if(devT.length>=5){devT=[];devGate()}},true);
