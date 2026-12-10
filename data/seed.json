@@ -6678,7 +6678,12 @@
 "logo": "https://i.imgur.com/CYdWSDb.png",
 "country": "Chile",
 "ar": null,
-"cc": "CL"
+"cc": "CL",
+"alt": [
+"https://cdn15.live-tv.cloud/ua_infinitas_tv/mega-abr/playlist.m3u8",
+"http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD",
+"https://pantera1-100gb-cl-movistar.dps.live/mega/mega.smil/playlist.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -58229,7 +58234,10 @@
 "logo": "https://i.imgur.com/iuoXchN.png",
 "ar": null,
 "cid": "TVPaiEterno.br",
-"cc": "BR"
+"cc": "BR",
+"alt": [
+"http://186.219.52.187/pai_eterno/index.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -76900,7 +76908,10 @@
 "logo": "https://i.imgur.com/rCEu3fM.png",
 "ar": null,
 "cid": "AmericaParaguay.py",
-"cc": "PY"
+"cc": "PY",
+"alt": [
+"https://tv.mitvparaguay.com/hls?id=americatv&type=hls"
+]
 },
 {
 "cat": "AMERICAS",
