@@ -49,6 +49,15 @@ import java.util.Map;
  */
 public class MainActivity extends Activity {
 
+    /* بصمة شهادة المطوّر مقسّمة — تُقارن وقت التشغيل لكشف أي نسخة معدّلة */
+    private static final String K1 = "73468C1047F0C6A2";
+    private static final String K2 = "80F0FCF2CBE54C69";
+    private static final String K3 = "D33BB6C7FAC789BC";
+    private static final String K4 = "044B21C9BFA4F68F";
+    /** اسم المطوّر مخزّن مشفّرًا (XOR 0x5A) — يُفكّ وقت التشغيل */
+    private static final String OWNER_X =
+            "GzI3Pz56Gzg+LzYxOygzNw==";   // "Ahmed Abdulkarim" ^ 0x5A
+
     /** المفتاح العام لتوقيع تحديثات الواجهة (نفس مفتاح المطوّر) */
     static final String WEB_PUB = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEBDIl99IZYfc30MyTPAa2VHOmUuQHBQ2Yr3anpLwy1lkmpjfgAeA7faSznLyvM7EDbHuU8zK9TJwtzhlQQr/nKQ==";
     private static final String HOST = "appassets.androidplatform.net";
@@ -158,6 +167,48 @@ public class MainActivity extends Activity {
 
     private void click(final String id) { js("document.getElementById('" + id + "').click()"); }
 
+    /* تركيز الصوت: يوقف البث عند مكالمة أو تشغيل تطبيق صوتي آخر */
+    private Object focusReq;
+    private final android.media.AudioManager.OnAudioFocusChangeListener focusListener =
+            new android.media.AudioManager.OnAudioFocusChangeListener() {
+        public void onAudioFocusChange(int f) {
+            if (f == android.media.AudioManager.AUDIOFOCUS_LOSS
+                    || f == android.media.AudioManager.AUDIOFOCUS_LOSS_TRANSIENT) {
+                js("(function(){var a=document.getElementById('au');if(a&&!a.paused)a.pause()})()");
+            } else if (f == android.media.AudioManager.AUDIOFOCUS_LOSS_TRANSIENT_CAN_DUCK) {
+                js("(function(){var a=document.getElementById('au');if(a)a.volume=Math.min(a.volume,.25)})()");
+            }
+        }
+    };
+
+    private void audioFocus(boolean want) {
+        try {
+            android.media.AudioManager am =
+                    (android.media.AudioManager) getSystemService(AUDIO_SERVICE);
+            if (am == null) return;
+            if (Build.VERSION.SDK_INT >= 26) {
+                if (want) {
+                    android.media.AudioFocusRequest r = new android.media.AudioFocusRequest.Builder(
+                            android.media.AudioManager.AUDIOFOCUS_GAIN)
+                            .setAudioAttributes(new android.media.AudioAttributes.Builder()
+                                    .setUsage(android.media.AudioAttributes.USAGE_MEDIA)
+                                    .setContentType(android.media.AudioAttributes.CONTENT_TYPE_MUSIC).build())
+                            .setOnAudioFocusChangeListener(focusListener).build();
+                    focusReq = r;
+                    am.requestAudioFocus(r);
+                } else if (focusReq != null) {
+                    am.abandonAudioFocusRequest((android.media.AudioFocusRequest) focusReq);
+                    focusReq = null;
+                }
+            } else {
+                if (want) am.requestAudioFocus(focusListener,
+                        android.media.AudioManager.STREAM_MUSIC,
+                        android.media.AudioManager.AUDIOFOCUS_GAIN);
+                else am.abandonAudioFocus(focusListener);
+            }
+        } catch (Exception ignored) { }
+    }
+
     private void js(final String code) {
         runOnUiThread(new Runnable() {
             public void run() { try { web.evaluateJavascript(code, null); } catch (Exception ignored) { } }
@@ -193,6 +244,7 @@ public class MainActivity extends Activity {
             runOnUiThread(new Runnable() {
                 public void run() {
                     sessionState(playing, title, sub);
+                    audioFocus(playing);
                     Intent i = new Intent(MainActivity.this, PlayerService.class);
                     i.putExtra("title", title);
                     i.putExtra("sub", sub);
@@ -323,6 +375,75 @@ public class MainActivity extends Activity {
             } catch (Exception e) { return false; }
         }
 
+        /* ---------- المطوّر والفحص والأذونات ---------- */
+        @JavascriptInterface
+        public String appInfo() {
+            org.json.JSONObject o = new org.json.JSONObject();
+            try {
+                PackageInfo p = getPackageManager().getPackageInfo(getPackageName(), 0);
+                o.put("owner", owner());
+                o.put("version", p.versionName);
+                o.put("code", myVersionCode());
+                o.put("pkg", getPackageName());
+                o.put("official", isOfficial());
+                o.put("sig", signerSha());
+                o.put("android", Build.VERSION.RELEASE + " (API " + Build.VERSION.SDK_INT + ")");
+                o.put("device", Build.MANUFACTURER + " " + Build.MODEL);
+                o.put("dev", new Bridge().deviceHint());
+                o.put("notif", notifOk());
+                o.put("install", installOk());
+                o.put("space", getFilesDir().getUsableSpace() / 1048576);
+                File[] fs = recDir().listFiles();
+                o.put("recs", fs == null ? 0 : fs.length);
+            } catch (Exception ignored) { }
+            return o.toString();
+        }
+
+        @JavascriptInterface
+        public boolean notifOk() {
+            if (Build.VERSION.SDK_INT < 33) return true;
+            return checkSelfPermission("android.permission.POST_NOTIFICATIONS")
+                    == android.content.pm.PackageManager.PERMISSION_GRANTED;
+        }
+
+        @JavascriptInterface
+        public boolean installOk() {
+            if (Build.VERSION.SDK_INT < 26) return true;
+            try { return getPackageManager().canRequestPackageInstalls(); } catch (Exception e) { return false; }
+        }
+
+        @JavascriptInterface
+        public void askNotif() {
+            if (Build.VERSION.SDK_INT < 33) return;
+            try { requestPermissions(new String[]{ "android.permission.POST_NOTIFICATIONS" }, 7701); } catch (Exception ignored) { }
+        }
+
+        @JavascriptInterface
+        public void askInstall() {
+            if (Build.VERSION.SDK_INT < 26) return;
+            try {
+                startActivity(new Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
+                        Uri.parse("package:" + getPackageName())));
+            } catch (Exception ignored) { }
+        }
+
+        @JavascriptInterface
+        public void askBattery() {
+            try {
+                startActivity(new Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS));
+            } catch (Exception ignored) { }
+        }
+
+        @JavascriptInterface
+        public boolean copy(String text) {
+            try {
+                android.content.ClipboardManager cm =
+                        (android.content.ClipboardManager) getSystemService(CLIPBOARD_SERVICE);
+                cm.setPrimaryClip(android.content.ClipData.newPlainText("A-Radio", text));
+                return true;
+            } catch (Exception e) { return false; }
+        }
+
         @JavascriptInterface
         public String version() {
             try {
@@ -382,6 +503,38 @@ public class MainActivity extends Activity {
             runOnUiThread(new Runnable() { public void run() { openExternal(url); } });
         }
     }
+
+    /* ================= الأصالة واسم المطوّر ================= */
+    static String owner() {
+        try {
+            byte[] b = android.util.Base64.decode(OWNER_X, android.util.Base64.DEFAULT);
+            byte[] o = new byte[b.length];
+            for (int i = 0; i < b.length; i++) o[i] = (byte) (b[i] ^ 0x5A);
+            return new String(o, "UTF-8");
+        } catch (Exception e) { return "Ahmed Abdulkarim"; }
+    }
+
+    private String signerSha() {
+        try {
+            PackageInfo p;
+            byte[] cert;
+            if (Build.VERSION.SDK_INT >= 28) {
+                p = getPackageManager().getPackageInfo(getPackageName(),
+                        android.content.pm.PackageManager.GET_SIGNING_CERTIFICATES);
+                cert = p.signingInfo.getApkContentsSigners()[0].toByteArray();
+            } else {
+                p = getPackageManager().getPackageInfo(getPackageName(),
+                        android.content.pm.PackageManager.GET_SIGNATURES);
+                cert = p.signatures[0].toByteArray();
+            }
+            java.security.MessageDigest md = java.security.MessageDigest.getInstance("SHA-256");
+            StringBuilder sb = new StringBuilder();
+            for (byte x : md.digest(cert)) sb.append(String.format("%02X", x));
+            return sb.toString();
+        } catch (Exception e) { return ""; }
+    }
+
+    private boolean isOfficial() { return (K1 + K2 + K3 + K4).equals(signerSha()); }
 
     /* ================= التسجيل للاستماع بدون إنترنت ================= */
     private volatile Thread recThread;

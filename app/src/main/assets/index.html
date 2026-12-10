@@ -285,6 +285,17 @@ html[data-dev="car"] .sheet, html[data-dev="tv"] .sheet{align-items:center}
 .devgrid .sbtn{margin:.2rem}
 .devgrid .sbtn[aria-pressed="true"]{border-color:var(--accent);color:var(--txt);background:var(--glass-2);
   box-shadow:0 0 0 .14rem var(--glow)}
+.testout{display:none;margin-top:.5rem;font-size:.72rem;line-height:2;white-space:pre-wrap;
+  border:1px solid var(--stroke);border-radius:.7rem;padding:.5rem .6rem;background:var(--glass-2);
+  max-height:16rem;overflow:auto}
+.testout[data-show="1"]{display:block}
+.testout b{display:block;margin:.3rem 0 .1rem;font-size:.75rem}
+.ok{color:#39e67f}.warn{color:#ffcb45}.bad{color:#ff8d8d}
+.repbox{display:none;margin-top:.5rem}
+.repbox[data-show="1"]{display:block}
+.chips2{display:flex;flex-wrap:wrap;margin-bottom:.4rem}
+.chips2 .sbtn{margin:.15rem;font-size:.72rem;min-height:2rem;padding:.3rem .6rem}
+.chips2 .sbtn[aria-pressed="true"]{border-color:var(--accent);background:var(--glass-2);color:var(--txt)}
 </style>
 
 <div class="sheet" id="sheet">
@@ -327,6 +338,31 @@ html[data-dev="car"] .sheet, html[data-dev="tv"] .sheet{align-items:center}
         <button class="sbtn nav" id="btnWebReset">رجوع للمدمجة</button>
       </div></div></div>
 
+    <!-- ===== المطوّر والتقارير ===== -->
+    <div class="sr"><div style="flex:1"><b>المطوّر والتقارير</b>
+      <small id="devCard">—</small>
+      <div class="devgrid">
+        <button class="sbtn nav" id="btnSelfTest">فحص التطبيق</button>
+        <button class="sbtn nav" id="btnReport">إرسال تقرير</button>
+        <button class="sbtn nav" id="btnPerm">الأذونات</button>
+      </div>
+      <div id="testOut" class="testout"></div>
+      <div id="repBox" class="repbox">
+        <div class="chips2" id="repChips"></div>
+        <textarea id="repNote" class="sinput" style="height:4.6rem;padding:.4rem .6rem"
+          maxlength="300" placeholder="اكتب المشكلة باختصار (300 حرف)"></textarea>
+        <div class="devgrid">
+          <button class="sbtn nav" id="btnRepWa">إرسال واتساب</button>
+          <button class="sbtn nav" id="btnRepCopy">انسخ التقرير</button>
+        </div>
+      </div></div></div>
+
+    <!-- ===== النصوص القانونية ===== -->
+    <div class="sr"><div style="flex:1"><b>النصوص القانونية</b>
+      <small>إخلاء مسؤولية · شروط الاستخدام · الخصوصية · الحقوق والرخص</small>
+      <div class="devgrid" id="legalRow"></div>
+      <div id="legalOut" class="testout"></div></div></div>
+
     <div class="sr"><div><b>المصدر</b><small>دليل radio-browser العام + قائمتك الخاصة</small></div>
       <button class="sbtn nav" id="btnClose">إغلاق</button></div>
   </div>
@@ -334,9 +370,15 @@ html[data-dev="car"] .sheet, html[data-dev="tv"] .sheet{align-items:center}
 
 <!-- ============ إشعار التحديث ============ -->
 <style>
-.upd{position:fixed;left:.6rem;right:.6rem;bottom:calc(var(--player-h) + env(safe-area-inset-bottom) + .6rem);
-  z-index:80;padding:.7rem .8rem;display:none}
+.upd{position:fixed;top:calc(env(safe-area-inset-top) + .6rem);left:0;right:0;margin:0 auto;
+  width:calc(100% - 1.2rem);max-width:23.75rem;z-index:80;padding:.7rem .8rem;display:none}
 .upd[data-show="1"]{display:block}
+#updGo{position:relative;overflow:hidden;min-width:5.2rem}
+#updGo .fill{position:absolute;right:0;top:0;bottom:0;width:0;transition:width .3s ease;
+  background:linear-gradient(90deg,var(--accent2),var(--accent));opacity:.65}
+#updGo .lbl{position:relative;z-index:1}
+#updGo.done{border-color:#39e67f}
+#updGo.done .fill{width:100%;background:linear-gradient(90deg,#1f9e5a,#39e67f);opacity:.9}
 .updrow{display:flex;align-items:center}
 .updrow>*+*{margin-right:.6rem}
 .updi{width:2.4rem;height:2.4rem;flex:0 0 auto;border-radius:.8rem;display:grid;place-items:center;font-size:1.1rem;
@@ -353,10 +395,46 @@ html[data-dev="car"] .sheet, html[data-dev="tv"] .sheet{align-items:center}
   <div class="updrow">
     <div class="updi">⬇</div>
     <div class="updtx"><b id="updT">تحديث جديد متوفّر</b><small id="updN"></small></div>
-    <button class="sbtn nav" id="updGo">حدّث</button>
+    <button class="sbtn nav" id="updGo"><i class="fill"></i><span class="lbl">⬇ حدّث</span></button>
     <button class="ib nav" id="updX" title="لاحقًا">✕</button>
   </div>
   <div class="updp"><i id="updBar"></i></div>
+</div>
+
+<!-- ============ شاشة الأذونات (أول تشغيل) ============ -->
+<style>
+.perm{position:fixed;top:0;left:0;right:0;bottom:0;z-index:95;display:none;
+  align-items:center;justify-content:center;background:rgba(0,0,0,.72);padding:1rem}
+.perm[data-show="1"]{display:flex}
+.pcard{width:100%;max-width:30rem;max-height:88vh;overflow:auto;padding:1.1rem}
+.pcard h3{margin:.2rem 0 .3rem;font-size:1.1rem}
+.pcard p{color:var(--txt-dim);font-size:.78rem;line-height:1.9;margin:.2rem 0 .8rem}
+.pitem{display:flex;align-items:flex-start;padding:.5rem 0;border-bottom:1px solid var(--stroke)}
+.pitem>span:first-child{margin-left:.6rem;font-size:1.1rem}
+.pitem b{display:block;font-size:.84rem}
+.pitem small{display:block;color:var(--txt-dim);font-size:.7rem;margin-top:.1rem;line-height:1.6}
+.pbtns{display:flex;margin-top:.9rem}
+.pbtns>*+*{margin-right:.5rem}
+.pmain{flex:1;padding:.75rem;border-radius:.8rem;border:0;cursor:pointer;font-weight:800;font-size:.9rem;
+  background:linear-gradient(145deg,var(--accent),var(--accent2));color:#04121d}
+</style>
+<div class="perm" id="perm">
+  <div class="pcard g">
+    <h3>قبل ما نبدأ</h3>
+    <p>A-Radio يحتاج هذه الصلاحيات ليشتغل كامل. كلها اختيارية ويمكن منحها لاحقًا من ⚙️.</p>
+    <div class="pitem"><span>🔔</span><div><b>الإشعارات</b>
+      <small>لعرض المحطة الجارية والتحكّم بها من شريط الإشعارات وشاشة القفل</small></div></div>
+    <div class="pitem"><span>⬇</span><div><b>تثبيت التحديثات</b>
+      <small>ليتم تحديث التطبيق من داخله مباشرة بدون متجر</small></div></div>
+    <div class="pitem"><span>🔋</span><div><b>تجاهل توفير البطارية</b>
+      <small>كي لا يقطع النظام البث وأنت خارج التطبيق</small></div></div>
+    <div class="pitem" style="border-bottom:0"><span>🎙</span><div><b>التسجيل والتخزين</b>
+      <small>تُحفظ التسجيلات داخل مساحة التطبيق — بلا صلاحية إضافية</small></div></div>
+    <div class="pbtns">
+      <button class="pmain nav" id="permAll">السماح بالكل</button>
+      <button class="sbtn nav" id="permSkip">لاحقًا</button>
+    </div>
+  </div>
 </div>
 
 <audio id="au" preload="none"></audio>
@@ -842,18 +920,24 @@ async function checkUpd(manual){
   $('upd').dataset.show='1';
   vinfo('متوفّر تحديث '+(d.version||d.build)+' — نسختك '+name);
 }
+function updLbl(t){var e=$('updGo').querySelector('.lbl');if(e)e.textContent=t}
+function updFill(p){var e=$('updGo').querySelector('.fill');if(e)e.style.width=Math.max(0,Math.min(100,p))+'%'}
 window.updProgress=function(p){
   $('upd').dataset.busy='1';
   $('updBar').style.width=(p<0?60:p)+'%';
-  $('updGo').textContent=p<0?'…':p+'%'};
+  updFill(p<0?60:p);updLbl(p<0?'…':p+'%')};
 window.updState=function(s){
   var g=$('updGo');g.disabled=false;
-  if(s==='perm'){g.textContent='اسمح ثم أعد';$('updN').textContent='اسمح بتثبيت التطبيقات من هذا المصدر ثم اضغط حدّث'}
-  else if(s==='install'){g.textContent='تثبيت';$('updN').textContent='جارٍ فتح شاشة التثبيت…'}
-  else if(s==='error'){g.textContent='أعد المحاولة';$('updN').textContent='تعذّر التنزيل';$('upd').dataset.busy='0'}};
+  if(s==='perm'){updLbl('اسمح ثم أعد');updFill(0);
+    $('updN').textContent='اسمح بتثبيت التطبيقات من هذا المصدر ثم اضغط حدّث'}
+  else if(s==='install'){g.classList.add('done');updFill(100);updLbl('✓ تثبيت');
+    $('updN').textContent='جارٍ فتح شاشة التثبيت…'}
+  else if(s==='error'){g.classList.remove('done');updFill(0);updLbl('أعد المحاولة');
+    $('updN').textContent='تعذّر التنزيل';$('upd').dataset.busy='0'}};
 $('updGo').onclick=function(){
   var n=NB();if(!n||!n.update||!UPD)return;
-  this.disabled=true;this.textContent='…';$('upd').dataset.busy='1';
+  if(this.classList.contains('done'))return n.update(UPD.url);
+  this.disabled=true;updLbl('…');$('upd').dataset.busy='1';
   n.update(UPD.url)};
 $('updX').onclick=function(){$('upd').dataset.show='0'};
 $('btnUpd').onclick=function(){lastUpd=0;checkUpd(true)};
@@ -875,7 +959,9 @@ async function checkWeb(force){
     var info=JSON.parse(n.webInfo());
     var m=await getJSON(isBeta()?'web-beta.json':'web.json',function(x){return x&&x.sha&&x.sig&&x.urls});
     if(!m){if(force)winfo('لا توجد واجهة منشورة بعد');return}
-    if(m.sha===info.sha){winfo(WEBMSG.same+(info.ota?' (محدّثة فوريًا)':''));return}
+    if(m.sha===info.sha){set('ar_webn',m.n||0);devCard();
+      winfo(WEBMSG.same+(info.ota?' (محدّثة فوريًا)':'')+(m.n?' — بناء '+m.n:''));return}
+    set('ar_webn',m.n||0);
     if(+m.min>info.vc){winfo(WEBMSG.needapp);return}
     n.webUpdate(JSON.stringify(m));
   }catch(e){if(force)winfo(WEBMSG.error)}
@@ -894,8 +980,168 @@ function updBoot(){
   setInterval(function(){checkUpd(false);checkWeb(false)},6*60*60*1000);  /* كل 6 ساعات */
 }
 
+/* ================= المطوّر · الفحص · التقارير · القانوني ================= */
+function waNum(){return get('ar_wa','')}   /* رقم واتساب المطوّر — يُضبط مرة واحدة من زر الإرسال */
+var AI={};
+function appInfo(){
+  var n=NB();if(!n||!n.appInfo)return{};
+  try{return JSON.parse(n.appInfo())}catch(e){return{}}
+}
+function devCard(){
+  AI=appInfo();var e=$('devCard');if(!e)return;
+  if(!AI.version){e.textContent='تطوير: أحمد عبد الكريم — معاينة ويب (خارج التطبيق)';return}
+  var web='';try{var w=JSON.parse(NB().webInfo());if(w.ota)web='.'+(get('ar_webn',0)||'')}catch(x){}
+  e.innerHTML='تطوير: <b>'+esc(AI.owner||'أحمد عبد الكريم')+'</b> · النسخة '+esc(AI.version)+esc(web)
+    +' · <span class="'+(AI.official?'ok':'bad')+'">'+(AI.official?'نسخة رسمية موقّعة ✓':'نسخة غير رسمية ✗')+'</span>'
+    +'<br>'+esc(AI.device||'')+' · أندرويد '+esc(AI.android||'')+' · '+esc(AI.pkg||'');
+}
+function row(state,label,extra){
+  var c=state==='ok'?'ok':state==='warn'?'warn':'bad';
+  var m=state==='ok'?'✓':state==='warn'?'!':'✗';
+  return '<span class="'+c+'">'+m+'</span> '+esc(label)+(extra?' — '+esc(extra):'')+'\n';
+}
+async function timed(f){var t=Date.now();try{var r=await f();return[r,Date.now()-t]}catch(e){return[false,Date.now()-t]}}
+async function selfTest(){
+  var o=$('testOut');o.dataset.show='1';o.textContent='جارٍ الفحص…';
+  AI=appInfo();
+  var out='';
+  out+='<b>الاتصال</b>';
+  out+=row(navigator.onLine?'ok':'bad','الشبكة',navigator.onLine?'متصل':'غير متصل');
+  var r1=await timed(function(){return fetch(MIRRORS[0]+'/json/stats',{cache:'no-store'}).then(function(x){return x.ok})});
+  out+=row(r1[0]?'ok':'bad','دليل المحطات radio-browser',r1[1]+' مللي ثانية');
+  var r2=await timed(function(){return fetch(dataUrls('latest.json')[1]+'?t='+Date.now(),{cache:'no-store'}).then(function(x){return x.ok})});
+  out+=row(r2[0]?'ok':'warn','خادم التحديثات',r2[1]+' مللي ثانية');
+
+  out+='<b>البيانات</b>';
+  var cc=0,by=0;
+  for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);
+    if(k&&k.indexOf(LS.cache)===0){cc++;by+=(localStorage.getItem(k)||'').length}}
+  out+=row(cc?'ok':'warn','المحطات المحفوظة أوف لاين',cc+' دولة · '+(by/1024).toFixed(0)+' ك.ب');
+  out+=row('ok','المفضلة',get(LS.fav,[]).length+' محطة');
+  out+=row('ok','قائمتي الخاصة',get(LS.custom,[]).length+' محطة');
+  out+=row((AI.recs||0)>0?'ok':'warn','تسجيلات بدون إنترنت',(AI.recs||0)+' ملف');
+  var st=(function(){try{localStorage.setItem('_t','1');localStorage.removeItem('_t');return true}catch(e){return false}})();
+  out+=row(st?'ok':'bad','التخزين المحلي',st?'يعمل':'ممتلئ أو معطّل');
+
+  out+='<b>التشغيل</b>';
+  var au2=document.createElement('audio');
+  out+=row(au2.canPlayType('audio/mpeg')?'ok':'bad','تشغيل MP3');
+  out+=row(au2.canPlayType('audio/aac')||au2.canPlayType('audio/mp4')?'ok':'warn','تشغيل AAC');
+  out+=row(('mediaSession' in navigator)?'ok':'warn','أزرار شاشة القفل والمقود');
+
+  out+='<b>الجهاز والأذونات</b>';
+  out+=row('ok','نوع الجهاز',({phone:'هاتف',tablet:'لوحي',car:'شاشة سيارة',tv:'تلفاز'})[H.dataset.dev]
+    +' · '+window.innerWidth+'×'+window.innerHeight);
+  if(AI.version){
+    out+=row(AI.notif?'ok':'warn','إذن الإشعارات',AI.notif?'ممنوح':'غير ممنوح');
+    out+=row(AI.install?'ok':'warn','تثبيت التحديثات',AI.install?'مسموح':'غير مسموح');
+    out+=row((AI.space||0)>50?'ok':'warn','مساحة التخزين',(AI.space||0)+' م.ب متاحة');
+    out+=row(AI.official?'ok':'bad','سلامة النسخة',AI.official?'موقّعة بمفتاح المطوّر':'التوقيع لا يطابق');
+  }else out+=row('warn','الفحوص الأصلية','تعمل داخل التطبيق فقط');
+  o.innerHTML=out;
+}
+var REPC=['لا تعمل محطة','الصوت يتقطّع','مشكلة بالتصميم','التحديث','التسجيل','بطء','اقتراح'],repSel=[];
+function repInit(){
+  $('repChips').innerHTML=REPC.map(function(c,i){
+    return '<button class="sbtn nav" data-c="'+i+'" aria-pressed="false">'+c+'</button>'}).join('');
+  $('repChips').onclick=function(e){var b=e.target.closest?e.target.closest('.sbtn'):null;if(!b)return;
+    var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);
+    var c=REPC[+b.dataset.c];var i=repSel.indexOf(c);
+    if(on&&i<0)repSel.push(c);if(!on&&i>-1)repSel.splice(i,1)};
+}
+function repText(){
+  AI=appInfo();
+  var s=S.view[S.cur],note=($('repNote').value||'').replace(/[<>\[\]{}`|\\]|https?:\/\/\S+/g,' ').slice(0,300).trim();
+  return 'تقرير A-Radio\n'
+    +'النوع: '+(repSel.length?repSel.join('، '):'غير محدد')+'\n'
+    +(note?'الملاحظة: '+note+'\n':'')
+    +'النسخة: '+(AI.version||'ويب')+(AI.official?' (رسمية)':'')+'\n'
+    +'الجهاز: '+(AI.device||'-')+' · أندرويد '+(AI.android||'-')+' · '+H.dataset.dev+'\n'
+    +'الشاشة: '+window.innerWidth+'×'+window.innerHeight+'\n'
+    +'المحطة: '+(s?s.name+' ('+flagOf(s.cc)+')':'لا شيء')+'\n'
+    +'الشبكة: '+(navigator.onLine?'متصل':'غير متصل')+'\n'
+    +'التاريخ: '+new Date().toLocaleString('ar');
+}
+$('btnSelfTest').onclick=selfTest;
+$('btnReport').onclick=function(){var b=$('repBox');b.dataset.show=b.dataset.show==='1'?'0':'1'};
+$('btnRepWa').onclick=function(){
+  var w=waNum();
+  if(!w){
+    var v=null;try{v=window.prompt('رقم واتساب المطوّر بالصيغة الدولية بدون + (مثال 9647xxxxxxxxx)','964')}catch(e){}
+    w=(v||'').replace(/[^0-9]/g,'');
+    if(w.length<8)return alertBar('اضبط رقم المطوّر أولًا، أو استخدم «انسخ التقرير»');
+    set('ar_wa',w)}
+  var t=encodeURIComponent(repText()),n=NB(),u='https://wa.me/'+w+'?text='+t;
+  if(n&&n.open)n.open(u);else window.open(u,'_blank')};
+$('btnRepCopy').onclick=async function(){
+  var t=repText(),n=NB();
+  if(n&&n.copy&&n.copy(t))return alertBar('نُسخ التقرير');
+  try{await navigator.clipboard.writeText(t);alertBar('نُسخ التقرير')}
+  catch(e){$('repNote').value=t;$('repNote').select();alertBar('اضغط مطوّلًا على النص وانسخه')}};
+
+/* الأذونات */
+function permNeeded(){
+  var n=NB();if(!n||!n.appInfo)return false;
+  AI=appInfo();return !(AI.notif&&AI.install);
+}
+$('btnPerm').onclick=function(){$('perm').dataset.show='1'};
+$('permSkip').onclick=function(){$('perm').dataset.show='0';set('ar_permseen',1)};
+$('permAll').onclick=function(){
+  var n=NB();if(!n)return $('perm').dataset.show='0';
+  set('ar_permseen',1);
+  try{if(!n.notifOk())n.askNotif()}catch(e){}
+  setTimeout(function(){try{if(!n.installOk())n.askInstall()}catch(e){}},1200);
+  setTimeout(function(){try{n.askBattery()}catch(e){}},2600);
+  $('perm').dataset.show='0';alertBar('وافق على الطلبات الظاهرة')};
+
+/* النصوص القانونية */
+var LEGAL={
+ 'إخلاء مسؤولية':'A-Radio مشغّل روابط بث فقط. التطبيق لا يملك المحطات ولا يبثّها ولا يخزّنها على خوادمه، '
+  +'وإنما يفتح روابط بث متاحة للعموم عبر دليل radio-browser المفتوح أو روابط يضيفها المستخدم بنفسه. '
+  +'مسؤولية محتوى أي محطة تقع على جهة بثّها. إذا كنت صاحب حق وتريد إزالة محطة، راسل المطوّر وتُزال فورًا.',
+ 'شروط الاستخدام':'• التطبيق مجاني ويُستخدم كما هو دون ضمانات.\n'
+  +'• يُمنع إعادة نشر التطبيق معدّلًا أو منسوبًا لغير صاحبه.\n'
+  +'• التسجيل متاح للاستخدام الشخصي فقط؛ إعادة نشر المسجَّل مسؤولية المستخدم.\n'
+  +'• قد تتوقف محطات أو تتغيّر روابطها دون إشعار.',
+ 'الخصوصية':'• لا يجمع التطبيق أي بيانات شخصية ولا يطلب تسجيل دخول.\n'
+  +'• المفضلة والتسجيلات والإعدادات تبقى داخل جهازك فقط.\n'
+  +'• لا موقع جغرافي ولا جهات اتصال ولا إعلانات ولا تتبّع.\n'
+  +'• الاتصالات الخارجية محصورة بـ: دليل radio-browser، خوادم المحطات، وملفات التحديث على GitHub.\n'
+  +'• التقرير الذي ترسله يحتوي فقط على ما تراه في نصّه قبل الإرسال.',
+ 'الحقوق والرخص':'© 2026 أحمد عبد الكريم — جميع الحقوق محفوظة.\n'
+  +'النسخة الرسمية تُنزَّل فقط من صفحة الإصدارات الخاصة بالمطوّر.\n\n'
+  +'مصادر مستخدمة:\n'
+  +'• radio-browser.info — دليل محطات مفتوح (بيانات المجتمع).\n'
+  +'• hls.js — رخصة Apache 2.0، لتشغيل بث m3u8.\n'
+  +'• خط Cairo — رخصة الخطوط المفتوحة OFL.\n'
+  +'• أعلام الدول — رموز يونيكود قياسية.'
+};
+$('legalRow').innerHTML=Object.keys(LEGAL).map(function(k){
+  return '<button class="sbtn nav" data-l="'+esc(k)+'">'+esc(k)+'</button>'}).join('');
+$('legalRow').onclick=function(e){
+  var b=e.target.closest?e.target.closest('.sbtn'):null;if(!b)return;
+  var k=b.dataset.l,o=$('legalOut');
+  if(o.dataset.k===k&&o.dataset.show==='1'){o.dataset.show='0';return}
+  o.dataset.k=k;o.dataset.show='1';o.innerHTML='<b>'+esc(k)+'</b>'+esc(LEGAL[k]);
+};
+
+/* مفتاح نسخ التجربة المخفي: 7 ضغطات على الشعار */
+(function(){var c=0,t=0;
+  var lg=document.querySelector('.logo');if(!lg)return;
+  lg.onclick=function(){
+    var now=Date.now();if(now-t>1200)c=0;t=now;c++;
+    if(c>=7){c=0;var v=!isBeta();set('ar_beta',v);
+      $('btnBeta').textContent=v?'نسخ التجربة: مفعّلة ✓':'استلام نسخ التجربة';
+      alertBar(v?'وضع المطوّر: ستستلم نسخ التجربة':'أُلغي وضع المطوّر');
+      checkUpd(true);checkWeb(true)}
+    else if(c>=4)alertBar('اضغط '+(7-c)+' مرات لتفعيل وضع المطوّر')};
+})();
+
 /* ---------- الإقلاع ---------- */
-drawChips();load();cacheInfo();updBoot();
+drawChips();load();cacheInfo();updBoot();repInit();devCard();
+setTimeout(function(){
+  if(!get('ar_permseen',0)&&permNeeded())$('perm').dataset.show='1';
+},1800);
 </script>
 </body>
 </html>
