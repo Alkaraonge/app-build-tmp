@@ -17,6 +17,19 @@ BAD = re.compile(r'\b(xxx|adult|erotic|porn|sex|playboy|hustler|babes?)\b', re.I
 # قنوات مدفوعة/مشفّرة: ما نضيفها (مكانها VIP عبر مزوّد مرخّص)
 PAID = re.compile(r'bein|d ?sports|directv|espn|sky ?(sport|cinema|max)|dazn|\bosn\b|tnt ?sports?|fox ?sports|movistar|eurosport|\bhbo\b|cinemax|showtime|starz|canal ?\+|setanta|supersport|\bssc\b|ad sports premium|star ?sports|sony ?(ten|six)|tod tv|shahid vip|mbc ?\+', re.I)
 IPHOST = re.compile(r'^https?://\d{1,3}(\.\d{1,3}){3}')
+# وضع الرياضة فقط: SPONLY=1 (وARABONLY=1 للعربية بس)
+SPRX = re.compile(r'(?:^|[^a-z])(sports?|spor|deportes?|futbol|football|soccer|calcio|tennis|golf|nba|nfl|mlb|nhl|ufc|wwe'
+                  r'|motogp|racing|cricket|rugby|boxing|arena|stadium|koora|kora|olympic|athletic|riyadiya|arryadia|al ?kass)'
+                  r'|رياض|كورة|كوره|ملاعب|الدوري|مباريات|الكأس', re.I)
+NOTSP = re.compile(r'radio|إذاعة|راديو|(?:^|[^a-z])fm(?:$|[^a-z])', re.I)
+SPONLY = os.environ.get('SPONLY') == '1'
+ARABONLY = os.environ.get('ARABONLY') == '1'
+
+
+def is_sport(name, cats):
+    if NOTSP.search(name):
+        return False
+    return 'sports' in (cats or '') or bool(SPRX.search(name))
 CAP = {'TR': 120, 'IR': 80, 'US': 110, 'IN': 60, 'UK': 60, 'GB': 60, 'FR': 50, 'DE': 50, 'ES': 50, 'IT': 50, 'RU': 40, 'PK': 40, 'BR': 40, 'MX': 40}
 
 def git(repo, sub, d):
@@ -71,6 +84,9 @@ def main():
             if c.get('is_nsfw') == 'TRUE' or c.get('closed') or BAD.search(clean) or PAID.search(clean) or IPHOST.match(u): continue
             k = cid or key(clean)
             if k in have_c or key(clean) in have_c: continue
+            cc0 = (c.get('country') or (f.split('/')[-1][:2])).upper()
+            if SPONLY and not is_sport(clean, c.get('categories', '')): continue
+            if ARABONLY and cc0 not in ARAB: continue
             q = int((re.search(r'\((\d+)p\)', name) or [0, 0])[1])
             cand.setdefault(k, {'n': clean, 'cid': cid, 'cc': (c.get('country') or (f.split('/')[-1][:2])).upper(),
                                 'cats': c.get('categories', ''), 'streams': []})['streams'].append((q, u, h))
@@ -79,11 +95,12 @@ def main():
     def score(k):
         c = cand[k]; cc = c['cc']
         s = 0 if cc in ARAB else 1 + (POP.index(cc) if cc in POP else 60)
+        if SPONLY: return s  # بوضع الرياضة ما نحتاج أفضلية إضافية
         if re.search(r'kids|animation|sports|news|movies|series|music|documentary', c['cats']): s -= 0.5
         return s
     order0 = sorted(cand, key=score); per = {}; order = []
     for k in order0:
-        cc = cand[k]['cc']; lim = 9999 if cc in ARAB and cc not in ('TR', 'IR') else int(CAP.get(cc, 35) * float(os.environ.get('CAPX', '1')))
+        cc = cand[k]['cc']; lim = 9999 if SPONLY or (cc in ARAB and cc not in ('TR', 'IR')) else int(CAP.get(cc, 35) * float(os.environ.get('CAPX', '1')))
         if per.get(cc, 0) >= int(lim * 1.6): continue
         per[cc] = per.get(cc, 0) + 1; order.append(k)
     order = order[:int(WANT * 2.6)]
@@ -101,7 +118,7 @@ def main():
             if len(added) >= WANT: break
             if not good: continue
             c = cand[k]; cats = c['cats']; cc = c['cc']
-            lim = 9999 if cc in ARAB and cc not in ('TR', 'IR') else int(CAP.get(cc, 35) * float(os.environ.get('CAPX', '1')))
+            lim = 9999 if SPONLY or (cc in ARAB and cc not in ('TR', 'IR')) else int(CAP.get(cc, 35) * float(os.environ.get('CAPX', '1')))
             if taken.get(cc, 0) >= lim: continue
             taken[cc] = taken.get(cc, 0) + 1
             if cc in ARAB: cat = ARAB[cc]
