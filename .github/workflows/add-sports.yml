@@ -4,6 +4,9 @@ on:
     inputs:
       count: { description: 'كم قناة رياضية', default: '3000' }
       arabonly: { description: 'العربية فقط (1) أو الكل (0)', default: '0' }
+  push:
+    branches: [tv-live-vip]
+    paths: ['.github/workflows/add-sports.yml']
 permissions:
   contents: write
 concurrency: update-tv-channels
