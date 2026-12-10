@@ -443,9 +443,7 @@ input,textarea{-webkit-user-select:text;user-select:text}
 .hcard .live i{width:8px;height:8px;border-radius:50%;background:#e2506d;animation:aPulse 1.4s ease-in-out infinite}
 @keyframes aPulse{50%{opacity:.35}}
 .hgo{min-height:44px;padding:0 18px;border-radius:999px;font-weight:700;color:#fff;background:linear-gradient(135deg,#e7a0b8,#b59be8);box-shadow:0 6px 14px rgba(140,80,150,.25)}
-.htiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-@container (max-width:360px){.htiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (min-width:700px){.htiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.htiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:12px}
 .htile{display:grid;justify-items:center;gap:6px;padding:14px 4px 12px;border-radius:26px;border:1px solid var(--line);background:var(--card);color:var(--ink);transition:transform .15s}
 .htile:active{transform:scale(.95)}
 .htile b{font-size:15px}.htile small{color:var(--mute);font-size:12px;line-height:1.2}
@@ -619,7 +617,6 @@ input,textarea{-webkit-user-select:text;user-select:text}
 }
 @media (min-width:1000px){.wrap.live{grid-template-columns:minmax(0,1.7fr) minmax(320px,1fr)}}
 @media (orientation:landscape) and (min-width:700px){#rot:not([data-tab=live]) .nav{left:50%;right:auto;transform:translateX(-50%);width:min(560px,calc(100% - 24px));min-width:0}}
-@media (min-width:820px){.htiles{grid-template-columns:repeat(8,minmax(0,1fr))}}
 @media (prefers-reduced-motion:reduce){.alogo,.alogo img,.hcard .live i{animation:none}}
 </style>
 <script src="hls.min.js"></script>
@@ -671,10 +668,17 @@ const favDef=CH.filter(c=>['Al Iraqia','Al Iraqia News','Al Sumaria','Al Sharqiy
 
 const S={skin:'alive',alv:1,mode:'auto',tab:'home',g:'fav',cur:favDef[0]||0,fav:new Set(favDef),audio:0,mx:'2x2',rc:'Iraq',rcur:-1,v:2};
 try{const o=JSON.parse(localStorage.getItem('tvlv_ui')||'{}');if(o.v===2){Object.assign(S,o);S.fav=new Set(o.fav||[])}else if(o.skin){S.skin=o.skin;S.rot=o.rot}if(!o.alv){S.alv=1;S.skin='alive'}S.tab=S.tab==='vip'?'vip':'home';}catch(e){}
+/* ===== الرياضة: عزل العربية عن العالمية ===== */
+const ARBCC=new Set(['IQ','SA','AE','KW','QA','BH','OM','JO','LB','SY','PS','EG','YE','SD','LY','TN','DZ','MA','MR','SO','DJ','KM']);
+const SPRX=/(?:^|[^a-z])(sports?|spor|deportes?|futbol|football|soccer|calcio|tennis|golf|nba|nfl|mlb|nhl|ufc|wwe|motogp|racing|cricket|rugby|boxing|arena|stadium|koora|kora|olympic|athletic|riyadiya|arryadia|alkass|al ?kass)|رياض|كورة|كوره|ملاعب|الدوري|مباريات|الكأس|كأس/i;
+const NOTSP=/radio|إذاعة|راديو|(?:^|[^a-z])fm(?:$|[^a-z])/i;
+const isSp=c=>{if(c.g==='user')return false;const n=(c.en||'')+' '+(c.n||'');return NOTSP.test(n)?false:(c.g==='SPORTS'||SPRX.test(n))};
+const isSpAr=c=>isSp(c)&&ARBCC.has(c.cc);
+const isSpIn=c=>isSp(c)&&!ARBCC.has(c.cc);
 const CCCATS=['SAUDI','UAE','KUWAIT','QATAR','BAHRAIN','OMAN','JORDAN','LEBANON','SYRIA','PALESTINE','EGYPT','MAGHREB','YEMEN','SUDAN','TURKEY','IRAN','EUROPE','AMERICAS','ASIA','AFRICA'];
 const CCCATS2=[...CCCATS,'IRAQ','KURDISTAN'];
-const chipKeys=['fav','countries','nets','mbc','series',...Object.keys(CATS).filter(k=>k!=='user'&&!CCCATS2.includes(k)),'user'];
-if(S.g==='IRAQ'||S.g==='KURDISTAN')S.g='cc:IQ';if(CCCATS.includes(S.g))S.g='countries';if(!chipKeys.includes(S.g)&&!/^(cc:[A-Z]{2}|nw:[a-z0-9]+)$/.test(S.g))S.g='fav';if(S.tab==='multi'){S.tab='live';S.multi=true}if(!['home','live','more','vip'].includes(S.tab))S.tab='home';
+const chipKeys=['fav','countries','nets','mbc','series','spar','spin',...Object.keys(CATS).filter(k=>k!=='user'&&k!=='SPORTS'&&!CCCATS2.includes(k)),'user'];
+if(S.g==='IRAQ'||S.g==='KURDISTAN')S.g='cc:IQ';if(S.g==='SPORTS')S.g='spar';if(CCCATS.includes(S.g))S.g='countries';if(!chipKeys.includes(S.g)&&!/^(cc:[A-Z]{2}|nw:[a-z0-9]+)$/.test(S.g))S.g='fav';if(S.tab==='multi'){S.tab='live';S.multi=true}if(!['home','live','more','vip'].includes(S.tab))S.tab='home';
 const save=()=>{try{localStorage.setItem('tvlv_ui',JSON.stringify({...S,fav:[...S.fav]}))}catch(e){}};
 const app=document.getElementById('app'),rot=document.getElementById('rot'),navbox=document.getElementById('navbox');
 /* الدول: علم + اسم عربي + قنواتها */
@@ -745,7 +749,7 @@ const nets=()=>{const m={};for(const c of CH)if(c.g!=='user'){const k=netOf(c);i
 const netLogo=a=>(a.find(c=>c.logo&&c.st!=='down')||a.find(c=>c.logo)||a[0]);
 const isMBC=c=>/\bmbc\b|ام بي سي|إم بي سي/i.test((c.en||'')+' '+c.n);
 const isSer=c=>!/news|أخبار|إخبار/i.test(c.n)&&/\bdrama\b|\bseries\b|دراما|مسلسل|حكايات|hekayat|\balwan\b|ألوان|\bnovelas?\b|\bdizi\b|^mbc ?(1|4|5|masr( 2)?|iraq)\b|rotana (khalijia|khaleejia)|^dubai (tv|one)|^sama dubai|^abu dhabi tv|^al hayah|^cbc\b|^lbc|^mtv leb|^al jadeed|^roya( tv)?\b|^sharjah tv/i.test(c.en||c.n);
-const byG=g=>g==='series'?CH.filter(c=>c.g!=='user'&&isSer(c)).sort((a,b)=>(a.st==='down')-(b.st==='down')||(/drama|دراما/i.test(b.n)-/drama|دراما/i.test(a.n))):g==='fav'?CH.filter(c=>S.fav.has(c.id)):g==='countries'||g==='nets'?[]:g.startsWith('nw:')?CH.filter(c=>c.g!=='user'&&netOf(c)===g.slice(3)).sort((a,b)=>(a.st==='down')-(b.st==='down')||natCmp.compare(a.en||a.n,b.en||b.n)):g==='mbc'?CH.filter(c=>c.g!=='user'&&isMBC(c)).sort((a,b)=>(a.st==='down')-(b.st==='down')||natCmp.compare(a.en||a.n,b.en||b.n)):(g.startsWith('cc:')?CH.filter(c=>c.cc===g.slice(3)&&c.g!=='user'):CH.filter(c=>c.g===g)).sort((a,b)=>(a.st==='down')-(b.st==='down'));
+const byG=g=>g==='spar'?CH.filter(isSpAr).sort((a,b)=>(a.st==='down')-(b.st==='down')||natCmp.compare(a.en||a.n,b.en||b.n)):g==='spin'?CH.filter(isSpIn).sort((a,b)=>(a.st==='down')-(b.st==='down')||natCmp.compare(a.en||a.n,b.en||b.n)):g==='series'?CH.filter(c=>c.g!=='user'&&isSer(c)).sort((a,b)=>(a.st==='down')-(b.st==='down')||(/drama|دراما/i.test(b.n)-/drama|دراما/i.test(a.n))):g==='fav'?CH.filter(c=>S.fav.has(c.id)):g==='countries'||g==='nets'?[]:g.startsWith('nw:')?CH.filter(c=>c.g!=='user'&&netOf(c)===g.slice(3)).sort((a,b)=>(a.st==='down')-(b.st==='down')||natCmp.compare(a.en||a.n,b.en||b.n)):g==='mbc'?CH.filter(c=>c.g!=='user'&&isMBC(c)).sort((a,b)=>(a.st==='down')-(b.st==='down')||natCmp.compare(a.en||a.n,b.en||b.n)):(g.startsWith('cc:')?CH.filter(c=>c.cc===g.slice(3)&&c.g!=='user'):CH.filter(c=>c.g===g)).sort((a,b)=>(a.st==='down')-(b.st==='down'));
 const cur=()=>(S.multi&&S.tab==='live'?CH.find(c=>c.id===(S.mxc||[])[S.audio||0]):null)||CH.find(c=>c.id===S.cur)||CH[0];
 const setCur=id=>{if(S.multi&&S.tab==='live'){const a=mxIds();a[S.audio||0]=id;S.mxc=a}else S.cur=id};
 const ini=n=>{const w=String(n).replace(/\b(HD|FHD|4K|TV|SD|Channel|Live)\b/gi,'').replace(/^(Al[ -]|ال)/i,'').trim().split(/\s+/).filter(Boolean);if(!w.length)return 'TV';const ar=/[\u0600-\u06FF]/.test(w[0]);return esc(ar?w[0].slice(0,2):(w.length>1?w[0][0]+w[1][0]:w[0].slice(0,2)).toUpperCase())};
@@ -755,8 +759,8 @@ const logo=c=>`<span class="lg" style="background:${grad(c.en||c.n)}"><i class="
 const sig=()=>`<span class="sig"><i style="height:5px"></i><i style="height:9px"></i><i style="height:13px"></i><i style="height:16px"></i></span>`;
 const row=c=>`<div class="ch${c.id===S.cur?' on':''}" data-ch="${c.id}" role="button" tabindex="0">${logo(c)}<span class="n"><b>${esc(c.n)}</b><small>${esc(c.d)} — ${c.st==='down'?'<span style="color:#e8a35a">قد لا تعمل حالياً</span>':'مباشر'}</small></span><span class="bd">${sig()}<span class="q">${esc(c.q)}</span><button class="fav${S.fav.has(c.id)?' on':''}" data-fav="${c.id}" aria-label="مفضلة">${ic('star',20)}</button></span></div>`;
 const list=g=>{if(g==='nets')return `<div class="ccg nets">${nets().map(([k,a])=>{const c=netLogo(a);return `<button data-go="g:nw:${k}"><span class="fl nl">${logo(c)}</span><b>${esc(NETN[k])}</b><small>${a.length} قناة</small></button>`}).join('')}</div>`;if(g==='countries')return `<div class="ccg">${countries().map(([cc,n])=>`<button data-go="g:cc:${cc}"><span class="fl">${flag(cc)}</span><b>${esc(ccName(cc))}</b><small>${n} قناة</small></button>`).join('')}</div>`;const a=byG(g);return a.length?`<div class="list">${a.slice(0,PAGE).map(row).join('')}</div>${moreBtn(a.length,PAGE)}`:`<div class="empty">${g==='fav'?'لا توجد قنوات مفضلة بعد. اضغط النجمة بجانب أي قناة.':'لا توجد قنوات هنا بعد. أضف قائمة M3U من «المزيد».'}</div>`};
-const gname=g=>g==='fav'?'المفضلة':g==='countries'?'🌍 الدول':g==='nets'?'الشبكات والشركات':g.startsWith('nw:')?(NETN[g.slice(3)]||'شبكة'):g==='mbc'?'MBC':g==='series'?'المسلسلات':g.startsWith('cc:')?flag(g.slice(3))+' '+ccName(g.slice(3)):(CATS[g]||[g])[0];
-const gic=g=>g==='fav'?'star':g==='series'?'mask':(CATS[g]||['','sat'])[1];
+const gname=g=>g==='spar'?'الرياضة العربية':g==='spin'?'الرياضة العالمية':g==='fav'?'المفضلة':g==='countries'?'🌍 الدول':g==='nets'?'الشبكات والشركات':g.startsWith('nw:')?(NETN[g.slice(3)]||'شبكة'):g==='mbc'?'MBC':g==='series'?'المسلسلات':g.startsWith('cc:')?flag(g.slice(3))+' '+ccName(g.slice(3)):(CATS[g]||[g])[0];
+const gic=g=>g==='spar'||g==='spin'?'ball':g==='fav'?'star':g==='series'?'mask':(CATS[g]||['','sat'])[1];
 const player=(cls='')=>{const c=cur();return `<div class="player ${cls} mainp${S.fill?' fill':''}" style="--pw:${S.pw||1}"><video poster="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" id="vid" playsinline></video><span class="tag live">● مباشر</span><span class="tag q">${esc(c.q)}</span><span class="tag nm">${esc(c.n)}</span><span class="tag vwp" hidden>${ic('eye',13)}<span>0</span></span>
 <div class="bar">${logo(c)}<div class="bt"><h3>${esc(c.n)}</h3><p>${esc(c.d)}</p></div><div class="ctl"><button class="ib" data-act="fwd" aria-label="تقديم 10 ثواني">${ic('fwd')}</button><button class="ib" data-act="pip" aria-label="شاشة عائمة فوق التطبيقات">${ic('pip')}</button><button class="ib" data-act="fs" aria-label="ملء الشاشة">${ic('full')}</button><button class="ib" data-act="pp" aria-label="تشغيل/إيقاف">${ic('pause')}</button><button class="ib" data-act="pset" aria-label="الجودة والسيرفرات">${ic('gear')}</button><button class="ib" data-act="mute" aria-label="الصوت">${ic('vol')}</button><button class="ib" data-act="rew" aria-label="رجوع 10 ثواني">${ic('rew')}</button></div></div>
 <button class="golive" data-act="golive" hidden>عودة للمباشر ⏭</button><div class="msg" id="msg"></div><div class="fso" id="fso">${fso(c)}</div></div>`};
@@ -768,7 +772,7 @@ const grid4=()=>{const ids=mxIds();return `<div class="m4 ${S.mx==='big'?'big':'
 function activateSlot(i){if(i===(S.audio||0))return;S.audio=i;save();const cells=[...document.querySelectorAll('.m4 .cellp')];
  cells.forEach((el,j)=>{const on=j===i,v=el.querySelector('video');el.classList.toggle('au',on);v.muted=!on;v.id=on?'vid':'';const m=el.querySelector('.msg');m.id=on?'msg':'';const f=el.querySelector('.fso');f.id=on?'fso':'';if(!on)f.innerHTML='';const q=el.querySelector('.tag.q');if(q)q.textContent=on?'🔊':'🔇'});
  hls=cellH[i]||null;pc=cellC[i]||null;refreshFso()}
-const CGR=[['my','قنواتي','star',['fav','user']],['world','الدول','sat',['countries']],['nets','الشبكات','grid',['nets','mbc']],['ent','ترفيه','film',['series','VARIETY']],['sport','رياضة','ball',['SPORTS']],['news','أخبار','tv',['NEWS','WNEWS']],['kids','أطفال','star',['KIDS']],['rel','دينية','star',['RELIGIOUS']]];
+const CGR=[['my','قنواتي','star',['fav','user']],['world','الدول','sat',['countries']],['nets','الشبكات','grid',['nets','mbc']],['ent','ترفيه','film',['series','VARIETY']],['sport','رياضة','ball',['spar','spin']],['news','أخبار','tv',['NEWS','WNEWS']],['kids','أطفال','star',['KIDS']],['rel','دينية','star',['RELIGIOUS']]];
 const grpOf=g=>g.startsWith('cc:')?'world':g.startsWith('nw:')?'nets':(CGR.find(x=>x[3].includes(g))||CGR[0])[0];
 const gcnt=k=>k==='countries'?countries().length:k==='nets'?nets().length:byG(k).length;
 const chips=()=>{const cg=grpOf(S.g),G=CGR.find(x=>x[0]===cg);let sub=G[3].filter(k=>k!=='user'||CH.some(c=>c.g==='user'));if((S.g.startsWith('cc:')||S.g.startsWith('nw:'))&&!sub.includes(S.g))sub=[...sub,S.g];
@@ -786,7 +790,7 @@ function radio(){
 /* ===== الرئيسية — A-Live TV ===== */
 function homePage(){
  const c=cur(),n=g=>byG(g).length;
- const T=[['sat','عالمية',countries().length+' دولة','g:countries'],['ball','الرياضة',n('SPORTS')+' قناة','g:SPORTS'],['tv','الأخبار',n('NEWS')+' قناة','g:NEWS'],['star','الأطفال',n('KIDS')+' قناة','g:KIDS'],['MBC','MBC',n('mbc')+' قناة','g:mbc'],['film','الأفلام',n('VARIETY')+' قناة','g:VARIETY'],['mask','المسلسلات','يُعرض الآن','g:series'],['lock','VIP','باقات مدفوعة','tab:vip']];
+ const T=[['sat','عالمية',countries().length+' دولة','g:countries'],['ball','الرياضة العربية',n('spar')+' قناة','g:spar'],['ball','الرياضة العالمية',n('spin')+' قناة','g:spin'],['tv','الأخبار',n('NEWS')+' قناة','g:NEWS'],['star','الأطفال',n('KIDS')+' قناة','g:KIDS'],['MBC','MBC',n('mbc')+' قناة','g:mbc'],['film','الأفلام',n('VARIETY')+' قناة','g:VARIETY'],['mask','المسلسلات','يُعرض الآن','g:series'],['lock','VIP','باقات مدفوعة','tab:vip']];
  const fv=CH.filter(x=>S.fav.has(x.id)).slice(0,20);
  return `<div class="hsr"><button data-act="search">${ic('search')}<span>ابحث عن قناة…</span></button><button class="mic" data-act="voice" aria-label="بحث صوتي">${ic('mic')}</button></div>
  ${c?`<div class="hcard">${logo(c)}<div class="t"><span class="live"><i></i>تابع المشاهدة</span><b>${esc(c.n)}</b><small>${esc(c.d||gname(c.g==='user'?'user':c.g))}</small></div><button class="hgo" data-go="tab:live">${ic('play',18)} شاهد</button></div>`:''}
