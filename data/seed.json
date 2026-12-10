@@ -7479,7 +7479,10 @@
 "country": "Finland",
 "ar": null,
 "cid": "MTVSub.fi",
-"cc": "FI"
+"cc": "FI",
+"alt": [
+"https://live-fi.tvkaista.net/sub/live.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -72916,7 +72919,11 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/3/36/RPP_logo.png",
 "ar": null,
 "cid": "RPPTV.pe",
-"cc": "PE"
+"cc": "PE",
+"alt": [
+"http://190.93.224.42/RPP/index.m3u8",
+"http://38.250.174.39:8199/play/a03y/index.m3u8"
+]
 },
 {
 "cat": "WNEWS",
@@ -83046,7 +83053,10 @@
 "logo": "https://i.imgur.com/MOsWriY.png",
 "ar": null,
 "cid": "Latina.pe",
-"cc": "PE"
+"cc": "PE",
+"alt": [
+"http://190.93.224.42/LATINA/index.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
