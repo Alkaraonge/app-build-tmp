@@ -1520,9 +1520,16 @@ setTimeout(()=>{try{window.Android&&Android.webOk&&Android.webOk()}catch(e){}},4
 let devT=[];document.addEventListener('click',e=>{if(!e.target.closest('.logo'))return;const n=Date.now();devT=devT.filter(x=>n-x<5000);devT.push(n);if(devT.length>=10){devT=[];devGate()}},true);
 
 
+/* مفتاح إحصائيات المطوّر: يُكتب مرة على جهازك ويُحفظ محلياً، وما ينزل مع التطبيق أبداً */
+const devTok=()=>{try{return localStorage.getItem('tvlv_tok')||''}catch(e){return ''}};
+const tokForm=m=>`<p class="note">${m}</p><input id="devtok" type="password" autocomplete="off" placeholder="مفتاح الإحصائيات" dir="ltr" style="width:100%;min-height:44px;border-radius:14px;text-align:center"><button class="btn g" data-dev="tok" style="width:100%;margin-top:8px">حفظ المفتاح</button>`;
+function devTokSave(){const i=document.getElementById('devtok');if(!i)return;
+ try{localStorage.setItem('tvlv_tok',i.value.trim())}catch(e){}loadAppStats()}
 async function loadAppStats(){const box=()=>document.getElementById('devapp');
- try{const r=await fetch(SBU+'/rest/v1/rpc/tvlive_appstats',{method:'POST',headers:{apikey:SBK,Authorization:'Bearer '+SBK,'Content-Type':'application/json'},body:'{}'});
+ if(!devTok()){const el0=box();if(el0)el0.innerHTML=tokForm('اكتب مفتاح الإحصائيات مرة وحدة على هذا الجهاز.');return}
+ try{const r=await fetch(SBU+'/rest/v1/rpc/tvlive_appstats',{method:'POST',headers:{apikey:SBK,Authorization:'Bearer '+SBK,'Content-Type':'application/json'},body:JSON.stringify({tok:devTok()})});
   const d=await r.json();const el=box();if(!el)return;
+  if(r.status===400||r.status===403||(d&&d.message)){el.innerHTML=tokForm('المفتاح غير صحيح. جرّب مرة ثانية.');return}
   if(!r.ok||!d||typeof d!=='object'){el.innerHTML='<p class="note">تعذّر جلب الأرقام.</p>';return}
   const R=(k,v)=>`<div class="dvr"><span>${k}</span><b dir="ltr">${esc(String(v==null?'—':v))}</b></div>`;
   el.innerHTML=R('إجمالي الأجهزة',d.devices_total)+R('يشاهدون الآن',d.active_now)+R('نشط اليوم',d.active_1d)+R('نشط 7 أيام',d.active_7d)+R('نشط 30 يوم',d.active_30d)+R('جديد اليوم',d.new_1d)+R('جديد 7 أيام',d.new_7d)+R('متوقّفون (+7 أيام)',d.stopped_7d)+R('ساعات مشاهدة 7 أيام',d.hours_7d)+R('حسابات Google',d.accounts)+R('آخر تحديث',d.at)
@@ -1575,6 +1582,7 @@ function devPanel(){clearInterval(devIv);loadAppStats();devIv=setInterval(()=>{c
 document.addEventListener('click',e=>{const b=e.target.closest('[data-dev]');if(!b)return;e.stopPropagation();const k=b.dataset.dev,A=window.Android||{};
  if(k==='close'){clearInterval(devIv);document.getElementById('vsh')?.remove();return}
  if(k==='pin'){devTry();return}
+ if(k==='tok'){devTokSave();return}
  if(k==='lock'){try{sessionStorage.removeItem('dev_ok')}catch(x){}clearInterval(devIv);document.getElementById('vsh')?.remove();toast('انقفلت لوحة المطوّر');return}
  if(k==='clear'){(async()=>{try{await caches.delete(DCACHE);localStorage.removeItem('tvlv_sha')}catch(x){}fetchCH(true);toast('انمسحت الذاكرة، جارٍ تنزيل القنوات من جديد…')})();return}
  if(k==='web')checkWeb(true);else if(k==='app'){lastUpd=0;checkUpd(true);toast('جارٍ فحص تحديث التطبيق…')}else if(k==='apply'){A.webApply?A.webApply():location.reload()}else if(k==='reset'){A.webReset&&A.webReset()}else if(k==='ch'){fetchCH(true);toast('جارٍ تحديث القنوات…')}else if(k==='beta'){try{localStorage.setItem('tvlv_beta',isBeta()?'0':'1')}catch(x){}devPanel()}},true);

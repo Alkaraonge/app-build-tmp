@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <network-security-config>
+    <!-- البث: أكثر القنوات http، فمسموح -->
     <base-config cleartextTrafficPermitted="true">
         <trust-anchors><certificates src="system" /></trust-anchors>
     </base-config>
+    <!-- التحديث والإحصائيات: https فقط، ولا يُقبل أي شهادة مثبّتة من المستخدم -->
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">github.com</domain>
+        <domain includeSubdomains="true">githubusercontent.com</domain>
+        <domain includeSubdomains="true">objects.githubusercontent.com</domain>
+        <domain includeSubdomains="true">jsdelivr.net</domain>
+        <domain includeSubdomains="true">supabase.co</domain>
+        <trust-anchors><certificates src="system" /></trust-anchors>
+    </domain-config>
 </network-security-config>
