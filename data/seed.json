@@ -4970,7 +4970,17 @@
 "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20Sports.png",
 "ar": null,
 "cid": "DDSports.in",
-"cc": "IN"
+"cc": "IN",
+"hdr": {
+"fta.ektv.in": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+}
+},
+"alt": [
+"https://fta.ektv.in/live/64/64_0.m3u8",
+"https://mumt07.tangotv.in/zHjX9OFlDDSPORTS/index.m3u8",
+"https://cdn.pishow.tv/ott/live/13/master.m3u8"
+]
 },
 {
 "cat": "SPORTS",
@@ -4986,7 +4996,10 @@
 "n": "DD Sports SD",
 "u": "https://mumbai-edge.smartplaytv.in/DDSports/index.m3u8",
 "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SPORTS_HD/images/LOGO_HD/LOGO_HD_image.png",
-"ar": null
+"ar": null,
+"alt": [
+"https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
+]
 },
 {
 "cat": "SPORTS",
