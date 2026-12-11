@@ -64492,7 +64492,10 @@
 "logo": "https://upload.wikimedia.org/wikipedia/vi/3/3f/HTV_THETHAO_2014.png",
 "ar": null,
 "cid": "HTVSports.vn",
-"cc": "VN"
+"cc": "VN",
+"alt": [
+"https://vmttv.dpdns.org/tv360?id=htv-the-thao"
+]
 },
 {
 "cat": "ASIA",
@@ -85592,7 +85595,10 @@
 "logo": "https://i.imgur.com/XWBmjBk.png",
 "ar": null,
 "cid": "A24Paraguay.py",
-"cc": "PY"
+"cc": "PY",
+"alt": [
+"https://a24-live.argosworkspace.com/a24/index.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
