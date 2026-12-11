@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:57:10+00:00",
+ "updated": "2026-12-11T13:06:12+00:00",
  "reports_24h": [],
  "auto_fixes": [
   {
@@ -191,12 +191,6 @@
   {
    "id": "nablus-tv",
    "name": "Nablus TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "cna-cha-ne-nord-africaine",
-   "name": "CNA (Chaîne Nord Africaine)",
    "reported": false,
    "added_servers": 0
   },
@@ -603,12 +597,6 @@
    "added_servers": 0
   },
   {
-   "id": "nelonen",
-   "name": "Nelonen",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "hero",
    "name": "Hero",
    "reported": false,
@@ -641,6 +629,12 @@
   {
    "id": "tv5-monde-fbs",
    "name": "TV5 Monde FBS",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "imedi-tv",
+   "name": "Imedi TV",
    "reported": false,
    "added_servers": 0
   },
@@ -1143,6 +1137,12 @@
    "added_servers": 0
   },
   {
+   "id": "now",
+   "name": "NOW",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "cartoon-network-western-europe-portugal",
    "name": "Cartoon Network Western Europe Portugal",
    "reported": false,
@@ -1151,12 +1151,6 @@
   {
    "id": "onda-15-tv",
    "name": "Onda 15 TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "7-televalencia",
-   "name": "7 TeleValencia",
    "reported": false,
    "added_servers": 0
   },
@@ -1191,12 +1185,6 @@
    "added_servers": 0
   },
   {
-   "id": "radio-realpolitik",
-   "name": "Radio Realpolitik",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "messatida-tv",
    "name": "Messatida TV",
    "reported": false,
@@ -1211,6 +1199,12 @@
   {
    "id": "xezer-tv",
    "name": "Xezer TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tele-1",
+   "name": "Tele 1",
    "reported": false,
    "added_servers": 0
   },
@@ -1259,6 +1253,24 @@
   {
    "id": "telemundo-al-d-a",
    "name": "Telemundo Al Día",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "wfmz-dorney-park-camera",
+   "name": "WFMZ Dorney Park Camera",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "wfmz-ppl-tower-camera",
+   "name": "WFMZ PPL Tower Camera",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "wfmz-traffic",
+   "name": "WFMZ Traffic",
    "reported": false,
    "added_servers": 0
   },
@@ -1455,6 +1467,24 @@
    "added_servers": 0
   },
   {
+   "id": "boas-novas",
+   "name": "Boas Novas",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tv-brasil-oeste",
+   "name": "TV Brasil Oeste",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tv-litoral-rn",
+   "name": "TV Litoral RN",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "tv-vi-osa",
    "name": "TV Viçosa",
    "reported": false,
@@ -1535,24 +1565,6 @@
   {
    "id": "rinjani-tv",
    "name": "Rinjani TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "dopa-channel",
-   "name": "Dopa Channel",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "vinh-long-tv-3",
-   "name": "Vinh Long TV 3",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "on-v-family",
-   "name": "ON V Family",
    "reported": false,
    "added_servers": 0
   },
@@ -1677,6 +1689,12 @@
    "added_servers": 0
   },
   {
+   "id": "radio-chisinau",
+   "name": "Radio Chisinau",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "cufo",
    "name": "Cufo",
    "reported": false,
@@ -1685,6 +1703,12 @@
   {
    "id": "t-sports",
    "name": "T Sports",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "balapan-international",
+   "name": "Balapan International",
    "reported": false,
    "added_servers": 0
   },
@@ -1743,24 +1767,6 @@
    "added_servers": 0
   },
   {
-   "id": "mrtv-farmer",
-   "name": "MRTV Farmer",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "mrtv-news",
-   "name": "MRTV News",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "ecovisi-n",
-   "name": "Ecovisión",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "tv-xitos",
    "name": "TV Éxitos",
    "reported": false,
@@ -1775,6 +1781,12 @@
   {
    "id": "vidusdaugavas-telev-zija",
    "name": "Vidusdaugavas Televīzija",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "bmg-tv",
+   "name": "BMG TV",
    "reported": false,
    "added_servers": 0
   },
@@ -1877,12 +1889,6 @@
   {
    "id": "ieanjesus-ecuador",
    "name": "IeanJesus Ecuador",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "agr-fm-tv",
-   "name": "AGR FM TV",
    "reported": false,
    "added_servers": 0
   },
@@ -2007,6 +2013,12 @@
    "added_servers": 0
   },
   {
+   "id": "panche-television",
+   "name": "Panche Television",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "canal-30-loncomilla",
    "name": "Canal 30 Loncomilla",
    "reported": false,
@@ -2021,30 +2033,6 @@
   {
    "id": "tv-oasis-monay",
    "name": "TV Oasis Monay",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "hluttaw-s-d",
-   "name": "Hluttaw S & D",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "mrtv",
-   "name": "MRTV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "mrtv-entertainment",
-   "name": "MRTV Entertainment",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "mrtv-nrc",
-   "name": "MRTV NRC",
    "reported": false,
    "added_servers": 0
   },
@@ -2489,12 +2477,6 @@
   {
    "id": "rtb-sukmaindera",
    "name": "RTB Sukmaindera",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "on-golf",
-   "name": "ON Golf",
    "reported": false,
    "added_servers": 0
   }
