@@ -1592,7 +1592,13 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-dev]');if(
  if(k==='web')checkWeb(true);else if(k==='app'){lastUpd=0;checkUpd(true);toast('جارٍ فحص تحديث التطبيق…')}else if(k==='apply'){A.webApply?A.webApply():location.reload()}else if(k==='reset'){A.webReset&&A.webReset()}else if(k==='ch'){fetchCH(true);toast('جارٍ تحديث القنوات…')}else if(k==='beta'){try{localStorage.setItem('tvlv_beta',isBeta()?'0':'1')}catch(x){}devPanel()}},true);
 
 let lastWeb=0;const webTick=()=>{if(Date.now()-lastWeb>30*60000){lastWeb=Date.now();checkWeb()}};setInterval(webTick,5*60000);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden){webTick();return}const v=document.getElementById('vid');if(webSt==='ready'&&!(v&&!v.paused)){try{Android.webApply()}catch(e){}}});
+/* تطبيق الواجهة الجاهزة: ما ننتظر خروج المستخدم، لأن القناة تضل شغّالة بالخلفية.
+   نطبّقها بأول لحظة ما يكون فيها بث شغّال — خروج، رجوع، أو تصفّح بدون مشاهدة. */
+const tryWebApply=()=>{if(webSt!=='ready')return;const v=document.getElementById('vid');
+ if(v&&!v.paused&&!v.ended)return;if(document.getElementById('vsh'))return;
+ try{Android.webApply()}catch(e){}};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){webTick();setTimeout(tryWebApply,1500);return}tryWebApply()});
+setInterval(tryWebApply,60000);
 const updTick=()=>{if(Date.now()-lastUpd>(isBeta()?15*60000:6*3600000)){lastUpd=Date.now();checkUpd(false)}setTimeout(webTick,4000)};
 setTimeout(updTick,2500);setInterval(()=>{updTick();if(Date.now()-(window._lastCH||0)>6*3600000)fetchCH(false)},10*60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)updTick()});
 setTimeout(crashFlush,8000);
