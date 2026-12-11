@@ -126,10 +126,16 @@ def iptv_candidates():
     return out
 
 
+LASTCODE = {}
+# دول عربية تحجب البث خارج المنطقة: فشل 403/451 من سيرفر أمريكي ما يعني القناة ميتة
+GEOCC = {'IQ', 'SA', 'AE', 'KW', 'QA', 'BH', 'OM', 'JO', 'LB', 'SY', 'PS', 'EG', 'YE', 'SD', 'LY', 'TN', 'DZ', 'MA', 'MR'}
+
+
 def alive(u, radio=False, hdr=None):
     for attempt in range(2):
         try:
             code, ctype, body = get(u, n=4096, timeout=12, hdr=hdr)
+            LASTCODE[norm(u)] = code
             if code >= 400:
                 continue
             if radio:
@@ -162,14 +168,23 @@ def main():
             t.setdefault('ar', names.get(key(t['n'])))
         if '--radio' in sys.argv:
             radio = radio + radio_browser(radio)
-        items = [('tv', {'u': u, 'h': hdr_for(t, u)}) for t in tv for u in [t['u'], *t.get('alt', [])]] + [('radio', r) for r in radio]
+        items = [('tv', {'u': u, 'h': hdr_for(t, u), 'cc': t.get('cc')}) for t in tv for u in [t['u'], *t.get('alt', [])]] + [('radio', r) for r in radio]
         with ThreadPoolExecutor(48) as ex:
             res = list(ex.map(lambda it: alive(it[1]['u'], it[0] == 'radio', it[1].get('h')), items))
         ok_ratio = sum(res) / max(1, len(res))
         print(f'alive {sum(res)}/{len(res)} ({ok_ratio:.0%})')
+        geo_skipped = 0
         for (kind, it), ok in zip(items, res):
             h = health.setdefault(norm(it['u']), 0)
-            health[norm(it['u'])] = 0 if ok else h + 1
+            if ok:
+                health[norm(it['u'])] = 0
+                continue
+            # 403/451 على قناة عربية = غالباً حجب جغرافي على سيرفر الفحص، مو عطل
+            if it.get('cc') in GEOCC and LASTCODE.get(norm(it['u'])) in (403, 451):
+                geo_skipped += 1
+                continue
+            health[norm(it['u'])] = h + 1
+        print(f'geo-blocked (not counted as dead): {geo_skipped}')
         if ok_ratio < 0.3:
             print('too many failures — network problem? keeping everything this run')
             health = {k: 0 for k in health}
