@@ -1137,7 +1137,10 @@
 "logo": "https://i.imgur.com/toxFMeY.png",
 "ar": "أو تي في",
 "cid": "OTV.lb",
-"cc": "LB"
+"cc": "LB",
+"alt": [
+"http://88.212.7.14/live/otv/playlist.m3u8"
+]
 },
 {
 "cat": "LEBANON",
@@ -2635,7 +2638,10 @@
 "logo": "https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540",
 "ar": "الجزيرة‎",
 "cid": "AlJazeera.qa",
-"cc": "QA"
+"cc": "QA",
+"alt": [
+"https://dash4.antik.sk/live/test_aljazeera_eng/playlist.m3u8"
+]
 },
 {
 "cat": "QATAR",
@@ -3442,10 +3448,16 @@
 "logo": "https://i.imgur.com/VEb631f.png",
 "ar": "الجزائر تي في",
 "alt": [
-"https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8"
+"https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8",
+"http://88.212.7.14/live/test_tv_2_hungary_1200_atk/playlist.m3u8"
 ],
 "cid": "TV2.dz",
-"cc": "DZ"
+"cc": "DZ",
+"hdr": {
+"88.212.7.14": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "MAGHREB",
@@ -3455,10 +3467,16 @@
 "logo": "https://i.imgur.com/BZvdjBN.png",
 "ar": "الجزائرية الرابعة",
 "alt": [
-"https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/bullheadcity/G0860_002/playlist.m3u8"
+"https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/bullheadcity/G0860_002/playlist.m3u8",
+"http://88.212.7.14/live/test_tv_4_hun_atk_1200/playlist.m3u8"
 ],
 "cid": "TV4.dz",
-"cc": "DZ"
+"cc": "DZ",
+"hdr": {
+"88.212.7.14": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "MAGHREB",
@@ -3620,7 +3638,10 @@
 "logo": "https://i.imgur.com/AkFFrS7.png",
 "ar": "CGTN العربية",
 "cid": "CGTNArabic.cn",
-"cc": "CN"
+"cc": "CN",
+"alt": [
+"https://dash3.antik.sk/live/test_cgtn_arb_tizen/playlist.m3u8"
+]
 },
 {
 "cat": "VARIETY",
@@ -3717,7 +3738,10 @@
 "n": "France 24 English",
 "u": "https://freem3u.xyz/api/live/play.m3u8?vid=96",
 "logo": "https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540",
-"ar": null
+"ar": null,
+"alt": [
+"https://dash3.antik.sk/live/test_france24_eng/playlist.m3u8"
+]
 },
 {
 "cat": "NEWS",
@@ -3976,7 +4000,10 @@
 "logo": "https://i.imgur.com/udSzfHD.png",
 "ar": null,
 "cid": "TeleTchad.td",
-"cc": "TD"
+"cc": "TD",
+"alt": [
+"http://176.65.153.84:7013/play/a069/index.m3u8"
+]
 },
 {
 "cat": "VARIETY",
@@ -4450,7 +4477,10 @@
 "logo": "https://i.imgur.com/jcIprmt.png",
 "ar": null,
 "cid": "RyanandFriends.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-5fb584b7613a31000789de5a.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -4480,7 +4510,11 @@
 "logo": "https://i.imgur.com/SbBKr8L.png",
 "ar": null,
 "cid": "BabySharkTV.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-60faffc3fbbc120007fc4376.m3u8",
+"https://jmp2.uk/plu-619d5e6a093e7c0007489211.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -4546,7 +4580,10 @@
 "n": "ducktv",
 "u": "https://jmp2.uk/stvp-ESBC4700001GR",
 "logo": "https://i.imgur.com/gRFQ35W.png",
-"ar": null
+"ar": null,
+"alt": [
+"https://dash3.antik.sk/live/duck_tv/index.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -4633,7 +4670,10 @@
 "logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png",
 "ar": null,
 "cid": "MrBeanAnimated.uk",
-"cc": "UK"
+"cc": "UK",
+"alt": [
+"https://jmp2.uk/plu-69fca9f9b9c0f0d444f631ca.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -4859,7 +4899,16 @@
 "logo": "https://i.imgur.com/FabFP5A.png",
 "ar": null,
 "cid": "TraceSportStars.fr",
-"cc": "FR"
+"cc": "FR",
+"alt": [
+"https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_sd/index.m3u8"
+],
+"hdr": {
+"channels.trace.plus": {
+"ref": "https://trace.plus",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "SPORTS",
@@ -4879,7 +4928,12 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
 "ar": null,
 "cid": "FIFAPlus.uk",
-"cc": "UK"
+"cc": "UK",
+"alt": [
+"https://jmp2.uk/plu-660bfca524e1d000085b6007.m3u8",
+"https://jmp2.uk/plu-660bfcd07bcd860008796ae8.m3u8",
+"https://jmp2.uk/plu-66997d18a1b69e00082ee85f.m3u8"
+]
 },
 {
 "cat": "SPORTS",
@@ -4889,7 +4943,10 @@
 "logo": "https://provider-static.plex.tv/epg/cms/production/96dd0531-b500-4bd4-93ca-763cbf46defe/1500x1000_PFL_SHIELD_DARK_BG_-_Allie_Dinsmore.png",
 "ar": null,
 "cid": "PFLMMA.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-6334a574605f140007e233c4.m3u8"
+]
 },
 {
 "cat": "SPORTS",
@@ -4899,7 +4956,13 @@
 "logo": "https://i.imgur.com/98kLMjj.png",
 "ar": null,
 "cid": "WorldPokerTour.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-5ad9b7aae738977e2c312132.m3u8",
+"https://jmp2.uk/plu-608016e446d73500075ea7e0.m3u8",
+"https://jmp2.uk/plu-5ad8d796e738977e2c31094a.m3u8",
+"https://jmp2.uk/plu-61781254560f2e00071b78ce.m3u8"
+]
 },
 {
 "cat": "SPORTS",
@@ -4922,7 +4985,10 @@
 "logo": "https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png",
 "ar": null,
 "cid": "MonsterJam.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-65c69b683ba51e00084534a3.m3u8"
+]
 },
 {
 "cat": "SPORTS",
@@ -4932,7 +4998,10 @@
 "logo": "https://i.imgur.com/J0TY9dG.png",
 "ar": null,
 "cid": "PGATour.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-5de94dacb394a300099fa22a.m3u8"
+]
 },
 {
 "cat": "SPORTS",
@@ -4952,7 +5021,10 @@
 "logo": "https://i.postimg.cc/WtLq2C7c/logo-Rally-Tv1.png",
 "ar": null,
 "cid": "RallyTV.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-696e0fe49ba4ac18057433ac.m3u8"
+]
 },
 {
 "cat": "SPORTS",
@@ -5240,7 +5312,13 @@
 "logo": "https://i.imgur.com/vzYDSLo.png",
 "ar": null,
 "cid": "FBIFiles.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-5cb6f6f9a461406ffe4022cf.m3u8",
+"https://jmp2.uk/plu-61815067b9802500076e16e0.m3u8",
+"https://jmp2.uk/plu-61814659533163000748aa04.m3u8",
+"https://jmp2.uk/plu-61814b9a9704450007e52316.m3u8"
+]
 },
 {
 "cat": "VARIETY",
@@ -5250,7 +5328,10 @@
 "logo": "https://images.pluto.tv/channels/655f2d713944b60008bc7e90/colorLogoPNG.png",
 "ar": null,
 "cid": "InkMaster.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-60807fd5db701400078219c2.m3u8"
+]
 },
 {
 "cat": "VARIETY",
@@ -5812,7 +5893,10 @@
 "country": "Azerbaijan",
 "ar": null,
 "cid": "BakuTV.az",
-"cc": "AZ"
+"cc": "AZ",
+"alt": [
+"https://rtmp.baku.tv/hls/bakutv_1080p.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -6734,7 +6818,10 @@
 "logo": "https://i.imgur.com/uHU6Vc0.png",
 "country": "China",
 "ar": null,
-"cc": "CN"
+"cc": "CN",
+"alt": [
+"https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -6939,9 +7026,15 @@
 "country": "Croatia",
 "ar": null,
 "alt": [
-"https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8"
+"https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8",
+"http://88.212.7.14/live/test_rtl_klub_hungary_1200_atk/playlist.m3u8"
 ],
-"cc": "HR"
+"cc": "HR",
+"hdr": {
+"88.212.7.14": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "EUROPE",
@@ -6951,7 +7044,15 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Nova_TV_Croatia_logo.png/500px-Nova_TV_Croatia_logo.png",
 "country": "Croatia",
 "ar": null,
-"cc": "HR"
+"cc": "HR",
+"alt": [
+"http://213.91.179.28:8000/play/a03l"
+],
+"hdr": {
+"213.91.179.28": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
+}
+}
 },
 {
 "cat": "EUROPE",
@@ -7064,7 +7165,15 @@
 "logo": "https://upload.wikimedia.org/wikipedia/hr/c/c8/TVnova-logo.png",
 "country": "Croatia",
 "ar": null,
-"cc": "HR"
+"cc": "HR",
+"alt": [
+"http://213.91.179.28:8000/play/a03l"
+],
+"hdr": {
+"213.91.179.28": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
+}
+}
 },
 {
 "cat": "EUROPE",
@@ -8981,7 +9090,11 @@
 "logo": "https://i.imgur.com/RuHZ6Dx.png",
 "country": "Korea",
 "ar": null,
-"cc": "KR"
+"cc": "KR",
+"alt": [
+"http://202.80.222.20/cdn/iptv/Tvod/001/channel2000034/1024.m3u8",
+"https://dash3.antik.sk/live/test_arirang/playlist.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -9235,7 +9348,10 @@
 "logo": "https://i.imgur.com/nM9iIYX.png",
 "country": "Mongolia",
 "ar": null,
-"cc": "MN"
+"cc": "MN",
+"alt": [
+"https://dash3.antik.sk/live/test_osem/playlist.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -9245,7 +9361,10 @@
 "logo": "https://i.imgur.com/fGO0WUa.png",
 "country": "Mongolia",
 "ar": "الجزائرية البرلمانية",
-"cc": "MN"
+"cc": "MN",
+"alt": [
+"https://dash4.antik.sk/live/test_tv9/playlist.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -9650,7 +9769,10 @@
 "country": "Turkey",
 "ar": null,
 "cid": "TRTWorld.tr",
-"cc": "TR"
+"cc": "TR",
+"alt": [
+"https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8"
+]
 },
 {
 "cat": "TURKEY",
@@ -10063,7 +10185,10 @@
 "country": "News",
 "ar": null,
 "cid": "LiveNOWfromFOX.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://vid.hls.protv.ro/liveibu5/liveibu5_highw/index.m3u8?1"
+]
 },
 {
 "cat": "WNEWS",
@@ -10206,7 +10331,11 @@
 "country": "Business",
 "ar": null,
 "cid": "BloombergTV.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-61de8d4b8acf6c0007f1c2f3.m3u8",
+"https://jmp2.uk/plu-61de8fa251cca800076dde41.m3u8"
+]
 },
 {
 "cat": "WNEWS",
@@ -10423,7 +10552,10 @@
 }
 },
 "cid": "2MMonde.ma",
-"cc": "MA"
+"cc": "MA",
+"alt": [
+"https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8"
+]
 },
 {
 "cat": "PALESTINE",
@@ -11052,7 +11184,10 @@
 "logo": "https://i.imgur.com/Ig0SPev.png",
 "ar": null,
 "cid": "MohabatTV.ir",
-"cc": "IR"
+"cc": "IR",
+"alt": [
+"https://mohabathls.wns.live/hls/stream.m3u8"
+]
 },
 {
 "cat": "IRAN",
@@ -12142,7 +12277,10 @@
 "cid": "CBSNews247.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-6231ec4b62cd1f0007093c7b.m3u8"
+"https://jmp2.uk/plu-6231ec4b62cd1f0007093c7b.m3u8",
+"https://jmp2.uk/plu-62441d6ded1827000763dcda.m3u8",
+"https://jmp2.uk/plu-6231e909bc960f00075d8e7c.m3u8",
+"https://jmp2.uk/plu-61e82af27027f9000753c6e4.m3u8"
 ]
 },
 {
@@ -12155,7 +12293,8 @@
 "cid": "Degrassi.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-5c6eeb85c05dfc257e5a50c4.m3u8"
+"https://jmp2.uk/plu-5c6eeb85c05dfc257e5a50c4.m3u8",
+"https://jmp2.uk/plu-62bdaf3470f09a000714a2f6.m3u8"
 ]
 },
 {
@@ -12201,7 +12340,8 @@
 "cid": "InazumaEleven.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-612375086abc84000738fc03.m3u8"
+"https://jmp2.uk/plu-612375086abc84000738fc03.m3u8",
+"https://jmp2.uk/plu-632c6df43d2bc5000751f621.m3u8"
 ]
 },
 {
@@ -12274,7 +12414,10 @@
 "cid": "OnePiece.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-69affcad8940750a23a7231a.m3u8"
+"https://jmp2.uk/plu-69affcad8940750a23a7231a.m3u8",
+"https://jmp2.uk/plu-5f7790b3ed0c88000720b241.m3u8",
+"https://jmp2.uk/plu-624b1c8d4321e200073ee421.m3u8",
+"https://jmp2.uk/plu-62e94ec74823db0007277a8f.m3u8"
 ]
 },
 {
@@ -12287,7 +12430,8 @@
 "cid": "TheAsylum.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-5f8ece1a89d79800072510e6.m3u8"
+"https://jmp2.uk/plu-5f8ece1a89d79800072510e6.m3u8",
+"https://jmp2.uk/plu-62e8d5369e48940007fc1dc1.m3u8"
 ]
 },
 {
@@ -12300,7 +12444,10 @@
 "cid": "WalkerTexasRanger.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-62a0ae8b2241f500073e0925.m3u8"
+"https://jmp2.uk/plu-62a0ae8b2241f500073e0925.m3u8",
+"https://jmp2.uk/plu-62a0aefc7c5f9f00075b4e24.m3u8",
+"https://jmp2.uk/plu-62a0b114a1c8650007e93688.m3u8",
+"https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8"
 ]
 },
 {
@@ -12313,7 +12460,10 @@
 "cid": "YuGiOh.us",
 "cc": "US",
 "alt": [
-"https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8"
+"https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugioh2en-rakutengb/playlist.m3u8",
+"https://jmp2.uk/plu-6130d9c712c2b000070abb50.m3u8",
+"https://jmp2.uk/plu-642d4493aa2d690008f0a03f.m3u8",
+"https://jmp2.uk/plu-63eb82e24e83e70008ab735f.m3u8"
 ]
 },
 {
@@ -12326,7 +12476,9 @@
 "cid": "ZNation.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-66b227b446762a000846c208.m3u8"
+"https://jmp2.uk/plu-66b227b446762a000846c208.m3u8",
+"https://jmp2.uk/plu-66b3af48d2d50d00083d6936.m3u8",
+"https://jmp2.uk/plu-66b3af1c3a4ad200081c7d03.m3u8"
 ]
 },
 {
@@ -12339,7 +12491,10 @@
 "cid": "Andromeda.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-663a163f8ea5560008a3f234.m3u8"
+"https://jmp2.uk/plu-663a163f8ea5560008a3f234.m3u8",
+"https://jmp2.uk/plu-5e8db96bccae160007c71eec.m3u8",
+"https://jmp2.uk/plu-6178156e54712100072d6b2b.m3u8",
+"https://jmp2.uk/plu-6177fb39b68ef1000725e59e.m3u8"
 ]
 },
 {
@@ -12352,7 +12507,10 @@
 "cid": "AngerManagementChannel.us",
 "cc": "US",
 "alt": [
-"https://amg00353-lionsgatestudio-angermgmt-samsungau-o9jg9.amagi.tv/playlist/amg00353-lionsgatestudio-angermgmt-samsungau/playlist.m3u8"
+"https://amg00353-lionsgatestudio-angermgmt-samsungau-o9jg9.amagi.tv/playlist/amg00353-lionsgatestudio-angermgmt-samsungau/playlist.m3u8",
+"https://jmp2.uk/plu-655ca57e4261ca00080b3a04.m3u8",
+"https://jmp2.uk/plu-6964b77dff4f2148e520fa9b.m3u8",
+"https://jmp2.uk/plu-6964b6f5f7f6b0334bbf6cdb.m3u8"
 ]
 },
 {
@@ -12375,7 +12533,9 @@
 "cid": "HellsKitchen.us",
 "cc": "US",
 "alt": [
-"https://itv-hellskitchen-rakuten.amagi.tv/playlist.m3u8"
+"https://itv-hellskitchen-rakuten.amagi.tv/playlist.m3u8",
+"https://jmp2.uk/plu-5e6f38792075160007d85823.m3u8",
+"https://jmp2.uk/plu-61c1871dac860c0007684974.m3u8"
 ]
 },
 {
@@ -12388,7 +12548,10 @@
 "cid": "IcePilots.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-62cd9fee6187a70007784cdd.m3u8"
+"https://jmp2.uk/plu-62cd9fee6187a70007784cdd.m3u8",
+"https://jmp2.uk/plu-62cd97fb9f8154000727516c.m3u8",
+"https://jmp2.uk/plu-62cdaef300a4b3000739b1bf.m3u8",
+"https://jmp2.uk/plu-62154548a2be360007cb02f0.m3u8"
 ]
 },
 {
@@ -12411,7 +12574,10 @@
 "cid": "Naruto.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-65d5fc39a25d5e00082895c4.m3u8"
+"https://jmp2.uk/plu-65d5fc39a25d5e00082895c4.m3u8",
+"https://jmp2.uk/plu-5da0c85bd2c9c10009370984.m3u8",
+"https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8",
+"https://jmp2.uk/plu-5ee92e72fb286e0007285fec.m3u8"
 ]
 },
 {
@@ -12424,7 +12590,8 @@
 "cid": "TennisChannel.us",
 "cc": "US",
 "alt": [
-"https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8"
+"https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8",
+"https://jmp2.uk/plu-6870c9333ffa5e0c914e9205.m3u8"
 ]
 },
 {
@@ -12480,7 +12647,9 @@
 "cid": "DealorNoDeal.us",
 "cc": "US",
 "alt": [
-"https://amg00627-banijaygroup-dealornodeal-samsungnz-swf41.amagi.tv/playlist/amg00627-banijaygroup-dealornodeal-samsungnz/playlist.m3u8"
+"https://amg00627-banijaygroup-dealornodeal-samsungnz-swf41.amagi.tv/playlist/amg00627-banijaygroup-dealornodeal-samsungnz/playlist.m3u8",
+"https://jmp2.uk/plu-5e9debf8c881310007d7bde1.m3u8",
+"https://jmp2.uk/plu-62e92951c2db99000787c00d.m3u8"
 ]
 },
 {
@@ -12506,7 +12675,10 @@
 "cid": "GhostHunters.us",
 "cc": "US",
 "alt": [
-"https://amg00353-amg00353c30-samsung-au-3440.playouts.now.amagi.tv/playlist.m3u8"
+"https://amg00353-amg00353c30-samsung-au-3440.playouts.now.amagi.tv/playlist.m3u8",
+"https://jmp2.uk/plu-5f27bbe4779de70007a6d1c1.m3u8",
+"https://jmp2.uk/plu-64e561a4354251000823a0e0.m3u8",
+"https://jmp2.uk/plu-65cf8ace332fec00081e7ea2.m3u8"
 ]
 },
 {
@@ -12565,7 +12737,9 @@
 "cid": "Mythbusters.us",
 "cc": "US",
 "alt": [
-"https://d1cgf0ptrv4t22.cloudfront.net/Mythbusters_GB.m3u8"
+"https://d1cgf0ptrv4t22.cloudfront.net/Mythbusters_GB.m3u8",
+"https://jmp2.uk/plu-5bd833b41843b56328bac189.m3u8",
+"https://jmp2.uk/plu-66e0b4866ad04d0008fff4d8.m3u8"
 ]
 },
 {
@@ -12578,7 +12752,10 @@
 "cid": "Nosey.us",
 "cc": "US",
 "alt": [
-"https://nosey-intl-1-samsungau.amagi.tv/playlist.m3u8"
+"https://nosey-intl-1-samsungau.amagi.tv/playlist.m3u8",
+"https://jmp2.uk/plu-5dc2ba1a9c91420009db4858.m3u8",
+"https://jmp2.uk/plu-619e279d45b45d0007a8d839.m3u8",
+"https://jmp2.uk/plu-619e1ef4f42ad90007e00a21.m3u8"
 ]
 },
 {
@@ -12591,7 +12768,9 @@
 "cid": "Survivor.us",
 "cc": "US",
 "alt": [
-"https://amg00627-banijaygroup-surviour-uk-samsunguk-uyz22.amagi.tv/playlist/amg00627-banijaygroup-survivor-samsunguk/playlist.m3u8"
+"https://amg00627-banijaygroup-surviour-uk-samsunguk-uyz22.amagi.tv/playlist/amg00627-banijaygroup-survivor-samsunguk/playlist.m3u8",
+"https://jmp2.uk/plu-5f21e7b24744c60007c1f6fc.m3u8",
+"https://jmp2.uk/plu-6874ac742704ca31d815b8ed.m3u8"
 ]
 },
 {
@@ -12604,7 +12783,10 @@
 "cid": "ForensicFiles.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-6181262dc68b92000780fed2.m3u8"
+"https://jmp2.uk/plu-6181262dc68b92000780fed2.m3u8",
+"https://jmp2.uk/plu-6181241c1a35d50007874c27.m3u8",
+"https://jmp2.uk/plu-5bb1af6a268cae539bcedb0a.m3u8",
+"https://jmp2.uk/plu-618124b2e53c8d00077b37f8.m3u8"
 ]
 },
 {
@@ -12701,7 +12883,11 @@
 "logo": "https://i.imgur.com/lMICupK.png",
 "ar": null,
 "cid": "DogtheBountyHunter.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-5f6b535a278bfe000799484a.m3u8",
+"https://jmp2.uk/plu-5bee1a7359ee03633e780238.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -12711,7 +12897,11 @@
 "logo": "https://i.imgur.com/vMcSlwm.png",
 "ar": null,
 "cid": "DuckDynasty.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-5f6b54b9e67cf60007d4cef1.m3u8",
+"https://jmp2.uk/plu-65787e8232c1b300089a8482.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -12733,7 +12923,8 @@
 "cid": "InsideCrime.us",
 "cc": "US",
 "alt": [
-"https://aenetworks-insidecrime-rakuten.amagi.tv/playlist.m3u8"
+"https://aenetworks-insidecrime-rakuten.amagi.tv/playlist.m3u8",
+"https://jmp2.uk/plu-61c49f1495f417000731cef0.m3u8"
 ]
 },
 {
@@ -12802,7 +12993,10 @@
 "cid": "Cops.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-6400bdb1219c4c00081751aa.m3u8"
+"https://jmp2.uk/plu-6400bdb1219c4c00081751aa.m3u8",
+"https://jmp2.uk/plu-6400bc50953da40008b94668.m3u8",
+"https://jmp2.uk/plu-5e1f7e089f23700009d66303.m3u8",
+"https://jmp2.uk/plu-6400be67219c4c00081755d3.m3u8"
 ]
 },
 {
@@ -12815,7 +13009,9 @@
 "cid": "Farscape.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-699c1bd39a3f3bb4887e045e.m3u8"
+"https://jmp2.uk/plu-699c1bd39a3f3bb4887e045e.m3u8",
+"https://jmp2.uk/plu-699c1b4c9c3b075ecd513139.m3u8",
+"https://jmp2.uk/plu-699c1c633d27d6da460bbcae.m3u8"
 ]
 },
 {
@@ -12838,7 +13034,9 @@
 "cid": "HighwaytoHeaven.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-68c014ee337652ee75dab43b.m3u8"
+"https://jmp2.uk/plu-68c014ee337652ee75dab43b.m3u8",
+"https://jmp2.uk/plu-68bff9a63efb41cd97562e46.m3u8",
+"https://jmp2.uk/plu-68c015dc6523408b14f54dee.m3u8"
 ]
 },
 {
@@ -12851,7 +13049,9 @@
 "cid": "OnTheCase.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-62cd9f1cda044a00077b8f41.m3u8"
+"https://jmp2.uk/plu-62cd9f1cda044a00077b8f41.m3u8",
+"https://jmp2.uk/plu-62cd971cec90c20007081050.m3u8",
+"https://jmp2.uk/plu-62cdad7b5c38c00007f566c2.m3u8"
 ]
 },
 {
@@ -12874,7 +13074,10 @@
 "cid": "UnsolvedMysteries.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-5bd05b4694d45d266bc951f2.m3u8"
+"https://jmp2.uk/plu-5bd05b4694d45d266bc951f2.m3u8",
+"https://jmp2.uk/plu-61814f38ac1f2100075c8894.m3u8",
+"https://jmp2.uk/plu-61813fbfa19d830007b456c2.m3u8",
+"https://jmp2.uk/plu-5b4e96a0423e067bd6df6901.m3u8"
 ]
 },
 {
@@ -12897,7 +13100,10 @@
 "cid": "48Hours.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-6176f39e709f160007ec61c3.m3u8"
+"https://jmp2.uk/plu-6176f39e709f160007ec61c3.m3u8",
+"https://jmp2.uk/plu-634690323ce5fa0007c621f2.m3u8",
+"https://jmp2.uk/plu-6346937a46f9a2000889073d.m3u8",
+"https://jmp2.uk/plu-6346935b94aa8c0007c5b7a2.m3u8"
 ]
 },
 {
@@ -12923,7 +13129,8 @@
 "cid": "GhostDimension.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-619e1bb3e9af5a0007f235ad.m3u8"
+"https://jmp2.uk/plu-619e1bb3e9af5a0007f235ad.m3u8",
+"https://jmp2.uk/plu-619e4726b9997a00072a4059.m3u8"
 ]
 },
 {
@@ -12936,7 +13143,8 @@
 "cid": "IronChef.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-682b385876963fba9abf0f26.m3u8"
+"https://jmp2.uk/plu-682b385876963fba9abf0f26.m3u8",
+"https://jmp2.uk/plu-682b39defaaa60cd7dbfa5c3.m3u8"
 ]
 },
 {
@@ -13024,7 +13232,8 @@
 "cid": "SalemNewsChannel.us",
 "cc": "US",
 "alt": [
-"https://amg00732-salemmediagroup-snc-ono-ekp8j.amagi.tv/playlist/amg00732-salemmediagroup-snc-ono/playlist.m3u8"
+"https://amg00732-salemmediagroup-snc-ono-ekp8j.amagi.tv/playlist/amg00732-salemmediagroup-snc-ono/playlist.m3u8",
+"https://jmp2.uk/plu-66a7f0a78561260008c177f2.m3u8"
 ]
 },
 {
@@ -13083,7 +13292,8 @@
 "cid": "NewsmaxTV.us",
 "cc": "US",
 "alt": [
-"https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8"
+"https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8",
+"https://dash3.antik.sk/live/test_newsmax_avc/playlist.m3u8"
 ]
 },
 {
@@ -13380,7 +13590,8 @@
 "cid": "BBCDrama.uk",
 "cc": "UK",
 "alt": [
-"https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8"
+"https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8",
+"https://jmp2.uk/plu-60d35a74c63c3c0008df6a90.m3u8"
 ]
 },
 {
@@ -13393,7 +13604,8 @@
 "cid": "MostHaunted.uk",
 "cc": "UK",
 "alt": [
-"https://jmp2.uk/plu-66d722d31878f200081c2c64.m3u8"
+"https://jmp2.uk/plu-66d722d31878f200081c2c64.m3u8",
+"https://jmp2.uk/plu-6081648340382e0007f73d45.m3u8"
 ]
 },
 {
@@ -13613,7 +13825,10 @@
 "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/BBC-logo_2000_X_1125_Transparent.png",
 "ar": null,
 "cid": "BBCNews.uk",
-"cc": "UK"
+"cc": "UK",
+"alt": [
+"https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -13789,7 +14004,10 @@
 "cid": "SpaceLivepoweredbysen.uk",
 "cc": "UK",
 "alt": [
-"https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8"
+"https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8",
+"https://jmp2.uk/plu-69b3db536c0414a7ecf564fb.m3u8",
+"https://jmp2.uk/plu-69b3db5d61e8e298254c7108.m3u8",
+"https://operativmm.az/tvs/space/stream8/index.m3u8"
 ]
 },
 {
@@ -13802,7 +14020,10 @@
 "cid": "TopGear.uk",
 "cc": "UK",
 "alt": [
-"https://jmp2.uk/plu-636adc255bcf470007d6e0e2.m3u8"
+"https://jmp2.uk/plu-636adc255bcf470007d6e0e2.m3u8",
+"https://jmp2.uk/plu-64c1093824ade50008bd117f.m3u8",
+"https://jmp2.uk/plu-64c109735dc1660008a4a2dc.m3u8",
+"https://jmp2.uk/plu-64c109a4798def0008a6e03e.m3u8"
 ]
 },
 {
@@ -14097,7 +14318,8 @@
 "cid": "EuronewsGerman.fr",
 "cc": "FR",
 "alt": [
-"https://575b7833.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0RldXRzY2hfSExT/playlist.m3u8"
+"https://575b7833.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0RldXRzY2hfSExT/playlist.m3u8",
+"https://jmp2.uk/plu-61de8e502c8e9400077e5de7.m3u8"
 ]
 },
 {
@@ -14136,7 +14358,8 @@
 "cid": "EuronewsEnglish.fr",
 "cc": "FR",
 "alt": [
-"https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8"
+"https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8",
+"https://jmp2.uk/plu-61de8e502c8e9400077e5de7.m3u8"
 ]
 },
 {
@@ -14478,7 +14701,24 @@
 "logo": "https://i.imgur.com/E84jnP8.png",
 "ar": null,
 "cid": "Nickelodeon.fr",
-"cc": "FR"
+"cc": "FR",
+"alt": [
+"http://88.212.15.50/live/test_nickelodeon_hevc_25p/playlist.m3u8",
+"http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8",
+"http://87.120.179.187:8000/play/a00x",
+"http://213.91.179.28:8000/play/a056"
+],
+"hdr": {
+"88.212.15.50": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+},
+"88.212.7.14": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+},
+"213.91.179.28": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
+}
+}
 },
 {
 "cat": "KIDS",
@@ -14498,7 +14738,17 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svg",
 "ar": null,
 "cid": "Nicktoons.fr",
-"cc": "FR"
+"cc": "FR",
+"alt": [
+"http://88.212.15.50/live/test_nicktoons/playlist.m3u8",
+"https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8",
+"http://88.212.7.14/live/nicktoons_hungary/index.m3u8"
+],
+"hdr": {
+"88.212.7.14": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "EUROPE",
@@ -14986,7 +15236,10 @@
 "logo": "https://images.pluto.tv/channels/62bc1784120ba80007935aaa/colorLogoPNG.png",
 "ar": null,
 "cid": "Awkward.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-61c0925c738ecd000882450a.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -15069,7 +15322,12 @@
 "logo": "https://images.pluto.tv/channels/64be7398e4391c0008cdedfe/colorLogoPNG_1776936976930.png",
 "ar": null,
 "cid": "PlutoTVBudTerence.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-65b916ec3af63d00084c5841.m3u8",
+"https://jmp2.uk/plu-65b915b1dc10a40008d53797.m3u8",
+"https://jmp2.uk/plu-65b917720d9ab4000833f323.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -15339,7 +15597,8 @@
 "cid": "24News.in",
 "cc": "IN",
 "alt": [
-"https://segment.yuppcdn.net/110322/channel24/playlist.m3u8"
+"https://segment.yuppcdn.net/110322/channel24/playlist.m3u8",
+"https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8"
 ]
 },
 {
@@ -16441,7 +16700,10 @@
 "cid": "7TV.es",
 "cc": "ES",
 "alt": [
-"https://especial7tv.gestec-video.com/hls/regional.m3u8"
+"https://especial7tv.gestec-video.com/hls/regional.m3u8",
+"https://streaming004.gestec-video.com/hls/7TVCORDOBA.m3u8",
+"https://streaming004.gestec-video.com/hls/7TVJAEN.m3u8",
+"https://streaming004.gestec-video.com/hls/7TVJEREZ.m3u8"
 ]
 },
 {
@@ -16556,7 +16818,10 @@
 "logo": "https://i.imgur.com/rabKj9i.png",
 "ar": null,
 "cid": "Boing.it",
-"cc": "IT"
+"cc": "IT",
+"alt": [
+"http://digisat.ddns.net:4022/udp/239.0.5.177:8208"
+]
 },
 {
 "cat": "KIDS",
@@ -16629,7 +16894,15 @@
 "logo": "https://i.imgur.com/FUTqh2L.png",
 "ar": null,
 "cid": "InterTV.it",
-"cc": "IT"
+"cc": "IT",
+"alt": [
+"https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8"
+],
+"hdr": {
+"op-flashcon-digdayahd-1.dens.tv": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "EUROPE",
@@ -16767,7 +17040,20 @@
 "logo": "https://i.imgur.com/6p3eFgf.png",
 "ar": null,
 "cid": "NickJr.it",
-"cc": "IT"
+"cc": "IT",
+"alt": [
+"http://88.212.15.50/live/test_nick_jr/playlist.m3u8",
+"http://88.212.7.14/live/nick_junior_hun/index.m3u8",
+"https://allinonereborn2.online/xc/index.php?id=260738"
+],
+"hdr": {
+"88.212.15.50": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+},
+"88.212.7.14": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "EUROPE",
@@ -17057,7 +17343,8 @@
 "cid": "360News.ru",
 "cc": "RU",
 "alt": [
-"https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8"
+"https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8",
+"https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8"
 ]
 },
 {
@@ -17331,7 +17618,11 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
 "ar": null,
 "cid": "CartoonNetwork.pk",
-"cc": "PK"
+"cc": "PK",
+"alt": [
+"http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun",
+"http://176.65.153.40:6002/play/a013/index.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -17386,7 +17677,8 @@
 "cid": "MSports.pk",
 "cc": "PK",
 "alt": [
-"https://cdn.rabta.stream/M-Sports/tracks-v1a1/mono.m3u8"
+"https://cdn.rabta.stream/M-Sports/tracks-v1a1/mono.m3u8",
+"https://cdn.rabta.stream/M-Sports/tracks-v1a1/mono.ts.m3u8"
 ]
 },
 {
@@ -17397,7 +17689,15 @@
 "logo": "https://i.imgur.com/TJvf8vd.png",
 "ar": null,
 "cid": "Minimax.pk",
-"cc": "PK"
+"cc": "PK",
+"alt": [
+"http://88.212.7.14/live/minimax_hun/index.m3u8"
+],
+"hdr": {
+"88.212.7.14": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "WNEWS",
@@ -17836,7 +18136,10 @@
 "logo": "https://i.imgur.com/jCGrjf5.png",
 "ar": null,
 "cid": "TVZoom.br",
-"cc": "BR"
+"cc": "BR",
+"alt": [
+"http://181.78.79.131:8000/play/a0sg"
+]
 },
 {
 "cat": "WNEWS",
@@ -17984,7 +18287,8 @@
 "cid": null,
 "cc": "BR",
 "alt": [
-"https://jmp2.uk/plu-65d9167818036500080e8780.m3u8"
+"https://jmp2.uk/plu-65d9167818036500080e8780.m3u8",
+"https://jmp2.uk/plu-65d916a2f7f0af0008b6540d.m3u8"
 ]
 },
 {
@@ -18007,7 +18311,8 @@
 "cid": null,
 "cc": "BR",
 "alt": [
-"https://jmp2.uk/plu-66c7982f6838ee00085f0d24.m3u8"
+"https://jmp2.uk/plu-66c7982f6838ee00085f0d24.m3u8",
+"https://jmp2.uk/plu-66c790f780a0af0008583aa4.m3u8"
 ]
 },
 {
@@ -18830,7 +19135,8 @@
 "cid": "HauntTV.ca",
 "cc": "CA",
 "alt": [
-"https://amg01446-blueantmediacan-haunttvaussam-samsungau-vcnai.amagi.tv/playlist/amg01446-blueantmediacan-haunttvaussam-samsungau/playlist.m3u8"
+"https://amg01446-blueantmediacan-haunttvaussam-samsungau-vcnai.amagi.tv/playlist/amg01446-blueantmediacan-haunttvaussam-samsungau/playlist.m3u8",
+"https://jmp2.uk/plu-6319f06067a3ee000708af95.m3u8"
 ]
 },
 {
@@ -19049,7 +19355,10 @@
 "logo": "https://i.imgur.com/6E3wYrb.png",
 "ar": null,
 "cid": "StingrayEverything80s.ca",
-"cc": "CA"
+"cc": "CA",
+"alt": [
+"https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -19257,7 +19566,10 @@
 "webtvstream.bhtelecom.ba": {
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
 }
-}
+},
+"alt": [
+"https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -19656,7 +19968,15 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/ATV_Belgium_logo.svg/960px-ATV_Belgium_logo.svg.png",
 "ar": null,
 "cid": "ATV.be",
-"cc": "BE"
+"cc": "BE",
+"alt": [
+"http://88.212.7.14/live/test_atv_hungary_1200_atk/playlist.m3u8"
+],
+"hdr": {
+"88.212.7.14": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "EUROPE",
@@ -20358,7 +20678,15 @@
 "logo": "https://www.channel8.gr/img/channel8.png",
 "ar": null,
 "cid": "Channel8.gr",
-"cc": "GR"
+"cc": "GR",
+"alt": [
+"https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8"
+],
+"hdr": {
+"ext.cdn.nashnet.tv": {
+"ua": "curl/8.16.0"
+}
+}
 },
 {
 "cat": "EUROPE",
@@ -20591,7 +20919,8 @@
 "cid": "AyazTV.az",
 "cc": "AZ",
 "alt": [
-"https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8"
+"https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8",
+"https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8"
 ]
 },
 {
@@ -20692,7 +21021,11 @@
 "logo": "https://i.imgur.com/ufvVQJH.png",
 "ar": null,
 "cid": "SpaceTV.az",
-"cc": "AZ"
+"cc": "AZ",
+"alt": [
+"https://jmp2.uk/plu-69b3db536c0414a7ecf564fb.m3u8",
+"https://jmp2.uk/plu-69b3db5d61e8e298254c7108.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -20852,7 +21185,9 @@
 "cid": "ArirangTV.kr",
 "cc": "KR",
 "alt": [
-"https://freem3u.xyz/api/live/play.m3u8?vid=111"
+"https://freem3u.xyz/api/live/play.m3u8?vid=111",
+"http://202.80.222.20/cdn/iptv/Tvod/001/channel2000034/1024.m3u8",
+"https://dash3.antik.sk/live/test_arirang/playlist.m3u8"
 ]
 },
 {
@@ -20926,7 +21261,10 @@
 "logo": "https://i.imgur.com/sOoS7RQ.png",
 "ar": null,
 "cid": "BTNTV.kr",
-"cc": "KR"
+"cc": "KR",
+"alt": [
+"https://tv.btnrwanda.com:3973/live/btnv2live.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -20956,7 +21294,10 @@
 "logo": "https://i.ibb.co/crxz0fd/yfgc-hearder-logo.png",
 "ar": null,
 "cid": "FGTV.kr",
-"cc": "KR"
+"cc": "KR",
+"alt": [
+"https://securestream11.champds.com/LIVE/FultonCoGALIVE/FultonCoGALIVE.m3u8"
+]
 },
 {
 "cat": "RELIGIOUS",
@@ -21183,7 +21524,9 @@
 "cid": "CGTNSpanish.cn",
 "cc": "CN",
 "alt": [
-"https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8"
+"https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8",
+"https://h5cul1yar48um3t.wcetv.com/hls/cgtne.m3u8",
+"https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8"
 ]
 },
 {
@@ -21196,7 +21539,9 @@
 "cid": "CGTNDocumentary.cn",
 "cc": "CN",
 "alt": [
-"https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8"
+"https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8",
+"https://h5cul1yar48um3t.wcetv.com/hls/cgtnd.m3u8",
+"https://dash3.antik.sk/live/test_cgtn_doc/playlist.m3u8"
 ]
 },
 {
@@ -21209,7 +21554,8 @@
 "cid": "CGTNFrench.cn",
 "cc": "CN",
 "alt": [
-"https://h5cul1yar48um3t.wcetv.com/hls/cgtnf.m3u8"
+"https://h5cul1yar48um3t.wcetv.com/hls/cgtnf.m3u8",
+"https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8"
 ]
 },
 {
@@ -21550,7 +21896,10 @@
 "logo": "https://images.pluto.tv/channels/5f4d83e0a382c00007bc02e7/colorLogoPNG.png",
 "ar": null,
 "cid": "BeverlyHills90210.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-60afb576053df900076fa2f0.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -21580,7 +21929,10 @@
 "logo": "https://images.pluto.tv/channels/61b3b8c645b45d0007a9bb8d/colorLogoSVG.svg",
 "ar": null,
 "cid": "BlueBloods.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-66f55a9a747bfa0008521859.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -21693,7 +22045,8 @@
 "cid": "CBSNewsLosAngeles.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-5dc481cda1d430000948a1b4.m3u8"
+"https://jmp2.uk/plu-5dc481cda1d430000948a1b4.m3u8",
+"https://dai.google.com/linear/hls/pa/event/K_2aA7OVRTacJJli1oSi8w/stream/42e4ec14-fe53-469b-bc85-677ed0b245f4:ATL/variant/344ab3b460bc514714f94805d600b130/bandwidth/2121247.m3u8"
 ]
 },
 {
@@ -21885,7 +22238,10 @@
 "logo": "https://i.imgur.com/xLLNEfA.png",
 "ar": null,
 "cid": "CSI.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-6525419dc52b3600083db9c3.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -21897,7 +22253,8 @@
 "cid": "CSIMiami.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8"
+"https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8",
+"https://jmp2.uk/plu-63eb9255c111bc0008fe6ec4.m3u8"
 ]
 },
 {
@@ -21928,7 +22285,11 @@
 "logo": "https://images.pluto.tv/channels/62e919ca865c590007ecd0bd/colorLogoPNG.png",
 "ar": null,
 "cid": "Dynasty.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-65cb76ea11ced70008206b66.m3u8",
+"https://jmp2.uk/plu-622f48de713e510007f85808.m3u8"
+]
 },
 {
 "cat": "WNEWS",
@@ -21951,7 +22312,12 @@
 "logo": "https://i.imgur.com/WJEkKCb.png",
 "ar": null,
 "cid": "FamilyTies.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-654a4f7bf9cc8200086877d5.m3u8",
+"https://jmp2.uk/plu-654a4a3ef91d250008ac089b.m3u8",
+"https://jmp2.uk/plu-654a510d986ad20008a45874.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -22039,7 +22405,10 @@
 "cid": "HappyDays.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-62e917b5e354cf0007b97a67.m3u8"
+"https://jmp2.uk/plu-62e917b5e354cf0007b97a67.m3u8",
+"https://jmp2.uk/plu-654a508d986ad20008a456a5.m3u8",
+"https://jmp2.uk/plu-654a4e29ab05240008a18625.m3u8",
+"https://jmp2.uk/plu-654a52254d6d8f00084eacfc.m3u8"
 ]
 },
 {
@@ -22065,7 +22434,10 @@
 "cid": "iCarly.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8"
+"https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8",
+"https://jmp2.uk/plu-5f8ecc7aa44d9c00081fca29.m3u8",
+"https://jmp2.uk/plu-5e8b580a233dc90007f0cb9d.m3u8",
+"https://jmp2.uk/plu-61c1d9b31a9c310008f8ee57.m3u8"
 ]
 },
 {
@@ -22089,7 +22461,12 @@
 "logo": "https://i.imgur.com/SssCaj1.png",
 "ar": null,
 "cid": "JerseyShore.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-64424b21e1979c0008379681.m3u8",
+"https://jmp2.uk/plu-6442508e5a0cd500083edd3c.m3u8",
+"https://jmp2.uk/plu-64424c1be94c380008d0a98c.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -22154,7 +22531,10 @@
 "cid": "Matlock.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-63da365f60bc8f0008a50f44.m3u8"
+"https://jmp2.uk/plu-63da365f60bc8f0008a50f44.m3u8",
+"https://jmp2.uk/plu-66290b7523e24f000832cc17.m3u8",
+"https://jmp2.uk/plu-66290a779e68c20008a18cf3.m3u8",
+"https://jmp2.uk/plu-66290c12801af8000850c1a9.m3u8"
 ]
 },
 {
@@ -22167,7 +22547,9 @@
 "cid": "MidsomerMurders.us",
 "cc": "US",
 "alt": [
-"https://all3media-midsomer-1-us.xumo.wurl.tv/playlist.m3u8"
+"https://all3media-midsomer-1-us.xumo.wurl.tv/playlist.m3u8",
+"https://jmp2.uk/plu-5cbf6a868a1bce4a3d52a5e9.m3u8",
+"https://jmp2.uk/plu-62e92447ea1e2a000735ed33.m3u8"
 ]
 },
 {
@@ -22180,7 +22562,10 @@
 "cid": "MissionImpossible.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-62ea43aa0c43540007f2db96.m3u8"
+"https://jmp2.uk/plu-62ea43aa0c43540007f2db96.m3u8",
+"https://jmp2.uk/plu-6671b21ffc3a46000857fe75.m3u8",
+"https://jmp2.uk/plu-634fe5afece2e60007c9d8b8.m3u8",
+"https://jmp2.uk/plu-65cb77853ba51e00084cba02.m3u8"
 ]
 },
 {
@@ -22358,7 +22743,10 @@
 "logo": "https://provider-static.plex.tv/epg/cms/production/f162df8b-6532-43fe-9202-83a658090651/OuterSphere_1500x1000_Logo_Dark_-_Chris_Connors__1_.png",
 "ar": null,
 "cid": "OuterSphere.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-66c638726838ee00085ac20d.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -22436,7 +22824,8 @@
 "cid": "PerryMason.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-63e20bd160bc8f0008b4c949.m3u8"
+"https://jmp2.uk/plu-63e20bd160bc8f0008b4c949.m3u8",
+"https://jmp2.uk/plu-64eddc3485efec00085b0369.m3u8"
 ]
 },
 {
@@ -22447,7 +22836,13 @@
 "logo": "https://i.imgur.com/tDapGal.png",
 "ar": null,
 "cid": "PlutoTVAction.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-65004605110545000842035d.m3u8",
+"https://jmp2.uk/plu-5dbfeb961b411c00090b52b3.m3u8",
+"https://jmp2.uk/plu-61c1e270489a9c000874d209.m3u8",
+"https://jmp2.uk/plu-61c095861782bd000780e0ba.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -22472,7 +22867,10 @@
 "cid": "PlutoTVAnime.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8"
+"https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8",
+"https://jmp2.uk/plu-608181d420fc8500075f612a.m3u8",
+"https://jmp2.uk/plu-65b90daed77d450008a43345.m3u8",
+"https://jmp2.uk/plu-68d25b620a0f3829b116bb6f.m3u8"
 ]
 },
 {
@@ -22505,7 +22903,8 @@
 "cid": "PlutoTVCrimeDrama.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-62e92708a7ce600007b2676a.m3u8"
+"https://jmp2.uk/plu-62e92708a7ce600007b2676a.m3u8",
+"https://jmp2.uk/plu-65a6a7a00c7ff50008cba07b.m3u8"
 ]
 },
 {
@@ -22526,7 +22925,10 @@
 "logo": "https://i.imgur.com/xoaIAus.png",
 "ar": null,
 "cid": "PlutoTVCultFilms.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-5c5c31f2f21b553c1f673fb0.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -22536,7 +22938,10 @@
 "logo": "https://i.imgur.com/PvhbHTZ.png",
 "ar": null,
 "cid": "PlutoTVDrama.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-5ddf91149880d60009d35d27.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -22566,7 +22971,11 @@
 "logo": "https://i.imgur.com/XkQD5kM.png",
 "ar": null,
 "cid": "PlutoTVHistory.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-5d767b1c126c65d0a307355f.m3u8",
+"https://jmp2.uk/plu-5d4af1803e7983b391d73b13.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -22588,7 +22997,10 @@
 "cid": "PlutoTVHorror.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-62ea3f8a38acc80007072d26.m3u8"
+"https://jmp2.uk/plu-62ea3f8a38acc80007072d26.m3u8",
+"https://jmp2.uk/plu-62f4f4b88157cf00075c22db.m3u8",
+"https://jmp2.uk/plu-61c09e3ac210ed0007606620.m3u8",
+"https://jmp2.uk/plu-612cda102f5f18000705e0bf.m3u8"
 ]
 },
 {
@@ -22631,7 +23043,8 @@
 "cid": "PlutoTVNovelas.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8"
+"https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8",
+"https://jmp2.uk/plu-5dcde0cc2efd2700090b7ff4.m3u8"
 ]
 },
 {
@@ -22644,7 +23057,10 @@
 "cid": "PlutoTVParanormal.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-62e92a58f3e4290007290c96.m3u8"
+"https://jmp2.uk/plu-62e92a58f3e4290007290c96.m3u8",
+"https://jmp2.uk/plu-5f8ed9461b35690007a0bc3a.m3u8",
+"https://jmp2.uk/plu-5f98487036af340008da1e37.m3u8",
+"https://jmp2.uk/plu-66c70033b1a34600087bb09a.m3u8"
 ]
 },
 {
@@ -22665,7 +23081,10 @@
 "logo": "https://i.imgur.com/GJBxfyf.png",
 "ar": null,
 "cid": "PlutoTVRomance.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-5dc287ce3086a20009f5024c.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -22677,7 +23096,10 @@
 "cid": "PlutoTVSciFi.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-66166cb1307fa30008f275e7.m3u8"
+"https://jmp2.uk/plu-66166cb1307fa30008f275e7.m3u8",
+"https://jmp2.uk/plu-60ed498c4248a400077c0b9d.m3u8",
+"https://jmp2.uk/plu-61728bb9ee3773000840c1fa.m3u8",
+"https://jmp2.uk/plu-5dc02a44a9518600094273ac.m3u8"
 ]
 },
 {
@@ -22688,7 +23110,11 @@
 "logo": "https://i.imgur.com/uhunRoU.png",
 "ar": null,
 "cid": "PlutoTVScience.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-5d767b4889bca2ce7b73ef2e.m3u8",
+"https://jmp2.uk/plu-5d9492c77ea6f99188738ff1.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -22728,7 +23154,11 @@
 "logo": "https://i.imgur.com/ULKvDN7.png",
 "ar": null,
 "cid": "PlutoTVThrillers.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-5dbfedccc563080009b60f4a.m3u8",
+"https://jmp2.uk/plu-5f1ac8a87cd38d000745d7cf.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -22750,7 +23180,10 @@
 "cid": "PlutoTVTrueCrime.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-62e9289f8d467f0007fbc701.m3u8"
+"https://jmp2.uk/plu-62e9289f8d467f0007fbc701.m3u8",
+"https://jmp2.uk/plu-615333098185f00008715a56.m3u8",
+"https://jmp2.uk/plu-66d9ab4bf0f17500084e9b7e.m3u8",
+"https://jmp2.uk/plu-61c1e51354d923000731bf78.m3u8"
 ]
 },
 {
@@ -22763,7 +23196,8 @@
 "cid": "PlutoTVWesterns.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-62bdacc96a3751000811842d.m3u8"
+"https://jmp2.uk/plu-62bdacc96a3751000811842d.m3u8",
+"https://jmp2.uk/plu-5d4bdb635ce813b38639e6a3.m3u8"
 ]
 },
 {
@@ -22786,7 +23220,10 @@
 "cid": "Rawhide.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-65660223635c3c00086c2578.m3u8"
+"https://jmp2.uk/plu-65660223635c3c00086c2578.m3u8",
+"https://jmp2.uk/plu-6964baa63dfd98e10945ac51.m3u8",
+"https://jmp2.uk/plu-6964ba787e92438c2754e924.m3u8",
+"https://jmp2.uk/plu-6964bb3640c8de392514a0c6.m3u8"
 ]
 },
 {
@@ -22830,7 +23267,10 @@
 "logo": "https://images.pluto.tv/channels/695c32e61ca20bb8ca802eb9/colorLogoPNG_1768440087394.png",
 "ar": null,
 "cid": "StarTrekTheNextGeneration.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-69776ce979545c21a1220bff.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -22840,7 +23280,10 @@
 "logo": "https://images.pluto.tv/channels/634dacf51d90320007fcd5fa/colorLogoPNG_1758310287876.png",
 "ar": null,
 "cid": "StarTrekVoyager.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-65cb73d33ba51e00084cabad.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -22883,7 +23326,11 @@
 "logo": "https://i.imgur.com/8o3ClCV.png",
 "ar": null,
 "cid": "TeenMom.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-62e7fc8c0d061100083946a9.m3u8",
+"https://jmp2.uk/plu-62d550d81054990007db7798.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -22951,7 +23398,8 @@
 "cid": "TheFirstTV.us",
 "cc": "US",
 "alt": [
-"https://a-cdn.klowdtv.com/live2/thefirst_720p/playlist.m3u8"
+"https://a-cdn.klowdtv.com/live2/thefirst_720p/playlist.m3u8",
+"https://jmp2.uk/plu-5d486acc34ceb37d3c458a64.m3u8"
 ]
 },
 {
@@ -22977,7 +23425,10 @@
 "cid": "TheNewDetectives.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-62bdabbc5611f2000761ca30.m3u8"
+"https://jmp2.uk/plu-62bdabbc5611f2000761ca30.m3u8",
+"https://jmp2.uk/plu-5e393d5c696b3b0009775c8b.m3u8",
+"https://jmp2.uk/plu-6181511c1e13690007b143c2.m3u8",
+"https://jmp2.uk/plu-618147d2a814250007b42916.m3u8"
 ]
 },
 {
@@ -22998,7 +23449,12 @@
 "logo": "https://i.imgur.com/FiIRQAR.png",
 "ar": null,
 "cid": "PlutoTVTheTwilightZone.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-6512d3a0bdcb19000799cc82.m3u8",
+"https://jmp2.uk/plu-6512ec9f3a0d700008db4f0c.m3u8",
+"https://jmp2.uk/plu-6512d6c92ce8e40008bd5c81.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -23021,7 +23477,12 @@
 "logo": "https://images.pluto.tv/channels/664e640a0120f40008be4582/colorLogoPNG.png",
 "ar": null,
 "cid": "TheWildWildWest.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-6964bca2a6c400fd418854a2.m3u8",
+"https://jmp2.uk/plu-6964bc3806d76f50db3e315e.m3u8",
+"https://jmp2.uk/plu-6964bcf9ae33e24d911d7e1c.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -23070,7 +23531,12 @@
 "logo": "https://i.imgur.com/sXkluxg.png",
 "ar": null,
 "cid": "Tosh0.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-65e977c48b24c8000805b9ef.m3u8",
+"https://jmp2.uk/plu-65e977042873090008b48be9.m3u8",
+"https://jmp2.uk/plu-65e97856ec9fda0008cb453c.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -23082,7 +23548,8 @@
 "cid": "TotallyTurtles.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8"
+"https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8",
+"https://jmp2.uk/plu-656ef4af4261ca00083c8f37.m3u8"
 ]
 },
 {
@@ -23177,7 +23644,8 @@
 "cid": "VevoPop.us",
 "cc": "US",
 "alt": [
-"https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8"
+"https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8",
+"https://jmp2.uk/plu-5d93b635b43dd1a399b39eee.m3u8"
 ]
 },
 {
@@ -23352,7 +23820,10 @@
 "logo": "https://provider-static.plex.tv/epg/cms/production/f351d697-1e1f-4e7d-86c7-5995698e593f/CNN_Originals_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png",
 "ar": null,
 "cid": "CNNOriginals.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-66e0b4536ad04d0008fff4b2.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -23524,7 +23995,8 @@
 "cid": "ComedyCentralSouthPark.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8"
+"https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8",
+"https://jmp2.uk/plu-60c716084d842c00085f6e64.m3u8"
 ]
 },
 {
@@ -23643,7 +24115,8 @@
 "cid": "MTVDating.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8"
+"https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8",
+"https://jmp2.uk/plu-64f8a0c230ab3300084369b8.m3u8"
 ]
 },
 {
@@ -23669,7 +24142,9 @@
 "cid": "NCIS.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-62f4f5de1c100100075665ef.m3u8"
+"https://jmp2.uk/plu-62f4f5de1c100100075665ef.m3u8",
+"https://jmp2.uk/plu-6319ec31c62c3f00075c90b1.m3u8",
+"https://jmp2.uk/plu-63eb947c4e83e70008ab877b.m3u8"
 ]
 },
 {
@@ -23716,7 +24191,10 @@
 "logo": "https://images.pluto.tv/channels/67f960c5441853fe50e7afc1/colorLogoPNG_1747430170532.png",
 "ar": null,
 "cid": "Numbers.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-62bebb3a67307900077a7f9d.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -23818,7 +24296,8 @@
 "cid": "PlutoTVCineDrama.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-5dcddfcb229eff00091b6bdf.m3u8"
+"https://jmp2.uk/plu-5dcddfcb229eff00091b6bdf.m3u8",
+"https://jmp2.uk/plu-5f1ac947dcd00d0007937c08.m3u8"
 ]
 },
 {
@@ -23960,7 +24439,8 @@
 "cid": "PlutoTVKids.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-5dd6dae8ce788b0009eaf77b.m3u8"
+"https://jmp2.uk/plu-5dd6dae8ce788b0009eaf77b.m3u8",
+"https://jmp2.uk/plu-5ad8d54be738977e2c310940.m3u8"
 ]
 },
 {
@@ -23971,7 +24451,10 @@
 "logo": "https://images.pluto.tv/channels/66c8cae7fed35b0008580ec0/colorLogoPNG.png",
 "ar": null,
 "cid": "PlutoTVKidsClub.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-611e6ddc7fcd580007d1eb5f.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -24126,7 +24609,8 @@
 "cid": "Runtime.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-6086d3f420fc8500075f8dbf.m3u8"
+"https://jmp2.uk/plu-6086d3f420fc8500075f8dbf.m3u8",
+"https://jmp2.uk/plu-62c5d32e2c48f9000715b6e9.m3u8"
 ]
 },
 {
@@ -24263,7 +24747,12 @@
 "logo": "https://images.pluto.tv/channels/62bdb7f0db2eb30007376d4d/colorLogoPNG.png",
 "ar": null,
 "cid": "Cheers.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-65cce14060eb870008dbd003.m3u8",
+"https://jmp2.uk/plu-611e7f224676bf00076a4d8d.m3u8",
+"https://jmp2.uk/plu-63e389dcc111bc0008ee5b8c.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -24273,7 +24762,10 @@
 "logo": "https://images.pluto.tv/channels/62e922f6675f71000736db3b/colorLogoPNG.png",
 "ar": null,
 "cid": "DocMartin.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-62b1e5e77d15410007f798c6.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -24293,7 +24785,11 @@
 "logo": "https://images.pluto.tv/channels/62f4f90e39183b000769f12b/colorLogoPNG.png",
 "ar": null,
 "cid": "Frasier.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-62cebf042ffc6d0007c4e59a.m3u8",
+"https://jmp2.uk/plu-6400c095498393000878a634.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -24303,7 +24799,13 @@
 "logo": "https://images.pluto.tv/channels/66a105f4a79dea0008aa5e0f/colorLogoPNG.png",
 "ar": null,
 "cid": "JAG.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-65ccd26060eb870008db95fc.m3u8",
+"https://jmp2.uk/plu-660e5dc60cd4630008f6198a.m3u8",
+"https://jmp2.uk/plu-654a4fc753fc9700083ae79f.m3u8",
+"https://jmp2.uk/plu-654a4ab92c1d330008657ae5.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -24333,7 +24835,10 @@
 "logo": "https://images.pluto.tv/channels/66a106c8a79dea0008aa5ef3/colorLogoPNG.png",
 "ar": null,
 "cid": "NCISLosAngeles.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-66fbf4d3d7de140008d41f5b.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -24363,7 +24868,10 @@
 "logo": "https://images.pluto.tv/channels/62ea3d24b8e02600071fa296/colorLogoPNG.png",
 "ar": null,
 "cid": "PlutoTVComedyMovies.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-5c363c2411c5ca053f198f97.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -24423,7 +24931,13 @@
 "logo": "https://images.pluto.tv/channels/62bdb1c5e25122000798ac79/colorLogoPNG.png",
 "ar": null,
 "cid": "SouthPark.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-62bc1f502b70e3000706298e.m3u8",
+"https://jmp2.uk/plu-64edf6eaa7ec0d000812f58c.m3u8",
+"https://jmp2.uk/plu-61c1e88cd168ea0007068133.m3u8",
+"https://jmp2.uk/plu-61c098df897b9d00070375c8.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -24443,7 +24957,13 @@
 "logo": "https://images.pluto.tv/channels/65df4934f7f0af0008c32545/colorLogoPNG.png",
 "ar": null,
 "cid": "SouthParkCartmanCollection.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-646b14747cb4b1000875724d.m3u8",
+"https://jmp2.uk/plu-65d87fa0f7f0af0008b2358b.m3u8",
+"https://jmp2.uk/plu-65d87a058145cb0008265c2e.m3u8",
+"https://jmp2.uk/plu-65d881b1332fec000833a122.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -24453,7 +24973,13 @@
 "logo": "https://images.pluto.tv/channels/65df47f428730900089f83ac/colorLogoPNG.png",
 "ar": null,
 "cid": "SouthParkKennyCollection.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-646b1404ee6a2f00082b5d66.m3u8",
+"https://jmp2.uk/plu-65d87f53ec9fda0008a5b810.m3u8",
+"https://jmp2.uk/plu-65d879bd0d4561000805d190.m3u8",
+"https://jmp2.uk/plu-65d880cea25d5e0008315b0a.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -24463,7 +24989,13 @@
 "logo": "https://images.pluto.tv/channels/65df49b30d45610008172c5b/colorLogoPNG.png",
 "ar": null,
 "cid": "SouthParkKyleCollection.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-646b14d0e1979c0008915a09.m3u8",
+"https://jmp2.uk/plu-65d88004ec9fda0008a5b8b3.m3u8",
+"https://jmp2.uk/plu-65d87a908145cb0008265c6d.m3u8",
+"https://jmp2.uk/plu-65d882394e01740008a36768.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -24473,7 +25005,13 @@
 "logo": "https://images.pluto.tv/channels/65df48ba28730900089f8480/colorLogoPNG.png",
 "ar": null,
 "cid": "SouthParkStanCollection.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-646b1438e94c3800082a8cff.m3u8",
+"https://jmp2.uk/plu-65d87f7a28730900088e7fbf.m3u8",
+"https://jmp2.uk/plu-65d879e266eec8000887e91b.m3u8",
+"https://jmp2.uk/plu-65d881914e01740008a36603.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -24974,7 +25512,10 @@
 "logo": "https://images.pluto.tv/channels/5dcb62e63d4d8f0009f36881/colorLogoPNG_1760378798093.png",
 "ar": null,
 "cid": "PlutoTVCineAccion.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-5f1ac2591dd8880007bb7d6d.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -24984,7 +25525,10 @@
 "logo": "https://images.pluto.tv/channels/609059dc63be6e0007b4eca6/colorLogoPNG.png",
 "ar": null,
 "cid": "PlutoTVCineClasico.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-61373bb45168fe000773eecd.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -25004,7 +25548,10 @@
 "logo": "https://images.pluto.tv/channels/5dcde437229eff00091b6c30/colorLogoPNG_1769014514491.png",
 "ar": null,
 "cid": "PlutoTVCineEstelar.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-5f1ac1f1b66c76000790ef27.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -25204,7 +25751,10 @@
 "logo": "https://images.pluto.tv/channels/5ea7215005d66d0007e8128a/colorLogoPNG.png",
 "ar": null,
 "cid": "Rugrats.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-610c09219fc0430007a3fce6.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -25521,8 +26071,14 @@
 "cid": "AMCSeriesLatinAmerica.us",
 "cc": "US",
 "alt": [
-"https://cdnbarinas.tvzamora.com/amcseries/index.m3u8"
-]
+"https://cdnbarinas.tvzamora.com/amcseries/index.m3u8",
+"http://45.5.118.231:5001/stream/41/index.m3u8"
+],
+"hdr": {
+"45.5.118.231": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "WNEWS",
@@ -25580,7 +26136,8 @@
 "cid": "AXNLatinAmerica.us",
 "cc": "US",
 "alt": [
-"https://cdnbarinas.tvzamora.com/axn/index.m3u8"
+"https://cdnbarinas.tvzamora.com/axn/index.m3u8",
+"http://45.167.1.138:8000/play/a04s"
 ]
 },
 {
@@ -25729,7 +26286,8 @@
 "cid": "CNNInternational.us",
 "cc": "US",
 "alt": [
-"https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8"
+"https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8",
+"http://88.212.15.50/live/test_cnn_1200_atk/playlist.m3u8"
 ]
 },
 {
@@ -26812,7 +27370,10 @@
 "cid": "FailArmy.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-608014d19a26320007c92ab6.m3u8"
+"https://jmp2.uk/plu-608014d19a26320007c92ab6.m3u8",
+"https://jmp2.uk/plu-554158e864526b29254ff105.m3u8",
+"https://jmp2.uk/plu-6178037c35922000072a2ff5.m3u8",
+"https://jmp2.uk/plu-5f5141c1605ddf000748eb1b.m3u8"
 ]
 },
 {
@@ -26845,7 +27406,10 @@
 "cid": "PlutoTVMelrosePlace.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-62a0ada2f1bdc5000738e020.m3u8"
+"https://jmp2.uk/plu-62a0ada2f1bdc5000738e020.m3u8",
+"https://jmp2.uk/plu-62a0ae0e4e47a30007fe21bb.m3u8",
+"https://jmp2.uk/plu-62a0b070d4566c0007a0d1bd.m3u8",
+"https://jmp2.uk/plu-6245c03922d9d4000760d205.m3u8"
 ]
 },
 {
@@ -26976,7 +27540,8 @@
 "cid": "PowerNationTV.us",
 "cc": "US",
 "alt": [
-"https://amg01258-raycomsports-powernationau-samsungau-18bwc.amagi.tv/playlist.m3u8"
+"https://amg01258-raycomsports-powernationau-samsungau-18bwc.amagi.tv/playlist.m3u8",
+"https://jmp2.uk/plu-63b48016d9dd51000828fa37.m3u8"
 ]
 },
 {
@@ -26989,7 +27554,8 @@
 "cid": "TrueCrimeNow.us",
 "cc": "US",
 "alt": [
-"https://amg00376-magellan-amg00376c11-rakuten-us-1700.playouts.now.amagi.tv/playlist/amg00376-magellantv-truecrimenowww-rakutenus/playlist.m3u8"
+"https://amg00376-magellan-amg00376c11-rakuten-us-1700.playouts.now.amagi.tv/playlist/amg00376-magellantv-truecrimenowww-rakutenus/playlist.m3u8",
+"https://jmp2.uk/plu-69dd5d9dceddf13a1a7e39c2.m3u8"
 ]
 },
 {
@@ -27074,7 +27640,8 @@
 "cid": "JustforLaughsGags.us",
 "cc": "US",
 "alt": [
-"https://streams2.sofast.tv/sofastplayout/4c727f82-d2ec-4a07-870c-49a6f22ee6f9_0_HLS/master.m3u8"
+"https://streams2.sofast.tv/sofastplayout/4c727f82-d2ec-4a07-870c-49a6f22ee6f9_0_HLS/master.m3u8",
+"https://jmp2.uk/plu-6177fd9812fe0c000726f9eb.m3u8"
 ]
 },
 {
@@ -27097,7 +27664,8 @@
 "cid": "MysteryTV.us",
 "cc": "US",
 "alt": [
-"https://aenetworks-mysterytv-rakuten.amagi.tv/playlist.m3u8"
+"https://aenetworks-mysterytv-rakuten.amagi.tv/playlist.m3u8",
+"https://jmp2.uk/plu-61c4a09d6c959f0007189c93.m3u8"
 ]
 },
 {
@@ -27133,7 +27701,8 @@
 "cid": "ThePetCollective.us",
 "cc": "US",
 "alt": [
-"https://the-pet-collective-international-nl.samsung.wurl.tv/playlist.m3u8"
+"https://the-pet-collective-international-nl.samsung.wurl.tv/playlist.m3u8",
+"https://jmp2.uk/plu-62e92b5fca869f00078f0162.m3u8"
 ]
 },
 {
@@ -27146,7 +27715,9 @@
 "cid": "BestofDrPhil.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-65a7b01907e03a0008913e8f.m3u8"
+"https://jmp2.uk/plu-65a7b01907e03a0008913e8f.m3u8",
+"https://jmp2.uk/plu-60f760bbdf090700075d7bfe.m3u8",
+"https://jmp2.uk/plu-666815f24b9fb400083f7e31.m3u8"
 ]
 },
 {
@@ -27401,7 +27972,8 @@
 "cid": "ShopLC.us",
 "cc": "US",
 "alt": [
-"https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8"
+"https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8",
+"https://jmp2.uk/plu-68ee9a999938143525bfc385.m3u8"
 ]
 },
 {
@@ -27754,7 +28326,8 @@
 "cid": "ALLBLKGems.us",
 "cc": "US",
 "alt": [
-"https://df1zke3zj042m.cloudfront.net/playlist.m3u8"
+"https://df1zke3zj042m.cloudfront.net/playlist.m3u8",
+"https://jmp2.uk/plu-6793ea255225b515b4ba91a7.m3u8"
 ]
 },
 {
@@ -27777,7 +28350,10 @@
 "cid": "AmericasNextTopModel.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-68679fc6bb46d0bdd38ac9a4.m3u8"
+"https://jmp2.uk/plu-68679fc6bb46d0bdd38ac9a4.m3u8",
+"https://jmp2.uk/plu-6464cd7c7cb4b100086c71c9.m3u8",
+"https://jmp2.uk/plu-6464cc595a0cd500088c7749.m3u8",
+"https://jmp2.uk/plu-6464cdcaee6a2f000822a7a8.m3u8"
 ]
 },
 {
@@ -27863,7 +28439,8 @@
 "cid": "BETPlutoTV.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8"
+"https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8",
+"https://jmp2.uk/plu-604f8f8622166000071a929f.m3u8"
 ]
 },
 {
@@ -27952,7 +28529,8 @@
 "cid": null,
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-656f389c3944b60008e5bdab.m3u8"
+"https://jmp2.uk/plu-656f389c3944b60008e5bdab.m3u8",
+"https://jmp2.uk/plu-656f37f257fe4a000884dfee.m3u8"
 ]
 },
 {
@@ -27965,7 +28543,8 @@
 "cid": "BounceXL.us",
 "cc": "US",
 "alt": [
-"https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-bouncexl-tablo/playlist.m3u8"
+"https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-bouncexl-tablo/playlist.m3u8",
+"https://jmp2.uk/plu-6176fd25e83a5f0007a464c9.m3u8"
 ]
 },
 {
@@ -28190,7 +28769,8 @@
 "cid": "ComedyCentralPlutoTV.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8"
+"https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8",
+"https://jmp2.uk/plu-5ffcc21a432945000762d06b.m3u8"
 ]
 },
 {
@@ -28336,7 +28916,8 @@
 "cid": "PlutoTVElReinoInfantil.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-5f4d3d06fb60d8000781fce8.m3u8"
+"https://jmp2.uk/plu-5f4d3d06fb60d8000781fce8.m3u8",
+"https://jmp2.uk/plu-6523f672a6c38300088cb807.m3u8"
 ]
 },
 {
@@ -28393,7 +28974,10 @@
 "logo": "https://i.imgur.com/UCwjdtQ.png",
 "ar": null,
 "cid": "FunnyAF.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-65a6a5e90c7ff50008cb9815.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -28405,7 +28989,8 @@
 "cid": "GameShowCentral.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-5e54187aae660e00093561d6.m3u8"
+"https://jmp2.uk/plu-5e54187aae660e00093561d6.m3u8",
+"https://jmp2.uk/plu-62e90e8cb05d2b0007f10a61.m3u8"
 ]
 },
 {
@@ -28536,7 +29121,8 @@
 "cid": null,
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-66b26681d2d50d00083abe8b.m3u8"
+"https://jmp2.uk/plu-66b26681d2d50d00083abe8b.m3u8",
+"https://jmp2.uk/plu-66b26665d512590008c507b7.m3u8"
 ]
 },
 {
@@ -28744,7 +29330,9 @@
 "cid": "MTVPlutoTV.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-5ca672f515a62078d2ec0ad2.m3u8"
+"https://jmp2.uk/plu-5ca672f515a62078d2ec0ad2.m3u8",
+"https://jmp2.uk/plu-5caf325764025859afdd6c4d.m3u8",
+"https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8"
 ]
 },
 {
@@ -28934,7 +29522,8 @@
 "cid": "Revry.us",
 "cc": "US",
 "alt": [
-"https://d36jpyyja698yd.cloudfront.net/playlist.m3u8"
+"https://d36jpyyja698yd.cloudfront.net/playlist.m3u8",
+"https://jmp2.uk/plu-674f735a2fb8a100087bf253.m3u8"
 ]
 },
 {
@@ -29028,7 +29617,11 @@
 "logo": "https://images.pluto.tv/channels/5f21ea08007a49000762d349/featuredImage.jpg",
 "ar": null,
 "cid": "SmithsonianChannelSelects.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-61fb988e032c0100077d5252.m3u8",
+"https://jmp2.uk/plu-61fb9907b1b78d000717ed9f.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -30541,7 +31134,10 @@
 "cid": "MacGyver.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-63eb95baa99571000898a078.m3u8"
+"https://jmp2.uk/plu-63eb95baa99571000898a078.m3u8",
+"https://jmp2.uk/plu-6245ccd0c6cdb800074632e4.m3u8",
+"https://jmp2.uk/plu-68503d585965a2fd49fc2f0b.m3u8",
+"https://jmp2.uk/plu-654a59d483595c0008187514.m3u8"
 ]
 },
 {
@@ -30554,7 +31150,8 @@
 "cid": "MTVCatfish.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-625461ef01f27a0007976ad1.m3u8"
+"https://jmp2.uk/plu-625461ef01f27a0007976ad1.m3u8",
+"https://jmp2.uk/plu-61781a52a3638a00078fa57e.m3u8"
 ]
 },
 {
@@ -30577,7 +31174,9 @@
 "cid": "MTVReality.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-5de91b7ea86ee60009d89e75.m3u8"
+"https://jmp2.uk/plu-5de91b7ea86ee60009d89e75.m3u8",
+"https://jmp2.uk/plu-68513950f212bedacf8ec48f.m3u8",
+"https://jmp2.uk/plu-64f89fcfd661bb00081ba45c.m3u8"
 ]
 },
 {
@@ -31134,7 +31733,12 @@
 "logo": "https://images.pluto.tv/channels/6310cbee5a8ad300070fdb7c/colorLogoPNG.png",
 "ar": null,
 "cid": "BestofTheDrewBarrymoreShow.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-630478cfdb5a4a0007ec255e.m3u8",
+"https://jmp2.uk/plu-62beb692cda2b10007d5fd76.m3u8",
+"https://jmp2.uk/plu-630483153a21200007f1920f.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -31144,7 +31748,10 @@
 "logo": "https://images.pluto.tv/channels/66166989635c7500084105a2/colorLogoPNG.png",
 "ar": null,
 "cid": "BondiRescue.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-660be37e7bcd860008793a6a.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -31154,7 +31761,11 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
 "ar": null,
 "cid": "ComedyCentral.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-61c0b550e0d3a700072b6a2a.m3u8",
+"https://ma.anixa.tv/clips/stream/comedy_central/playlist.php"
+]
 },
 {
 "cat": "AMERICAS",
@@ -31196,7 +31807,8 @@
 "cid": "MTVRidiculousness.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-64f9cccf110545000837912e.m3u8"
+"https://jmp2.uk/plu-64f9cccf110545000837912e.m3u8",
+"https://jmp2.uk/plu-5f9847fd513250000728a9a5.m3u8"
 ]
 },
 {
@@ -32261,7 +32873,10 @@
 "logo": "https://images.pluto.tv/channels/62d0895ebe7a970008785244/colorLogoPNG.png",
 "ar": null,
 "cid": "Daria.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-6683b680efa2a10008e8a393.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -32331,7 +32946,10 @@
 "logo": "https://images.pluto.tv/channels/5e8397936791b30007ebb5a7/colorLogoPNG.png",
 "ar": null,
 "cid": "PlutoTVHumor.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-61c0974945b45d0007aaa5ac.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -33991,8 +34609,14 @@
 "cid": "AXNWhite.us",
 "cc": "US",
 "alt": [
-"https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F328698532772b83e8ca83a"
-]
+"https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F328698532772b83e8ca83a",
+"http://46.244.99.71:8181/stream/50/index.m3u8"
+],
+"hdr": {
+"46.244.99.71": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "AMERICAS",
@@ -35171,7 +35795,8 @@
 "cid": "MTVLatinAmerica.us",
 "cc": "US",
 "alt": [
-"https://cdnbarinas.tvzamora.com/mtv/index.m3u8"
+"https://cdnbarinas.tvzamora.com/mtv/index.m3u8",
+"http://181.78.79.131:8000/play/a0nc"
 ]
 },
 {
@@ -36426,7 +37051,8 @@
 "cc": "US",
 "alt": [
 "http://138.121.15.230:9002/TELEMUNDO/index.m3u8",
-"http://168.196.127.137:6001/play/a05t/index.m3u8"
+"http://168.196.127.137:6001/play/a05t/index.m3u8",
+"http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/54.m3u8"
 ]
 },
 {
@@ -37640,7 +38266,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -37871,7 +38500,8 @@
 "cid": null,
 "cc": "UK",
 "alt": [
-"https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8"
+"https://amg00841-amg00841c7-rakuten-uk-2820.playouts.now.amagi.tv/playlist/amg00841-aeemeafast-historyhuntersrakuten-rakutenuk/playlist.m3u8",
+"https://jmp2.uk/plu-65819fc1b9adc4000813f37d.m3u8"
 ]
 },
 {
@@ -37884,7 +38514,8 @@
 "cid": null,
 "cc": "UK",
 "alt": [
-"https://8f2546fe.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0hvYXJkZXJzX0hMUw/playlist.m3u8"
+"https://8f2546fe.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0hvYXJkZXJzX0hMUw/playlist.m3u8",
+"https://jmp2.uk/plu-698a040b48d98175cb870fc5.m3u8"
 ]
 },
 {
@@ -37897,7 +38528,10 @@
 "cid": null,
 "cc": "UK",
 "alt": [
-"https://d1si3n1st4nkgb.cloudfront.net/10502/88896039/hls/master.m3u8?ads.xumo_channelId=88896039"
+"https://d1si3n1st4nkgb.cloudfront.net/10502/88896039/hls/master.m3u8?ads.xumo_channelId=88896039",
+"https://jmp2.uk/plu-655ca968c917a5000830f8f5.m3u8",
+"https://jmp2.uk/plu-655ca7405812e80008883d4e.m3u8",
+"https://jmp2.uk/plu-655caa815812e80008884322.m3u8"
 ]
 },
 {
@@ -37910,7 +38544,9 @@
 "cid": null,
 "cc": "UK",
 "alt": [
-"https://jmp2.uk/plu-6578852bcbd0d60008f876d7.m3u8"
+"https://jmp2.uk/plu-6578852bcbd0d60008f876d7.m3u8",
+"https://jmp2.uk/plu-68c82005be767928b4a8ef0c.m3u8",
+"https://jmp2.uk/plu-657881c46e4f6a00087414c2.m3u8"
 ]
 },
 {
@@ -37923,7 +38559,9 @@
 "cid": null,
 "cc": "UK",
 "alt": [
-"https://jmp2.uk/plu-657884cba620e30008fe33e1.m3u8"
+"https://jmp2.uk/plu-657884cba620e30008fe33e1.m3u8",
+"https://jmp2.uk/plu-68c8201b1e5aaf77c47d9605.m3u8",
+"https://jmp2.uk/plu-633560bfa693390008b99cf0.m3u8"
 ]
 },
 {
@@ -38055,7 +38693,8 @@
 "cid": null,
 "cc": "UK",
 "alt": [
-"https://jmp2.uk/plu-6578812b12d5ee000884c5c6.m3u8"
+"https://jmp2.uk/plu-6578812b12d5ee000884c5c6.m3u8",
+"https://jmp2.uk/plu-657883cab228b700084414b3.m3u8"
 ]
 },
 {
@@ -38088,7 +38727,10 @@
 "cid": null,
 "cc": "UK",
 "alt": [
-"https://jmp2.uk/plu-6683cd71a1d7ad000866ec6a.m3u8"
+"https://jmp2.uk/plu-6683cd71a1d7ad000866ec6a.m3u8",
+"https://jmp2.uk/plu-6675c7868768aa0008d7f1c7.m3u8",
+"https://jmp2.uk/plu-687007a8ee4155e89a8f6d67.m3u8",
+"https://jmp2.uk/plu-66ebf4a88131f10008b74739.m3u8"
 ]
 },
 {
@@ -38124,7 +38766,8 @@
 "cid": null,
 "cc": "UK",
 "alt": [
-"https://amg02189-amg02189c1-samsung-au-5798.playouts.now.amagi.tv/playlist.m3u8"
+"https://amg02189-amg02189c1-samsung-au-5798.playouts.now.amagi.tv/playlist.m3u8",
+"https://jmp2.uk/plu-68757c60552299d2b080eab6.m3u8"
 ]
 },
 {
@@ -38285,7 +38928,8 @@
 "cid": null,
 "cc": "UK",
 "alt": [
-"https://aegis-cloudfront-1.tubi.video/a0b550d8-29c6-49f5-a4f7-939d9eeec962/master.m3u8"
+"https://aegis-cloudfront-1.tubi.video/a0b550d8-29c6-49f5-a4f7-939d9eeec962/master.m3u8",
+"https://jmp2.uk/plu-678533155e0e6a000828cd48.m3u8"
 ]
 },
 {
@@ -38371,7 +39015,8 @@
 "cid": null,
 "cc": "UK",
 "alt": [
-"https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8"
+"https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8",
+"https://jmp2.uk/plu-6319ee0cf78bb10007ee5e6b.m3u8"
 ]
 },
 {
@@ -38450,7 +39095,10 @@
 "cid": null,
 "cc": "UK",
 "alt": [
-"https://jmp2.uk/plu-682e43b21295f98347710917.m3u8"
+"https://jmp2.uk/plu-682e43b21295f98347710917.m3u8",
+"https://jmp2.uk/plu-66fd37885049580008d295b6.m3u8",
+"https://jmp2.uk/plu-660e7404e8fba8000853abc0.m3u8",
+"https://jmp2.uk/plu-660e7488aec9680008fabcf1.m3u8"
 ]
 },
 {
@@ -38461,7 +39109,11 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "UK"
+"cc": "UK",
+"alt": [
+"https://jmp2.uk/plu-5ca670f6593a5d78f0e85aed.m3u8",
+"https://jmp2.uk/plu-5ff768b6a4c8b80008498610.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -38473,7 +39125,8 @@
 "cid": null,
 "cc": "UK",
 "alt": [
-"https://jmp2.uk/plu-660d66be7bcd8600087cfee5.m3u8"
+"https://jmp2.uk/plu-660d66be7bcd8600087cfee5.m3u8",
+"https://jmp2.uk/plu-660be37e7bcd860008793a6a.m3u8"
 ]
 },
 {
@@ -38486,7 +39139,8 @@
 "cid": null,
 "cc": "UK",
 "alt": [
-"https://jmp2.uk/plu-634ee8f95aa9870007248333.m3u8"
+"https://jmp2.uk/plu-634ee8f95aa9870007248333.m3u8",
+"https://jmp2.uk/plu-638e0f4832494900074481e7.m3u8"
 ]
 },
 {
@@ -38547,7 +39201,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "UK"
+"cc": "UK",
+"alt": [
+"https://jmp2.uk/plu-580e87ff497c73ba2f321dd3.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -38647,7 +39304,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "UK"
+"cc": "UK",
+"alt": [
+"https://jmp2.uk/plu-62ea3d24b8e02600071fa296.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -38657,7 +39317,11 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "UK"
+"cc": "UK",
+"alt": [
+"https://jmp2.uk/plu-5f31fd1b4c510e00071c3103.m3u8",
+"https://jmp2.uk/plu-62e92708a7ce600007b2676a.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -38667,7 +39331,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "UK"
+"cc": "UK",
+"alt": [
+"https://jmp2.uk/plu-5b4e92e4694c027be6ecece1.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -38677,7 +39344,11 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "UK"
+"cc": "UK",
+"alt": [
+"https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8",
+"https://jmp2.uk/plu-5dd6dae8ce788b0009eaf77b.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -38689,7 +39360,8 @@
 "cid": null,
 "cc": "UK",
 "alt": [
-"https://jmp2.uk/plu-5f1ac8a87cd38d000745d7cf.m3u8"
+"https://jmp2.uk/plu-5f1ac8a87cd38d000745d7cf.m3u8",
+"https://jmp2.uk/plu-5b4e69e08291147bd04a9fd7.m3u8"
 ]
 },
 {
@@ -38700,7 +39372,11 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "UK"
+"cc": "UK",
+"alt": [
+"https://jmp2.uk/plu-5b4e94282d4ec87bdcbb87cd.m3u8",
+"https://jmp2.uk/plu-62bdacc96a3751000811842d.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -38712,7 +39388,8 @@
 "cid": null,
 "cc": "UK",
 "alt": [
-"https://jmp2.uk/plu-64ff2d8c6625510008c5a512.m3u8"
+"https://jmp2.uk/plu-64ff2d8c6625510008c5a512.m3u8",
+"https://jmp2.uk/plu-6745f0643a61d40008a61510.m3u8"
 ]
 },
 {
@@ -38745,7 +39422,10 @@
 "cid": null,
 "cc": "UK",
 "alt": [
-"https://jmp2.uk/plu-66b22b748561260008dae057.m3u8"
+"https://jmp2.uk/plu-66b22b748561260008dae057.m3u8",
+"https://jmp2.uk/plu-66b229b0d2d50d00083990b2.m3u8",
+"https://jmp2.uk/plu-66b22c9aa79dea0008cee4a9.m3u8",
+"https://jmp2.uk/plu-62e9186f8b685d000773cf58.m3u8"
 ]
 },
 {
@@ -38778,7 +39458,10 @@
 "cid": null,
 "cc": "UK",
 "alt": [
-"https://jmp2.uk/plu-6181511c1e13690007b143c2.m3u8"
+"https://jmp2.uk/plu-6181511c1e13690007b143c2.m3u8",
+"https://jmp2.uk/plu-618147d2a814250007b42916.m3u8",
+"https://jmp2.uk/plu-5aea40b35126c2157123aa64.m3u8",
+"https://jmp2.uk/plu-61814dd68a368d0007d78c53.m3u8"
 ]
 },
 {
@@ -39435,8 +40118,14 @@
 "alt": [
 "http://88.212.15.50/live/test_disney/playlist.m3u8",
 "https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/usergendx0k2rnd.m3u8",
-"http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun"
-]
+"http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun",
+"http://88.212.7.14/live/disney_channel_hun/index.m3u8"
+],
+"hdr": {
+"88.212.7.14": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "EUROPE",
@@ -39857,7 +40546,8 @@
 "cid": null,
 "cc": "FR",
 "alt": [
-"https://jmp2.uk/plu-686cfdf894a028da3aac4252.m3u8"
+"https://jmp2.uk/plu-686cfdf894a028da3aac4252.m3u8",
+"https://jmp2.uk/plu-688892172928933015abe479.m3u8"
 ]
 },
 {
@@ -39870,7 +40560,8 @@
 "cid": null,
 "cc": "FR",
 "alt": [
-"https://jmp2.uk/plu-664c8ba33d173b00080ef0c8.m3u8"
+"https://jmp2.uk/plu-664c8ba33d173b00080ef0c8.m3u8",
+"https://jmp2.uk/plu-633dc392e0282400071b0d39.m3u8"
 ]
 },
 {
@@ -39881,7 +40572,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "FR"
+"cc": "FR",
+"alt": [
+"https://jmp2.uk/plu-61b3b8c645b45d0007a9bb8d.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -39911,7 +40605,12 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "FR"
+"cc": "FR",
+"alt": [
+"https://jmp2.uk/plu-6093f9ed2c75660007322bb7.m3u8",
+"https://jmp2.uk/plu-625eaebc2a73a00007d3f855.m3u8",
+"https://jmp2.uk/plu-64f8a2a23a0d700008a6ed7b.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -39933,7 +40632,9 @@
 "cid": null,
 "cc": "FR",
 "alt": [
-"https://jmp2.uk/plu-611e7f224676bf00076a4d8d.m3u8"
+"https://jmp2.uk/plu-611e7f224676bf00076a4d8d.m3u8",
+"https://jmp2.uk/plu-63e389dcc111bc0008ee5b8c.m3u8",
+"https://jmp2.uk/plu-62bdb7f0db2eb30007376d4d.m3u8"
 ]
 },
 {
@@ -39946,7 +40647,10 @@
 "cid": null,
 "cc": "FR",
 "alt": [
-"https://jmp2.uk/plu-66337e365a402e00087eccaf.m3u8"
+"https://jmp2.uk/plu-66337e365a402e00087eccaf.m3u8",
+"https://jmp2.uk/plu-66c45ba803e3b20008d8c294.m3u8",
+"https://jmp2.uk/plu-66dff9d46ad04d0008fda4de.m3u8",
+"https://jmp2.uk/plu-66c45c0de7f5e80008b82005.m3u8"
 ]
 },
 {
@@ -39957,7 +40661,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "FR"
+"cc": "FR",
+"alt": [
+"https://jmp2.uk/plu-62d0895ebe7a970008785244.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -40029,7 +40736,8 @@
 "cid": null,
 "cc": "FR",
 "alt": [
-"https://jmp2.uk/plu-66d7120815d2c60008cec006.m3u8"
+"https://jmp2.uk/plu-66d7120815d2c60008cec006.m3u8",
+"https://jmp2.uk/plu-66a10eacfe11e500084c6925.m3u8"
 ]
 },
 {
@@ -40060,7 +40768,13 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "FR"
+"cc": "FR",
+"alt": [
+"https://jmp2.uk/plu-5e8b580a233dc90007f0cb9d.m3u8",
+"https://jmp2.uk/plu-61c1d9b31a9c310008f8ee57.m3u8",
+"https://jmp2.uk/plu-61c0b9aab7facb0007913908.m3u8",
+"https://jmp2.uk/plu-6450209d939a5900084dba1d.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -40082,7 +40796,10 @@
 "cid": null,
 "cc": "FR",
 "alt": [
-"https://jmp2.uk/plu-660e5dc60cd4630008f6198a.m3u8"
+"https://jmp2.uk/plu-660e5dc60cd4630008f6198a.m3u8",
+"https://jmp2.uk/plu-654a4fc753fc9700083ae79f.m3u8",
+"https://jmp2.uk/plu-654a4ab92c1d330008657ae5.m3u8",
+"https://jmp2.uk/plu-654a515f986ad20008a4593b.m3u8"
 ]
 },
 {
@@ -40158,7 +40875,10 @@
 "cid": null,
 "cc": "FR",
 "alt": [
-"https://jmp2.uk/plu-68503d585965a2fd49fc2f0b.m3u8"
+"https://jmp2.uk/plu-68503d585965a2fd49fc2f0b.m3u8",
+"https://jmp2.uk/plu-654a59d483595c0008187514.m3u8",
+"https://jmp2.uk/plu-654a59742c1d33000865a797.m3u8",
+"https://jmp2.uk/plu-63a19eceb3d0eb0007439c34.m3u8"
 ]
 },
 {
@@ -40171,7 +40891,8 @@
 "cid": null,
 "cc": "FR",
 "alt": [
-"https://jmp2.uk/plu-686cfe983ffa5e0c91cdb5df.m3u8"
+"https://jmp2.uk/plu-686cfe983ffa5e0c91cdb5df.m3u8",
+"https://jmp2.uk/plu-6888928eb52fb742416673d2.m3u8"
 ]
 },
 {
@@ -40194,7 +40915,10 @@
 "cid": null,
 "cc": "FR",
 "alt": [
-"https://jmp2.uk/plu-634fe5afece2e60007c9d8b8.m3u8"
+"https://jmp2.uk/plu-634fe5afece2e60007c9d8b8.m3u8",
+"https://jmp2.uk/plu-65cb77853ba51e00084cba02.m3u8",
+"https://jmp2.uk/plu-62ab579258cb950007811aad.m3u8",
+"https://jmp2.uk/plu-639b4eb4da3fda0008036f6e.m3u8"
 ]
 },
 {
@@ -40207,7 +40931,10 @@
 "cid": null,
 "cc": "FR",
 "alt": [
-"https://jmp2.uk/plu-67063e78b2ffb10008195d08.m3u8"
+"https://jmp2.uk/plu-67063e78b2ffb10008195d08.m3u8",
+"https://jmp2.uk/plu-671643fc5534bb00089187ad.m3u8",
+"https://jmp2.uk/plu-671655b2daad7f00085d202d.m3u8",
+"https://jmp2.uk/plu-671656a37d5da50008de6514.m3u8"
 ]
 },
 {
@@ -40273,7 +41000,9 @@
 "cid": null,
 "cc": "FR",
 "alt": [
-"https://jmp2.uk/plu-5f1aa9bcd8160700076d45d1.m3u8"
+"https://jmp2.uk/plu-5f1aa9bcd8160700076d45d1.m3u8",
+"https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8",
+"https://jmp2.uk/plu-5dcde2ac4bc6c500094ab45b.m3u8"
 ]
 },
 {
@@ -40284,7 +41013,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "FR"
+"cc": "FR",
+"alt": [
+"https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -40296,7 +41028,10 @@
 "cid": null,
 "cc": "FR",
 "alt": [
-"https://jmp2.uk/plu-5f98487036af340008da1e37.m3u8"
+"https://jmp2.uk/plu-5f98487036af340008da1e37.m3u8",
+"https://jmp2.uk/plu-66c70033b1a34600087bb09a.m3u8",
+"https://jmp2.uk/plu-5d4af2ffa9506ab29cf38c38.m3u8",
+"https://jmp2.uk/plu-62b30beb81f89900071fc7b9.m3u8"
 ]
 },
 {
@@ -40309,7 +41044,10 @@
 "cid": null,
 "cc": "FR",
 "alt": [
-"https://jmp2.uk/plu-5bd8186d53ed2c6334ea0855.m3u8"
+"https://jmp2.uk/plu-5bd8186d53ed2c6334ea0855.m3u8",
+"https://jmp2.uk/plu-5d8bf0b06d2d855ee15115e3.m3u8",
+"https://jmp2.uk/plu-67922858b83355184c699699.m3u8",
+"https://jmp2.uk/plu-5dcde197f6591d0009839e04.m3u8"
 ]
 },
 {
@@ -40322,7 +41060,8 @@
 "cid": null,
 "cc": "FR",
 "alt": [
-"https://jmp2.uk/plu-68ac5543a1ac0c90f2c8943e.m3u8"
+"https://jmp2.uk/plu-68ac5543a1ac0c90f2c8943e.m3u8",
+"https://jmp2.uk/plu-639b4f75d3d35c0007d37b30.m3u8"
 ]
 },
 {
@@ -40353,7 +41092,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "FR"
+"cc": "FR",
+"alt": [
+"https://jmp2.uk/plu-6996296087742204bff43147.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -40375,7 +41117,9 @@
 "cid": null,
 "cc": "FR",
 "alt": [
-"https://jmp2.uk/plu-62e7fc8c0d061100083946a9.m3u8"
+"https://jmp2.uk/plu-62e7fc8c0d061100083946a9.m3u8",
+"https://jmp2.uk/plu-62d550d81054990007db7798.m3u8",
+"https://jmp2.uk/plu-6127e12ed140e900077e7b6f.m3u8"
 ]
 },
 {
@@ -40398,7 +41142,10 @@
 "cid": null,
 "cc": "FR",
 "alt": [
-"https://jmp2.uk/plu-679203d4bc03978b9b4b79a6.m3u8"
+"https://jmp2.uk/plu-679203d4bc03978b9b4b79a6.m3u8",
+"https://jmp2.uk/plu-67921b78b83355184c667770.m3u8",
+"https://jmp2.uk/plu-679205a13de7c8cf941e7857.m3u8",
+"https://jmp2.uk/plu-6792044b680721c77c5b9ba2.m3u8"
 ]
 },
 {
@@ -40479,7 +41226,10 @@
 "logo": "https://i.imgur.com/ecXMjNl.png",
 "ar": null,
 "cid": "arte.fr",
-"cc": "FR"
+"cc": "FR",
+"alt": [
+"https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -40564,7 +41314,10 @@
 "cid": "ComedyCentral.fr",
 "cc": "FR",
 "alt": [
-"https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8"
+"https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8",
+"https://jmp2.uk/plu-61c0b550e0d3a700072b6a2a.m3u8",
+"https://jmp2.uk/plu-64f8a408bd341e000818fcda.m3u8",
+"https://ma.anixa.tv/clips/stream/comedy_central/playlist.php"
 ]
 },
 {
@@ -40668,7 +41421,11 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
 "ar": null,
 "cid": "MTV.fr",
-"cc": "FR"
+"cc": "FR",
+"alt": [
+"http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun",
+"https://ma.anixa.tv/clips/stream/mtv/playlist.php"
+]
 },
 {
 "cat": "EUROPE",
@@ -41251,7 +42008,8 @@
 "cid": "PlutoTVSpace.de",
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-5dbc2f98777f2e0009934ae7.m3u8"
+"https://jmp2.uk/plu-5dbc2f98777f2e0009934ae7.m3u8",
+"https://jmp2.uk/plu-61b86c6ef30f5d0007e4c6d1.m3u8"
 ]
 },
 {
@@ -41262,7 +42020,12 @@
 "logo": "https://images.pluto.tv/channels/6152ee71bf99590007893a11/colorLogoPNG.png",
 "ar": null,
 "cid": "PlutoTVStarTrek.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-61c1979dfa307000070bbe4d.m3u8",
+"https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8",
+"https://jmp2.uk/plu-5ec5761aabe4690007f6e047.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -41284,7 +42047,8 @@
 "cid": "PlutoTVWestern.de",
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-62e7fb67478a5b0007e6c50c.m3u8"
+"https://jmp2.uk/plu-62e7fb67478a5b0007e6c50c.m3u8",
+"https://jmp2.uk/plu-6385e82900ab2e000768a058.m3u8"
 ]
 },
 {
@@ -41305,7 +42069,12 @@
 "logo": "https://images.pluto.tv/channels/646b14a0e94c3800082a8d3a/colorLogoPNG.png",
 "ar": null,
 "cid": "SouthParkButtersCollection.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-65d87fcb66eec8000887f4aa.m3u8",
+"https://jmp2.uk/plu-65d87a66ec9fda0008a5ac11.m3u8",
+"https://jmp2.uk/plu-65d881d566eec8000887f6bb.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -41418,7 +42187,12 @@
 "logo": "https://images.pluto.tv/channels/65158fe20371a8000868809a/colorLogoPNG.png",
 "ar": null,
 "cid": "PlutoTVFilm.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-61c1e1e55deef000075aed0c.m3u8",
+"https://jmp2.uk/plu-61c09515fbb4b50007d221f5.m3u8",
+"https://jmp2.uk/plu-61c0afa0a09bbe00078f8378.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -41528,7 +42302,12 @@
 "logo": "https://images.pluto.tv/channels/608030eff4b6f70007e1684c/colorLogoPNG_1746816937164.png",
 "ar": null,
 "cid": "PlutoTVSport.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-6357f33cb51d2d00077927c6.m3u8",
+"https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8",
+"https://jmp2.uk/plu-62cd74e38f6f0d000798cd93.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -41620,7 +42399,10 @@
 "logo": "https://images.pluto.tv/channels/656df599c0fc8800089c75ab/colorLogoPNG.png",
 "ar": null,
 "cid": "Avatar.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-61c09b48d6d97900076e91c5.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -41660,7 +42442,10 @@
 "logo": "https://images.pluto.tv/channels/6462190b7cb4b1000862dd60/colorLogoPNG.png",
 "ar": null,
 "cid": "PlutoTVAlienInvasion.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-650999b86a841400083bd1ab.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -41710,7 +42495,10 @@
 "logo": "https://images.pluto.tv/channels/5c5c31f2f21b553c1f673fb0/colorLogoPNG.png",
 "ar": null,
 "cid": "PlutoTVCultFilms.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-5c665db3e6c01b72c4977bc2.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -41803,7 +42591,12 @@
 "logo": "https://images.pluto.tv/channels/6578808014fbe400086e21bc/colorLogoPNG.png",
 "ar": null,
 "cid": "Medium.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-68f0f602a362b63a8df4efb4.m3u8",
+"https://jmp2.uk/plu-68f0f54ca362b63a8df4d5a9.m3u8",
+"https://jmp2.uk/plu-68f0f642a25ba0aab3e64e66.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -41833,7 +42626,10 @@
 "logo": "https://images.pluto.tv/channels/5f1ac8099c49f600076579b2/colorLogoPNG_1769092378955.png",
 "ar": null,
 "cid": "PlutoTVCineComedia.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-5dcdde78f080d900098550e4.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -41873,7 +42669,10 @@
 "logo": "https://images.pluto.tv/channels/61cd7b49543066000713b620/colorLogoPNG.png",
 "ar": null,
 "cid": "PlutoTVHistoria.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-5de5758e1a30dc00094fcd6c.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -42102,7 +42901,16 @@
 "logo": "https://i.imgur.com/Tsjt7v9.png",
 "ar": null,
 "cid": "Sport1.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"http://88.212.15.50/live/test_sport1_25p/playlist.m3u8",
+"http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8"
+],
+"hdr": {
+"88.212.15.50": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "EUROPE",
@@ -42224,7 +43032,10 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-686cffbf3ffa5e0c91cdcfb3.m3u8"
+"https://jmp2.uk/plu-686cffbf3ffa5e0c91cdcfb3.m3u8",
+"https://jmp2.uk/plu-699c162a684d0f308795258f.m3u8",
+"https://jmp2.uk/plu-699c15a9f0b71f2e2eec4393.m3u8",
+"https://jmp2.uk/plu-699c169077cdde1f05252eb9.m3u8"
 ]
 },
 {
@@ -42247,7 +43058,10 @@
 "cid": "AuctionHunters.de",
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-62ac50e92c48f900071444c9.m3u8"
+"https://jmp2.uk/plu-62ac50e92c48f900071444c9.m3u8",
+"https://jmp2.uk/plu-62da7159ca8f220008032730.m3u8",
+"https://jmp2.uk/plu-62da73c4ec46c000070f4cb1.m3u8",
+"https://jmp2.uk/plu-62da7380478a5b0007e610d9.m3u8"
 ]
 },
 {
@@ -42288,7 +43102,12 @@
 "logo": "https://images.pluto.tv/channels/630348a54c48ce00077eb6c7/colorLogoPNG.png",
 "ar": null,
 "cid": "Becker.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-672e1634e482950008c759a5.m3u8",
+"https://jmp2.uk/plu-672e157d7d5da5000812872d.m3u8",
+"https://jmp2.uk/plu-672e16f5daad7f0008929a0d.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -42298,7 +43117,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-5f4d83e0a382c00007bc02e7.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -42368,7 +43190,11 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8",
+"https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -42460,7 +43286,9 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-67a23b899a300a00086f3371.m3u8"
+"https://jmp2.uk/plu-67a23b899a300a00086f3371.m3u8",
+"https://jmp2.uk/plu-67a23b4e15d6eb000827a20d.m3u8",
+"https://jmp2.uk/plu-67a23bb777796f00080edaec.m3u8"
 ]
 },
 {
@@ -42566,7 +43394,8 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-6400c095498393000878a634.m3u8"
+"https://jmp2.uk/plu-6400c095498393000878a634.m3u8",
+"https://jmp2.uk/plu-62f4f90e39183b000769f12b.m3u8"
 ]
 },
 {
@@ -42619,7 +43448,10 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-61c1d9b31a9c310008f8ee57.m3u8"
+"https://jmp2.uk/plu-61c1d9b31a9c310008f8ee57.m3u8",
+"https://jmp2.uk/plu-5f8ecc7aa44d9c00081fca29.m3u8",
+"https://jmp2.uk/plu-61c0b9aab7facb0007913908.m3u8",
+"https://jmp2.uk/plu-6450209d939a5900084dba1d.m3u8"
 ]
 },
 {
@@ -42732,7 +43564,10 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-65cb76723a116800079e1fc3.m3u8"
+"https://jmp2.uk/plu-65cb76723a116800079e1fc3.m3u8",
+"https://jmp2.uk/plu-654a4fe9056b9700088804a0.m3u8",
+"https://jmp2.uk/plu-654a4cc3f91d250008ac11f6.m3u8",
+"https://jmp2.uk/plu-654a517ff91d250008ac2d4a.m3u8"
 ]
 },
 {
@@ -42788,7 +43623,9 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-685140bd21f49d1b9d177e21.m3u8"
+"https://jmp2.uk/plu-685140bd21f49d1b9d177e21.m3u8",
+"https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8",
+"https://jmp2.uk/plu-64f8a0c230ab3300084369b8.m3u8"
 ]
 },
 {
@@ -42799,7 +43636,11 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-5ca672f515a62078d2ec0ad2.m3u8",
+"https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -42811,7 +43652,9 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-685137f4a1e091e16f2dd471.m3u8"
+"https://jmp2.uk/plu-685137f4a1e091e16f2dd471.m3u8",
+"https://jmp2.uk/plu-68513950f212bedacf8ec48f.m3u8",
+"https://jmp2.uk/plu-64f89fcfd661bb00081ba45c.m3u8"
 ]
 },
 {
@@ -42824,7 +43667,9 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-62cd9641393d8400076f34db.m3u8"
+"https://jmp2.uk/plu-62cd9641393d8400076f34db.m3u8",
+"https://jmp2.uk/plu-5f9847fd513250000728a9a5.m3u8",
+"https://jmp2.uk/plu-64f9cccf110545000837912e.m3u8"
 ]
 },
 {
@@ -42878,7 +43723,11 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-6197086891ddd4000739941a.m3u8",
+"https://jmp2.uk/plu-63e20bd160bc8f0008b4c949.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -42890,7 +43739,10 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-5dbfeb961b411c00090b52b3.m3u8"
+"https://jmp2.uk/plu-5dbfeb961b411c00090b52b3.m3u8",
+"https://jmp2.uk/plu-61c1e270489a9c000874d209.m3u8",
+"https://jmp2.uk/plu-61c095861782bd000780e0ba.m3u8",
+"https://jmp2.uk/plu-561d7d484dc7c8770484914a.m3u8"
 ]
 },
 {
@@ -42903,7 +43755,10 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-65b90daed77d450008a43345.m3u8"
+"https://jmp2.uk/plu-65b90daed77d450008a43345.m3u8",
+"https://jmp2.uk/plu-5812b7d3249444e05d09cc49.m3u8",
+"https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8",
+"https://jmp2.uk/plu-68d25b620a0f3829b116bb6f.m3u8"
 ]
 },
 {
@@ -42926,7 +43781,8 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-5d4af1803e7983b391d73b13.m3u8"
+"https://jmp2.uk/plu-5d4af1803e7983b391d73b13.m3u8",
+"https://jmp2.uk/plu-5a4d35dfa5c02e717a234f86.m3u8"
 ]
 },
 {
@@ -42939,7 +43795,10 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-61c09e3ac210ed0007606620.m3u8"
+"https://jmp2.uk/plu-61c09e3ac210ed0007606620.m3u8",
+"https://jmp2.uk/plu-612cda102f5f18000705e0bf.m3u8",
+"https://jmp2.uk/plu-63a19cb7847a090007f230d7.m3u8",
+"https://jmp2.uk/plu-63a1c9790cc44a0007dc8857.m3u8"
 ]
 },
 {
@@ -42950,7 +43809,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-5a66795ef91fef2c7031c599.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -42962,7 +43824,10 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-61728bb9ee3773000840c1fa.m3u8"
+"https://jmp2.uk/plu-61728bb9ee3773000840c1fa.m3u8",
+"https://jmp2.uk/plu-5dc02a44a9518600094273ac.m3u8",
+"https://jmp2.uk/plu-61f957e051cca800076f2358.m3u8",
+"https://jmp2.uk/plu-61f9598588f86000078ee7d6.m3u8"
 ]
 },
 {
@@ -42975,7 +43840,8 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-5d9492c77ea6f99188738ff1.m3u8"
+"https://jmp2.uk/plu-5d9492c77ea6f99188738ff1.m3u8",
+"https://jmp2.uk/plu-563a970aa1a1f7fe7c9daad7.m3u8"
 ]
 },
 {
@@ -42988,7 +43854,10 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-66d9ab4bf0f17500084e9b7e.m3u8"
+"https://jmp2.uk/plu-66d9ab4bf0f17500084e9b7e.m3u8",
+"https://jmp2.uk/plu-61c1e51354d923000731bf78.m3u8",
+"https://jmp2.uk/plu-61c097ec8bb1830008e3f962.m3u8",
+"https://jmp2.uk/plu-5812be1c249444e05d09cc50.m3u8"
 ]
 },
 {
@@ -43121,7 +43990,10 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-65d87fa0f7f0af0008b2358b.m3u8"
+"https://jmp2.uk/plu-65d87fa0f7f0af0008b2358b.m3u8",
+"https://jmp2.uk/plu-65d87a058145cb0008265c2e.m3u8",
+"https://jmp2.uk/plu-65d881b1332fec000833a122.m3u8",
+"https://jmp2.uk/plu-65df4934f7f0af0008c32545.m3u8"
 ]
 },
 {
@@ -43134,7 +44006,10 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-65d87f53ec9fda0008a5b810.m3u8"
+"https://jmp2.uk/plu-65d87f53ec9fda0008a5b810.m3u8",
+"https://jmp2.uk/plu-65d879bd0d4561000805d190.m3u8",
+"https://jmp2.uk/plu-65d880cea25d5e0008315b0a.m3u8",
+"https://jmp2.uk/plu-65df47f428730900089f83ac.m3u8"
 ]
 },
 {
@@ -43147,7 +44022,10 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-65d88004ec9fda0008a5b8b3.m3u8"
+"https://jmp2.uk/plu-65d88004ec9fda0008a5b8b3.m3u8",
+"https://jmp2.uk/plu-65d87a908145cb0008265c6d.m3u8",
+"https://jmp2.uk/plu-65d882394e01740008a36768.m3u8",
+"https://jmp2.uk/plu-65df49b30d45610008172c5b.m3u8"
 ]
 },
 {
@@ -43160,7 +44038,10 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-65d87f7a28730900088e7fbf.m3u8"
+"https://jmp2.uk/plu-65d87f7a28730900088e7fbf.m3u8",
+"https://jmp2.uk/plu-65d879e266eec8000887e91b.m3u8",
+"https://jmp2.uk/plu-65d881914e01740008a36603.m3u8",
+"https://jmp2.uk/plu-65df48ba28730900089f8480.m3u8"
 ]
 },
 {
@@ -43201,7 +44082,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-695c32e61ca20bb8ca802eb9.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -43299,7 +44183,9 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-61c1da718a80a4000704013e.m3u8"
+"https://jmp2.uk/plu-61c1da718a80a4000704013e.m3u8",
+"https://jmp2.uk/plu-656ef4af4261ca00083c8f37.m3u8",
+"https://jmp2.uk/plu-5d0c16d686454ead733d08f8.m3u8"
 ]
 },
 {
@@ -43332,7 +44218,10 @@
 "cid": null,
 "cc": "DE",
 "alt": [
-"https://amg00353-amg00353c25-rakuten-us-4896.playouts.now.amagi.tv/playlist.m3u8"
+"https://amg00353-amg00353c25-rakuten-us-4896.playouts.now.amagi.tv/playlist.m3u8",
+"https://jmp2.uk/plu-65253d66c52b3600083d8dd2.m3u8",
+"https://jmp2.uk/plu-67c832cc9b53325ee16fb899.m3u8",
+"https://jmp2.uk/plu-63693fa2bfa0690007ebc880.m3u8"
 ]
 },
 {
@@ -43388,7 +44277,10 @@
 "cid": "GeordieShore.de",
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-65c4960d11ced7000812c433.m3u8"
+"https://jmp2.uk/plu-65c4960d11ced7000812c433.m3u8",
+"https://jmp2.uk/plu-64424a1d5a0cd500083ed27c.m3u8",
+"https://jmp2.uk/plu-6442512cee6a2f0008d3351f.m3u8",
+"https://jmp2.uk/plu-64424be3e94c380008d0a66d.m3u8"
 ]
 },
 {
@@ -43472,7 +44364,12 @@
 "logo": "https://images.pluto.tv/channels/622f498d119b4c000719c0b7/colorLogoPNG.png",
 "ar": null,
 "cid": "JudgeJudy.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-6380c428dd0f47000799907c.m3u8",
+"https://jmp2.uk/plu-6380c36389eccc000858c50f.m3u8",
+"https://jmp2.uk/plu-6380c4ab81c8d2000790fbf3.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -43502,7 +44399,12 @@
 "logo": "https://images.pluto.tv/channels/66276091cee0d900085fe053/colorLogoPNG.png",
 "ar": null,
 "cid": "SabrinaTheTeenageWitch.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-6512d3c96a84140008513ff5.m3u8",
+"https://jmp2.uk/plu-6512ecf63a0d700008db506a.m3u8",
+"https://jmp2.uk/plu-6512d72b473a540008592be5.m3u8"
+]
 },
 {
 "cat": "RELIGIOUS",
@@ -43835,7 +44737,12 @@
 "logo": "https://images.pluto.tv/channels/6080345ebb49b90007ce0baf/colorLogoPNG.png",
 "ar": null,
 "cid": "PlutoTVMotor.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-68ac52b05190a45dc990ee39.m3u8",
+"https://jmp2.uk/plu-68ac51dede4a734954b5a67a.m3u8",
+"https://jmp2.uk/plu-68ac52fac9b5923e0585578b.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -43958,7 +44865,11 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
 "ar": null,
 "cid": "ComedyCentral.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-61c0b550e0d3a700072b6a2a.m3u8",
+"https://jmp2.uk/plu-64f8a408bd341e000818fcda.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -43990,8 +44901,14 @@
 "cid": "DMAX.de",
 "cc": "DE",
 "alt": [
-"http://102.129.186.182:81/dmax/index.m3u8"
-]
+"http://102.129.186.182:81/dmax/index.m3u8",
+"http://90.163.85.113:8093/stream/51/index.m3u8"
+],
+"hdr": {
+"90.163.85.113": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "RELIGIOUS",
@@ -44154,7 +45071,10 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
 "ar": null,
 "cid": "MTV.de",
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun"
+]
 },
 {
 "cat": "EUROPE",
@@ -44436,7 +45356,8 @@
 "cid": "RTLZwei.de",
 "cc": "DE",
 "alt": [
-"https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtlzwei_ch/live.livx/playlist.m3u8"
+"https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtlzwei_ch/live.livx/playlist.m3u8",
+"https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8"
 ]
 },
 {
@@ -46942,7 +47863,10 @@
 "logo": "https://i.ibb.co/yF9MPTDK/blyflx.png",
 "ar": null,
 "cid": "NHBollyFlix.in",
-"cc": "IN"
+"cc": "IN",
+"alt": [
+"https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-r5hupcym5oehh/d47d1910-8862-4b83-a8a6-00ac11307859/0.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -46952,7 +47876,10 @@
 "logo": "https://i.ibb.co/BKB9mv1K/NH-Bolly-Raga.png",
 "ar": null,
 "cid": "NHBollyRaga.in",
-"cc": "IN"
+"cc": "IN",
+"alt": [
+"https://cc-up9j649x4thrj.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-up9j649x4thrj/f935ee75-bf1b-4bf6-a30c-1f096a0083c5/0.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -47334,7 +48261,8 @@
 "cid": "PublicTV.in",
 "cc": "IN",
 "alt": [
-"https://fta.ektv.in/live/241/master.m3u8"
+"https://fta.ektv.in/live/241/master.m3u8",
+"http://103.180.240.141:8080/hls/main1/playlist.m3u8"
 ],
 "hdr": {
 "fta.ektv.in": {
@@ -48721,7 +49649,8 @@
 "cid": "Zoom.in",
 "cc": "IN",
 "alt": [
-"https://d2esfk1pb9cdob.cloudfront.net/master.m3u8"
+"https://d2esfk1pb9cdob.cloudfront.net/master.m3u8",
+"http://181.78.79.131:8000/play/a0sg"
 ]
 },
 {
@@ -50751,7 +51680,15 @@
 "logo": "https://i.ibb.co/v1C0bdR/logo-1.png",
 "ar": null,
 "cid": "LifeTV.in",
-"cc": "IN"
+"cc": "IN",
+"alt": [
+"http://88.212.7.14/live/lifetv/index.m3u8"
+],
+"hdr": {
+"88.212.7.14": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "RELIGIOUS",
@@ -51018,7 +51955,8 @@
 "cid": "MetroTV.in",
 "cc": "IN",
 "alt": [
-"https://stream.ottlive.co.in/metrotv/index.m3u8"
+"https://stream.ottlive.co.in/metrotv/index.m3u8",
+"https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8"
 ]
 },
 {
@@ -51108,7 +52046,9 @@
 "cid": "MTV.in",
 "cc": "IN",
 "alt": [
-"https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8"
+"https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8",
+"http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun",
+"https://ma.anixa.tv/clips/stream/mtv/playlist.php"
 ],
 "hdr": {
 "yupp-music.keralive.workers.dev": {
@@ -53608,7 +54548,11 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Trece.svg/960px-Trece.svg.png",
 "ar": null,
 "cid": "Trece.es",
-"cc": "ES"
+"cc": "ES",
+"alt": [
+"http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8",
+"https://tv.mitvparaguay.com/hls?id=trece&type=hls"
+]
 },
 {
 "cat": "EUROPE",
@@ -54106,7 +55050,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "ES"
+"cc": "ES",
+"alt": [
+"https://jmp2.uk/plu-5dcb62e63d4d8f0009f36881.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -54116,7 +55063,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "ES"
+"cc": "ES",
+"alt": [
+"https://jmp2.uk/plu-609059dc63be6e0007b4eca6.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -54126,7 +55076,11 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "ES"
+"cc": "ES",
+"alt": [
+"https://jmp2.uk/plu-5f1210d14ae1f80007bafb1d.m3u8",
+"https://jmp2.uk/plu-5dcddfcb229eff00091b6bdf.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -54136,7 +55090,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "ES"
+"cc": "ES",
+"alt": [
+"https://jmp2.uk/plu-5dcde437229eff00091b6c30.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -54186,7 +55143,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "ES"
+"cc": "ES",
+"alt": [
+"https://jmp2.uk/plu-5ea7215005d66d0007e8128a.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -54218,7 +55178,8 @@
 "cid": null,
 "cc": "IT",
 "alt": [
-"https://jmp2.uk/plu-625eaebc2a73a00007d3f855.m3u8"
+"https://jmp2.uk/plu-625eaebc2a73a00007d3f855.m3u8",
+"https://jmp2.uk/plu-64f8a2a23a0d700008a6ed7b.m3u8"
 ]
 },
 {
@@ -54274,7 +55235,8 @@
 "cid": null,
 "cc": "IT",
 "alt": [
-"https://jmp2.uk/plu-622f48de713e510007f85808.m3u8"
+"https://jmp2.uk/plu-622f48de713e510007f85808.m3u8",
+"https://jmp2.uk/plu-64d1606b4c5ed80008e3b8b9.m3u8"
 ]
 },
 {
@@ -54377,7 +55339,9 @@
 "cid": null,
 "cc": "IT",
 "alt": [
-"https://jmp2.uk/plu-691ed76a9c828fb484f7c2e5.m3u8"
+"https://jmp2.uk/plu-691ed76a9c828fb484f7c2e5.m3u8",
+"https://jmp2.uk/plu-691c5bef3a369d8f40192e71.m3u8",
+"https://jmp2.uk/plu-691ed751bef819002f2c7296.m3u8"
 ]
 },
 {
@@ -54423,7 +55387,9 @@
 "cid": null,
 "cc": "IT",
 "alt": [
-"https://jmp2.uk/plu-699c192688133556bd253602.m3u8"
+"https://jmp2.uk/plu-699c192688133556bd253602.m3u8",
+"https://jmp2.uk/plu-699c18cbf2ad90a4792fd5b8.m3u8",
+"https://jmp2.uk/plu-699c1998d5b4d030870ff998.m3u8"
 ]
 },
 {
@@ -54446,7 +55412,10 @@
 "cid": null,
 "cc": "IT",
 "alt": [
-"https://jmp2.uk/plu-64edf6eaa7ec0d000812f58c.m3u8"
+"https://jmp2.uk/plu-64edf6eaa7ec0d000812f58c.m3u8",
+"https://jmp2.uk/plu-61c1e88cd168ea0007068133.m3u8",
+"https://jmp2.uk/plu-61c098df897b9d00070375c8.m3u8",
+"https://jmp2.uk/plu-61c0b627e3ed94000793c18a.m3u8"
 ]
 },
 {
@@ -54457,7 +55426,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "IT"
+"cc": "IT",
+"alt": [
+"https://jmp2.uk/plu-634dacf51d90320007fcd5fa.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -54783,7 +55755,12 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
 "ar": null,
 "cid": "ComedyCentral.it",
-"cc": "IT"
+"cc": "IT",
+"alt": [
+"https://jmp2.uk/plu-61c0b550e0d3a700072b6a2a.m3u8",
+"https://jmp2.uk/plu-64f8a408bd341e000818fcda.m3u8",
+"https://ma.anixa.tv/clips/stream/comedy_central/playlist.php"
+]
 },
 {
 "cat": "EUROPE",
@@ -54843,7 +55820,12 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
 "ar": null,
 "cid": "DiscoveryChannel.it",
-"cc": "IT"
+"cc": "IT",
+"alt": [
+"http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8",
+"http://88.212.7.14/live/discovery_hungary/index.m3u8",
+"http://213.91.179.28:8000/play/a044"
+]
 },
 {
 "cat": "EUROPE",
@@ -54853,7 +55835,10 @@
 "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Discovery_Turbo_Italy.svg/1920px-Discovery_Turbo_Italy.svg.png",
 "ar": null,
 "cid": "DiscoveryTurbo.it",
-"cc": "IT"
+"cc": "IT",
+"alt": [
+"https://jmp2.uk/plu-6400f731d200410008f9b339.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -54863,7 +55848,15 @@
 "logo": "https://i.imgur.com/uGd9fnn.png",
 "ar": null,
 "cid": "DMAX.it",
-"cc": "IT"
+"cc": "IT",
+"alt": [
+"http://90.163.85.113:8093/stream/51/index.m3u8"
+],
+"hdr": {
+"90.163.85.113": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "EUROPE",
@@ -54893,7 +55886,11 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
 "ar": null,
 "cid": "FoodNetwork.it",
-"cc": "IT"
+"cc": "IT",
+"alt": [
+"http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8",
+"http://88.212.7.14/live/fn_hungary/index.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -54933,7 +55930,12 @@
 "logo": "https://i.imgur.com/ejPii8T.png",
 "ar": null,
 "cid": "HGTV.it",
-"cc": "IT"
+"cc": "IT",
+"alt": [
+"http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8",
+"http://88.212.7.14/live/hgtv_hun/index.m3u8",
+"http://46.244.99.71:8181/stream/18/index.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -55442,7 +56444,10 @@
 "logo": "https://upload.wikimedia.org/wikipedia/it/thumb/8/86/Logo_Radio_Televisione_Peloritana.svg/512px-Logo_Radio_Televisione_Peloritana.svg.png",
 "ar": null,
 "cid": "RTP.it",
-"cc": "IT"
+"cc": "IT",
+"alt": [
+"https://rtp.noxun.net/hls/stream.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -56151,7 +57156,8 @@
 "cid": "Russia24.ru",
 "cc": "RU",
 "alt": [
-"https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8"
+"https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8",
+"http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24_INT.m3u8"
 ]
 },
 {
@@ -56488,7 +57494,13 @@
 "cdn4.skygo.mn": {
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
 }
-}
+},
+"alt": [
+"https://cdn4.skygo.mn/live/disk1/Vremya/HLSv3-FTA/Vremya.m3u8",
+"https://cdn4.skygo.mn/live/disk1/MIR/HLSv3-FTA/MIR.m3u8",
+"https://cdn4.skygo.mn/live/disk1/UlziiTV/HLSv3-FTA/UlziiTV.m3u8",
+"https://cdn4.skygo.mn/live/disk1/SoyonGegeeruulegch/HLSv3-FTA/SoyonGegeeruulegch.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -58678,7 +59690,15 @@
 "logo": "https://i.imgur.com/1sAgSME.png",
 "ar": null,
 "cid": "AntenaTV.mx",
-"cc": "MX"
+"cc": "MX",
+"alt": [
+"http://92.114.85.87:8010/play/a00g/index.m3u8"
+],
+"hdr": {
+"92.114.85.87": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "AMERICAS",
@@ -59746,7 +60766,10 @@
 "logo": "https://i.imgur.com/7f7M7zl.png",
 "ar": null,
 "cid": "MetroTV.ar",
-"cc": "AR"
+"cc": "AR",
+"alt": [
+"https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -59985,7 +61008,10 @@
 "logo": "https://i.imgur.com/Vo6prbh.png",
 "ar": null,
 "cid": "ElTreceInternacionalLatinAmerica.ar",
-"cc": "AR"
+"cc": "AR",
+"alt": [
+"http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -59997,7 +61023,10 @@
 "cid": "Space.ar",
 "cc": "AR",
 "alt": [
-"http://45.171.64.30:6060/play/a04n/index.m3u8"
+"http://45.171.64.30:6060/play/a04n/index.m3u8",
+"https://jmp2.uk/plu-69b3db536c0414a7ecf564fb.m3u8",
+"https://jmp2.uk/plu-69b3db5d61e8e298254c7108.m3u8",
+"https://operativmm.az/tvs/space/stream8/index.m3u8"
 ]
 },
 {
@@ -61185,7 +62214,24 @@
 "logo": "https://i.imgur.com/E84jnP8.png",
 "ar": null,
 "cid": "Nickelodeon.nl",
-"cc": "NL"
+"cc": "NL",
+"alt": [
+"http://88.212.15.50/live/test_nickelodeon_hevc_25p/playlist.m3u8",
+"http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8",
+"http://87.120.179.187:8000/play/a00x",
+"http://213.91.179.28:8000/play/a056"
+],
+"hdr": {
+"88.212.15.50": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+},
+"88.212.7.14": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+},
+"213.91.179.28": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
+}
+}
 },
 {
 "cat": "EUROPE",
@@ -62027,7 +63073,12 @@
 "logo": "https://i.imgur.com/l8S5qQB.png",
 "ar": null,
 "cid": "XinjiangTV3.cn",
-"cc": "CN"
+"cc": "CN",
+"alt": [
+"http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?authid=0&key=txiptv&playlive=1",
+"http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8",
+"http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0"
+]
 },
 {
 "cat": "ASIA",
@@ -62102,7 +63153,15 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png",
 "ar": null,
 "cid": "BTV.id",
-"cc": "ID"
+"cc": "ID",
+"alt": [
+"http://213.91.179.28:8000/play/a03w"
+],
+"hdr": {
+"213.91.179.28": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
+}
+}
 },
 {
 "cat": "WNEWS",
@@ -63185,7 +64244,10 @@
 "logo": "https://i.imgur.com/ejPxGmU.png",
 "ar": null,
 "cid": "MCOTHD.th",
-"cc": "TH"
+"cc": "TH",
+"alt": [
+"https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -64823,7 +65885,8 @@
 "cid": "FILMBOXPlusFestival.pl",
 "cc": "PL",
 "alt": [
-"https://webtvstream.bhtelecom.ba/filmbox_arthouse.m3u8"
+"https://webtvstream.bhtelecom.ba/filmbox_arthouse.m3u8",
+"https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8"
 ],
 "hdr": {
 "webtvstream.bhtelecom.ba": {
@@ -64994,7 +66057,8 @@
 "cid": "TOPBarca.pl",
 "cc": "PL",
 "alt": [
-"https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8"
+"https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8",
+"https://jmp2.uk/plu-6793ac47f5c74bff95d18a99.m3u8"
 ]
 },
 {
@@ -65604,8 +66668,18 @@
 "cc": "RO",
 "alt": [
 "http://88.212.15.50/live/test_disney/playlist.m3u8",
-"http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun"
-]
+"http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun",
+"http://88.212.7.14/live/disney_channel_hun/index.m3u8",
+"http://213.91.179.28:8000/play/a059"
+],
+"hdr": {
+"88.212.7.14": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+},
+"213.91.179.28": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
+}
+}
 },
 {
 "cat": "KIDS",
@@ -65771,11 +66845,15 @@
 },
 "88.212.7.14": {
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+},
+"213.91.179.28": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
 }
 },
 "alt": [
 "http://88.212.15.50/live/test_ngc/playlist.m3u8",
-"http://88.212.7.14/live/ngc_hun/index.m3u8"
+"http://88.212.7.14/live/ngc_hun/index.m3u8",
+"http://213.91.179.28:8000/play/a0ct"
 ]
 },
 {
@@ -65788,12 +66866,24 @@
 "cid": "NationalGeographicWild.ro",
 "cc": "RO",
 "alt": [
-"https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8"
+"https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8",
+"http://88.212.15.50/live/test_ngw/playlist.m3u8",
+"http://88.212.7.14/live/ngw_hun/index.m3u8",
+"http://213.91.179.28:8000/play/a0cu"
 ],
 "hdr": {
 "flash1.bogulus1.cfd": {
 "ref": "https://cool-tv.net/",
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18"
+},
+"88.212.15.50": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+},
+"88.212.7.14": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+},
+"213.91.179.28": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
 }
 }
 },
@@ -65815,7 +66905,15 @@
 "logo": "https://assets.antenaplay.ro/2026/03/10/fX5tvuPLymvvR8lQmwO7.png",
 "ar": null,
 "cid": "NostalgiaTV.ro",
-"cc": "RO"
+"cc": "RO",
+"alt": [
+"http://213.91.179.28:8000/play/a03q"
+],
+"hdr": {
+"213.91.179.28": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
+}
+}
 },
 {
 "cat": "WNEWS",
@@ -66235,7 +67333,10 @@
 "logo": "https://static.wikia.nocookie.net/logopedia/images/1/1d/AS_TV_2025.png/revision/latest?cb=20250412121320",
 "ar": null,
 "cid": "ASTV.ro",
-"cc": "RO"
+"cc": "RO",
+"alt": [
+"https://hls01ns.antenaplay.ro/hls/tv-as-sd/index.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -66382,7 +67483,8 @@
 "alt": [
 "http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8",
 "http://88.212.7.14/live/hgtv_hun/index.m3u8",
-"https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8"
+"https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8",
+"http://46.244.99.71:8181/stream/18/index.m3u8"
 ]
 },
 {
@@ -66699,7 +67801,10 @@
 "logo": "https://i.imgur.com/s3Sqd4L.png",
 "ar": null,
 "cid": "TimelessDiziChannel.ro",
-"cc": "RO"
+"cc": "RO",
+"alt": [
+"https://allinonereborn2.online/xc/index.php?id=293310"
+]
 },
 {
 "cat": "EUROPE",
@@ -66982,7 +68087,8 @@
 "cid": "7thHeaven.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-6728c9c85534bb0008b320a4.m3u8"
+"https://jmp2.uk/plu-6728c9c85534bb0008b320a4.m3u8",
+"https://jmp2.uk/plu-6728cab6e482950008b76d8c.m3u8"
 ]
 },
 {
@@ -66995,7 +68101,10 @@
 "cid": "AuctionHunters.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-62da73c4ec46c000070f4cb1.m3u8"
+"https://jmp2.uk/plu-62da73c4ec46c000070f4cb1.m3u8",
+"https://jmp2.uk/plu-5ede45d077746000072be0fe.m3u8",
+"https://jmp2.uk/plu-62ac50e92c48f900071444c9.m3u8",
+"https://jmp2.uk/plu-62da7380478a5b0007e610d9.m3u8"
 ]
 },
 {
@@ -67008,7 +68117,9 @@
 "cid": "Becker.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-672e157d7d5da5000812872d.m3u8"
+"https://jmp2.uk/plu-672e157d7d5da5000812872d.m3u8",
+"https://jmp2.uk/plu-630348a54c48ce00077eb6c7.m3u8",
+"https://jmp2.uk/plu-672e16f5daad7f0008929a0d.m3u8"
 ]
 },
 {
@@ -67021,7 +68132,8 @@
 "cid": "BET.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-61c1939b8929e40007ff6382.m3u8"
+"https://jmp2.uk/plu-61c1939b8929e40007ff6382.m3u8",
+"https://jmp2.uk/plu-61c187ef1efe1b0007571711.m3u8"
 ]
 },
 {
@@ -67034,7 +68146,8 @@
 "cid": "BritainsNextTopModel.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-67a09ddc21af380008088dc3.m3u8"
+"https://jmp2.uk/plu-67a09ddc21af380008088dc3.m3u8",
+"https://jmp2.uk/plu-67a09e5921af38000808900a.m3u8"
 ]
 },
 {
@@ -67047,7 +68160,8 @@
 "cid": "Bull.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-6964b982ca459f9b939da8e6.m3u8"
+"https://jmp2.uk/plu-6964b982ca459f9b939da8e6.m3u8",
+"https://jmp2.uk/plu-6964b9e19bf57be1537fc7d7.m3u8"
 ]
 },
 {
@@ -67060,7 +68174,8 @@
 "cid": "DallasCowboysCheerleaders.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-64e87c6b28cec700088ceb55.m3u8"
+"https://jmp2.uk/plu-64e87c6b28cec700088ceb55.m3u8",
+"https://jmp2.uk/plu-64e7715c4c5ed800081230e4.m3u8"
 ]
 },
 {
@@ -67073,7 +68188,8 @@
 "cid": "DatingNakedUK.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-692edc78d52ea9e4858cf78f.m3u8"
+"https://jmp2.uk/plu-692edc78d52ea9e4858cf78f.m3u8",
+"https://jmp2.uk/plu-692edd6bdb8695f63e14f3b9.m3u8"
 ]
 },
 {
@@ -67086,7 +68202,8 @@
 "cid": "HouseofLies.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-693ae62a43fe00a023e76e0d.m3u8"
+"https://jmp2.uk/plu-693ae62a43fe00a023e76e0d.m3u8",
+"https://jmp2.uk/plu-693ae6bf0ddf7d2a40b7fd35.m3u8"
 ]
 },
 {
@@ -67099,7 +68216,9 @@
 "cid": "JudgeJudy.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-6380c36389eccc000858c50f.m3u8"
+"https://jmp2.uk/plu-6380c36389eccc000858c50f.m3u8",
+"https://jmp2.uk/plu-622f498d119b4c000719c0b7.m3u8",
+"https://jmp2.uk/plu-6380c4ab81c8d2000790fbf3.m3u8"
 ]
 },
 {
@@ -67122,7 +68241,9 @@
 "cid": "Medium.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-68f0f54ca362b63a8df4d5a9.m3u8"
+"https://jmp2.uk/plu-68f0f54ca362b63a8df4d5a9.m3u8",
+"https://jmp2.uk/plu-68f0f642a25ba0aab3e64e66.m3u8",
+"https://jmp2.uk/plu-6578808014fbe400086e21bc.m3u8"
 ]
 },
 {
@@ -67135,7 +68256,8 @@
 "cid": "MerryChristmasfromViafree.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-63048147b09fd60007847a08.m3u8"
+"https://jmp2.uk/plu-63048147b09fd60007847a08.m3u8",
+"https://jmp2.uk/plu-6304854ac6073d0007259fe1.m3u8"
 ]
 },
 {
@@ -67148,7 +68270,8 @@
 "cid": "NonStopKungFu.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-6728d2be529ac9000830dc15.m3u8"
+"https://jmp2.uk/plu-6728d2be529ac9000830dc15.m3u8",
+"https://jmp2.uk/plu-6728d33f030a2c0008edf4be.m3u8"
 ]
 },
 {
@@ -67171,7 +68294,9 @@
 "cid": "PlutoTVFilm.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-61c09515fbb4b50007d221f5.m3u8"
+"https://jmp2.uk/plu-61c09515fbb4b50007d221f5.m3u8",
+"https://jmp2.uk/plu-608aa17fb9f4490007e6419a.m3u8",
+"https://jmp2.uk/plu-61c0afa0a09bbe00078f8378.m3u8"
 ]
 },
 {
@@ -67184,7 +68309,8 @@
 "cid": "PlutoTVHarlequin.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-68c01afa3efb41cd9759dafb.m3u8"
+"https://jmp2.uk/plu-68c01afa3efb41cd9759dafb.m3u8",
+"https://jmp2.uk/plu-68c01bed508ba507f0d0dd60.m3u8"
 ]
 },
 {
@@ -67197,7 +68323,8 @@
 "cid": "PlutoTVJohnWayne.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-655ca7aa635c3c000855d655.m3u8"
+"https://jmp2.uk/plu-655ca7aa635c3c000855d655.m3u8",
+"https://jmp2.uk/plu-655caaaac0fc8800086f5d99.m3u8"
 ]
 },
 {
@@ -67276,7 +68403,8 @@
 "cid": "PlutoTVSnooker900.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-68ac55bb3efb41cd979a65ec.m3u8"
+"https://jmp2.uk/plu-68ac55bb3efb41cd979a65ec.m3u8",
+"https://jmp2.uk/plu-639b4f75d3d35c0007d37b30.m3u8"
 ]
 },
 {
@@ -67289,7 +68417,9 @@
 "cid": "PlutoTVSport.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8"
+"https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8",
+"https://jmp2.uk/plu-608030eff4b6f70007e1684c.m3u8",
+"https://jmp2.uk/plu-62cd74e38f6f0d000798cd93.m3u8"
 ]
 },
 {
@@ -67341,7 +68471,8 @@
 "cid": "PlutoTVWildWest.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-68c01732b3900870ec74766f.m3u8"
+"https://jmp2.uk/plu-68c01732b3900870ec74766f.m3u8",
+"https://jmp2.uk/plu-68c017bf337652ee75db201f.m3u8"
 ]
 },
 {
@@ -67354,7 +68485,8 @@
 "cid": "Scorpion.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-63a1caefc8d285000799e8af.m3u8"
+"https://jmp2.uk/plu-63a1caefc8d285000799e8af.m3u8",
+"https://jmp2.uk/plu-63a1c9c2847a090007f248da.m3u8"
 ]
 },
 {
@@ -67377,7 +68509,8 @@
 "cid": "SouthParkArmageddon.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-660bff28516d260008479e23.m3u8"
+"https://jmp2.uk/plu-660bff28516d260008479e23.m3u8",
+"https://jmp2.uk/plu-660bff7dc8311c0008b4bdb4.m3u8"
 ]
 },
 {
@@ -67390,7 +68523,8 @@
 "cid": "SouthParkRockinOut.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-664f132c8ea5560008ce4d86.m3u8"
+"https://jmp2.uk/plu-664f132c8ea5560008ce4d86.m3u8",
+"https://jmp2.uk/plu-664f13aff9992200084a3532.m3u8"
 ]
 },
 {
@@ -67403,7 +68537,9 @@
 "cid": "SouthParkButtersCollection.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-65d87a66ec9fda0008a5ac11.m3u8"
+"https://jmp2.uk/plu-65d87a66ec9fda0008a5ac11.m3u8",
+"https://jmp2.uk/plu-646b14a0e94c3800082a8d3a.m3u8",
+"https://jmp2.uk/plu-65d881d566eec8000887f6bb.m3u8"
 ]
 },
 {
@@ -67416,7 +68552,8 @@
 "cid": "SouthParkIntotheStars.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-664f0eaa8ce31100088036bd.m3u8"
+"https://jmp2.uk/plu-664f0eaa8ce31100088036bd.m3u8",
+"https://jmp2.uk/plu-664f0eea0120f40008bf97d6.m3u8"
 ]
 },
 {
@@ -67429,7 +68566,8 @@
 "cid": "StarTrekMovies.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-6400c281dff38e00083f59da.m3u8"
+"https://jmp2.uk/plu-6400c281dff38e00083f59da.m3u8",
+"https://jmp2.uk/plu-6400c2a6cb41a40008dbe5bc.m3u8"
 ]
 },
 {
@@ -67442,7 +68580,8 @@
 "cid": "StarTrekTheOriginalSeries.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-693add137e308621c051e733.m3u8"
+"https://jmp2.uk/plu-693add137e308621c051e733.m3u8",
+"https://jmp2.uk/plu-693ade4d569386f93f235bb6.m3u8"
 ]
 },
 {
@@ -67468,7 +68607,8 @@
 "cid": "TheLWord.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-693ae48864476d678e9b6235.m3u8"
+"https://jmp2.uk/plu-693ae48864476d678e9b6235.m3u8",
+"https://jmp2.uk/plu-693ae4ee25e9a6646b198fb0.m3u8"
 ]
 },
 {
@@ -67481,7 +68621,9 @@
 "cid": "TheTwilightZone.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-6512ec9f3a0d700008db4f0c.m3u8"
+"https://jmp2.uk/plu-6512ec9f3a0d700008db4f0c.m3u8",
+"https://jmp2.uk/plu-67352ed93a61d4000881f9fa.m3u8",
+"https://jmp2.uk/plu-6512d6c92ce8e40008bd5c81.m3u8"
 ]
 },
 {
@@ -67507,7 +68649,8 @@
 "cid": "ViafreeMovies.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-62bebc3459624e00078209c3.m3u8"
+"https://jmp2.uk/plu-62bebc3459624e00078209c3.m3u8",
+"https://jmp2.uk/plu-62f64ec9eb1045000728cad6.m3u8"
 ]
 },
 {
@@ -67520,7 +68663,8 @@
 "cid": "Wildfire.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-62b9b63d3bbe9000073c0a2d.m3u8"
+"https://jmp2.uk/plu-62b9b63d3bbe9000073c0a2d.m3u8",
+"https://jmp2.uk/plu-62beb0de371e6c000775930c.m3u8"
 ]
 },
 {
@@ -67541,7 +68685,10 @@
 "logo": "https://images.pluto.tv/channels/61c09b48d6d97900076e91c5/colorLogoPNG.png",
 "ar": null,
 "cid": "Avatar.se",
-"cc": "SE"
+"cc": "SE",
+"alt": [
+"https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8"
+]
 },
 {
 "cat": "SPORTS",
@@ -67601,7 +68748,10 @@
 "logo": "https://images.pluto.tv/channels/650999b86a841400083bd1ab/colorLogoPNG.png",
 "ar": null,
 "cid": "PlutoTVAlienInvasion.se",
-"cc": "SE"
+"cc": "SE",
+"alt": [
+"https://jmp2.uk/plu-6462190b7cb4b1000862dd60.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -67697,7 +68847,11 @@
 "logo": "https://images.pluto.tv/channels/61b86c6ef30f5d0007e4c6d1/colorLogoPNG.png",
 "ar": null,
 "cid": "PlutoTVSpace.se",
-"cc": "SE"
+"cc": "SE",
+"alt": [
+"https://jmp2.uk/plu-61409f8d6feb30000766b675.m3u8",
+"https://jmp2.uk/plu-5dbc2f98777f2e0009934ae7.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -67707,7 +68861,12 @@
 "logo": "https://images.pluto.tv/channels/61c1979dfa307000070bbe4d/colorLogoPNG.png",
 "ar": null,
 "cid": "PlutoTVStarTrek.se",
-"cc": "SE"
+"cc": "SE",
+"alt": [
+"https://jmp2.uk/plu-6152ee71bf99590007893a11.m3u8",
+"https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8",
+"https://jmp2.uk/plu-5ec5761aabe4690007f6e047.m3u8"
+]
 },
 {
 "cat": "SPORTS",
@@ -67829,7 +68988,8 @@
 "cid": "AreYouTheOne.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-61c091c39863900007ac9e8f.m3u8"
+"https://jmp2.uk/plu-61c091c39863900007ac9e8f.m3u8",
+"https://jmp2.uk/plu-61c0ac242bb0cf0007015f89.m3u8"
 ]
 },
 {
@@ -67842,7 +69002,8 @@
 "cid": "BeavisandButtHead.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-6486e8984cfc2c0008b6844e.m3u8"
+"https://jmp2.uk/plu-6486e8984cfc2c0008b6844e.m3u8",
+"https://jmp2.uk/plu-6486e8b48e3c0a0008e56914.m3u8"
 ]
 },
 {
@@ -67855,7 +69016,8 @@
 "cid": "BestofMTV.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-632aff5e44111b00076ad9b1.m3u8"
+"https://jmp2.uk/plu-632aff5e44111b00076ad9b1.m3u8",
+"https://jmp2.uk/plu-632afdf820e83e000710ea12.m3u8"
 ]
 },
 {
@@ -67888,7 +69050,8 @@
 "cid": "BroadCity.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-65cba73611ced700082123bc.m3u8"
+"https://jmp2.uk/plu-65cba73611ced700082123bc.m3u8",
+"https://jmp2.uk/plu-65cba7b1ec452d0008acbed8.m3u8"
 ]
 },
 {
@@ -67914,7 +69077,8 @@
 "cid": "CarolineintheCity.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-66a7aa44cd0d31000843942b.m3u8"
+"https://jmp2.uk/plu-66a7aa44cd0d31000843942b.m3u8",
+"https://jmp2.uk/plu-66a7ab4dcd0d3100084395b4.m3u8"
 ]
 },
 {
@@ -67927,7 +69091,8 @@
 "cid": "ChappellesShow.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-65e976ad0d456100082d9b74.m3u8"
+"https://jmp2.uk/plu-65e976ad0d456100082d9b74.m3u8",
+"https://jmp2.uk/plu-65e9783b0d456100082d9e05.m3u8"
 ]
 },
 {
@@ -67960,7 +69125,8 @@
 "cid": "EverybodyHatesChris.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-63a1cab19ab2df0007bf1c8b.m3u8"
+"https://jmp2.uk/plu-63a1cab19ab2df0007bf1c8b.m3u8",
+"https://jmp2.uk/plu-697b5be36dc3c71eb14d728a.m3u8"
 ]
 },
 {
@@ -67973,7 +69139,8 @@
 "cid": "MTVExOnTheBeach.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-61c0909b872c650008ed42e4.m3u8"
+"https://jmp2.uk/plu-61c0909b872c650008ed42e4.m3u8",
+"https://jmp2.uk/plu-61c09072a09bbe00078f5692.m3u8"
 ]
 },
 {
@@ -67986,7 +69153,10 @@
 "cid": "GeordieShore.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-6442512cee6a2f0008d3351f.m3u8"
+"https://jmp2.uk/plu-6442512cee6a2f0008d3351f.m3u8",
+"https://jmp2.uk/plu-619263ee9541940007d20d60.m3u8",
+"https://jmp2.uk/plu-65c4960d11ced7000812c433.m3u8",
+"https://jmp2.uk/plu-64424be3e94c380008d0a66d.m3u8"
 ]
 },
 {
@@ -67999,7 +69169,8 @@
 "cid": "JerseyShoreFamilyVacation.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-6728c831c7626f0008b28127.m3u8"
+"https://jmp2.uk/plu-6728c831c7626f0008b28127.m3u8",
+"https://jmp2.uk/plu-6728c8b45534bb0008b31f35.m3u8"
 ]
 },
 {
@@ -68012,7 +69183,8 @@
 "cid": "KeyPeele.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-65cba715dc10a40008034917.m3u8"
+"https://jmp2.uk/plu-65cba715dc10a40008034917.m3u8",
+"https://jmp2.uk/plu-65cba798d77d450008d056e5.m3u8"
 ]
 },
 {
@@ -68035,7 +69207,8 @@
 "cid": "ManwithaPlan.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-678f88bb272ded16b1558c5e.m3u8"
+"https://jmp2.uk/plu-678f88bb272ded16b1558c5e.m3u8",
+"https://jmp2.uk/plu-6825efbb9eed174f7ffbe5b0.m3u8"
 ]
 },
 {
@@ -68048,7 +69221,8 @@
 "cid": "ParadiseHotel.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-61c19af83fae0a00078c8918.m3u8"
+"https://jmp2.uk/plu-61c19af83fae0a00078c8918.m3u8",
+"https://jmp2.uk/plu-61c18e1e0cd4cc00076bc4b3.m3u8"
 ]
 },
 {
@@ -68061,7 +69235,9 @@
 "cid": "PlutoTVMotor.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-68ac51dede4a734954b5a67a.m3u8"
+"https://jmp2.uk/plu-68ac51dede4a734954b5a67a.m3u8",
+"https://jmp2.uk/plu-68ac52fac9b5923e0585578b.m3u8",
+"https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8"
 ]
 },
 {
@@ -68074,7 +69250,8 @@
 "cid": "Reno911.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-65e9766eec9fda0008cb418a.m3u8"
+"https://jmp2.uk/plu-65e9766eec9fda0008cb418a.m3u8",
+"https://jmp2.uk/plu-65e9781a2873090008b48d8a.m3u8"
 ]
 },
 {
@@ -68097,7 +69274,9 @@
 "cid": "SabrinatheTeenageWitch.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-6512ecf63a0d700008db506a.m3u8"
+"https://jmp2.uk/plu-6512ecf63a0d700008db506a.m3u8",
+"https://jmp2.uk/plu-66276091cee0d900085fe053.m3u8",
+"https://jmp2.uk/plu-6512d72b473a540008592be5.m3u8"
 ]
 },
 {
@@ -68123,7 +69302,8 @@
 "cid": "TheDailyShow.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-65c096d23ba51e0008305a75.m3u8"
+"https://jmp2.uk/plu-65c096d23ba51e0008305a75.m3u8",
+"https://jmp2.uk/plu-65c0978360eb870008bc9d5b.m3u8"
 ]
 },
 {
@@ -68136,7 +69316,8 @@
 "cid": "MTVTheHills.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-61c09039ebd75200072587f9.m3u8"
+"https://jmp2.uk/plu-61c09039ebd75200072587f9.m3u8",
+"https://jmp2.uk/plu-61c08d7c73bdb800070eef0a.m3u8"
 ]
 },
 {
@@ -68149,7 +69330,8 @@
 "cid": "TheMillers.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-69afeefa0a7f2095e768401c.m3u8"
+"https://jmp2.uk/plu-69afeefa0a7f2095e768401c.m3u8",
+"https://jmp2.uk/plu-69afef4b0306b277744de1e4.m3u8"
 ]
 },
 {
@@ -68172,7 +69354,9 @@
 "cid": "ComedyCentral.se",
 "cc": "SE",
 "alt": [
-"https://jmp2.uk/plu-61c0b550e0d3a700072b6a2a.m3u8"
+"https://jmp2.uk/plu-61c0b550e0d3a700072b6a2a.m3u8",
+"https://jmp2.uk/plu-64f8a408bd341e000818fcda.m3u8",
+"https://ma.anixa.tv/clips/stream/comedy_central/playlist.php"
 ]
 },
 {
@@ -68456,7 +69640,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "SE"
+"cc": "SE",
+"alt": [
+"https://jmp2.uk/plu-62e922f6675f71000736db3b.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -68618,7 +69805,8 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-6915e0eda570568f53435398.m3u8"
+"https://jmp2.uk/plu-6915e0eda570568f53435398.m3u8",
+"https://jmp2.uk/plu-68c01954f89c82a68b084a50.m3u8"
 ]
 },
 {
@@ -68631,7 +69819,9 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-69143e7b0d121b44adfa1ff9.m3u8"
+"https://jmp2.uk/plu-69143e7b0d121b44adfa1ff9.m3u8",
+"https://jmp2.uk/plu-69143de2a570568f53230cab.m3u8",
+"https://jmp2.uk/plu-691cf0410a78a9ce61ad2121.m3u8"
 ]
 },
 {
@@ -68644,7 +69834,10 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-6464cc595a0cd500088c7749.m3u8"
+"https://jmp2.uk/plu-6464cc595a0cd500088c7749.m3u8",
+"https://jmp2.uk/plu-68757c45759366af05b3b199.m3u8",
+"https://jmp2.uk/plu-6464cdcaee6a2f000822a7a8.m3u8",
+"https://jmp2.uk/plu-68679fc6bb46d0bdd38ac9a4.m3u8"
 ]
 },
 {
@@ -68657,7 +69850,8 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-6512ec7a2ce8e40008bdb433.m3u8"
+"https://jmp2.uk/plu-6512ec7a2ce8e40008bdb433.m3u8",
+"https://jmp2.uk/plu-6512d6a0a1217e00092c1214.m3u8"
 ]
 },
 {
@@ -68683,7 +69877,9 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-62beb692cda2b10007d5fd76.m3u8"
+"https://jmp2.uk/plu-62beb692cda2b10007d5fd76.m3u8",
+"https://jmp2.uk/plu-630483153a21200007f1920f.m3u8",
+"https://jmp2.uk/plu-6310cbee5a8ad300070fdb7c.m3u8"
 ]
 },
 {
@@ -68722,7 +69918,10 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-651e719b575f660008d2e629.m3u8"
+"https://jmp2.uk/plu-651e719b575f660008d2e629.m3u8",
+"https://jmp2.uk/plu-627d355aa95efd00077afcc7.m3u8",
+"https://jmp2.uk/plu-651e67763fd33c0008f07170.m3u8",
+"https://jmp2.uk/plu-6582f7d612d5ee00089a663d.m3u8"
 ]
 },
 {
@@ -68748,7 +69947,8 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-6426a821a3ade7000800031c.m3u8"
+"https://jmp2.uk/plu-6426a821a3ade7000800031c.m3u8",
+"https://jmp2.uk/plu-64268f52b065d900085eb42b.m3u8"
 ]
 },
 {
@@ -68774,7 +69974,8 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-668bf7dd74f5ec000817e6d1.m3u8"
+"https://jmp2.uk/plu-668bf7dd74f5ec000817e6d1.m3u8",
+"https://jmp2.uk/plu-668bf9be0642e5000815102d.m3u8"
 ]
 },
 {
@@ -68787,7 +69988,8 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-68f0f71bb45f4453e05c0863.m3u8"
+"https://jmp2.uk/plu-68f0f71bb45f4453e05c0863.m3u8",
+"https://jmp2.uk/plu-68f0f7dea362b63a8df50bd4.m3u8"
 ]
 },
 {
@@ -68823,7 +70025,9 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-654a4a3ef91d250008ac089b.m3u8"
+"https://jmp2.uk/plu-654a4a3ef91d250008ac089b.m3u8",
+"https://jmp2.uk/plu-5f77939a630f530007dde654.m3u8",
+"https://jmp2.uk/plu-654a510d986ad20008a45874.m3u8"
 ]
 },
 {
@@ -68836,7 +70040,8 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-698ddd6ec144dcc29b866133.m3u8"
+"https://jmp2.uk/plu-698ddd6ec144dcc29b866133.m3u8",
+"https://jmp2.uk/plu-698dde7c8b5c1e0795b85739.m3u8"
 ]
 },
 {
@@ -68849,7 +70054,10 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-654a4e29ab05240008a18625.m3u8"
+"https://jmp2.uk/plu-654a4e29ab05240008a18625.m3u8",
+"https://jmp2.uk/plu-5f7794162a4559000781fc12.m3u8",
+"https://jmp2.uk/plu-654a52254d6d8f00084eacfc.m3u8",
+"https://jmp2.uk/plu-62e917b5e354cf0007b97a67.m3u8"
 ]
 },
 {
@@ -68888,7 +70096,8 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-660d6ade0cd4630008f4a127.m3u8"
+"https://jmp2.uk/plu-660d6ade0cd4630008f4a127.m3u8",
+"https://jmp2.uk/plu-660d6b3caec9680008f8debe.m3u8"
 ]
 },
 {
@@ -68914,7 +70123,9 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-6442508e5a0cd500083edd3c.m3u8"
+"https://jmp2.uk/plu-6442508e5a0cd500083edd3c.m3u8",
+"https://jmp2.uk/plu-609bfa51fbecc1000733152e.m3u8",
+"https://jmp2.uk/plu-64424c1be94c380008d0a98c.m3u8"
 ]
 },
 {
@@ -68927,7 +70138,10 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-66290a779e68c20008a18cf3.m3u8"
+"https://jmp2.uk/plu-66290a779e68c20008a18cf3.m3u8",
+"https://jmp2.uk/plu-60f754f98185580007eb0754.m3u8",
+"https://jmp2.uk/plu-66290c12801af8000850c1a9.m3u8",
+"https://jmp2.uk/plu-63da365f60bc8f0008a50f44.m3u8"
 ]
 },
 {
@@ -68940,7 +70154,8 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-61780d4267bf4d00077ddd73.m3u8"
+"https://jmp2.uk/plu-61780d4267bf4d00077ddd73.m3u8",
+"https://jmp2.uk/plu-61781a52a3638a00078fa57e.m3u8"
 ]
 },
 {
@@ -68966,7 +70181,8 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-61c091343bf4940007803e03.m3u8"
+"https://jmp2.uk/plu-61c091343bf4940007803e03.m3u8",
+"https://jmp2.uk/plu-61c09a3894aa450007814aea.m3u8"
 ]
 },
 {
@@ -68979,7 +70195,10 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-6964ba787e92438c2754e924.m3u8"
+"https://jmp2.uk/plu-6964ba787e92438c2754e924.m3u8",
+"https://jmp2.uk/plu-634f307c7a068e00072c9982.m3u8",
+"https://jmp2.uk/plu-6964bb3640c8de392514a0c6.m3u8",
+"https://jmp2.uk/plu-65660223635c3c00086c2578.m3u8"
 ]
 },
 {
@@ -68992,7 +70211,8 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-66fd1338ec9d6d00081e0443.m3u8"
+"https://jmp2.uk/plu-66fd1338ec9d6d00081e0443.m3u8",
+"https://jmp2.uk/plu-69a164f76c0414a7ec68de54.m3u8"
 ]
 },
 {
@@ -69015,7 +70235,8 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-63c96203636b7e0007d35090.m3u8"
+"https://jmp2.uk/plu-63c96203636b7e0007d35090.m3u8",
+"https://jmp2.uk/plu-63c95491808b740007608a74.m3u8"
 ]
 },
 {
@@ -69028,7 +70249,8 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-69afec3af59c873b7b874520.m3u8"
+"https://jmp2.uk/plu-69afec3af59c873b7b874520.m3u8",
+"https://jmp2.uk/plu-69afecd4686531d5faac86e2.m3u8"
 ]
 },
 {
@@ -69041,7 +70263,9 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-6964bc3806d76f50db3e315e.m3u8"
+"https://jmp2.uk/plu-6964bc3806d76f50db3e315e.m3u8",
+"https://jmp2.uk/plu-664e640a0120f40008be4582.m3u8",
+"https://jmp2.uk/plu-6964bcf9ae33e24d911d7e1c.m3u8"
 ]
 },
 {
@@ -69054,7 +70278,9 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-65e977042873090008b48be9.m3u8"
+"https://jmp2.uk/plu-65e977042873090008b48be9.m3u8",
+"https://jmp2.uk/plu-5dae084727c8af0009fe40a4.m3u8",
+"https://jmp2.uk/plu-65e97856ec9fda0008cb453c.m3u8"
 ]
 },
 {
@@ -69067,7 +70293,8 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-6440f8ba939a5900082bddc8.m3u8"
+"https://jmp2.uk/plu-6440f8ba939a5900082bddc8.m3u8",
+"https://jmp2.uk/plu-6440f6e25a0cd500083b1ca4.m3u8"
 ]
 },
 {
@@ -69164,7 +70391,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "DK"
+"cc": "DK",
+"alt": [
+"https://jmp2.uk/plu-5efbd29e4aa26700076c0d06.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -69287,7 +70517,12 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "DK"
+"cc": "DK",
+"alt": [
+"https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8",
+"https://jmp2.uk/plu-62f4f5de1c100100075665ef.m3u8",
+"https://jmp2.uk/plu-63eb947c4e83e70008ab877b.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -69297,7 +70532,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "DK"
+"cc": "DK",
+"alt": [
+"https://jmp2.uk/plu-66a106c8a79dea0008aa5ef3.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -69307,7 +70545,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "DK"
+"cc": "DK",
+"alt": [
+"https://jmp2.uk/plu-67f960c5441853fe50e7afc1.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -69327,7 +70568,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "DK"
+"cc": "DK",
+"alt": [
+"https://jmp2.uk/plu-5e8397936791b30007ebb5a7.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -69389,7 +70633,8 @@
 "cid": null,
 "cc": "DK",
 "alt": [
-"https://jmp2.uk/plu-61fb9907b1b78d000717ed9f.m3u8"
+"https://jmp2.uk/plu-61fb9907b1b78d000717ed9f.m3u8",
+"https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8"
 ]
 },
 {
@@ -69583,7 +70828,10 @@
 "logo": "https://i.imgur.com/LzHQoUv.png",
 "ar": null,
 "cid": "RTLGold.lu",
-"cc": "LU"
+"cc": "LU",
+"alt": [
+"https://budapest-cache-1.antik.sk/live/test_film_plus_2_hungary_1200_atk/playlist.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -71011,7 +72259,8 @@
 "cid": "EspresoTV.ua",
 "cc": "UA",
 "alt": [
-"https://dash2.antik.sk/live/test_espresso/playlist.m3u8"
+"https://dash2.antik.sk/live/test_espresso/playlist.m3u8",
+"https://dash4.antik.sk/live/test_espresso/playlist.m3u8"
 ]
 },
 {
@@ -71032,7 +72281,10 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/FreeDOMUAlogo.svg/960px-FreeDOMUAlogo.svg.png",
 "ar": null,
 "cid": "FREEDOM.ua",
-"cc": "UA"
+"cc": "UA",
+"alt": [
+"https://dash2.antik.sk/live/test_uatv/playlist.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -72625,7 +73877,10 @@
 "logo": "https://i.imgur.com/Msfhpqd.png",
 "ar": null,
 "cid": "5Sport4K.il",
-"cc": "IL"
+"cc": "IL",
+"alt": [
+"https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8"
+]
 },
 {
 "cat": "SPORTS",
@@ -73212,7 +74467,15 @@
 "logo": "https://static.wikia.nocookie.net/logopedia/images/2/2c/Nova_RS_2023.svg/revision/latest",
 "ar": null,
 "cid": "Nova.rs",
-"cc": "RS"
+"cc": "RS",
+"alt": [
+"http://213.91.179.28:8000/play/a03l"
+],
+"hdr": {
+"213.91.179.28": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
+}
+}
 },
 {
 "cat": "EUROPE",
@@ -73533,7 +74796,9 @@
 "cid": null,
 "cc": "NZ",
 "alt": [
-"https://amg00627-banijay-amg00627c8-samsung-au-1827.playouts.now.amagi.tv/playlist.m3u8"
+"https://amg00627-banijay-amg00627c8-samsung-au-1827.playouts.now.amagi.tv/playlist.m3u8",
+"https://jmp2.uk/plu-6909fc4b74601d957a380613.m3u8",
+"https://jmp2.uk/plu-691b012d1148fa1cd8a75d5c.m3u8"
 ]
 },
 {
@@ -74995,7 +76260,10 @@
 "logo": "https://i.imgur.com/BqS8BHi.png",
 "ar": null,
 "cid": "MetroTV.hn",
-"cc": "HN"
+"cc": "HN",
+"alt": [
+"https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -75539,7 +76807,10 @@
 "cdn1.skygo.mn": {
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
 }
-}
+},
+"alt": [
+"https://dash4.antik.sk/live/test_central/playlist.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -76166,7 +77437,8 @@
 "cid": "RTP.bo",
 "cc": "BO",
 "alt": [
-"https://rtp.noxun.net/hls480/stream2.m3u8"
+"https://rtp.noxun.net/hls480/stream2.m3u8",
+"https://rtp.noxun.net/hls/stream.m3u8"
 ]
 },
 {
@@ -78438,7 +79710,8 @@
 "cid": "ITV.ua",
 "cc": "UA",
 "alt": [
-"https://cdn10.live-tv.cloud/itvrv/abr-lq/playlist.m3u8"
+"https://cdn10.live-tv.cloud/itvrv/abr-lq/playlist.m3u8",
+"https://ip.pdtvhd.com/Khmer/streams/ITVHD.m3u8"
 ]
 },
 {
@@ -78601,7 +79874,10 @@
 "logo": "https://i.imgur.com/Ouv51WB.png",
 "ar": null,
 "cid": "TelekanalRAI.ua",
-"cc": "UA"
+"cc": "UA",
+"alt": [
+"http://92.253.233.136/uploads/playlist.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -78666,7 +79942,10 @@
 "logo": "https://i.imgur.com/HIwJ4lc.png",
 "ar": null,
 "cid": "Armenia1.am",
-"cc": "AM"
+"cc": "AM",
+"alt": [
+"https://dash2.antik.sk/live/test_armenia/playlist.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -79545,7 +80824,8 @@
 "cid": "KantipurTV.np",
 "cc": "NP",
 "alt": [
-"https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8"
+"https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_1080/chunks.m3u8",
+"https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/kantipurtv/hd_720/chunks.m3u8"
 ]
 },
 {
@@ -79789,7 +81069,10 @@
 "logo": "https://cdn.m3u.cl/logo/1706_Central_TV.png",
 "ar": null,
 "cid": "CentralTV.cl",
-"cc": "CL"
+"cc": "CL",
+"alt": [
+"https://dash4.antik.sk/live/test_central/playlist.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -80205,7 +81488,11 @@
 "logo": "https://cdn.m3u.cl/logo/1552_Nina_TV.png",
 "ar": null,
 "cid": "NinaTV.cl",
-"cc": "CL"
+"cc": "CL",
+"alt": [
+"https://jmp2.uk/plu-692ec6d82329c10c5166f436.m3u8",
+"https://jmp2.uk/plu-691c5b2e74baa89ef7230baf.m3u8"
+]
 },
 {
 "cat": "RELIGIOUS",
@@ -80269,7 +81556,10 @@
 "logo": "https://i.imgur.com/4exfvPt.png",
 "ar": null,
 "cid": "PolarTV.cl",
-"cc": "CL"
+"cc": "CL",
+"alt": [
+"https://dash4.antik.sk/live/test_polar_tv_atktv/playlist.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -80772,7 +82062,12 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png",
 "ar": null,
 "cid": "HGTV.nz",
-"cc": "NZ"
+"cc": "NZ",
+"alt": [
+"http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8",
+"http://88.212.7.14/live/hgtv_hun/index.m3u8",
+"http://46.244.99.71:8181/stream/18/index.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -82357,7 +83652,11 @@
 "logo": "https://i.imgur.com/eFM3bTq.png",
 "ar": null,
 "cid": "Channel13.il",
-"cc": "IL"
+"cc": "IL",
+"alt": [
+"https://sunplay-cdn.bitratelabs.com/live/local-channel-fhd/ch13-28754fda0a7f338e8fccfe7206ab9be8_1080p/index.m3u8",
+"https://r.il.cdn-redge.media/livehls/oil/freetv/live/reshet_13/live.livx/playlist.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -83184,7 +84483,10 @@
 "logo": "https://i.imgur.com/bS5JtYX.jpeg",
 "ar": null,
 "cid": "NeoTV.pe",
-"cc": "PE"
+"cc": "PE",
+"alt": [
+"https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -83480,7 +84782,11 @@
 "logo": "https://i.imgur.com/nr4ctt4.png",
 "ar": null,
 "cid": "TVCosmos.pe",
-"cc": "PE"
+"cc": "PE",
+"alt": [
+"https://canaletaplus.com:3922/live/cosmoslive.m3u8",
+"https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
