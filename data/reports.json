@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:49:22+00:00",
+ "updated": "2026-12-11T12:57:10+00:00",
  "reports_24h": [],
  "auto_fixes": [
   {
@@ -221,12 +221,6 @@
   {
    "id": "qaf-tv",
    "name": "Qaf TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "hala-london",
-   "name": "Hala London",
    "reported": false,
    "added_servers": 0
   },
@@ -543,12 +537,6 @@
    "added_servers": 0
   },
   {
-   "id": "13-entretenci-n",
-   "name": "13 Entretención",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "nova-tv",
    "name": "Nova TV",
    "reported": false,
@@ -653,12 +641,6 @@
   {
    "id": "tv5-monde-fbs",
    "name": "TV5 Monde FBS",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "imedi-tv",
-   "name": "Imedi TV",
    "reported": false,
    "added_servers": 0
   },
@@ -1161,12 +1143,6 @@
    "added_servers": 0
   },
   {
-   "id": "luys-tv",
-   "name": "Luys TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "cartoon-network-western-europe-portugal",
    "name": "Cartoon Network Western Europe Portugal",
    "reported": false,
@@ -1215,6 +1191,12 @@
    "added_servers": 0
   },
   {
+   "id": "radio-realpolitik",
+   "name": "Radio Realpolitik",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "messatida-tv",
    "name": "Messatida TV",
    "reported": false,
@@ -1257,30 +1239,6 @@
    "added_servers": 0
   },
   {
-   "id": "cox-meriden-public-access-channel-15",
-   "name": "Cox Meriden Public Access Channel 15",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "oceanside-community-television-community-channel-18",
-   "name": "Oceanside Community Television Community Channel 18",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "oceanside-community-television-education-and-government-channel-19",
-   "name": "Oceanside Community Television Education and Government Channel 19",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "yuma77",
-   "name": "Yuma77",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "series-k-edge",
    "name": "Series K Edge",
    "reported": false,
@@ -1301,24 +1259,6 @@
   {
    "id": "telemundo-al-d-a",
    "name": "Telemundo Al Día",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "wfmz-dorney-park-camera",
-   "name": "WFMZ Dorney Park Camera",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "wfmz-pennst-camera",
-   "name": "WFMZ PennST camera",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "wfmz-ppl-tower-camera",
-   "name": "WFMZ PPL Tower Camera",
    "reported": false,
    "added_servers": 0
   },
@@ -1449,12 +1389,6 @@
    "added_servers": 0
   },
   {
-   "id": "suriyan-tv",
-   "name": "Suriyan TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "zb-cinema",
    "name": "ZB Cinema",
    "reported": false,
@@ -1515,6 +1449,12 @@
    "added_servers": 0
   },
   {
+   "id": "songtv-russia",
+   "name": "SONGTV Russia",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "tv-vi-osa",
    "name": "TV Viçosa",
    "reported": false,
@@ -1529,12 +1469,6 @@
   {
    "id": "b15-zacatecas",
    "name": "B15 Zacatecas",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "canal-10-durango",
-   "name": "Canal 10 Durango",
    "reported": false,
    "added_servers": 0
   },
@@ -1607,6 +1541,18 @@
   {
    "id": "dopa-channel",
    "name": "Dopa Channel",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "vinh-long-tv-3",
+   "name": "Vinh Long TV 3",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "on-v-family",
+   "name": "ON V Family",
    "reported": false,
    "added_servers": 0
   },
@@ -1743,12 +1689,6 @@
    "added_servers": 0
   },
   {
-   "id": "balapan-international",
-   "name": "Balapan International",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "folx-slovenija",
    "name": "Folx Slovenija",
    "reported": false,
@@ -1803,6 +1743,24 @@
    "added_servers": 0
   },
   {
+   "id": "mrtv-farmer",
+   "name": "MRTV Farmer",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mrtv-news",
+   "name": "MRTV News",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "ecovisi-n",
+   "name": "Ecovisión",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "tv-xitos",
    "name": "TV Éxitos",
    "reported": false,
@@ -1821,12 +1779,6 @@
    "added_servers": 0
   },
   {
-   "id": "bmg-tv",
-   "name": "BMG TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "tsv",
    "name": "TSV",
    "reported": false,
@@ -1835,12 +1787,6 @@
   {
    "id": "canal-trv",
    "name": "Canal TRV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "tv10",
-   "name": "TV10",
    "reported": false,
    "added_servers": 0
   },
@@ -1923,6 +1869,12 @@
    "added_servers": 0
   },
   {
+   "id": "univalle-televisi-n",
+   "name": "Univalle Televisión",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "ieanjesus-ecuador",
    "name": "IeanJesus Ecuador",
    "reported": false,
@@ -1943,12 +1895,6 @@
   {
    "id": "c-ritas-tv",
    "name": "Cáritas TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "del-rey-tv",
-   "name": "Del Rey TV",
    "reported": false,
    "added_servers": 0
   },
@@ -1977,12 +1923,6 @@
    "added_servers": 0
   },
   {
-   "id": "rb-tv",
-   "name": "RB TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "regional-tv-yaguaron",
    "name": "Regional TV Yaguaron",
    "reported": false,
@@ -1995,14 +1935,14 @@
    "added_servers": 0
   },
   {
-   "id": "drtv-international",
-   "name": "DRTV International",
+   "id": "guinee-tv1",
+   "name": "Guinee TV1",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "guinee-tv1",
-   "name": "Guinee TV1",
+   "id": "radio-tele-ginen",
+   "name": "Radio Tele Ginen",
    "reported": false,
    "added_servers": 0
   },
@@ -2073,12 +2013,6 @@
    "added_servers": 0
   },
   {
-   "id": "aguacate-tv",
-   "name": "Aguacate TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "tam-tv",
    "name": "TAM TV",
    "reported": false,
@@ -2087,6 +2021,30 @@
   {
    "id": "tv-oasis-monay",
    "name": "TV Oasis Monay",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "hluttaw-s-d",
+   "name": "Hluttaw S & D",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mrtv",
+   "name": "MRTV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mrtv-entertainment",
+   "name": "MRTV Entertainment",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mrtv-nrc",
+   "name": "MRTV NRC",
    "reported": false,
    "added_servers": 0
   },
@@ -2133,20 +2091,8 @@
    "added_servers": 0
   },
   {
-   "id": "mega-tv-jaen",
-   "name": "Mega TV Jaen",
-   "reported": false,
-   "added_servers": 1
-  },
-  {
    "id": "nzk-television",
    "name": "NZK Television",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "sullana-tv",
-   "name": "Sullana TV",
    "reported": false,
    "added_servers": 0
   },
@@ -2549,12 +2495,6 @@
   {
    "id": "on-golf",
    "name": "ON Golf",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "kora-tv",
-   "name": "Kora TV",
    "reported": false,
    "added_servers": 0
   }
