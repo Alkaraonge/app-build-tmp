@@ -1227,7 +1227,10 @@ function render(){
  if(goingMulti&&!cellV&&PL&&pc&&PLKEY!=null){const a=mxIds().slice();const j=a.indexOf(PLKEY);if(j>=0&&j!==sl)a[j]=a[sl];a[sl]=PLKEY;S.mxc=a;keepV=PL.querySelector('video');holdPlayer()}
  stopCells();
  const h=phone(),k=h.lastIndexOf('<nav class=');
+ /* نحفظ مكان التمرير: استبدال المحتوى يرجّع الصفحة للأعلى وتنزل القناة اللي ضغطها المستخدم */
+ const sc0=app.scrollTop;
  holdPlayer();app.innerHTML=h.slice(0,k);navbox.innerHTML=h.slice(k);
+ if(sc0>0)app.scrollTop=sc0;
  if(goingMulti){
   const slotV=keepV&&document.querySelector('.m4 .cellp[data-slot="'+sl+'"] video');
   if(slotV){keepV.id='vid';keepV.muted=false;slotV.replaceWith(keepV);cellC[sl]=pc;PL.remove();PL=null;PLKEY=null;const d=document.getElementById('mini');if(d)d.remove();loadOthers()}
@@ -1335,7 +1338,12 @@ document.addEventListener('click',e=>{
  if(t.dataset.rc){S.rc=t.dataset.rc;render();return}
  if(t.dataset.go){const [k,...vv]=t.dataset.go.split(':'),v=vv.join(':');if(k==='skin'){S.skin=v;if(v==='matrix')S.tab='live';}else if(k==='tab'){S.tab=v;S.sub='';if(v==='live')S.multi=false}else if(k==='g'){S.g=v;S.tab='live'}render();app.scrollTop=0;return}
  if(t.dataset.g){S.g=t.dataset.g;render();return}
- if(t.dataset.ch){if(S.multi&&S.tab==='live'){setCur(+t.dataset.ch);save();render();document.querySelector('.m4')?.scrollIntoView({block:'start'});return}S.cur=+t.dataset.ch;if(S.tab==='home')S.tab='live';render();return}
+ if(t.dataset.ch){if(S.multi&&S.tab==='live'){setCur(+t.dataset.ch);save();render();document.querySelector('.m4')?.scrollIntoView({block:'start'});return}S.cur=+t.dataset.ch;const wasLive=S.tab==='live';if(S.tab==='home')S.tab='live';
+  /* نثبّت القناة اللي ضغطها تحت إصبعه: المشغّل يكبر فتزحف القائمة */
+  const cid=t.dataset.ch,y0=wasLive?t.getBoundingClientRect().top:null;
+  render();
+  if(y0!=null){const el=app.querySelector('[data-ch="'+cid+'"]');if(el){const dy=el.getBoundingClientRect().top-y0;if(dy)app.scrollTop+=dy}}
+  return}
  if(t.dataset.au){S.audio=+t.dataset.au;save();document.querySelectorAll('.m4 .cell').forEach((el,i)=>{const on=i===S.audio;el.classList.toggle('au',on);el.querySelector('video').muted=!on;el.querySelector('.snd').innerHTML=on?ic('vol',15)+' صوت':ic('mute',15)+' مكتوم'});return}
  if(t.dataset.cfs!==undefined){const el=document.querySelectorAll('.m4 .cell')[+t.dataset.cfs];if(el){el.click();const rq=el.requestFullscreen||el.webkitRequestFullscreen;if(rq){const r=rq.call(el);r&&r.catch&&r.catch(()=>{})}}return}
  if(t.dataset.mx){S.mx=t.dataset.mx;render();return}
