@@ -5889,10 +5889,17 @@
 "country": "Belarus",
 "ar": null,
 "alt": [
-"https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8"
+"https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8",
+"https://streaming.televizor-24-tochka.ru/live/18.m3u8"
 ],
 "cid": "3Plus.ch",
-"cc": "CH"
+"cc": "CH",
+"hdr": {
+"streaming.televizor-24-tochka.ru": {
+"ref": "https://televizor24tochka.ru/",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "EUROPE",
