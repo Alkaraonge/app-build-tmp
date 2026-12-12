@@ -38,9 +38,76 @@ def nkey(n):
     return re.sub(r'\s+', ' ', n).strip()
 
 
+SRCS = [
+    # قوائم عامة لقنوات تبث مجاناً ومفتوحة — نفس شرط التطبيق: ما نضيف قنوات مشفّرة
+    'https://iptv-org.github.io/api/streams.json',
+    'https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8',
+]
+PAID = re.compile(r'\b(bein|osn|dazn|sky ?sports|canal\+|starz|shahid vip|art |mbc pro|ssc|premier ?sports|'
+                  r'viaplay|eleven ?sports|movistar|supersport|setanta)\b', re.I)
+
+
+def add(by_id, by_name, cid, name, u, h):
+    if not u or not u.startswith('http') or PAID.search(name or ''):
+        return
+    if cid:
+        by_id.setdefault(cid, []).append((u, h))
+    k = nkey(name)
+    if k:
+        by_name.setdefault(k, []).append((u, h))
+
+
+def from_api(by_id, by_name):
+    """streams.json فيه كل الروابط لكل قناة مع الهيدرات — أغنى من ملفات M3U."""
+    try:
+        import urllib.request
+        with urllib.request.urlopen(SRCS[0], timeout=120) as r:
+            data = json.load(r)
+    except Exception as e:
+        print('api failed:', e, flush=True)
+        return
+    for st in data:
+        h = {}
+        if st.get('referrer'):
+            h['ref'] = st['referrer']
+        if st.get('user_agent'):
+            h['ua'] = st['user_agent']
+        add(by_id, by_name, st.get('channel') or '', st.get('name') or st.get('channel') or '',
+            st.get('url'), h)
+    print(f'api: {len(data)} streams', flush=True)
+
+
+def from_playlist(by_id, by_name, url):
+    try:
+        import urllib.request
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+        with urllib.request.urlopen(req, timeout=120) as r:
+            lines = r.read().decode('utf-8', 'ignore').splitlines()
+    except Exception as e:
+        print('playlist failed:', url, e, flush=True)
+        return
+    n = 0
+    for i, l in enumerate(lines[:-1]):
+        if not l.startswith('#EXTINF'):
+            continue
+        name = l.split(',', 1)[-1].strip()
+        m = re.search(r'tvg-id="([^"]*)"', l)
+        cid = m.group(1) if m else ''
+        j = i + 1
+        while j < len(lines) and lines[j].startswith('#'):
+            j += 1
+        if j < len(lines):
+            add(by_id, by_name, cid, name, lines[j].strip(), {})
+            n += 1
+    print(f'playlist {url.split("/")[-1]}: {n} streams', flush=True)
+
+
 def harvest():
     """tvg-id → [(url, hdr)] و اسم → [(url, hdr)]"""
     by_id, by_name = {}, {}
+    from_api(by_id, by_name)
+    for u in SRCS[1:]:
+        from_playlist(by_id, by_name, u)
     for f in glob.glob(D + '/streams/*.m3u'):
         lines = open(f, encoding='utf-8', errors='ignore').read().splitlines()
         for i, l in enumerate(lines[:-1]):
@@ -68,11 +135,7 @@ def harvest():
             u = lines[j].strip()
             if not u.startswith('http'):
                 continue
-            if cid:
-                by_id.setdefault(cid, []).append((u, h))
-            k = nkey(name)
-            if k:
-                by_name.setdefault(k, []).append((u, h))
+            add(by_id, by_name, cid, name, u, h)
     return by_id, by_name
 
 
@@ -98,7 +161,7 @@ def main():
                 cands.append((u, h)); have.add(norm(u))
         room = MAXSRV - 1 - len(t.get('alt', []))
         if cands and room > 0:
-            pool[i] = cands[:room * 3]
+            pool[i] = cands[:max(8, room * 3)]
 
     flat = [(i, u, h) for i, cs in pool.items() for u, h in cs]
     print(f'testing {len(flat)} candidate servers for {len(pool)} channels', flush=True)
