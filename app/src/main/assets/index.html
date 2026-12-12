@@ -773,7 +773,7 @@ const row=c=>`<div class="ch${c.id===S.cur?' on':''}" data-ch="${c.id}" role="bu
 const list=g=>{if(g==='nets')return `<div class="ccg nets">${nets().map(([k,a])=>{const c=netLogo(a);return `<button data-go="g:nw:${k}"><span class="fl nl">${logo(c)}</span><b>${esc(netName(k))}</b><small>${a.length} قناة</small></button>`}).join('')}</div>`;if(g==='countries')return `<div class="ccg">${countries().map(([cc,n])=>`<button data-go="g:cc:${cc}"><span class="fl">${flag(cc)}</span><b>${esc(ccName(cc))}</b><small>${n} قناة</small></button>`).join('')}</div>`;const a=byG(g);return a.length?`<div class="list">${a.slice(0,PAGE).map(row).join('')}</div>${moreBtn(a.length,PAGE)}`:`<div class="empty">${g==='fav'?'لا توجد قنوات مفضلة بعد. اضغط النجمة بجانب أي قناة.':'لا توجد قنوات هنا بعد. أضف قائمة M3U من «المزيد».'}</div>`};
 const gname=g=>g.startsWith('cs:')?(regName(g.slice(3))||g.slice(3)):g==='spar'?T('الرياضة العربية'):g==='spin'?T('الرياضة العالمية'):g==='fav'?T('المفضلة'):g==='countries'?'🌍 الدول':g==='nets'?'الشبكات والشركات':g.startsWith('nw:')?netName(g.slice(3)):g==='mbc'?'MBC':g==='series'?'المسلسلات':g.startsWith('cc:')?flag(g.slice(3))+' '+ccName(g.slice(3)):catName(g);
 /* ===== أقاليم داخل الدولة: محافظات وولايات لها قنوات محلية ===== */
-const REGN={};CH&&0;
+const REGN={};
 const regName=code=>REGN[code]||code;
 const ccOfReg=code=>String(code||'').split('-')[0];
 function regionsOf(cc){const m=new Map();
@@ -1584,7 +1584,8 @@ let webSt='';const WEBMSG={ready:'واجهة جديدة جاهزة ✓',same:'ا
 function toast(msg,act,fn){let t=document.getElementById('toast');if(t)t.remove();t=document.createElement('div');t.id='toast';t.setAttribute('role','status');t.innerHTML=`<span>${esc(msg)}</span>${act?`<button>${esc(act)}</button>`:''}`;(document.getElementById('rot')||document.body).appendChild(t);if(act)t.querySelector('button').onclick=()=>{t.remove();fn&&fn()};setTimeout(()=>t.remove(),act?12000:3500)}
 window.webState=s=>{webSt=s;if(s==='ready'){showWebUpd()}const el=document.getElementById('devweb');if(el)el.textContent=WEBMSG[s]||s};
 async function checkWeb(force){if(!(window.Android&&Android.webInfo))return;if(force)webState('checking');try{const info=JSON.parse(Android.webInfo());const m=await getJSON(isBeta()?'data/web-beta.json':'data/web.json',x=>x&&x.sha&&x.sig&&x.urls);try{localStorage.setItem('web_meta_'+m.sha,JSON.stringify({label:String(m.label||'').slice(0,20),n:+m.n||0,notes:String(m.notes||'').slice(0,160)}))}catch(e){}webRel=m;if(m.sha===info.sha){webState('same');return}if(+m.min>info.vc){webState('needapp');return}Android.webUpdate(JSON.stringify(m))}catch(e){if(force)webState('error')}}
-setTimeout(()=>{try{window.Android&&Android.webOk&&Android.webOk()}catch(e){}},4000);
+const BOOT=Date.now();
+setTimeout(()=>{try{window.Android&&Android.webOk&&Android.webOk()}catch(e){}},1500);
 /* ===== لوحة المطوّر المخفية: اضغط الشعار 10 مرات بسرعة ===== */
 let devT=[];document.addEventListener('click',e=>{if(!e.target.closest('.logo'))return;const n=Date.now();devT=devT.filter(x=>n-x<5000);devT.push(n);if(devT.length>=10){devT=[];devGate()}},true);
 
@@ -1659,7 +1660,9 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-dev]');if(
 let lastWeb=0;const webTick=()=>{if(Date.now()-lastWeb>30*60000){lastWeb=Date.now();checkWeb()}};setInterval(webTick,5*60000);
 /* تطبيق الواجهة الجاهزة: ما ننتظر خروج المستخدم، لأن القناة تضل شغّالة بالخلفية.
    نطبّقها بأول لحظة ما يكون فيها بث شغّال — خروج، رجوع، أو تصفّح بدون مشاهدة. */
-const tryWebApply=()=>{if(webSt!=='ready')return;const v=document.getElementById('vid');
+const tryWebApply=()=>{if(webSt!=='ready')return;
+ if(typeof BOOT==='number'&&Date.now()-BOOT<8000)return; /* ننتظر تأكيد الإقلاع */
+ const v=document.getElementById('vid');
  if(v&&!v.paused&&!v.ended)return;if(document.getElementById('vsh'))return;
  try{Android.webApply()}catch(e){}};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){webTick();setTimeout(tryWebApply,1500);return}tryWebApply()});

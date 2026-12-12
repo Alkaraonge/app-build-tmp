@@ -336,7 +336,12 @@ public class MainActivity extends Activity {
 
         /** تطبيق الواجهة الجديدة الآن */
         @JavascriptInterface
-        public void webApply() { runOnUiThread(() -> { webServedOnce = false; web.reload(); }); }
+        public void webApply() {
+            // التطبيق المتعمّد مو خلل: نشيل علامة "قيد التأكيد" قبل إعادة التحميل،
+            // وإلا webOverride يحسبها تشغيلة فاشلة ويرجع الواجهة المدمجة ويحرق النسخة.
+            wp().edit().putBoolean("pending", false).apply();
+            runOnUiThread(() -> { webServedOnce = false; web.reload(); });
+        }
 
         /** الرجوع للواجهة المدمجة بالتطبيق */
         @JavascriptInterface
