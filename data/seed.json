@@ -15,7 +15,9 @@
 ],
 "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
 "cid": "beINSPORTSXTRA.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "KURDISTAN",
@@ -3857,7 +3859,9 @@
 "https://live.france24.com/hls/live/2037222/F24_AR_HI_HLS/master_5000.m3u8"
 ],
 "cid": "France24.fr",
-"cc": "FR"
+"cc": "FR",
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "NEWS",
@@ -3994,7 +3998,9 @@
 "logo": "https://i.imgur.com/pnzWYwT.png",
 "ar": "صحراء 24",
 "cid": "Sahara24.mr",
-"cc": "MR"
+"cc": "MR",
+"sub": "MR-13",
+"subn": "West Nouakchott"
 },
 {
 "cat": "RELIGIOUS",
@@ -4598,7 +4604,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/35/ABC_Entertains_logo.svg/960px-ABC_Entertains_logo.svg.png",
 "ar": null,
 "cid": "ABCEntertains.au",
-"cc": "AU"
+"cc": "AU",
+"sub": "AU-SA",
+"subn": "South Australia"
 },
 {
 "cat": "KIDS",
@@ -4608,7 +4616,9 @@
 "logo": "https://static.wikia.nocookie.net/logopedia/images/2/29/ABC_Kids_%282020%29.svg/revision/latest/scale-to-width-down/512",
 "ar": null,
 "cid": "ABCKids.au",
-"cc": "AU"
+"cc": "AU",
+"sub": "AU-SA",
+"subn": "South Australia"
 },
 {
 "cat": "KIDS",
@@ -4945,7 +4955,9 @@
 "logo": "https://i.imgur.com/XRGioQX.png",
 "ar": null,
 "cid": "KetchupTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "KIDS",
@@ -4965,7 +4977,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/PBS_Kids_logo_%282022%29.svg",
 "ar": null,
 "cid": "PBSKids.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MT",
+"subn": "Montana"
 },
 {
 "cat": "KIDS",
@@ -4975,7 +4989,9 @@
 "logo": "https://i.imgur.com/ambc9le.png",
 "ar": null,
 "cid": "PBSKidsHawaii.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-HI",
+"subn": "Hawaii"
 },
 {
 "cat": "KIDS",
@@ -5958,7 +5974,9 @@
 "country": "Australia",
 "ar": null,
 "cid": "10HD.au",
-"cc": "AU"
+"cc": "AU",
+"sub": "AU-SA",
+"subn": "South Australia"
 },
 {
 "cat": "ASIA",
@@ -5976,7 +5994,9 @@
 "https://content.uplynk.com/channel/ff809e6d9ec34109abfb333f0d4444b5.m3u8",
 "https://amg01438-amg01438c13-vizio-us-10921.playouts.now.amagi.tv/playlist.m3u8",
 "https://amg01438-amg01438c6-vizio-us-10897.playouts.now.amagi.tv/playlist.m3u8"
-]
+],
+"sub": "US-MT",
+"subn": "Montana"
 },
 {
 "cat": "ASIA",
@@ -6008,7 +6028,9 @@
 "country": "Australia",
 "ar": null,
 "cid": "10Peach.au",
-"cc": "AU"
+"cc": "AU",
+"sub": "AU-SA",
+"subn": "South Australia"
 },
 {
 "cat": "ASIA",
@@ -6019,7 +6041,9 @@
 "country": "Australia",
 "ar": null,
 "cid": "10Bold.au",
-"cc": "AU"
+"cc": "AU",
+"sub": "AU-SA",
+"subn": "South Australia"
 },
 {
 "cat": "ASIA",
@@ -6030,7 +6054,9 @@
 "country": "Australia",
 "ar": null,
 "cid": "10Shake.au",
-"cc": "AU"
+"cc": "AU",
+"sub": "AU-QLD",
+"subn": "Queensland"
 },
 {
 "cat": "ASIA",
@@ -6079,7 +6105,9 @@
 "country": "Australia",
 "ar": null,
 "cid": "7two.au",
-"cc": "AU"
+"cc": "AU",
+"sub": "AU-SA",
+"subn": "South Australia"
 },
 {
 "cat": "ASIA",
@@ -6090,7 +6118,9 @@
 "country": "Australia",
 "ar": null,
 "cid": "7mate.au",
-"cc": "AU"
+"cc": "AU",
+"sub": "AU-SA",
+"subn": "South Australia"
 },
 {
 "cat": "ASIA",
@@ -6101,7 +6131,9 @@
 "country": "Australia",
 "ar": null,
 "cid": "7flix.au",
-"cc": "AU"
+"cc": "AU",
+"sub": "AU-SA",
+"subn": "South Australia"
 },
 {
 "cat": "ASIA",
@@ -6738,7 +6770,9 @@
 "cc": "BR",
 "alt": [
 "https://streaming.procergs.com.br:8443/tve/stve/playlist.m3u8"
-]
+],
+"sub": "BR-RS",
+"subn": "Rio Grande do Sul"
 },
 {
 "cat": "AMERICAS",
@@ -6776,7 +6810,9 @@
 "country": "Canada",
 "ar": null,
 "cid": "CTV2.ca",
-"cc": "CA"
+"cc": "CA",
+"sub": "CA-ON",
+"subn": "Ontario"
 },
 {
 "cat": "AMERICAS",
@@ -6883,7 +6919,9 @@
 "country": "Canada",
 "ar": null,
 "cid": "Noovo.ca",
-"cc": "CA"
+"cc": "CA",
+"sub": "CA-QC",
+"subn": "Quebec"
 },
 {
 "cat": "AMERICAS",
@@ -8180,7 +8218,9 @@
 "country": "Finland",
 "ar": null,
 "cid": "NopolaNews.fi",
-"cc": "FI"
+"cc": "FI",
+"sub": "FI-08",
+"subn": "Keski-Suomi"
 },
 {
 "cat": "EUROPE",
@@ -9402,7 +9442,9 @@
 "https://nhk.lls.pbs.org/index.m3u8",
 "https://cdn.pishow.tv/ott/live/455/master.m3u8",
 "https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8"
-]
+],
+"sub": "US-WA",
+"subn": "Washington"
 },
 {
 "cat": "ASIA",
@@ -9671,7 +9713,9 @@
 "alt": [
 "http://217.182.77.27/live/alcarriatv-livestream.m3u8",
 "https://cls.alcarria.tv/alcarriatv/livestream/playlist.m3u8"
-]
+],
+"sub": "ES-GU",
+"subn": "Guadalajara"
 },
 {
 "cat": "AMERICAS",
@@ -9780,7 +9824,9 @@
 "country": "Mexico",
 "ar": null,
 "cid": "QuieroTV.mx",
-"cc": "MX"
+"cc": "MX",
+"sub": "US-WA",
+"subn": "Washington"
 },
 {
 "cat": "AMERICAS",
@@ -10640,7 +10686,9 @@
 "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8",
 "https://freem3u.xyz/api/live/play.m3u8?vid=109",
 "http://170.83.16.50/DW/index.m3u8"
-]
+],
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "NEWS",
@@ -10658,7 +10706,9 @@
 "https://0472.org/hls/cgtn.m3u8"
 ],
 "cid": "CGTN.cn",
-"cc": "CN"
+"cc": "CN",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "NEWS",
@@ -10856,7 +10906,9 @@
 "https://jmp2.uk/plu-5459795fc9f133a519bc0bef.m3u8",
 "https://pb-syzbb4sicfx4g.akamaized.net/ScrippsNews_US.m3u8",
 "https://c58daada.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fU2NyaXBwc05ld3NfSExT/playlist.m3u8"
-]
+],
+"sub": "US-MO",
+"subn": "Missouri"
 },
 {
 "cat": "WNEWS",
@@ -10922,7 +10974,9 @@
 "cc": "US",
 "alt": [
 "https://wurlcheddar.global.transmit.live/hls/689ceac9301c34d3919676f3/v1/Cheddar/samsung_us/latest/main/hls/playlist.m3u8"
-]
+],
+"sub": "US-NC",
+"subn": "North Carolina"
 },
 {
 "cat": "WNEWS",
@@ -12893,7 +12947,9 @@
 "https://estrellanews-glewed.amagi.tv/playlist.m3u8",
 "https://jmp2.uk/plu-60492e6d7f3f560007ab0f62.m3u8",
 "https://estrellanews-roku.amagi.tv/playlist.m3u8"
-]
+],
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "WNEWS",
@@ -12910,7 +12966,9 @@
 "https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8",
 "https://a-cdn.klowdtv.com/live3/newsmax2_720p/playlist.m3u8",
 "https://newsmax-klowdtv.amagi.tv/playlist.m3u8"
-]
+],
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -13283,7 +13341,9 @@
 "cc": "US",
 "alt": [
 "https://d2jiqiw4g5lj5k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/AmericasVoiceChannel-prod/AVSamsung/AVSamsung.m3u8"
-]
+],
+"sub": "US-KS",
+"subn": "Kansas"
 },
 {
 "cat": "AMERICAS",
@@ -13299,7 +13359,9 @@
 "https://jmp2.uk/plu-5dae0b4841a7d0000938ddbd.m3u8",
 "https://pb-2rv53xe17yzvq.akamaized.net/Court_TV_US.m3u8",
 "https://content.uplynk.com/channel/6c0bd0f94b1d4526a98676e9699a10ef.m3u8"
-]
+],
+"sub": "US-MT",
+"subn": "Montana"
 },
 {
 "cat": "WNEWS",
@@ -13446,7 +13508,9 @@
 "https://jmp2.uk/plu-619e279d45b45d0007a8d839.m3u8",
 "https://jmp2.uk/plu-619e1ef4f42ad90007e00a21.m3u8",
 "https://samsungau-nosey-intl-1-samsungau-50d5x.amagi.tv/playlist/samsungau-nosey-intl-1-samsungau/playlist.m3u8"
-]
+],
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -13913,7 +13977,9 @@
 "alt": [
 "https://d7fab335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTGF3YW5kQ3JpbWUtMV9ITFM/playlist-absolute_scte_v2.m3u8",
 "https://a-cdn.klowdtv.com/live3/law_720p/playlist.m3u8"
-]
+],
+"sub": "US-MN",
+"subn": "Minnesota"
 },
 {
 "cat": "WNEWS",
@@ -13929,7 +13995,9 @@
 "https://ntd02.akamaized.net/NTD-UK/index.m3u8",
 "https://amg17596-amg17596c1-ntdtv-worldwide-3276.playouts.now.amagi.tv/playlist/amg17596-newtangdynastytelevision-ntdtv-ntdtvworldwide/playlist.m3u8",
 "https://ntd02.akamaized.net/NTDA/index.m3u8"
-]
+],
+"sub": "US-MO",
+"subn": "Missouri"
 },
 {
 "cat": "SPORTS",
@@ -13942,7 +14010,9 @@
 "cc": "US",
 "alt": [
 "https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8"
-]
+],
+"sub": "US-NV",
+"subn": "Nevada"
 },
 {
 "cat": "WNEWS",
@@ -13959,7 +14029,9 @@
 "https://amg00732-salemmediagroup-salemnews-klowdtv-79zyj.amagi.tv/playlist/amg00732-salemmediagroup-salemnews-klowdtv/playlist.m3u8",
 "https://pb-v4mil672yaqlk.akamaized.net/Salem_News_Channel.m3u8",
 "https://amg00732-salemnewsfast-amg00732c2-xumo-us-1316.playouts.now.amagi.tv/snc-xm/playlist.m3u8"
-]
+],
+"sub": "US-TX",
+"subn": "Texas"
 },
 {
 "cat": "SPORTS",
@@ -14040,7 +14112,9 @@
 "https://a-cdn.klowdtv.com/live1/oane/playlist.m3u8",
 "https://jmp2.uk/plu-5e7cf6c7b156d500078c5f44.m3u8",
 "https://oneamericanews-roku-us.amagi.tv/playlist.m3u8"
-]
+],
+"sub": "US-AR",
+"subn": "Arkansas"
 },
 {
 "cat": "KIDS",
@@ -14050,7 +14124,9 @@
 "logo": "https://i.imgur.com/ambc9le.png",
 "ar": null,
 "cid": "PBSKidsAlaska.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-AK",
+"subn": "Alaska"
 },
 {
 "cat": "KIDS",
@@ -16525,7 +16601,9 @@
 "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/aryatvtamil.png",
 "ar": null,
 "cid": "AaryaaTV.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-TN",
+"subn": "Tamil Nadu"
 },
 {
 "cat": "WNEWS",
@@ -17268,7 +17346,9 @@
 "logo": "https://i.imgur.com/49ZENis.png",
 "ar": null,
 "cid": "3CatPlatsbruts.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-CT",
+"subn": "Catalunya"
 },
 {
 "cat": "WNEWS",
@@ -17298,7 +17378,9 @@
 "logo": "https://i.imgur.com/JB5QkAw.png",
 "ar": null,
 "cid": "AtlanticoTelevision.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-CN",
+"subn": "Canarias"
 },
 {
 "cat": "EUROPE",
@@ -17360,7 +17442,9 @@
 "cc": "ES",
 "alt": [
 "https://ztnr.rtve.es/ztnr/5473142.m3u8"
-]
+],
+"sub": "ES-CN",
+"subn": "Canarias"
 },
 {
 "cat": "WNEWS",
@@ -17373,7 +17457,9 @@
 "cc": "ES",
 "alt": [
 "https://ztnr.rtve.es/ztnr/4952053.m3u8"
-]
+],
+"sub": "ES-CT",
+"subn": "Catalunya"
 },
 {
 "cat": "WNEWS",
@@ -17383,7 +17469,9 @@
 "logo": "https://i.imgur.com/A3JscwS.png",
 "ar": null,
 "cid": "CanalSurNoticias.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-AN",
+"subn": "Andalucía"
 },
 {
 "cat": "KIDS",
@@ -17408,7 +17496,9 @@
 "logo": "https://i.imgur.com/LK4pLgT.png",
 "ar": null,
 "cid": "MirameTV.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-CN",
+"subn": "Canarias"
 },
 {
 "cat": "WNEWS",
@@ -17418,7 +17508,9 @@
 "logo": "https://i.imgur.com/mUrZz9O.png",
 "ar": null,
 "cid": "Onda15TV.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-VC",
+"subn": "Valenciana"
 },
 {
 "cat": "WNEWS",
@@ -17428,7 +17520,9 @@
 "logo": "https://i.imgur.com/6HxLUQd.png",
 "ar": null,
 "cid": "OndaValenciaTV.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-VC",
+"subn": "Valenciana"
 },
 {
 "cat": "EUROPE",
@@ -17520,7 +17614,9 @@
 "logo": "https://i.imgur.com/rS9i9RL.png",
 "ar": null,
 "cid": "TVGCativos.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-GA",
+"subn": "Galicia"
 },
 {
 "cat": "KIDS",
@@ -17530,7 +17626,9 @@
 "logo": "https://i.imgur.com/rS9i9RL.png",
 "ar": null,
 "cid": "TVGMocinos.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-GA",
+"subn": "Galicia"
 },
 {
 "cat": "KIDS",
@@ -17540,7 +17638,9 @@
 "logo": "https://i.imgur.com/rS9i9RL.png",
 "ar": null,
 "cid": "TVGPequerrechos.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-GA",
+"subn": "Galicia"
 },
 {
 "cat": "EUROPE",
@@ -17560,7 +17660,9 @@
 "logo": "https://i.imgur.com/6EGV2eo.png",
 "ar": null,
 "cid": "VinxTV.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-AS",
+"subn": "Asturias"
 },
 {
 "cat": "EUROPE",
@@ -17706,7 +17808,9 @@
 "logo": "https://i.imgur.com/zXy2kbe.png",
 "ar": null,
 "cid": "3CatCameresdeltemps.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-CT",
+"subn": "Catalunya"
 },
 {
 "cat": "EUROPE",
@@ -17716,7 +17820,9 @@
 "logo": "https://i.ibb.co/JKpTCwP/LOGO-TV-SOMBRA.png",
 "ar": null,
 "cid": "ANoveTV.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-GA",
+"subn": "Galicia"
 },
 {
 "cat": "EUROPE",
@@ -17726,7 +17832,9 @@
 "logo": "https://i.imgur.com/G3nIGHh.png",
 "ar": null,
 "cid": "BurrianaTeVe.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-VC",
+"subn": "Valenciana"
 },
 {
 "cat": "EUROPE",
@@ -17736,7 +17844,9 @@
 "logo": "https://i.imgur.com/ILfXDRs.png",
 "ar": null,
 "cid": "Canal7TeleValencia.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-VC",
+"subn": "Valenciana"
 },
 {
 "cat": "EUROPE",
@@ -17753,7 +17863,9 @@
 "https://streaming004.gestec-video.com/hls/7TVJAEN.m3u8",
 "https://streaming004.gestec-video.com/hls/7TVJEREZ.m3u8",
 "https://streaming004.gestec-video.com/hls/7TVMALAGA.m3u8"
-]
+],
+"sub": "ES-AN",
+"subn": "Andalucía"
 },
 {
 "cat": "EUROPE",
@@ -17763,7 +17875,9 @@
 "logo": "https://i.imgur.com/BTJvvBK.png",
 "ar": null,
 "cid": "8LaMarinaTV.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-VC",
+"subn": "Valenciana"
 },
 {
 "cat": "EUROPE",
@@ -17804,7 +17918,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Logotip_d%27%C3%80_Punt_%282017-%29.svg/960px-Logotip_d%27%C3%80_Punt_%282017-%29.svg.png",
 "ar": null,
 "cid": "APunt.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-VC",
+"subn": "Valenciana"
 },
 {
 "cat": "EUROPE",
@@ -18680,7 +18796,9 @@
 "logo": "https://i.imgur.com/C8CCjZK.png",
 "ar": null,
 "cid": "Maidan.ru",
-"cc": "RU"
+"cc": "RU",
+"sub": "RU-TA",
+"subn": "Tatarstan, Respublika"
 },
 {
 "cat": "WNEWS",
@@ -19141,7 +19259,9 @@
 "logo": "https://i.imgur.com/lezIQyL.png",
 "ar": null,
 "cid": "J3NEWSTV.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-RJ",
+"subn": "Rio de Janeiro"
 },
 {
 "cat": "AMERICAS",
@@ -19161,7 +19281,9 @@
 "logo": "https://i.imgur.com/lH4RT7b.png",
 "ar": null,
 "cid": "PlenaTV.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-RJ",
+"subn": "Rio de Janeiro"
 },
 {
 "cat": "WNEWS",
@@ -19181,7 +19303,9 @@
 "logo": "https://i.imgur.com/SeF2I7q.png",
 "ar": null,
 "cid": "STZTV.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-SP",
+"subn": "Sao Paulo"
 },
 {
 "cat": "WNEWS",
@@ -19191,7 +19315,9 @@
 "logo": "https://i.imgur.com/aMuMVvB.png",
 "ar": null,
 "cid": "TCM10HD.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-RN",
+"subn": "Rio Grande do Norte"
 },
 {
 "cat": "WNEWS",
@@ -19211,7 +19337,9 @@
 "logo": "https://i.imgur.com/I7XGMhj.png",
 "ar": null,
 "cid": "TVAFolha.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-PR",
+"subn": "Parana"
 },
 {
 "cat": "WNEWS",
@@ -19241,7 +19369,9 @@
 "logo": "https://i.imgur.com/t5oUK3C.png",
 "ar": null,
 "cid": "TVSimCachoeiro.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-ES",
+"subn": "Espirito Santo"
 },
 {
 "cat": "WNEWS",
@@ -19251,7 +19381,9 @@
 "logo": "https://i.imgur.com/t5oUK3C.png",
 "ar": null,
 "cid": "TVSimSaoMateus.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-ES",
+"subn": "Espirito Santo"
 },
 {
 "cat": "WNEWS",
@@ -19264,7 +19396,9 @@
 "cc": "BR",
 "alt": [
 "http://181.78.79.131:8000/play/a0sg"
-]
+],
+"sub": "BR-RJ",
+"subn": "Rio de Janeiro"
 },
 {
 "cat": "WNEWS",
@@ -19576,7 +19710,9 @@
 "logo": "https://i.imgur.com/3fA50RJ.png",
 "ar": null,
 "cid": "LoboTV.mx",
-"cc": "MX"
+"cc": "MX",
+"sub": "MX-CHH",
+"subn": "Chihuahua"
 },
 {
 "cat": "AMERICAS",
@@ -19596,7 +19732,9 @@
 "logo": "https://i.imgur.com/7i7GkSL.png",
 "ar": null,
 "cid": "PSN.mx",
-"cc": "MX"
+"cc": "MX",
+"sub": "MX-BCN",
+"subn": "Baja California"
 },
 {
 "cat": "WNEWS",
@@ -19944,7 +20082,9 @@
 "logo": "https://i.imgur.com/nPG38B2.png",
 "ar": null,
 "cid": "CanalTDC.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-S",
+"subn": "Santa Fe"
 },
 {
 "cat": "WNEWS",
@@ -19954,7 +20094,9 @@
 "logo": "https://i.imgur.com/CEuPoqG.png",
 "ar": null,
 "cid": "CatamarcaTV.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-K",
+"subn": "Catamarca"
 },
 {
 "cat": "AMERICAS",
@@ -19978,7 +20120,9 @@
 "alt": [
 "https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8",
 "https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8"
-]
+],
+"sub": "AR-J",
+"subn": "San Juan"
 },
 {
 "cat": "AMERICAS",
@@ -20092,7 +20236,9 @@
 "logo": "https://i.imgur.com/pXS38zo.png",
 "ar": null,
 "cid": "RadioConexionWebTV.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-U",
+"subn": "Chubut"
 },
 {
 "cat": "AMERICAS",
@@ -20102,7 +20248,9 @@
 "logo": "https://i.imgur.com/L9KCdTX.png",
 "ar": null,
 "cid": "RadioRealpolitik.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-B",
+"subn": "Buenos Aires"
 },
 {
 "cat": "SPORTS",
@@ -20215,7 +20363,9 @@
 "logo": "https://files.catbox.moe/9tm8wx.png",
 "ar": null,
 "cid": "AiredeSantaFe.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-S",
+"subn": "Santa Fe"
 },
 {
 "cat": "AMERICAS",
@@ -20245,7 +20395,9 @@
 "logo": "https://i.imgur.com/I06TSx0.png",
 "ar": null,
 "cid": "BVC.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-B",
+"subn": "Buenos Aires"
 },
 {
 "cat": "AMERICAS",
@@ -21170,7 +21322,9 @@
 "88.212.7.14": {
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
 }
-}
+},
+"sub": "BE-VAN",
+"subn": "Antwerpen"
 },
 {
 "cat": "EUROPE",
@@ -21515,7 +21669,9 @@
 "logo": "https://i.imgur.com/nUKFDsb.jpeg",
 "ar": null,
 "cid": "AntenneKaernten.at",
-"cc": "AT"
+"cc": "AT",
+"sub": "AT-2",
+"subn": "Kärnten"
 },
 {
 "cat": "EUROPE",
@@ -21525,7 +21681,9 @@
 "logo": "https://i.imgur.com/qnappvd.jpeg",
 "ar": null,
 "cid": "AntenneSteiermark.at",
-"cc": "AT"
+"cc": "AT",
+"sub": "AT-6",
+"subn": "Steiermark"
 },
 {
 "cat": "EUROPE",
@@ -21648,7 +21806,9 @@
 "logo": "https://i.imgur.com/oYRPfZm.png",
 "ar": null,
 "cid": "AstraTV.gr",
-"cc": "GR"
+"cc": "GR",
+"sub": "GR-E",
+"subn": "Thessalia"
 },
 {
 "cat": "EUROPE",
@@ -21688,7 +21848,9 @@
 "logo": "https://i.imgur.com/EFL1Tjg.png",
 "ar": null,
 "cid": "CorfuChannel.gr",
-"cc": "GR"
+"cc": "GR",
+"sub": "GR-D",
+"subn": "Ipeiros"
 },
 {
 "cat": "WNEWS",
@@ -21701,7 +21863,9 @@
 "cc": "GR",
 "alt": [
 "https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u"
-]
+],
+"sub": "GR-B",
+"subn": "Kentriki Makedonia"
 },
 {
 "cat": "EUROPE",
@@ -21741,7 +21905,9 @@
 "logo": "https://i.imgur.com/9OFdMud.png",
 "ar": null,
 "cid": "NaftemporikiTV.gr",
-"cc": "GR"
+"cc": "GR",
+"sub": "GR-I",
+"subn": "Attiki"
 },
 {
 "cat": "EUROPE",
@@ -21761,7 +21927,9 @@
 "logo": "https://i.imgur.com/ZBt6beo.png",
 "ar": null,
 "cid": "StarKentrikisElladas.gr",
-"cc": "GR"
+"cc": "GR",
+"sub": "GR-H",
+"subn": "Sterea Ellada"
 },
 {
 "cat": "WNEWS",
@@ -21774,7 +21942,9 @@
 "cc": "GR",
 "alt": [
 "https://av.hellasnet.tv/rst/trt/index.m3u8"
-]
+],
+"sub": "GR-E",
+"subn": "Thessalia"
 },
 {
 "cat": "WNEWS",
@@ -21784,7 +21954,9 @@
 "logo": "https://i.imgur.com/abQmFoH.png",
 "ar": null,
 "cid": "VerginaTV.gr",
-"cc": "GR"
+"cc": "GR",
+"sub": "GR-B",
+"subn": "Kentriki Makedonia"
 },
 {
 "cat": "WNEWS",
@@ -21797,7 +21969,9 @@
 "cc": "GR",
 "alt": [
 "https://5f22d76e220e1.streamlock.net/eurotv/eurotv/playlist.m3u8"
-]
+],
+"sub": "GR-B",
+"subn": "Kentriki Makedonia"
 },
 {
 "cat": "EUROPE",
@@ -21840,7 +22014,9 @@
 "cc": "GR",
 "alt": [
 "http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8"
-]
+],
+"sub": "GR-B",
+"subn": "Kentriki Makedonia"
 },
 {
 "cat": "EUROPE",
@@ -21850,7 +22026,9 @@
 "logo": "https://i.imgur.com/5SVMxcu.png",
 "ar": null,
 "cid": "AcheloosTV.gr",
-"cc": "GR"
+"cc": "GR",
+"sub": "GR-D",
+"subn": "Ipeiros"
 },
 {
 "cat": "EUROPE",
@@ -21870,7 +22048,9 @@
 "logo": "https://i.imgur.com/C9CormG.png",
 "ar": null,
 "cid": "BlueSkyTV.gr",
-"cc": "GR"
+"cc": "GR",
+"sub": "GR-I",
+"subn": "Attiki"
 },
 {
 "cat": "EUROPE",
@@ -21947,7 +22127,9 @@
 "ref": "https://rtmp.fyi/",
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0"
 }
-}
+},
+"sub": "GR-D",
+"subn": "Ipeiros"
 },
 {
 "cat": "EUROPE",
@@ -21957,7 +22139,9 @@
 "logo": "https://i.ibb.co/ZNCXr79/gnomi-logo.png",
 "ar": null,
 "cid": "GnomiTV.gr",
-"cc": "GR"
+"cc": "GR",
+"sub": "GR-B",
+"subn": "Kentriki Makedonia"
 },
 {
 "cat": "EUROPE",
@@ -21977,7 +22161,9 @@
 "logo": "https://kontrachannel.gr/images/kontrachannel24.png",
 "ar": null,
 "cid": "KontraChannel.gr",
-"cc": "GR"
+"cc": "GR",
+"sub": "GR-I",
+"subn": "Attiki"
 },
 {
 "cat": "EUROPE",
@@ -22319,7 +22505,9 @@
 "logo": "https://i.imgur.com/fAZ2BEZ.png",
 "ar": null,
 "cid": "NHKGeneralTV.jp",
-"cc": "JP"
+"cc": "JP",
+"sub": "JP-42",
+"subn": "Nagasaki"
 },
 {
 "cat": "ASIA",
@@ -22354,7 +22542,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a8/SAY_logo_1997.svg",
 "ar": null,
 "cid": "SakuranboTV.jp",
-"cc": "JP"
+"cc": "JP",
+"sub": "JP-06",
+"subn": "Yamagata"
 },
 {
 "cat": "ASIA",
@@ -22389,7 +22579,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/e/ec/YTS2024.svg",
 "ar": null,
 "cid": "YTSYamagataTV.jp",
-"cc": "JP"
+"cc": "JP",
+"sub": "JP-06",
+"subn": "Yamagata"
 },
 {
 "cat": "WNEWS",
@@ -22406,7 +22598,9 @@
 "https://dash3.antik.sk/live/test_arirang/playlist.m3u8",
 "http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
 "http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
-]
+],
+"sub": "US-HI",
+"subn": "Hawaii"
 },
 {
 "cat": "WNEWS",
@@ -22603,7 +22797,9 @@
 "stream8.cinerama.uz": {
 "ref": "https://cinerama.uz/"
 }
-}
+},
+"sub": "US-TX",
+"subn": "Texas"
 },
 {
 "cat": "ASIA",
@@ -22750,7 +22946,9 @@
 "https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8",
 "http://45.186.106.147:8880/play/a06f/index.m3u8",
 "https://cdnbarinas.tvzamora.com/cgtn/index.m3u8"
-]
+],
+"sub": "US-NY",
+"subn": "New York"
 },
 {
 "cat": "ASIA",
@@ -23001,7 +23199,9 @@
 "cc": "CN",
 "alt": [
 "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8"
-]
+],
+"sub": "US-NY",
+"subn": "New York"
 },
 {
 "cat": "ASIA",
@@ -25084,7 +25284,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d6/WFTS_Tampa_Bay_28_%282025%2C_horizontal_version%29.svg/960px-WFTS_Tampa_Bay_28_%282025%2C_horizontal_version%29.svg.png",
 "ar": null,
 "cid": "WFTSTV321.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -25159,7 +25361,9 @@
 "ref": "https://www.bloomberg.com/originals",
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0"
 }
-}
+},
+"sub": "US-NY",
+"subn": "New York"
 },
 {
 "cat": "WNEWS",
@@ -25199,7 +25403,9 @@
 "alt": [
 "https://dnf08l6u6uxnz.cloudfront.net/master.m3u8",
 "http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test"
-]
+],
+"sub": "US-TX",
+"subn": "Texas"
 },
 {
 "cat": "AMERICAS",
@@ -25291,7 +25497,9 @@
 "cc": "US",
 "alt": [
 "https://wurl120sports.global.transmit.live/hls/679a907dce42a042c23ace37/v1/stadium_gracenote/samsung_us/latest/main/hls/playlist.m3u8"
-]
+],
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "SPORTS",
@@ -26052,7 +26260,9 @@
 "logo": "https://i.imgur.com/m80uxdz.png",
 "ar": null,
 "cid": "BEKNews.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-ND",
+"subn": "North Dakota"
 },
 {
 "cat": "SPORTS",
@@ -26062,7 +26272,9 @@
 "logo": "https://i.imgur.com/1l3t5jd.png",
 "ar": null,
 "cid": "BEKSports.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-ND",
+"subn": "North Dakota"
 },
 {
 "cat": "AMERICAS",
@@ -26545,7 +26757,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/WPLG_Local_10_%282014%2C_without_ABC_logo%29.svg/500px-WPLG_Local_10_%282014%2C_without_ABC_logo%29.svg.png",
 "ar": null,
 "cid": "WPLG101.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "WNEWS",
@@ -26555,7 +26769,9 @@
 "logo": "https://i.imgur.com/8FZsNyK.png",
 "ar": null,
 "cid": "SCCurrents.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "WNEWS",
@@ -27409,7 +27625,9 @@
 "https://cmc-kowdtv.amagi.tv/playlist.m3u8",
 "https://cmc-ono.amagi.tv/hls/amagi_hls_data_cmcAAAAAA-cmc-ono/CDN/playlist.m3u8",
 "https://cmc-ono.amagi.tv/playlist.m3u8"
-]
+],
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -27459,7 +27677,9 @@
 "logo": "https://i.imgur.com/iPtuku6.png",
 "ar": null,
 "cid": "ACECountryRadio.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NV",
+"subn": "Nevada"
 },
 {
 "cat": "AMERICAS",
@@ -27623,7 +27843,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Charge%21_network_logo.png/960px-Charge%21_network_logo.png",
 "ar": null,
 "cid": "Charge.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NM",
+"subn": "New Mexico"
 },
 {
 "cat": "AMERICAS",
@@ -27659,7 +27881,9 @@
 "logo": "https://i.imgur.com/QsANRSu.png",
 "ar": null,
 "cid": "CMCUSACountryMusicChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-ID",
+"subn": "Idaho"
 },
 {
 "cat": "WNEWS",
@@ -27793,7 +28017,9 @@
 "alt": [
 "https://1657061170.rsc.cdn77.org/HLS/FTF-LINEAR.m3u8",
 "https://a-cdn.klowdtv.com/live2/ftf_720p/playlist.m3u8"
-]
+],
+"sub": "US-MI",
+"subn": "Michigan"
 },
 {
 "cat": "SPORTS",
@@ -27816,7 +28042,9 @@
 "logo": "https://i.imgur.com/iDiGBE3.png",
 "ar": null,
 "cid": "HarmonyGospelMusicTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-GA",
+"subn": "Georgia"
 },
 {
 "cat": "AMERICAS",
@@ -27975,7 +28203,9 @@
 "logo": "https://imageio.forbes.com/specials-images/imageserve/66324b9df74b11c48a2f3be5/0x0.jpg?format=jpg&height=512&fit=bounds",
 "ar": null,
 "cid": "MeTVToons.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-AR",
+"subn": "Arkansas"
 },
 {
 "cat": "AMERICAS",
@@ -28001,7 +28231,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Movies%21_logo.svg/960px-Movies%21_logo.svg.png",
 "ar": null,
 "cid": "Movies.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-AZ",
+"subn": "Arizona"
 },
 {
 "cat": "WNEWS",
@@ -28233,7 +28465,9 @@
 "cc": "US",
 "alt": [
 "https://a-cdn.klowdtv.com/live2/countrytv_720p/playlist.m3u8"
-]
+],
+"sub": "US-KS",
+"subn": "Kansas"
 },
 {
 "cat": "AMERICAS",
@@ -28243,7 +28477,9 @@
 "logo": "https://i.imgur.com/iyYLuJj.png",
 "ar": null,
 "cid": "TheLoop.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-GA",
+"subn": "Georgia"
 },
 {
 "cat": "AMERICAS",
@@ -28253,7 +28489,9 @@
 "logo": "https://iili.io/JGqD21e.png",
 "ar": null,
 "cid": "TheNest.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "AMERICAS",
@@ -28418,7 +28656,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/9/98/NewsNetLogo2022.png",
 "ar": null,
 "cid": "W14DKD142.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-DE",
+"subn": "Delaware"
 },
 {
 "cat": "AMERICAS",
@@ -28453,7 +28693,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/8/87/MovieSphere_Gold_2025_logo.svg",
 "ar": null,
 "cid": "MovieSphereGold.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -28513,7 +28755,9 @@
 "logo": "https://i.imgur.com/Vxnwrjm.png",
 "ar": null,
 "cid": "SportsFirstTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-TX",
+"subn": "Texas"
 },
 {
 "cat": "AMERICAS",
@@ -28711,7 +28955,9 @@
 "logo": "https://i.imgur.com/iBcqT8L.png",
 "ar": null,
 "cid": "3ABNPraiseHimMusicNetwork.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NE",
+"subn": "Nebraska"
 },
 {
 "cat": "AMERICAS",
@@ -28784,7 +29030,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/NOST-1080x1080.jpg/250px-NOST-1080x1080.jpg",
 "ar": null,
 "cid": "NOST.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MT",
+"subn": "Montana"
 },
 {
 "cat": "AMERICAS",
@@ -28794,7 +29042,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Reelz.svg/960px-Reelz.svg.png",
 "ar": null,
 "cid": "Reelz.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MN",
+"subn": "Minnesota"
 },
 {
 "cat": "AMERICAS",
@@ -28837,7 +29087,9 @@
 "https://estrellatv-glewed.amagi.tv/playlist.m3u8",
 "https://jmp2.uk/plu-5cf0622da00ca1e2f6fac712.m3u8",
 "https://estrellatv-roku.amagi.tv/playlist.m3u8"
-]
+],
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "AMERICAS",
@@ -28913,7 +29165,9 @@
 "cc": "US",
 "alt": [
 "https://content.uplynk.com/channel/9deaf22aaa33461f9cac22e030ed00ec.m3u8"
-]
+],
+"sub": "US-AZ",
+"subn": "Arizona"
 },
 {
 "cat": "AMERICAS",
@@ -28930,7 +29184,9 @@
 "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-kirobreaking-ono/playlist.m3u8",
 "https://amg00327-coxmediagroup-kirobreakingnews-vizious-vumic.amagi.tv/playlist/amg00327-coxmediagroup-kirobreakingnews-vizious/playlist.m3u8",
 "https://amg00312-amg00312c44-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c44-amgplt0022/playlist.m3u8"
-]
+],
+"sub": "US-OR",
+"subn": "Oregon"
 },
 {
 "cat": "AMERICAS",
@@ -28947,7 +29203,9 @@
 "http://50.229.129.155/0.ts",
 "https://d368vp0qqzvkid.cloudfront.net/11603/88889711/hls/master.m3u8?ads.xumo_channelId=88889711a&ads.xumo_ifaType=&ads.xumo_providerId=3822&ads.xumo_providerName=NBCNBA",
 "https://amg01438-amg01438c11-vizio-us-10928.playouts.now.amagi.tv/playlist.m3u8"
-]
+],
+"sub": "US-AZ",
+"subn": "Arizona"
 },
 {
 "cat": "AMERICAS",
@@ -28967,7 +29225,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/9/98/Telemundo_Corpus_Christi_logo.png",
 "ar": null,
 "cid": "TelemundoCorpusChristi.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-TX",
+"subn": "Texas"
 },
 {
 "cat": "AMERICAS",
@@ -28984,7 +29244,9 @@
 "https://amg00488-foxdigital-fox13seattlekcpq-vizious-a31ok.amagi.tv/playlist/amg00488-foxdigital-fox13seattlekcpq-vizious/playlist.m3u8",
 "https://amg00488-foxdigital-amg00488c8-vizio-us-904.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox9minneapoliskmsp-vizious/playlist.m3u8",
 "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-kriv-lgus/playlist.m3u8"
-]
+],
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -28994,7 +29256,9 @@
 "logo": "https://cloudfront-us-east-1.images.arcpublishing.com/gray/ZL2O7P4NHBDFBBLR56ZN37CNK4.png",
 "ar": null,
 "cid": "Outlaw.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -29095,7 +29359,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Daystar_(2008%E2%80%93present)_unmodified_logo.svg/960px-Daystar_(2008%E2%80%93present)_unmodified_logo.svg.png",
 "ar": null,
 "cid": "DaystarTVEspanol.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "RELIGIOUS",
@@ -29108,7 +29374,9 @@
 "cc": "US",
 "alt": [
 "https://content.uplynk.com/channel/1992858a34c3423dbdad491d07ae6f75.m3u8"
-]
+],
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -29122,7 +29390,9 @@
 "alt": [
 "https://lonestar-rakuten.amagi.tv/playlist.m3u8",
 "https://6b88cde9.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0xvbmVTdGFyX0hMUw/playlist.m3u8"
-]
+],
+"sub": "US-TX",
+"subn": "Texas"
 },
 {
 "cat": "AMERICAS",
@@ -29476,7 +29746,9 @@
 "https://a-cdn.klowdtv.com/live2/rav_720p/playlist.m3u8",
 "https://d2jiqiw4g5lj5k.cloudfront.net/AVSamsung/AVSamsung.m3u8",
 "https://cba95922.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQW1lcmljYXNWb2ljZV9ITFM/playlist.m3u8"
-]
+],
+"sub": "US-NV",
+"subn": "Nevada"
 },
 {
 "cat": "AMERICAS",
@@ -29504,7 +29776,9 @@
 "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8",
 "https://jmp2.uk/plu-68ee9a999938143525bfc385.m3u8",
 "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(ott)/master.m3u8"
-]
+],
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -29599,7 +29873,9 @@
 "https://a-cdn.klowdtv.com/live3/weathernation_720p/playlist.m3u8",
 "https://dada973c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fV2VhdGhlck5hdGlvblRWX0hMUw/playlist.m3u8",
 "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d2cb7ac552e3773bc48982e/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2d1028-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=dcca8395-396e-4be0-9049-564f29c5ac9b"
-]
+],
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "AMERICAS",
@@ -29690,7 +29966,9 @@
 "https://jmp2.uk/plu-5812bfbe4ced4f7b601b12e6.m3u8",
 "http://23.237.104.106:8080/USA_BUZZR/index.m3u8",
 "https://buzzr-vizio.amagi.tv/playlist.m3u8"
-]
+],
+"sub": "US-AZ",
+"subn": "Arizona"
 },
 {
 "cat": "AMERICAS",
@@ -29713,7 +29991,9 @@
 "cc": "US",
 "alt": [
 "https://2-fss-1.streamhoster.com/pl_122/amlst:200914-2942150/playlist.m3u8"
-]
+],
+"sub": "US-KY",
+"subn": "Kentucky"
 },
 {
 "cat": "AMERICAS",
@@ -29736,7 +30016,9 @@
 "cc": "US",
 "alt": [
 "https://2-fss-1.streamhoster.com/pl_122/amlst:201814-2122456/playlist.m3u8"
-]
+],
+"sub": "US-AK",
+"subn": "Alaska"
 },
 {
 "cat": "AMERICAS",
@@ -30520,7 +30802,9 @@
 "https://247wlive.foxweather.com/stream/index.m3u8",
 "https://jmp2.uk/plu-640a68880e884c0009979cc2.m3u8",
 "https://pb-hum8cczphcrpf.akamaized.net/FOX_Weather.m3u8"
-]
+],
+"sub": "US-TX",
+"subn": "Texas"
 },
 {
 "cat": "AMERICAS",
@@ -30548,7 +30832,9 @@
 "https://jmp2.uk/plu-5e54187aae660e00093561d6.m3u8",
 "https://jmp2.uk/plu-62e90e8cb05d2b0007f10a61.m3u8",
 "https://pb-bunear28tuvaw.akamaized.net/v1/gsn_gameshowchannnel_1/samsungheadend_us/latest/main/hls/playlist.m3u8"
-]
+],
+"sub": "US-IA",
+"subn": "Iowa"
 },
 {
 "cat": "AMERICAS",
@@ -30600,7 +30886,9 @@
 "https://freecast-lukentvlive.vgcdn.net/out/v1/ef4c45af299c46aaabc3f8713f92f163/index.m3u8",
 "https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/heartland/index.m3u8",
 "https://amg00353-amg00353c68-vizio-us-9821.playouts.now.amagi.tv/playlist.m3u8"
-]
+],
+"sub": "US-MN",
+"subn": "Minnesota"
 },
 {
 "cat": "AMERICAS",
@@ -30659,7 +30947,9 @@
 "https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1us/master.m3u8",
 "https://a-cdn.klowdtv.com/live2/hsn_720p/playlist.m3u8",
 "https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1uswest/master.m3u8"
-]
+],
+"sub": "US-KS",
+"subn": "Kansas"
 },
 {
 "cat": "AMERICAS",
@@ -31050,7 +31340,9 @@
 "cc": "US",
 "alt": [
 "https://jmp2.uk/plu-67817323dd7846fe546940dd.m3u8"
-]
+],
+"sub": "US-MO",
+"subn": "Missouri"
 },
 {
 "cat": "AMERICAS",
@@ -31798,7 +32090,9 @@
 "alt": [
 "https://desdobebr2wri.cloudfront.net/Outside.m3u8",
 "https://outsidetv-outsidetv-mgsp6.amagi.tv/playlist/outsidetv-outsidetv/playlist.m3u8"
-]
+],
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "AMERICAS",
@@ -32000,7 +32294,9 @@
 "https://a-cdn.herringnetwork.com/affiliate/awee/playlist.m3u8",
 "https://2-fss-2.streamhoster.com/pl_120/206858-4404552-1/playlist.m3u8",
 "https://a-cdn.klowdtv.com/live1/awee/playlist.m3u8"
-]
+],
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -32078,7 +32374,9 @@
 "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-kokibreaking-ono/playlist.m3u8",
 "http://65.36.6.216:1935/live/kcwx.smil/playlist.m3u8",
 "https://fast-channels.sinclairstoryline.com/TBD/index.m3u8"
-]
+],
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -32301,7 +32599,9 @@
 "alt": [
 "http://23.237.104.106:8080/USA_ION/index.m3u8",
 "https://pb-xhb3ic8b61whm.akamaized.net/Ion_US.m3u8"
-]
+],
+"sub": "US-MT",
+"subn": "Montana"
 },
 {
 "cat": "AMERICAS",
@@ -32311,7 +32611,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/ION_Mystery_logo.svg/960px-ION_Mystery_logo.svg.png",
 "ar": null,
 "cid": "IONMystery.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-AZ",
+"subn": "Arizona"
 },
 {
 "cat": "AMERICAS",
@@ -32325,7 +32627,9 @@
 "alt": [
 "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8",
 "https://pb-tcsruiaw9dc0i.akamaized.net/Ion_Plus_US.m3u8"
-]
+],
+"sub": "US-MO",
+"subn": "Missouri"
 },
 {
 "cat": "AMERICAS",
@@ -32645,7 +32949,9 @@
 "https://redbox-blacknewschannel-xumo.amagi.tv/playlist.m3u8",
 "https://blacknewschannel-vizio.amagi.tv/playlist.m3u8",
 "https://a-cdn.klowdtv.com/live2/thegrio_720p/playlist.m3u8"
-]
+],
+"sub": "US-AZ",
+"subn": "Arizona"
 },
 {
 "cat": "AMERICAS",
@@ -32985,7 +33291,9 @@
 "logo": "https://i.imgur.com/NRrJ6xb.png",
 "ar": null,
 "cid": "BHTV10.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -32995,7 +33303,9 @@
 "logo": "https://i.imgur.com/3Gqc5f2.png",
 "ar": null,
 "cid": "BHTV35.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33005,7 +33315,9 @@
 "logo": "https://i.imgur.com/eUTDIQ2.png",
 "ar": null,
 "cid": "BrevardGovernmentAccessTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -33015,7 +33327,9 @@
 "logo": "https://i.imgur.com/N5uiIJo.png",
 "ar": null,
 "cid": "CTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33025,7 +33339,9 @@
 "logo": "https://i.imgur.com/huCBOIy.png",
 "ar": null,
 "cid": "CerritosTV3.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33035,7 +33351,9 @@
 "logo": "https://i.imgur.com/LGs524I.png",
 "ar": null,
 "cid": "CFMTVChannel98.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -33063,7 +33381,9 @@
 },
 "alt": [
 "https://cdn4.skygo.mn/live/disk1/Channel11/HLSv3-FTA/Channel11.m3u8"
-]
+],
+"sub": "US-AZ",
+"subn": "Arizona"
 },
 {
 "cat": "AMERICAS",
@@ -33083,7 +33403,9 @@
 "logo": "https://i.imgur.com/OfNV6I7.png",
 "ar": null,
 "cid": "CityTVSanDiego.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33093,7 +33415,9 @@
 "logo": "https://i.imgur.com/73LKwAK.png",
 "ar": null,
 "cid": "CMTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33103,7 +33427,9 @@
 "logo": "https://i.imgur.com/wMIy5jb.png",
 "ar": null,
 "cid": "Denver8TV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "RELIGIOUS",
@@ -33120,7 +33446,9 @@
 "https://samitaorigin.tangotv.in/EWTN/SAMITAORIGIN/index.m3u8",
 "https://cdn3.wowza.com/1/YW5wSWZiRGd2eFlU/bGV0aVBq/hls/live/playlist.m3u8",
 "https://cdn3.wowza.com/1/QjRzVXJtVml5SUVx/WGJRSWxz/hls/live/playlist.m3u8"
-]
+],
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "AMERICAS",
@@ -33140,7 +33468,9 @@
 "logo": "https://i.imgur.com/fUne7FX.png",
 "ar": null,
 "cid": "HillsboroughTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -33150,7 +33480,9 @@
 "logo": "https://i.imgur.com/AJcuBCF.png",
 "ar": null,
 "cid": "KernCountyTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33160,7 +33492,9 @@
 "logo": "https://i.imgur.com/a36SPo6.png",
 "ar": null,
 "cid": "LexTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-KY",
+"subn": "Kentucky"
 },
 {
 "cat": "AMERICAS",
@@ -33170,7 +33504,9 @@
 "logo": "https://yt3.googleusercontent.com/ytc/AIdro_lQ_vy6By43AoSdSQbFUzQePU0NWWIM-uzsAqnbbQXAql4=s512",
 "ar": null,
 "cid": "LakeHavasuCity4.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-AR",
+"subn": "Arkansas"
 },
 {
 "cat": "AMERICAS",
@@ -33180,7 +33516,9 @@
 "logo": "https://i.imgur.com/7VzlbLp.png",
 "ar": null,
 "cid": "MartinCountyTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -33190,7 +33528,9 @@
 "logo": "https://i.imgur.com/HTNoNnh.png",
 "ar": null,
 "cid": "NMBTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -33240,7 +33580,9 @@
 "logo": "https://i.imgur.com/jg0cFDd.png",
 "ar": null,
 "cid": "OntarioPublicAccessChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33250,7 +33592,9 @@
 "logo": "https://i.imgur.com/RkTKR6x.png",
 "ar": null,
 "cid": "PHXTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-AZ",
+"subn": "Arizona"
 },
 {
 "cat": "AMERICAS",
@@ -33260,7 +33604,9 @@
 "logo": "https://i.imgur.com/3tMAQU7.png",
 "ar": null,
 "cid": "PCTV26.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33270,7 +33616,9 @@
 "logo": "https://i.imgur.com/WahZg3L.png",
 "ar": null,
 "cid": "PCTV28.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33280,7 +33628,9 @@
 "logo": "https://i.imgur.com/Bv9OGrH.png",
 "ar": null,
 "cid": "CityofPompanoBeach.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -33290,7 +33640,9 @@
 "logo": "https://i.imgur.com/kzdRmTN.png",
 "ar": null,
 "cid": "PSLTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -33300,7 +33652,9 @@
 "logo": "https://i.imgur.com/SOk5m5B.png",
 "ar": null,
 "cid": "SFGovTV2.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33310,7 +33664,9 @@
 "logo": "https://i.imgur.com/uYXuwmV.png",
 "ar": null,
 "cid": "SFGovTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33320,7 +33676,9 @@
 "logo": "https://i.imgur.com/fl8I3cg.png",
 "ar": null,
 "cid": "SPTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -33330,7 +33688,9 @@
 "logo": "https://i.imgur.com/KMeHRV3.png",
 "ar": null,
 "cid": "Tempe11.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-AZ",
+"subn": "Arizona"
 },
 {
 "cat": "AMERICAS",
@@ -33340,7 +33700,9 @@
 "logo": "https://i.imgur.com/p3L2vSL.png",
 "ar": null,
 "cid": "WeHoTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33631,7 +33993,9 @@
 "cc": "US",
 "alt": [
 "https://d1e354daam8g5r.cloudfront.net/playlist.m3u8"
-]
+],
+"sub": "US-KS",
+"subn": "Kansas"
 },
 {
 "cat": "AMERICAS",
@@ -33741,7 +34105,9 @@
 "logo": "https://i.imgur.com/tJl43uM.png",
 "ar": null,
 "cid": "AccessHumboldt.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33751,7 +34117,9 @@
 "logo": "https://i.imgur.com/3ZhrthD.png",
 "ar": null,
 "cid": "AMP1.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33761,7 +34129,9 @@
 "logo": "https://i.imgur.com/nfur3FR.png",
 "ar": null,
 "cid": "AMP2.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33771,7 +34141,9 @@
 "logo": "https://i.imgur.com/ldyanxN.png",
 "ar": null,
 "cid": "TheCityofMarina.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33781,7 +34153,9 @@
 "logo": "https://i.imgur.com/400m3ow.png",
 "ar": null,
 "cid": "TheMontereyChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33791,7 +34165,9 @@
 "logo": "https://i.imgur.com/Ybp6YKD.png",
 "ar": null,
 "cid": "ThePeninsulaChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33814,7 +34190,9 @@
 "cc": "US",
 "alt": [
 "https://uni01rtmp.tulix.tv/watc57/watc57/playlist.m3u8"
-]
+],
+"sub": "US-GA",
+"subn": "Georgia"
 },
 {
 "cat": "AMERICAS",
@@ -33824,7 +34202,9 @@
 "logo": "https://i.imgur.com/RAfuLul.png",
 "ar": null,
 "cid": "WATCDT572.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-GA",
+"subn": "Georgia"
 },
 {
 "cat": "AMERICAS",
@@ -33834,7 +34214,9 @@
 "logo": "https://i.imgur.com/tUgEAUJ.png",
 "ar": null,
 "cid": "CVCEducation.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CT",
+"subn": "Connecticut"
 },
 {
 "cat": "AMERICAS",
@@ -33844,7 +34226,9 @@
 "logo": "https://i.imgur.com/qLJhNhq.png",
 "ar": null,
 "cid": "CVCGovernment.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CT",
+"subn": "Connecticut"
 },
 {
 "cat": "AMERICAS",
@@ -33854,7 +34238,9 @@
 "logo": "https://i.imgur.com/KiTtkBQ.png",
 "ar": null,
 "cid": "CVCPublic.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CT",
+"subn": "Connecticut"
 },
 {
 "cat": "AMERICAS",
@@ -33864,7 +34250,9 @@
 "logo": "https://i.imgur.com/G6h8efT.png",
 "ar": null,
 "cid": "CityTVCarlsbad.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33874,7 +34262,9 @@
 "logo": "https://i.imgur.com/L0vaDea.png",
 "ar": null,
 "cid": "CityTVChannel341.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33894,7 +34284,9 @@
 "logo": "https://i.imgur.com/qOO2SaH.png",
 "ar": null,
 "cid": "CruzTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33904,7 +34296,9 @@
 "logo": "https://i.imgur.com/vOvoHBC.png",
 "ar": null,
 "cid": "CypressChannel36.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33917,7 +34311,9 @@
 "cc": "US",
 "alt": [
 "https://video.oct.dc.gov/out/u/DCC.m3u8"
-]
+],
+"sub": "US-DC",
+"subn": "District of Columbia"
 },
 {
 "cat": "AMERICAS",
@@ -33927,7 +34323,9 @@
 "logo": "https://i.imgur.com/8fljC7g.png",
 "ar": null,
 "cid": "DCCouncilHearingRoom120.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-DC",
+"subn": "District of Columbia"
 },
 {
 "cat": "AMERICAS",
@@ -33937,7 +34335,9 @@
 "logo": "https://i.imgur.com/DIau0GB.png",
 "ar": null,
 "cid": "DKN.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-DC",
+"subn": "District of Columbia"
 },
 {
 "cat": "AMERICAS",
@@ -33957,7 +34357,9 @@
 "logo": "https://i.imgur.com/2ChoSsi.png",
 "ar": null,
 "cid": "CityofFortPierce.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "RELIGIOUS",
@@ -33967,7 +34369,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/GEB_logo_blue.png/960px-GEB_logo_blue.png",
 "ar": null,
 "cid": "GEBNetwork.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-TX",
+"subn": "Texas"
 },
 {
 "cat": "AMERICAS",
@@ -33977,7 +34381,9 @@
 "logo": "https://i.imgur.com/wlYUEYc.png",
 "ar": null,
 "cid": "CMAPChannel17.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33987,7 +34393,9 @@
 "logo": "https://i.imgur.com/wlYUEYc.png",
 "ar": null,
 "cid": "CMAPChannel18.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -33997,7 +34405,9 @@
 "logo": "https://i.imgur.com/wlYUEYc.png",
 "ar": null,
 "cid": "CMAPChannel19.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -34007,7 +34417,9 @@
 "logo": "https://i.imgur.com/wlYUEYc.png",
 "ar": null,
 "cid": "CMAPChannel20.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -34017,7 +34429,9 @@
 "logo": "https://i.imgur.com/jehiyV7.png",
 "ar": null,
 "cid": "Glendale11AZ.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-AZ",
+"subn": "Arizona"
 },
 {
 "cat": "RELIGIOUS",
@@ -34027,7 +34441,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/GLC_LOGO_Illustrator.png/960px-GLC_LOGO_Illustrator.png",
 "ar": null,
 "cid": "GodsLearningChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-TX",
+"subn": "Texas"
 },
 {
 "cat": "AMERICAS",
@@ -34067,7 +34483,9 @@
 "logo": "https://i.imgur.com/ppn5oJy.png",
 "ar": null,
 "cid": "KTOO360TV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-AK",
+"subn": "Alaska"
 },
 {
 "cat": "AMERICAS",
@@ -34077,7 +34495,9 @@
 "logo": "https://i.imgur.com/e1shzv9.png",
 "ar": null,
 "cid": "CityTVLakewood.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -34087,7 +34507,9 @@
 "logo": "https://i.imgur.com/Cy94oLl.png",
 "ar": null,
 "cid": "LeominsterTVEducational.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MA",
+"subn": "Massachusetts"
 },
 {
 "cat": "AMERICAS",
@@ -34097,7 +34519,9 @@
 "logo": "https://i.imgur.com/aHkRDQw.png",
 "ar": null,
 "cid": "LeominsterTVGovernment.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MA",
+"subn": "Massachusetts"
 },
 {
 "cat": "RELIGIOUS",
@@ -34107,7 +34531,9 @@
 "logo": "https://i.imgur.com/FioxUa3.png",
 "ar": null,
 "cid": "KSCE381.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-TX",
+"subn": "Texas"
 },
 {
 "cat": "RELIGIOUS",
@@ -34117,7 +34543,9 @@
 "logo": "https://i.imgur.com/P0vZXU0.png",
 "ar": null,
 "cid": "KSCE383.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-TX",
+"subn": "Texas"
 },
 {
 "cat": "AMERICAS",
@@ -34127,7 +34555,9 @@
 "logo": "https://i.imgur.com/5mhYHtD.png",
 "ar": null,
 "cid": "TAPTVChannel23.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -34137,7 +34567,9 @@
 "logo": "https://i.imgur.com/5mhYHtD.png",
 "ar": null,
 "cid": "TAPTVChannel24.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -34147,7 +34579,9 @@
 "logo": "https://i.imgur.com/5mhYHtD.png",
 "ar": null,
 "cid": "TAPTVChannel25.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -34157,7 +34591,9 @@
 "logo": "https://i.imgur.com/LyqFr9E.png",
 "ar": null,
 "cid": "MBTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -34167,7 +34603,9 @@
 "logo": "https://i.imgur.com/qo5sk1g.png",
 "ar": null,
 "cid": "MCPSSTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-AL",
+"subn": "Alabama"
 },
 {
 "cat": "AMERICAS",
@@ -34177,7 +34615,9 @@
 "logo": "https://i.imgur.com/YJfzdSu.png",
 "ar": null,
 "cid": "MonroeCountyTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -34187,7 +34627,9 @@
 "logo": "https://i.imgur.com/64sZVF9.jpg",
 "ar": null,
 "cid": "NCTV79.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CT",
+"subn": "Connecticut"
 },
 {
 "cat": "AMERICAS",
@@ -34197,7 +34639,9 @@
 "logo": "https://i.imgur.com/D7Lzqyl.png",
 "ar": null,
 "cid": "KNOVCD411.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-LA",
+"subn": "Louisiana"
 },
 {
 "cat": "AMERICAS",
@@ -34207,7 +34651,9 @@
 "logo": "https://i.imgur.com/6C71KwP.png",
 "ar": null,
 "cid": "KOCTChannel18.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -34217,7 +34663,9 @@
 "logo": "https://i.imgur.com/6C71KwP.png",
 "ar": null,
 "cid": "KOCTChannel19.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -34227,7 +34675,9 @@
 "logo": "https://i.imgur.com/hyPTfxA.png",
 "ar": null,
 "cid": "OrangeGovernmentAccessTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CT",
+"subn": "Connecticut"
 },
 {
 "cat": "AMERICAS",
@@ -34237,7 +34687,9 @@
 "logo": "https://i.imgur.com/b0ufMkd.png",
 "ar": null,
 "cid": "PCTChannel27.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -34247,7 +34699,9 @@
 "logo": "https://i.imgur.com/xJSya25.png",
 "ar": null,
 "cid": "PCTChannel26.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -34257,7 +34711,9 @@
 "logo": "https://i.imgur.com/2bGBbOZ.png",
 "ar": null,
 "cid": "PBCTVChannel20.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -34277,7 +34733,9 @@
 "logo": "https://i.imgur.com/CM91sME.png",
 "ar": null,
 "cid": "PascoTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -34287,7 +34745,9 @@
 "logo": "https://i.imgur.com/TvFKG35.png",
 "ar": null,
 "cid": "RCTV3.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -34297,7 +34757,9 @@
 "logo": "https://i.imgur.com/DWwequ0.png",
 "ar": null,
 "cid": "RCTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "AMERICAS",
@@ -34307,7 +34769,9 @@
 "logo": "https://i.imgur.com/4Autljp.png",
 "ar": null,
 "cid": "SMCTVChannel24.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -34317,7 +34781,9 @@
 "logo": "https://i.imgur.com/J2SKPoY.png",
 "ar": null,
 "cid": "SMCTVChannel23.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -34327,7 +34793,9 @@
 "logo": "https://i.imgur.com/5jBOsTc.png",
 "ar": null,
 "cid": "SMCTVChannel25.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -34347,7 +34815,9 @@
 "logo": "https://i.imgur.com/CyQ472C.png",
 "ar": null,
 "cid": "SLOCountyChannel21.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -34360,7 +34830,9 @@
 "cc": "US",
 "alt": [
 "https://livestream.telvue.com/soundviewcmt1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8"
-]
+],
+"sub": "US-CT",
+"subn": "Connecticut"
 },
 {
 "cat": "AMERICAS",
@@ -34380,7 +34852,9 @@
 "logo": "https://i.imgur.com/CjKQuEP.png",
 "ar": null,
 "cid": "KVTNDT251.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-AR",
+"subn": "Arkansas"
 },
 {
 "cat": "AMERICAS",
@@ -34400,7 +34874,9 @@
 "logo": "https://i.imgur.com/WMUBDzY.jpg",
 "ar": null,
 "cid": "WCOT.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -34427,7 +34903,9 @@
 "https://pbs.lls.cdn.pbs.org/pst/index.m3u8",
 "https://hls-kmosdt.lls.cdn.pbs.org/hls/live/index.m3u8",
 "https://wedqdt4.lls.pbs.org/wedqdt4-hls.m3u8"
-]
+],
+"sub": "US-SD",
+"subn": "South Dakota"
 },
 {
 "cat": "AMERICAS",
@@ -34437,7 +34915,9 @@
 "logo": "https://i.imgur.com/xtbkDDN.png",
 "ar": null,
 "cid": "WorldHarvestTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-IN",
+"subn": "Indiana"
 },
 {
 "cat": "AMERICAS",
@@ -34447,7 +34927,9 @@
 "logo": "https://i.imgur.com/zwzmwse.jpg",
 "ar": null,
 "cid": "WPSTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-KS",
+"subn": "Kansas"
 },
 {
 "cat": "AMERICAS",
@@ -34457,7 +34939,9 @@
 "logo": "https://i.imgur.com/4Mc7baR.png",
 "ar": null,
 "cid": "YouDotGov.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -34467,7 +34951,9 @@
 "logo": "https://i.imgur.com/KBriwwj.png",
 "ar": null,
 "cid": "Yuma77.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-AZ",
+"subn": "Arizona"
 },
 {
 "cat": "AMERICAS",
@@ -34477,7 +34963,9 @@
 "logo": "https://i.imgur.com/QsFBCWv.png",
 "ar": null,
 "cid": "YumaChannel72.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-AZ",
+"subn": "Arizona"
 },
 {
 "cat": "AMERICAS",
@@ -34487,7 +34975,9 @@
 "logo": "https://i.imgur.com/QsFBCWv.png",
 "ar": null,
 "cid": "YumaChannel73.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-AZ",
+"subn": "Arizona"
 },
 {
 "cat": "AMERICAS",
@@ -34850,7 +35340,9 @@
 "alt": [
 "https://amg02604-byutv-amg02604c2-firetv-us-4981.playouts.now.amagi.tv/playlist.m3u8",
 "https://amg02604-byutv-amg02604c2-vizio-us-3726.playouts.now.amagi.tv/playlist.m3u8"
-]
+],
+"sub": "US-UT",
+"subn": "Utah"
 },
 {
 "cat": "AMERICAS",
@@ -35223,7 +35715,9 @@
 "logo": "https://i.imgur.com/ACEbGD5.png",
 "ar": null,
 "cid": "Localish.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -35723,7 +36217,9 @@
 "cc": "US",
 "alt": [
 "https://amg00312-amg00312c42-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c42-amgplt0022/playlist.m3u8"
-]
+],
+"sub": "US-NC",
+"subn": "North Carolina"
 },
 {
 "cat": "AMERICAS",
@@ -36032,7 +36528,9 @@
 "logo": "https://i.imgur.com/iv9Vfcb.png",
 "ar": null,
 "cid": "AccessNashua.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NH",
+"subn": "New Hampshire"
 },
 {
 "cat": "AMERICAS",
@@ -36042,7 +36540,9 @@
 "logo": "https://i.imgur.com/vi4TCdb.png",
 "ar": null,
 "cid": "AccessVisionChannel16.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MI",
+"subn": "Michigan"
 },
 {
 "cat": "AMERICAS",
@@ -36052,7 +36552,9 @@
 "logo": "https://i.imgur.com/vi4TCdb.png",
 "ar": null,
 "cid": "AccessVisionChannel17.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MI",
+"subn": "Michigan"
 },
 {
 "cat": "AMERICAS",
@@ -36065,7 +36567,9 @@
 "cc": "US",
 "alt": [
 "https://c.streamhoster.com/link/hls/W5s3fS/inLo5pcsHjo/iqg9wps0m1x_5/playlist.m3u8"
-]
+],
+"sub": "US-AZ",
+"subn": "Arizona"
 },
 {
 "cat": "AMERICAS",
@@ -36085,7 +36589,9 @@
 "logo": "https://i.imgur.com/UoiUwFj.png",
 "ar": null,
 "cid": "AFTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MA",
+"subn": "Massachusetts"
 },
 {
 "cat": "AMERICAS",
@@ -36095,7 +36601,9 @@
 "logo": "https://www.akaku.org/wp-content/uploads/bb-plugin/cache/Channel53-147x150-square.png",
 "ar": null,
 "cid": "Akaku53.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-HI",
+"subn": "Hawaii"
 },
 {
 "cat": "AMERICAS",
@@ -36105,7 +36613,9 @@
 "logo": "https://www.akaku.org/wp-content/uploads/bb-plugin/cache/Channel54-147x150-square.png",
 "ar": null,
 "cid": "Akaku54.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-HI",
+"subn": "Hawaii"
 },
 {
 "cat": "AMERICAS",
@@ -36115,7 +36625,9 @@
 "logo": "https://www.akaku.org/wp-content/uploads/bb-plugin/cache/Channel55-147x150-square.png",
 "ar": null,
 "cid": "Akaku55.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-HI",
+"subn": "Hawaii"
 },
 {
 "cat": "AMERICAS",
@@ -36168,7 +36680,9 @@
 "logo": "https://i.imgur.com/4d65Bev.png",
 "ar": null,
 "cid": "AmazingFactsTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -36178,7 +36692,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/en/a/af/Am%C3%A9rica_Tev%C3%A9_Logo.png",
 "ar": null,
 "cid": "AmericaTeVe.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -36188,7 +36704,9 @@
 "logo": "https://i.imgur.com/m5Anun9.png",
 "ar": null,
 "cid": "AMGTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MT",
+"subn": "Montana"
 },
 {
 "cat": "AMERICAS",
@@ -36208,7 +36726,9 @@
 "logo": "https://i.imgur.com/s4fqNMt.png",
 "ar": null,
 "cid": "ATL26.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-GA",
+"subn": "Georgia"
 },
 {
 "cat": "AMERICAS",
@@ -36218,7 +36738,9 @@
 "logo": "https://i.imgur.com/tSMtDlz.png",
 "ar": null,
 "cid": "ATXN1.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-TX",
+"subn": "Texas"
 },
 {
 "cat": "AMERICAS",
@@ -36228,7 +36750,9 @@
 "logo": "https://i.imgur.com/tSMtDlz.png",
 "ar": null,
 "cid": "ATXN2.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-TX",
+"subn": "Texas"
 },
 {
 "cat": "AMERICAS",
@@ -36238,7 +36762,9 @@
 "logo": "https://i.imgur.com/tSMtDlz.png",
 "ar": null,
 "cid": "ATXN3.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-TX",
+"subn": "Texas"
 },
 {
 "cat": "AMERICAS",
@@ -36272,7 +36798,9 @@
 "logo": "https://images.squarespace-cdn.com/content/v1/6a233007201fda6808a47ff9/f4f45cba-d340-4963-860a-37edaf91bc7f/BarkTV_Horizontal_Color.png",
 "ar": null,
 "cid": "BarkTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-KS",
+"subn": "Kansas"
 },
 {
 "cat": "AMERICAS",
@@ -36282,7 +36810,9 @@
 "logo": "https://i.imgur.com/eDoJqtg.png",
 "ar": null,
 "cid": "BATVEducationalChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MA",
+"subn": "Massachusetts"
 },
 {
 "cat": "AMERICAS",
@@ -36292,7 +36822,9 @@
 "logo": "https://i.imgur.com/4MdSstx.png",
 "ar": null,
 "cid": "BATVGovernmentChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MA",
+"subn": "Massachusetts"
 },
 {
 "cat": "AMERICAS",
@@ -36302,7 +36834,9 @@
 "logo": "https://i.imgur.com/zKQMDsu.png",
 "ar": null,
 "cid": "BATVPublicChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MA",
+"subn": "Massachusetts"
 },
 {
 "cat": "AMERICAS",
@@ -36361,7 +36895,9 @@
 "logo": "https://i.imgur.com/vQ6a4VL.png",
 "ar": null,
 "cid": "BerksCommunityTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-PA",
+"subn": "Pennsylvania"
 },
 {
 "cat": "AMERICAS",
@@ -36371,7 +36907,9 @@
 "logo": "https://i.imgur.com/TUMiKCX.png",
 "ar": null,
 "cid": "BestofBATVChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MA",
+"subn": "Massachusetts"
 },
 {
 "cat": "AMERICAS",
@@ -36381,7 +36919,9 @@
 "logo": "https://betterlife.tulix.tv/img/channel/betterlife-web11.png",
 "ar": null,
 "cid": "BetterHealthTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-OR",
+"subn": "Oregon"
 },
 {
 "cat": "AMERICAS",
@@ -36401,7 +36941,9 @@
 "logo": "https://i.imgur.com/86IHKW2.png",
 "ar": null,
 "cid": "BetterLifeTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NV",
+"subn": "Nevada"
 },
 {
 "cat": "AMERICAS",
@@ -36411,7 +36953,9 @@
 "logo": "https://i.imgur.com/kEETRln.png",
 "ar": null,
 "cid": "Binge.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MT",
+"subn": "Montana"
 },
 {
 "cat": "AMERICAS",
@@ -36424,7 +36968,9 @@
 "cc": "US",
 "alt": [
 "https://thegateway.app/BizAndYou/BizTV/playlist.m3u8"
-]
+],
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -36434,7 +36980,9 @@
 "logo": "https://i.imgur.com/c9LiTz0.png",
 "ar": null,
 "cid": "BMCHDTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MA",
+"subn": "Massachusetts"
 },
 {
 "cat": "AMERICAS",
@@ -36464,7 +37012,9 @@
 "logo": "https://i.imgur.com/PUQtIa3.png",
 "ar": null,
 "cid": "CANTV19.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-IL",
+"subn": "Illinois"
 },
 {
 "cat": "AMERICAS",
@@ -36474,7 +37024,9 @@
 "logo": "https://i.imgur.com/KP5bCYr.png",
 "ar": null,
 "cid": "CANTV21.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-IL",
+"subn": "Illinois"
 },
 {
 "cat": "AMERICAS",
@@ -36484,7 +37036,9 @@
 "logo": "https://i.imgur.com/43EpWsD.png",
 "ar": null,
 "cid": "CANTV27.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-IL",
+"subn": "Illinois"
 },
 {
 "cat": "AMERICAS",
@@ -36494,7 +37048,9 @@
 "logo": "https://i.imgur.com/43EpWsD.png",
 "ar": null,
 "cid": "CANTV36.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-IL",
+"subn": "Illinois"
 },
 {
 "cat": "RELIGIOUS",
@@ -36504,7 +37060,9 @@
 "logo": "https://i.imgur.com/n3FffgF.png",
 "ar": null,
 "cid": "CanaldelaFe.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "RELIGIOUS",
@@ -36514,7 +37072,9 @@
 "logo": "https://i.imgur.com/RI9GbLX.jpg",
 "ar": null,
 "cid": "CatholicTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-LA",
+"subn": "Louisiana"
 },
 {
 "cat": "RELIGIOUS",
@@ -36544,7 +37104,9 @@
 "logo": "https://i.imgur.com/9f9YMsA.png",
 "ar": null,
 "cid": "CBNNews.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-KS",
+"subn": "Kansas"
 },
 {
 "cat": "AMERICAS",
@@ -36584,7 +37146,9 @@
 "logo": "https://i.imgur.com/M6FFkc3.png",
 "ar": null,
 "cid": "ClassicArtsShowcase.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -36619,7 +37183,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Comet_logo.svg/960px-Comet_logo.svg.png",
 "ar": null,
 "cid": "Comet.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-AZ",
+"subn": "Arizona"
 },
 {
 "cat": "AMERICAS",
@@ -36639,7 +37205,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/37/Cornerstone_Television_logo.png/960px-Cornerstone_Television_logo.png",
 "ar": null,
 "cid": "CornerstoneTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-TX",
+"subn": "Texas"
 },
 {
 "cat": "RELIGIOUS",
@@ -36649,7 +37217,9 @@
 "logo": "https://i.imgur.com/wS7FBCv.png",
 "ar": null,
 "cid": "CTN.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NV",
+"subn": "Nevada"
 },
 {
 "cat": "AMERICAS",
@@ -36659,7 +37229,9 @@
 "logo": "https://i.imgur.com/loGNYCc.png",
 "ar": null,
 "cid": "CVTVChannel192.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-VT",
+"subn": "Vermont"
 },
 {
 "cat": "AMERICAS",
@@ -36669,7 +37241,9 @@
 "logo": "https://i.imgur.com/loGNYCc.png",
 "ar": null,
 "cid": "CVTVChannel194.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-VT",
+"subn": "Vermont"
 },
 {
 "cat": "AMERICAS",
@@ -36679,7 +37253,9 @@
 "logo": "https://i.imgur.com/MRR6UL3.png",
 "ar": null,
 "cid": "DerryTV17.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NH",
+"subn": "New Hampshire"
 },
 {
 "cat": "AMERICAS",
@@ -36689,7 +37265,9 @@
 "logo": "https://i.imgur.com/MRR6UL3.png",
 "ar": null,
 "cid": "DerryTV23.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NH",
+"subn": "New Hampshire"
 },
 {
 "cat": "AMERICAS",
@@ -36709,7 +37287,9 @@
 "logo": "https://i.imgur.com/1fC7tqH.png",
 "ar": null,
 "cid": "DiyaTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NJ",
+"subn": "New Jersey"
 },
 {
 "cat": "AMERICAS",
@@ -36783,7 +37363,9 @@
 "logo": "https://i.imgur.com/lUBnKK1.png",
 "ar": null,
 "cid": "FaithTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "AMERICAS",
@@ -36793,7 +37375,9 @@
 "logo": "https://i.imgur.com/GvDRZgq.png",
 "ar": null,
 "cid": "FashionFinds.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-PA",
+"subn": "Pennsylvania"
 },
 {
 "cat": "AMERICAS",
@@ -36841,7 +37425,9 @@
 "castus-vod-dev.s3.amazonaws.com": {
 "ref": "https://fnx.org/"
 }
-}
+},
+"sub": "US-UT",
+"subn": "Utah"
 },
 {
 "cat": "AMERICAS",
@@ -36868,7 +37454,9 @@
 "alt": [
 "http://104.143.4.5:2080/funroads.m3u8",
 "https://a-cdn.klowdtv.com/live3/funroads_720p/playlist.m3u8"
-]
+],
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -36934,7 +37522,9 @@
 "logo": "https://yt3.googleusercontent.com/ytc/AGIKgqMoPQ32FU8R2lR71LXhYrC3tCHfjJEXcm6E9PEO=s176-c-k-c0x00ffffff-no-rj",
 "ar": null,
 "cid": "GillettePublicAccessTelevisionChannel189.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-WY",
+"subn": "Wyoming"
 },
 {
 "cat": "AMERICAS",
@@ -36944,7 +37534,9 @@
 "logo": "https://yt3.googleusercontent.com/ytc/AGIKgqMoPQ32FU8R2lR71LXhYrC3tCHfjJEXcm6E9PEO=s176-c-k-c0x00ffffff-no-rj",
 "ar": null,
 "cid": "GillettePublicAccessTelevisionChannel190.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-WY",
+"subn": "Wyoming"
 },
 {
 "cat": "AMERICAS",
@@ -36954,7 +37546,9 @@
 "logo": "https://yt3.googleusercontent.com/ytc/AGIKgqMoPQ32FU8R2lR71LXhYrC3tCHfjJEXcm6E9PEO=s176-c-k-c0x00ffffff-no-rj",
 "ar": null,
 "cid": "GillettePublicAccessTelevisionChannel192.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-WY",
+"subn": "Wyoming"
 },
 {
 "cat": "RELIGIOUS",
@@ -37028,7 +37622,9 @@
 "logo": "https://i.imgur.com/WE0cRXR.png",
 "ar": null,
 "cid": "GreaterLoveTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-LA",
+"subn": "Louisiana"
 },
 {
 "cat": "AMERICAS",
@@ -37092,7 +37688,9 @@
 "logo": "https://i.imgur.com/2qXqajS.png",
 "ar": null,
 "cid": "HopeChannelNorthAmerica.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-OR",
+"subn": "Oregon"
 },
 {
 "cat": "AMERICAS",
@@ -37102,7 +37700,9 @@
 "logo": "https://i.imgur.com/qCJ9Poe.png",
 "ar": null,
 "cid": "HSN2.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MO",
+"subn": "Missouri"
 },
 {
 "cat": "AMERICAS",
@@ -37122,7 +37722,9 @@
 "logo": "https://i.imgur.com/HrRUd6r.png",
 "ar": null,
 "cid": "IntheKitchen.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-PA",
+"subn": "Pennsylvania"
 },
 {
 "cat": "AMERICAS",
@@ -37172,7 +37774,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/en/5/50/Jewelry_television_logo.png",
 "ar": null,
 "cid": "JewelryTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -37202,7 +37806,9 @@
 "logo": "https://i.imgur.com/wkzwXFO.png",
 "ar": null,
 "cid": "KIIOLD101.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -37212,7 +37818,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/en/d/d9/KMCT_Monroe%27s_Christian_Television_logo.png",
 "ar": null,
 "cid": "KMCTTV391.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-LA",
+"subn": "Louisiana"
 },
 {
 "cat": "AMERICAS",
@@ -37242,7 +37850,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/This_TV_logo.svg/960px-This_TV_logo.svg.png",
 "ar": null,
 "cid": "KPVMLD251.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NV",
+"subn": "Nevada"
 },
 {
 "cat": "AMERICAS",
@@ -37258,7 +37868,9 @@
 "https://streaming-live-fcdn.api.prd.univisionnow.com/kftr/kftr.isml/hls/kftr.m3u8",
 "http://168.228.44.241:9997/play/a09e/index.m3u8",
 "https://streaming-live-fcdn.api.prd.univisionnow.com/wfut/wfut.isml/hls/wfut.m3u8"
-]
+],
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -37268,7 +37880,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/LAFF_logo.png/960px-LAFF_logo.png",
 "ar": null,
 "cid": "Laff.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MT",
+"subn": "Montana"
 },
 {
 "cat": "AMERICAS",
@@ -37288,7 +37902,9 @@
 "logo": "https://i.imgur.com/d5w2pT4.png",
 "ar": null,
 "cid": "LGTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MA",
+"subn": "Massachusetts"
 },
 {
 "cat": "AMERICAS",
@@ -37411,7 +38027,9 @@
 "logo": "https://i.imgur.com/eaVt8R1.png",
 "ar": null,
 "cid": "MariaVisionUSA.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "RELIGIOUS",
@@ -37437,7 +38055,9 @@
 "https://amg00312-amg00312c41-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c41-amgplt0022/playlist.m3u8",
 "https://amg00312-amg00312c43-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c43-amgplt0022/playlist.m3u8",
 "https://amg00312-amg00312c60-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c60-amgplt0022/playlist.m3u8"
-]
+],
+"sub": "US-OR",
+"subn": "Oregon"
 },
 {
 "cat": "AMERICAS",
@@ -37447,7 +38067,9 @@
 "logo": "https://i.imgur.com/QZcENP2.png",
 "ar": null,
 "cid": "MRVTVChannel44.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-VT",
+"subn": "Vermont"
 },
 {
 "cat": "AMERICAS",
@@ -37457,7 +38079,9 @@
 "logo": "https://i.imgur.com/QZcENP2.png",
 "ar": null,
 "cid": "MRVTVChannel45.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-VT",
+"subn": "Vermont"
 },
 {
 "cat": "AMERICAS",
@@ -37483,7 +38107,9 @@
 "logo": "https://i.imgur.com/iv9Vfcb.png",
 "ar": null,
 "cid": "NashuaETV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NH",
+"subn": "New Hampshire"
 },
 {
 "cat": "AMERICAS",
@@ -37493,7 +38119,9 @@
 "logo": "https://i.imgur.com/iv9Vfcb.png",
 "ar": null,
 "cid": "GovernmentTV16.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NH",
+"subn": "New Hampshire"
 },
 {
 "cat": "AMERICAS",
@@ -37503,7 +38131,9 @@
 "logo": "https://i.imgur.com/VKU9qwy.png",
 "ar": null,
 "cid": "NatickEducationChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MA",
+"subn": "Massachusetts"
 },
 {
 "cat": "AMERICAS",
@@ -37513,7 +38143,9 @@
 "logo": "https://i.imgur.com/eA2WSXa.png",
 "ar": null,
 "cid": "NatickGovernmentChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MA",
+"subn": "Massachusetts"
 },
 {
 "cat": "AMERICAS",
@@ -37523,7 +38155,9 @@
 "logo": "https://i.imgur.com/G4a3gW0.png",
 "ar": null,
 "cid": "NatickPublicAccessChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MA",
+"subn": "Massachusetts"
 },
 {
 "cat": "AMERICAS",
@@ -37559,7 +38193,9 @@
 "cc": "US",
 "alt": [
 "https://uni6rtmp.tulix.tv/nrbnetwork/myStream.sdp/playlist.m3u8"
-]
+],
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "AMERICAS",
@@ -37573,7 +38209,9 @@
 "alt": [
 "https://ntd02.akamaized.net/HD-LA/index.m3u8",
 "https://live.ntdtv.com/uwlive990/playlist.m3u8"
-]
+],
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -37629,7 +38267,9 @@
 "cc": "US",
 "alt": [
 "https://stirr.b-cdn.net/stirr/playlist.m3u8"
-]
+],
+"sub": "US-HI",
+"subn": "Hawaii"
 },
 {
 "cat": "AMERICAS",
@@ -37696,7 +38336,9 @@
 "logo": "https://i.imgur.com/ENOr31n.png",
 "ar": null,
 "cid": "PhillyCAM.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-PA",
+"subn": "Pennsylvania"
 },
 {
 "cat": "AMERICAS",
@@ -37706,7 +38348,9 @@
 "logo": "https://i.imgur.com/BmNc3hu.png",
 "ar": null,
 "cid": "PHLgovTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-PA",
+"subn": "Pennsylvania"
 },
 {
 "cat": "AMERICAS",
@@ -37739,7 +38383,9 @@
 "cc": "US",
 "alt": [
 "http://trn03.bozztv.com/gin-positiv/index.m3u8"
-]
+],
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "RELIGIOUS",
@@ -37759,7 +38405,9 @@
 "logo": "https://i.imgur.com/edswdOO.png",
 "ar": null,
 "cid": "QVC3.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MO",
+"subn": "Missouri"
 },
 {
 "cat": "AMERICAS",
@@ -37779,7 +38427,9 @@
 "logo": "https://static.wixstatic.com/media/ba7a6c_6cc667c69cf24b94934b9d7f2e9853a5~mv2.png",
 "ar": null,
 "cid": "RadiantTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-OH",
+"subn": "Ohio"
 },
 {
 "cat": "RELIGIOUS",
@@ -37863,7 +38513,9 @@
 "alt": [
 "https://rvtv-orka.b-cdn.net/RVTV-ORKA/index.m3u8",
 "https://rvtv-stirr.b-cdn.net/rvtv-on-stirr/playlist.m3u8"
-]
+],
+"sub": "US-NV",
+"subn": "Nevada"
 },
 {
 "cat": "AMERICAS",
@@ -37873,7 +38525,9 @@
 "logo": "https://i.imgur.com/cTLhQjo.png",
 "ar": null,
 "cid": "RVTVCivic.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-OR",
+"subn": "Oregon"
 },
 {
 "cat": "AMERICAS",
@@ -37883,7 +38537,9 @@
 "logo": "https://i.imgur.com/Vpv0P6t.png",
 "ar": null,
 "cid": "RVTVGrantsPass.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-OR",
+"subn": "Oregon"
 },
 {
 "cat": "AMERICAS",
@@ -37893,7 +38549,9 @@
 "logo": "https://i.imgur.com/0Qd9Ic7.png",
 "ar": null,
 "cid": "RVTVPrime.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-OR",
+"subn": "Oregon"
 },
 {
 "cat": "AMERICAS",
@@ -37903,7 +38561,9 @@
 "logo": "https://i.imgur.com/kOGQBZj.png",
 "ar": null,
 "cid": "RVTVVoices.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-OR",
+"subn": "Oregon"
 },
 {
 "cat": "RELIGIOUS",
@@ -37916,7 +38576,9 @@
 "cc": "US",
 "alt": [
 "https://cdn4.skygo.mn/live/disk1/SBN/HLSv3-FTA/SBN.m3u8"
-]
+],
+"sub": "US-AZ",
+"subn": "Arizona"
 },
 {
 "cat": "RELIGIOUS",
@@ -37950,7 +38612,9 @@
 "alt": [
 "https://stream-losangeles.scientology.org/master.m3u8",
 "https://stream-tampa.scientology.org/master.m3u8"
-]
+],
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -38046,7 +38710,9 @@
 "cc": "US",
 "alt": [
 "https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/chunklist.m3u8"
-]
+],
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "RELIGIOUS",
@@ -38085,7 +38751,9 @@
 "cc": "US",
 "alt": [
 "http://212.5.144.156:8080/tbn/index.m3u8"
-]
+],
+"sub": "US-MN",
+"subn": "Minnesota"
 },
 {
 "cat": "AMERICAS",
@@ -38131,7 +38799,9 @@
 "logo": "https://i.imgur.com/y47VBkE.png",
 "ar": null,
 "cid": "TCT.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -38141,7 +38811,9 @@
 "logo": "https://i.imgur.com/xeTtup8.png",
 "ar": null,
 "cid": "TeleBoston.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MA",
+"subn": "Massachusetts"
 },
 {
 "cat": "AMERICAS",
@@ -38161,7 +38833,9 @@
 "logo": "https://i.imgur.com/2LWc0OG.png",
 "ar": null,
 "cid": "ThePointTelevsionNetwork.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-GA",
+"subn": "Georgia"
 },
 {
 "cat": "AMERICAS",
@@ -38171,7 +38845,9 @@
 "logo": "https://i.imgur.com/p3RAxjp.png",
 "ar": null,
 "cid": "TheWalkTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "AMERICAS",
@@ -38194,7 +38870,9 @@
 "logo": "https://i.imgur.com/ltFBrrj.png",
 "ar": null,
 "cid": "TheWordNetwork.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MI",
+"subn": "Michigan"
 },
 {
 "cat": "RELIGIOUS",
@@ -38204,7 +38882,9 @@
 "logo": "https://i.imgur.com/ULtuRsj.png",
 "ar": null,
 "cid": "theDoveTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -38293,7 +38973,9 @@
 "logo": "https://i.imgur.com/At0BPeA.png",
 "ar": null,
 "cid": "TUTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-PA",
+"subn": "Pennsylvania"
 },
 {
 "cat": "AMERICAS",
@@ -38483,7 +39165,9 @@
 "logo": "https://i.imgur.com/3Om5TUc.png",
 "ar": null,
 "cid": "TVSAGovernmentChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-TX",
+"subn": "Texas"
 },
 {
 "cat": "AMERICAS",
@@ -38493,7 +39177,9 @@
 "logo": "https://i.imgur.com/3Om5TUc.png",
 "ar": null,
 "cid": "TVSAPublicChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-TX",
+"subn": "Texas"
 },
 {
 "cat": "AMERICAS",
@@ -38546,7 +39232,9 @@
 "logo": "https://i.imgur.com/jTD9nLE.png",
 "ar": null,
 "cid": "WHOHTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NY",
+"subn": "New York"
 },
 {
 "cat": "AMERICAS",
@@ -38556,7 +39244,9 @@
 "logo": "https://i.imgur.com/VgYCskX.png",
 "ar": null,
 "cid": "VisionLatinaNetwork.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-DC",
+"subn": "District of Columbia"
 },
 {
 "cat": "AMERICAS",
@@ -38576,7 +39266,9 @@
 "logo": "https://i.imgur.com/TjQP7kS.png",
 "ar": null,
 "cid": "W14DKD141.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-DE",
+"subn": "Delaware"
 },
 {
 "cat": "AMERICAS",
@@ -38586,7 +39278,9 @@
 "logo": "https://i.imgur.com/Btw83JA.png",
 "ar": null,
 "cid": "WGGSTV161.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-SC",
+"subn": "South Carolina"
 },
 {
 "cat": "AMERICAS",
@@ -38599,7 +39293,9 @@
 "cc": "US",
 "alt": [
 "https://world.lls.pbs.org/index.m3u8"
-]
+],
+"sub": "US-OK",
+"subn": "Oklahoma"
 },
 {
 "cat": "AMERICAS",
@@ -38629,7 +39325,9 @@
 "logo": "https://i.imgur.com/GBeBWNR.png",
 "ar": null,
 "cid": "iHolyfieldTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MI",
+"subn": "Michigan"
 },
 {
 "cat": "AMERICAS",
@@ -38649,7 +39347,9 @@
 "logo": "https://i.imgur.com/KeELZ1Y.png",
 "ar": null,
 "cid": "WLMB.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-OH",
+"subn": "Ohio"
 },
 {
 "cat": "AMERICAS",
@@ -38689,7 +39389,9 @@
 "logo": "https://i.imgur.com/MiPdjSX.png",
 "ar": null,
 "cid": "MegaTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -38699,7 +39401,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/en/3/3f/WVVH-CD_logo.png",
 "ar": null,
 "cid": "WVVHCD181.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NY",
+"subn": "New York"
 },
 {
 "cat": "AMERICAS",
@@ -38709,7 +39413,9 @@
 "logo": "https://i.imgur.com/l4qHAq6.png",
 "ar": null,
 "cid": "WWONTVChannel48.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NY",
+"subn": "New York"
 },
 {
 "cat": "AMERICAS",
@@ -38974,7 +39680,9 @@
 "logo": "https://i.imgur.com/oNUpXA9.png",
 "ar": null,
 "cid": "DareToDreamNetwork.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-WA",
+"subn": "Washington"
 },
 {
 "cat": "RELIGIOUS",
@@ -38984,7 +39692,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/3ABN_logo.svg/960px-3ABN_logo.svg.png",
 "ar": null,
 "cid": "3ABNEnglish.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "RELIGIOUS",
@@ -39017,7 +39727,9 @@
 "cc": "US",
 "alt": [
 "http://138.59.177.78:9999/play/a0a3/index.m3u8"
-]
+],
+"sub": "US-WA",
+"subn": "Washington"
 },
 {
 "cat": "RELIGIOUS",
@@ -39027,7 +39739,9 @@
 "logo": "https://i.imgur.com/K9ah20m.png",
 "ar": null,
 "cid": "3ABNProclaimNetwork.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-WA",
+"subn": "Washington"
 },
 {
 "cat": "AMERICAS",
@@ -39147,7 +39861,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Great_Entertainment_Television_2026.webp/1920px-Great_Entertainment_Television_2026.webp.png",
 "ar": null,
 "cid": "GreatEntertainmentTelevision.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-OR",
+"subn": "Oregon"
 },
 {
 "cat": "AMERICAS",
@@ -39197,7 +39913,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/en/d/d6/Pursuit_Channel_logo.png",
 "ar": null,
 "cid": "PursuitChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MS",
+"subn": "Mississippi"
 },
 {
 "cat": "AMERICAS",
@@ -39467,7 +40185,9 @@
 "logo": "https://yt3.googleusercontent.com/aj3kdBQTgfxP-bDnleou4m1ykjPRFexvfTZZuvWlNc75Hn9-NTqXYEdEJ_KOcTSsbKj24K1B9BM=s512-c-k-c0x00ffffff-no-rj",
 "ar": null,
 "cid": "HmongTVNetwork.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -41353,7 +42073,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png",
 "ar": null,
 "cid": "BBCOne.uk",
-"cc": "UK"
+"cc": "UK",
+"sub": "GB-WLS",
+"subn": "Wales"
 },
 {
 "cat": "EUROPE",
@@ -41363,7 +42085,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/960px-BBC_Two_logo_2021.svg.png",
 "ar": null,
 "cid": "BBCTwo.uk",
-"cc": "UK"
+"cc": "UK",
+"sub": "GB-WLS",
+"subn": "Wales"
 },
 {
 "cat": "EUROPE",
@@ -41505,7 +42229,9 @@
 "cc": "UK",
 "alt": [
 "https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8"
-]
+],
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "RELIGIOUS",
@@ -46658,7 +47384,9 @@
 "cc": "DE",
 "alt": [
 "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8"
-]
+],
+"sub": "DE-BY",
+"subn": "Bayern"
 },
 {
 "cat": "EUROPE",
@@ -46920,7 +47648,9 @@
 "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_mv/master.m3u8",
 "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_nds/master.m3u8",
 "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_sh/master.m3u8"
-]
+],
+"sub": "DE-HH",
+"subn": "Hamburg"
 },
 {
 "cat": "EUROPE",
@@ -47434,7 +48164,9 @@
 "https://wdrlokalzeit.akamaized.net/hls/live/2018026-b/wdrlz_bielefeld/master.m3u8",
 "https://wdrlokalzeit.akamaized.net/hls/live/2018021-b/wdrlz_bonn/master.m3u8",
 "https://wdrlokalzeit.akamaized.net/hls/live/2018022-b/wdrlz_dortmund/master.m3u8"
-]
+],
+"sub": "DE-NW",
+"subn": "Nordrhein-Westfalen"
 },
 {
 "cat": "EUROPE",
@@ -47517,7 +48249,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/MDR_Logo_2017.svg/960px-MDR_Logo_2017.svg.png",
 "ar": null,
 "cid": "MDRFernsehen.de",
-"cc": "DE"
+"cc": "DE",
+"sub": "DE-SN",
+"subn": "Sachsen"
 },
 {
 "cat": "EUROPE",
@@ -47550,7 +48284,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Rbb_Fernsehen_Logo_2017.08.svg/960px-Rbb_Fernsehen_Logo_2017.08.svg.png",
 "ar": null,
 "cid": "rbbFernsehen.de",
-"cc": "DE"
+"cc": "DE",
+"sub": "DE-BE",
+"subn": "Berlin"
 },
 {
 "cat": "EUROPE",
@@ -48691,7 +49427,9 @@
 "logo": "https://i.imgur.com/FCXqPer.png",
 "ar": null,
 "cid": "KannurVision.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "WNEWS",
@@ -49332,7 +50070,9 @@
 "web-ndtv-marathi.akamaized.net": {
 "ref": "https://marathi.ndtv.com/"
 }
-}
+},
+"sub": "IN-MH",
+"subn": "Maharashtra"
 },
 {
 "cat": "WNEWS",
@@ -50686,7 +51426,9 @@
 "cc": "IN",
 "alt": [
 "https://rt-india.rttv.com/dvr/rtindia/playlist.m3u8"
-]
+],
+"sub": "IN-DL",
+"subn": "Delhi"
 },
 {
 "cat": "WNEWS",
@@ -51027,7 +51769,9 @@
 "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Suriyan-tv-logo_2000_X_1125_Transpharent.png",
 "ar": null,
 "cid": "SuriyanTV.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-TN",
+"subn": "Tamil Nadu"
 },
 {
 "cat": "WNEWS",
@@ -51489,7 +52233,9 @@
 "cc": "IN",
 "alt": [
 "https://mumbai-edge.smartplaytv.in/utv/index.m3u8"
-]
+],
+"sub": "IN-TN",
+"subn": "Tamil Nadu"
 },
 {
 "cat": "KIDS",
@@ -51562,7 +52308,9 @@
 "logo": "https://i.imgur.com/SvXCjha.png",
 "ar": null,
 "cid": "VBCNews.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "WNEWS",
@@ -51902,7 +52650,9 @@
 "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsJa22iI5c9DGIqWiFrzV3PC58wLh6i4rJSykKBZ7897Gn1diU_QfHepY8fLioJO8Ho6yGNhSrXPlBOy5_ySmNriX4dGGUe3HYLGdmBlMU6UWqSzEBE9S83OFrLCCUPfPXjHAZ7LqFj4ztHjIe0BTA70LmPo6rph3gTAUJHedjTemhZYli_bT-Xvl_PNlQ/s370/BrowserPreview_tmp.gif",
 "ar": null,
 "cid": "MediaVisionLiveTV.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "WNEWS",
@@ -52261,7 +53011,9 @@
 "logo": "https://arputharyesutv.net/wp-content/uploads/2022/07/AR-LOGO-PNG.png",
 "ar": null,
 "cid": "ArputharYesuTV.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-TN",
+"subn": "Tamil Nadu"
 },
 {
 "cat": "ASIA",
@@ -52355,7 +53107,9 @@
 "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/aanadhamtvtamil.png",
 "ar": null,
 "cid": "BhagyamTV.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-TN",
+"subn": "Tamil Nadu"
 },
 {
 "cat": "RELIGIOUS",
@@ -52446,7 +53200,9 @@
 "logo": "https://play-lh.googleusercontent.com/q5iULjQ59LU1X_ExM6aKYQk64fouGbzBtdKTgNSgO8sHdGfTcgcbIaunns9pATnwu2ttBpAm-DftDzV6u-ClJg8",
 "ar": null,
 "cid": "CCNET.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "RELIGIOUS",
@@ -52528,7 +53284,9 @@
 "logo": "https://play-lh.googleusercontent.com/i1oMnqeHg0lx5Dz-cndC9KWlDiwcY12_fif6YIVRYWZbw2CgpuGzabrWTPeh2aAa61PYXxSvWPtYlbSOLPbYmDs",
 "ar": null,
 "cid": "CityChannelHD.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "ASIA",
@@ -52538,7 +53296,9 @@
 "logo": "https://play-lh.googleusercontent.com/eO1Si1pAb0f-4E5ZTHqOCvIrcVEtNBOgex-Y6lRQTYaV04mbjQpm4oJKmv42CIM5L12bdbmH6Voh7dXZk6ZW=w240-h480",
 "ar": null,
 "cid": "CityVisionKannur.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "ASIA",
@@ -53340,7 +54100,9 @@
 "logo": "https://play-lh.googleusercontent.com/P1gCOSlZjwEzxi6wy4zcvqYwBf6SdTXiGhnuIAIW8lNu9Ka-v28vXz2vUFqwFXQH6mCeFkQdphJVjYK0Qj30hQ=w240-h480-rw",
 "ar": null,
 "cid": "DrishyaTV.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "ASIA",
@@ -53350,7 +54112,9 @@
 "logo": "https://play-lh.googleusercontent.com/9HetsKoBEAixDgC6P9kKuy7EqiPmd2wUewuaD0-DuDbBxrHmQPTGIsc6DtZd5nmj5pod-mHLlIWJMOFlsC0XPWA",
 "ar": null,
 "cid": "DrisyaNewsPala.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "ASIA",
@@ -53360,7 +54124,9 @@
 "logo": "https://play-lh.googleusercontent.com/8O2ugQ2n4Y3Mt8j4sfTd52RizgIJwbu7U1mtF3Fk1hDbXc3yIGgvFqriLoO2InOX0ajgwaITdnGJV_w6HRac0Q",
 "ar": null,
 "cid": "DrisyaTV.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "RELIGIOUS",
@@ -53827,7 +54593,9 @@
 "https://yuppnimresmum.akamaized.net/28072023/smil:hosanna.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
 "https://ktismaservers.in:3349/live/hosannatvlive.m3u8",
 "https://ktismaservers.in:3466/live/hosannattvhindhilive.m3u8"
-]
+],
+"sub": "IN-TN",
+"subn": "Tamil Nadu"
 },
 {
 "cat": "ASIA",
@@ -53946,7 +54714,9 @@
 "cc": "IN",
 "alt": [
 "https://mumbai-edge.smartplaytv.in/JoyTV/index.m3u8"
-]
+],
+"sub": "IN-TN",
+"subn": "Tamil Nadu"
 },
 {
 "cat": "RELIGIOUS",
@@ -53966,7 +54736,9 @@
 "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9HJ1d-xOsWKg7ZYyU7algdOhJspVrXQUvQnCxqKfsrw&s=10",
 "ar": null,
 "cid": "K7KeralamChannel.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "ASIA",
@@ -54054,7 +54826,9 @@
 "logo": "https://play-lh.googleusercontent.com/sfxGAj8et5iKbygQ7Plp6gSvsvLodM4b7HU0K_1dx_etJMo3FUEIkf0z7KdWTEb-Gwhx5Vz9bQjpB8g_oz6jry0=w240-h480",
 "ar": null,
 "cid": "KCNKasargod.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "ASIA",
@@ -54221,7 +54995,9 @@
 "logo": "https://mahimaitv.com/images/mahimaitamil.png",
 "ar": null,
 "cid": "MahimaiTV.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-TN",
+"subn": "Tamil Nadu"
 },
 {
 "cat": "RELIGIOUS",
@@ -54261,7 +55037,9 @@
 "logo": "https://i.ibb.co/p6kf0FfH/1000151556.png",
 "ar": null,
 "cid": "MalabarPlus.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "ASIA",
@@ -54271,7 +55049,9 @@
 "logo": "https://cdn.aptoide.com/imgs/f/c/d/fcdcdfe7f3ced7623f252e9ea0080374_icon.png",
 "ar": null,
 "cid": "MalappuramCableVision.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "RELIGIOUS",
@@ -54394,7 +55174,9 @@
 "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt8NN2CHm8hxb4cvs3MVWnHwk7bPKROjAgKhSBAH1b2CZo9Aw-eyXS_KgY&s=10",
 "ar": null,
 "cid": "MediaTodayNewsHD.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "ASIA",
@@ -54404,7 +55186,9 @@
 "logo": "https://www.meialai.com/assets/meialai-DBaBUZTH.png",
 "ar": null,
 "cid": "MeiAlaiTV.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-TN",
+"subn": "Tamil Nadu"
 },
 {
 "cat": "RELIGIOUS",
@@ -54555,7 +55339,9 @@
 "logo": "https://livetv.ashokadigital.net/upload/logo/1739890627_WhatsApp_Image_2025-02-18_at_8.25.19_PM__1_-removebg-preview.png",
 "ar": null,
 "cid": "NVision.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "RELIGIOUS",
@@ -54677,7 +55463,9 @@
 "logo": "https://play-lh.googleusercontent.com/xIfTwT6zDR2ZIXzHQww22f4pf6uahuDe_f0qexCJfKgvf4QD34g-RPAEPj5BVW6HjCldWcO9d8af93mDZAX0",
 "ar": null,
 "cid": "NetworkPayyanur.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "ASIA",
@@ -54687,7 +55475,9 @@
 "logo": "https://i.ibb.co/Sw4cdy9b/new-vision-hd.jpg",
 "ar": null,
 "cid": "NewVisionHD.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "ASIA",
@@ -54717,7 +55507,9 @@
 "logo": "https://play-lh.googleusercontent.com/JLiLXoTU8b57K5qjOdLZ_vlsZ45DpKdVOsobf9WIOYuX9MzEztvmdnTDJOSjnasmOlC4ZblYfgBb7nYYz2fBZw=w240-h480-rw",
 "ar": null,
 "cid": "NewStar.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "RELIGIOUS",
@@ -54789,7 +55581,9 @@
 "alt": [
 "https://live.olidigital.in/olitv/olitv/index.m3u8",
 "https://v4.tustreaming.cl/retroplaytv/index.m3u8"
-]
+],
+"sub": "IN-TN",
+"subn": "Tamil Nadu"
 },
 {
 "cat": "RELIGIOUS",
@@ -55793,7 +56587,9 @@
 "logo": "https://play-lh.googleusercontent.com/R8Z8juih4xjZthHZeKnFqJTLFmf-GZfRLvcVHdeX7VNw568mvI6mES5LVbvTlPOSO8qoAjDE01fGy93XKkliyg=w512-h512",
 "ar": null,
 "cid": "SouthVision.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "ASIA",
@@ -55917,7 +56713,9 @@
 "cc": "IN",
 "alt": [
 "https://stream.ottlive.co.in/subintvtamil/index.m3u8"
-]
+],
+"sub": "IN-TN",
+"subn": "Tamil Nadu"
 },
 {
 "cat": "ASIA",
@@ -56175,7 +56973,9 @@
 "logo": "https://i.ibb.co/BVR60w26/utv-hd-24x7.jpg",
 "ar": null,
 "cid": "UTVHD24x7.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "ASIA",
@@ -56185,7 +56985,9 @@
 "logo": "https://utvpkd.in/assets/img/logo.png",
 "ar": null,
 "cid": "UTVPalakkad.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "RELIGIOUS",
@@ -56332,7 +57134,9 @@
 "logo": "https://i.imgur.com/yF2C4Dt.png",
 "ar": null,
 "cid": "WayanadVision.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "ASIA",
@@ -56342,7 +57146,9 @@
 "logo": "https://play-lh.googleusercontent.com/UxJ6sG6LdpaAXZOvR8EJyYa9PVx3gZWzetMe6MKHeguGSyyDHBDzKX5gN6Z75cQCni609w3YyuLSlE5qWPhG-Q",
 "ar": null,
 "cid": "WayanadVisionMovies.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "ASIA",
@@ -56352,7 +57158,9 @@
 "logo": "https://i.ibb.co/zTZk83Z3/wayand-vision-plus.jpg",
 "ar": null,
 "cid": "WayanadVisionPlus.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "RELIGIOUS",
@@ -56466,7 +57274,9 @@
 "logo": "https://tataprime.wordpress.com/wp-content/uploads/2024/04/20240404_2325294121001855085015262.png?utm_source=chatgpt.com",
 "ar": null,
 "cid": "CitiChannelOnline.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "ASIA",
@@ -56476,7 +57286,9 @@
 "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSPFzHWrn0TmwqUhDbAOQkqLanx7qh-VSfeqLWub6NTQ&s=10",
 "ar": null,
 "cid": "MalabarChannelLive.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "ASIA",
@@ -56486,7 +57298,9 @@
 "logo": "https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun",
 "ar": null,
 "cid": "Nattuvartha.in",
-"cc": "IN"
+"cc": "IN",
+"sub": "IN-KL",
+"subn": "Kerala"
 },
 {
 "cat": "ASIA",
@@ -56582,7 +57396,9 @@
 "cc": "ES",
 "alt": [
 "https://directes-tv-int.3catdirectes.cat/live-origin/bondia-hls/master.m3u8"
-]
+],
+"sub": "ES-CT",
+"subn": "Catalunya"
 },
 {
 "cat": "EUROPE",
@@ -56622,7 +57438,9 @@
 "logo": "https://i.imgur.com/lznnA4v.png",
 "ar": null,
 "cid": "CanalSurAndalucia.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-AN",
+"subn": "Andalucía"
 },
 {
 "cat": "EUROPE",
@@ -56632,7 +57450,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Canal_Sur_2_-_2017_logo.png/500px-Canal_Sur_2_-_2017_logo.png",
 "ar": null,
 "cid": "CanalSur2.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-AN",
+"subn": "Andalucía"
 },
 {
 "cat": "EUROPE",
@@ -56647,7 +57467,9 @@
 "ingest2-video.streaming-pro.com": {
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
 }
-}
+},
+"sub": "ES-CT",
+"subn": "Catalunya"
 },
 {
 "cat": "EUROPE",
@@ -56667,7 +57489,9 @@
 "logo": "https://i.imgur.com/GGn7itj.png",
 "ar": null,
 "cid": "CetelmonTV.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-VC",
+"subn": "Valenciana"
 },
 {
 "cat": "EUROPE",
@@ -56677,7 +57501,9 @@
 "logo": "https://i.imgur.com/CTQgqsM.png",
 "ar": null,
 "cid": "CiudadesdelOcioTV.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-VC",
+"subn": "Valenciana"
 },
 {
 "cat": "EUROPE",
@@ -56687,7 +57513,9 @@
 "logo": "https://i.imgur.com/dlrazec.png",
 "ar": null,
 "cid": "Condavision.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-AN",
+"subn": "Andalucía"
 },
 {
 "cat": "EUROPE",
@@ -56697,7 +57525,9 @@
 "logo": "https://i.imgur.com/QTA40lP.png",
 "ar": null,
 "cid": "DiezTVLasVillas.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-AN",
+"subn": "Andalucía"
 },
 {
 "cat": "EUROPE",
@@ -56707,7 +57537,9 @@
 "logo": "https://i.imgur.com/o2a7s4W.png",
 "ar": null,
 "cid": "DiezTVUbeda.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-J",
+"subn": "Jaén"
 },
 {
 "cat": "EUROPE",
@@ -56727,7 +57559,9 @@
 "logo": "https://i.imgur.com/qdlW6cg.png",
 "ar": null,
 "cid": "DurangaldekoTelebista.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-PV",
+"subn": "País Vasco"
 },
 {
 "cat": "EUROPE",
@@ -56747,7 +57581,9 @@
 "logo": "https://i.imgur.com/tjI0dLx.png",
 "ar": null,
 "cid": "Elche7TV.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-V",
+"subn": "Valencia"
 },
 {
 "cat": "EUROPE",
@@ -56757,7 +57593,9 @@
 "logo": "https://i.imgur.com/jc0lUbX.png",
 "ar": null,
 "cid": "EmpordaTV.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-GI",
+"subn": "Girona"
 },
 {
 "cat": "EUROPE",
@@ -56767,7 +57605,9 @@
 "logo": "https://i.imgur.com/rMAB720.png",
 "ar": null,
 "cid": "EsteponaTelevision.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-AN",
+"subn": "Andalucía"
 },
 {
 "cat": "EUROPE",
@@ -56812,7 +57652,9 @@
 "logo": "https://i.imgur.com/bVUEmx9.png",
 "ar": null,
 "cid": "ETBEvents1.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-BI",
+"subn": "Bizkaia"
 },
 {
 "cat": "RELIGIOUS",
@@ -56832,7 +57674,9 @@
 "logo": "https://i.ibb.co/D9LGcNf/Patalla-streaming.png",
 "ar": null,
 "cid": "FuengirolaTV.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-AN",
+"subn": "Andalucía"
 },
 {
 "cat": "EUROPE",
@@ -56842,7 +57686,9 @@
 "logo": "https://i.ibb.co/MpvjCzC/Fuerteventura-tv-service-webtv-488969d1-1.png",
 "ar": null,
 "cid": "FuerteventuraTV.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-CN",
+"subn": "Canarias"
 },
 {
 "cat": "EUROPE",
@@ -56852,7 +57698,9 @@
 "logo": "https://i.imgur.com/dvkzH8n.png",
 "ar": null,
 "cid": "GaliciaTVEuropa.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-GA",
+"subn": "Galicia"
 },
 {
 "cat": "EUROPE",
@@ -56862,7 +57710,9 @@
 "logo": "https://i.imgur.com/eaLIJzK.png",
 "ar": null,
 "cid": "GoienaEus.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-SS",
+"subn": "Gipuzkoa"
 },
 {
 "cat": "EUROPE",
@@ -56885,7 +57735,9 @@
 "logo": "https://i.imgur.com/ulSkAjZ.png",
 "ar": null,
 "cid": "InteralmeriaTV.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-AN",
+"subn": "Andalucía"
 },
 {
 "cat": "EUROPE",
@@ -56908,7 +57760,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Logo_La_2_Canarias.png/960px-Logo_La_2_Canarias.png",
 "ar": null,
 "cid": "La2Canarias.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-CN",
+"subn": "Canarias"
 },
 {
 "cat": "EUROPE",
@@ -56921,7 +57775,9 @@
 "cc": "ES",
 "alt": [
 "https://rtvelivestream.rtve.es/rtvesec/cat/la2_cat_main_dvr.m3u8"
-]
+],
+"sub": "ES-CT",
+"subn": "Catalunya"
 },
 {
 "cat": "EUROPE",
@@ -56931,7 +57787,9 @@
 "logo": "https://tbsfibra.es/wp-content/uploads/2022/07/17-8-MEDITERRANEO.png",
 "ar": null,
 "cid": "La8Mediterraneo.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-VC",
+"subn": "Valenciana"
 },
 {
 "cat": "EUROPE",
@@ -56951,7 +57809,9 @@
 "logo": "https://i.imgur.com/RH1zLLs.png",
 "ar": null,
 "cid": "Mijas340TV.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-MA",
+"subn": "Málaga"
 },
 {
 "cat": "EUROPE",
@@ -56974,7 +57834,9 @@
 "cc": "ES",
 "alt": [
 "http://amaru.dyndns.org:8870/0.m3u8"
-]
+],
+"sub": "ES-CN",
+"subn": "Canarias"
 },
 {
 "cat": "EUROPE",
@@ -56984,7 +57846,9 @@
 "logo": "https://i.imgur.com/kUhFkVF.png",
 "ar": null,
 "cid": "OndaAlgeciras.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-CA",
+"subn": "Cádiz"
 },
 {
 "cat": "EUROPE",
@@ -56994,7 +57858,9 @@
 "logo": "https://i.imgur.com/sOBMnby.png",
 "ar": null,
 "cid": "OndaCadiz.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-AN",
+"subn": "Andalucía"
 },
 {
 "cat": "EUROPE",
@@ -57034,7 +57900,9 @@
 "logo": "https://i.imgur.com/mPvSubP.png",
 "ar": null,
 "cid": "RiberaTV.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-V",
+"subn": "Valencia"
 },
 {
 "cat": "EUROPE",
@@ -57064,7 +57932,9 @@
 "logo": "https://i.imgur.com/o9Ro8TR.png",
 "ar": null,
 "cid": "RadioTelevisionMarbella.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-AN",
+"subn": "Andalucía"
 },
 {
 "cat": "RELIGIOUS",
@@ -57099,7 +57969,9 @@
 "logo": "https://i.imgur.com/w5NTWpl.png",
 "ar": null,
 "cid": "TeleElx.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-VC",
+"subn": "Valenciana"
 },
 {
 "cat": "EUROPE",
@@ -57109,7 +57981,9 @@
 "logo": "https://i.imgur.com/BXyplMX.png",
 "ar": null,
 "cid": "Teleganes.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-MD",
+"subn": "Madrid"
 },
 {
 "cat": "EUROPE",
@@ -57119,7 +57993,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/TeleMadrid.svg/960px-TeleMadrid.svg.png",
 "ar": null,
 "cid": "Telemadrid.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-MD",
+"subn": "Madrid"
 },
 {
 "cat": "EUROPE",
@@ -57129,7 +58005,9 @@
 "logo": "https://i.imgur.com/cHMfmO7.png",
 "ar": null,
 "cid": "Teleonuba.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-AN",
+"subn": "Andalucía"
 },
 {
 "cat": "EUROPE",
@@ -57152,7 +58030,9 @@
 "cc": "ES",
 "alt": [
 "https://d1oyt3v08gcy18.cloudfront.net/index-events.m3u8"
-]
+],
+"sub": "ES-CN",
+"subn": "Canarias"
 },
 {
 "cat": "RELIGIOUS",
@@ -57172,7 +58052,9 @@
 "logo": "https://www.tenerifeplus.tv/assets/logo/tfplus.svg",
 "ar": null,
 "cid": "TenerifePlusTV.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-TF",
+"subn": "Santa Cruz de Tenerife"
 },
 {
 "cat": "EUROPE",
@@ -57231,7 +58113,9 @@
 "ingest1-video.streaming-pro.com": {
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
 }
-}
+},
+"sub": "ES-B",
+"subn": "Barcelona"
 },
 {
 "cat": "EUROPE",
@@ -57270,7 +58154,9 @@
 "logo": "https://i.imgur.com/dvkzH8n.png",
 "ar": null,
 "cid": "TVGMiraRadioGalega.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-GA",
+"subn": "Galicia"
 },
 {
 "cat": "EUROPE",
@@ -57290,7 +58176,9 @@
 "logo": "https://i.imgur.com/EW2bfix.png",
 "ar": null,
 "cid": "UniversTV.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-VC",
+"subn": "Valenciana"
 },
 {
 "cat": "EUROPE",
@@ -57300,7 +58188,9 @@
 "logo": "https://i.imgur.com/V23bltn.png",
 "ar": null,
 "cid": "UrolaTelebista.es",
-"cc": "ES"
+"cc": "ES",
+"sub": "ES-PV",
+"subn": "País Vasco"
 },
 {
 "cat": "EUROPE",
@@ -58821,7 +59711,9 @@
 "logo": "https://www.peer.biz/peertv-iptv/peer-tv-alto-adige.png",
 "ar": null,
 "cid": "PeerTVAltoAdige.it",
-"cc": "IT"
+"cc": "IT",
+"sub": "IT-32",
+"subn": "Trentino-Alto Adige"
 },
 {
 "cat": "EUROPE",
@@ -58831,7 +59723,9 @@
 "logo": "https://www.peer.biz/peertv-iptv/peer-tv-south-tyrol.png",
 "ar": null,
 "cid": "PeerTVSouthTyrol.it",
-"cc": "IT"
+"cc": "IT",
+"sub": "IT-32",
+"subn": "Trentino-Alto Adige"
 },
 {
 "cat": "EUROPE",
@@ -58841,7 +59735,9 @@
 "logo": "https://www.peer.biz/peertv-iptv/peer-tv-suedtirol.png",
 "ar": null,
 "cid": "PeerTVSudtirol.it",
-"cc": "IT"
+"cc": "IT",
+"sub": "IT-32",
+"subn": "Trentino-Alto Adige"
 },
 {
 "cat": "EUROPE",
@@ -58948,7 +59844,9 @@
 "https://tgrfriuli-live.akamaized.net/hls/live/2025564/tgrfriuli/tgrfriuli/playlist.m3u8",
 "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_tre/live.livx/playlist.m3u8",
 "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308709"
-]
+],
+"sub": "IT-65",
+"subn": "Abruzzo"
 },
 {
 "cat": "EUROPE",
@@ -59044,7 +59942,9 @@
 "wzstreaming.rai.it": {
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
 }
-}
+},
+"sub": "IT-32",
+"subn": "Trentino-Alto Adige"
 },
 {
 "cat": "EUROPE",
@@ -59221,7 +60121,9 @@
 "logo": "https://www.taurianovatv.it/wp-content/uploads/2024/04/cropped-FotoJet-2-HD15.jpg",
 "ar": null,
 "cid": "TaurianovaTV.it",
-"cc": "IT"
+"cc": "IT",
+"sub": "IT-78",
+"subn": "Calabria"
 },
 {
 "cat": "EUROPE",
@@ -59925,7 +60827,9 @@
 "https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8",
 "https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8",
 "https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8"
-]
+],
+"sub": "RU-YEV",
+"subn": "Yevreyskaya avtonomnaya oblast'"
 },
 {
 "cat": "KIDS",
@@ -60229,7 +61133,9 @@
 "logo": "https://i.imgur.com/BKaEtqL.png",
 "ar": null,
 "cid": "AstrahanRuSport.ru",
-"cc": "RU"
+"cc": "RU",
+"sub": "RU-AST",
+"subn": "Astrakhanskaya oblast'"
 },
 {
 "cat": "WNEWS",
@@ -60246,7 +61152,9 @@
 "https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8",
 "http://belnovosti.cdn.easyhoster.ru:8080/stream.m3u8",
 "http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8"
-]
+],
+"sub": "RU-KDA",
+"subn": "Krasnodarskiy kray"
 },
 {
 "cat": "WNEWS",
@@ -60256,7 +61164,9 @@
 "logo": "https://i.imgur.com/l7JZ79P.png",
 "ar": null,
 "cid": "Tolk.ru",
-"cc": "RU"
+"cc": "RU",
+"sub": "RU-ALT",
+"subn": "Altayskiy kray"
 },
 {
 "cat": "ASIA",
@@ -60336,7 +61246,9 @@
 "cc": "RU",
 "alt": [
 "https://12channel.bonus-tv.ru/cdn/12channel_blackout/playlist.m3u8"
-]
+],
+"sub": "RU-OMS",
+"subn": "Omskaya oblast'"
 },
 {
 "cat": "ASIA",
@@ -60455,7 +61367,9 @@
 "live-8knsk.cdnvideo.ru": {
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0"
 }
-}
+},
+"sub": "RU-NVS",
+"subn": "Novosibirskaya oblast'"
 },
 {
 "cat": "ASIA",
@@ -60465,7 +61379,9 @@
 "logo": "https://i.imgur.com/k8JjFDw.png",
 "ar": null,
 "cid": "Channel10.ru",
-"cc": "RU"
+"cc": "RU",
+"sub": "RU-KEM",
+"subn": "Kemerovskaya oblast'"
 },
 {
 "cat": "ASIA",
@@ -60548,7 +61464,9 @@
 "cc": "RU",
 "alt": [
 "https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8"
-]
+],
+"sub": "RU-KYA",
+"subn": "Krasnoyarskiy kray"
 },
 {
 "cat": "ASIA",
@@ -60578,7 +61496,9 @@
 "logo": "https://i.imgur.com/yrN0Vl6.png",
 "ar": null,
 "cid": "Groznyj.ru",
-"cc": "RU"
+"cc": "RU",
+"sub": "RU-CE",
+"subn": "Chechenskaya Respublika"
 },
 {
 "cat": "ASIA",
@@ -60686,7 +61606,9 @@
 "cdn4.skygo.mn": {
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36"
 }
-}
+},
+"sub": "RU-BA",
+"subn": "Bashkortostan, Respublika"
 },
 {
 "cat": "ASIA",
@@ -60701,7 +61623,9 @@
 "https://stream.smotrim.ru/hls2/givc9/playlist_4.m3u8",
 "https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8",
 "https://stream.smotrim.ru/hls/moscow_24/playlist.m3u8?entity=channel&id=76&sign=e8e1bc15ce94ee7718ef8948500e5d21"
-]
+],
+"sub": "RU-MOW",
+"subn": "Moskva"
 },
 {
 "cat": "ASIA",
@@ -60711,7 +61635,9 @@
 "logo": "https://i.imgur.com/QDqDQzt.png",
 "ar": null,
 "cid": "MoskvaDoveriye.ru",
-"cc": "RU"
+"cc": "RU",
+"sub": "RU-MOS",
+"subn": "Moskovskaya oblast'"
 },
 {
 "cat": "ASIA",
@@ -60859,7 +61785,9 @@
 "ref": "https://gtrkvainah.ru/",
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 OPR/130.0.0.0 (Edition std-2)"
 }
-}
+},
+"sub": "RU-CE",
+"subn": "Chechenskaya Respublika"
 },
 {
 "cat": "ASIA",
@@ -60891,7 +61819,9 @@
 "https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8",
 "https://live-gtrk.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8",
 "https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/russia1-hd/index.m3u8"
-]
+],
+"sub": "RU-ZAB",
+"subn": "Zabaykal'skiy kray"
 },
 {
 "cat": "ASIA",
@@ -60926,7 +61856,9 @@
 "rt-nw-spb-htlive.cdn.ngenix.net": {
 "ua": "WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer"
 }
-}
+},
+"sub": "RU-SPE",
+"subn": "Sankt-Peterburg"
 },
 {
 "cat": "ASIA",
@@ -61083,7 +62015,9 @@
 "logo": "https://i.imgur.com/58u9TQT.png",
 "ar": null,
 "cid": "TNVTatarstan.ru",
-"cc": "RU"
+"cc": "RU",
+"sub": "RU-TA",
+"subn": "Tatarstan, Respublika"
 },
 {
 "cat": "ASIA",
@@ -61226,7 +62160,9 @@
 "logo": "https://i.imgur.com/w4ys6zm.png",
 "ar": null,
 "cid": "AstrahanRuTV.ru",
-"cc": "RU"
+"cc": "RU",
+"sub": "RU-AST",
+"subn": "Astrakhanskaya oblast'"
 },
 {
 "cat": "ASIA",
@@ -61246,7 +62182,9 @@
 "logo": "https://i.imgur.com/JQZkxeA.png",
 "ar": null,
 "cid": "555.ru",
-"cc": "RU"
+"cc": "RU",
+"sub": "UA-43",
+"subn": "Avtonomna Respublika Krym"
 },
 {
 "cat": "AMERICAS",
@@ -61485,7 +62423,9 @@
 "logo": "https://i.imgur.com/KgetM8j.png",
 "ar": null,
 "cid": "AdessoTV.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-RS",
+"subn": "Rio Grande do Sul"
 },
 {
 "cat": "AMERICAS",
@@ -61505,7 +62445,9 @@
 "logo": "https://i.imgur.com/jl39ula.png",
 "ar": null,
 "cid": "ArarunaTV.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-PB",
+"subn": "Paraiba"
 },
 {
 "cat": "AMERICAS",
@@ -61550,7 +62492,9 @@
 "logo": "https://i.imgur.com/7SE4CkE.png",
 "ar": null,
 "cid": "CanalFDR.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-CE",
+"subn": "Ceara"
 },
 {
 "cat": "AMERICAS",
@@ -61570,7 +62514,9 @@
 "logo": "https://i.imgur.com/0cq0BPp.png",
 "ar": null,
 "cid": "CanalSete.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-MG",
+"subn": "Minas Gerais"
 },
 {
 "cat": "AMERICAS",
@@ -61590,7 +62536,9 @@
 "logo": "https://i.imgur.com/SnaIMgj.png",
 "ar": null,
 "cid": "ChromaTV.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-SP",
+"subn": "Sao Paulo"
 },
 {
 "cat": "AMERICAS",
@@ -61620,7 +62568,9 @@
 "logo": "https://i.imgur.com/qHwTWlz.png",
 "ar": null,
 "cid": "ConectaMaisTV.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-PR",
+"subn": "Parana"
 },
 {
 "cat": "AMERICAS",
@@ -61630,7 +62580,9 @@
 "logo": "https://i.imgur.com/XN6jjMR.png",
 "ar": null,
 "cid": "ConecTVBrasil.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-SP",
+"subn": "Sao Paulo"
 },
 {
 "cat": "AMERICAS",
@@ -61713,7 +62665,9 @@
 "logo": "https://i.imgur.com/NF6PL8O.png",
 "ar": null,
 "cid": "FalaLitoral.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-SC",
+"subn": "Santa Catarina"
 },
 {
 "cat": "RELIGIOUS",
@@ -61824,7 +62778,9 @@
 "logo": "https://i.imgur.com/Ikrj3lk.png",
 "ar": null,
 "cid": "PlayTV.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-SP",
+"subn": "Sao Paulo"
 },
 {
 "cat": "RELIGIOUS",
@@ -61907,7 +62863,9 @@
 "logo": "https://i.imgur.com/ZFN1R4B.png",
 "ar": null,
 "cid": "RedeNGT.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-SP",
+"subn": "Sao Paulo"
 },
 {
 "cat": "AMERICAS",
@@ -61917,7 +62875,9 @@
 "logo": "https://i.imgur.com/kh3LGAP.png",
 "ar": null,
 "cid": "RedeSPTV.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-SP",
+"subn": "Sao Paulo"
 },
 {
 "cat": "AMERICAS",
@@ -61927,7 +62887,9 @@
 "logo": "https://i.imgur.com/D8R0Af4.png",
 "ar": null,
 "cid": "RedeTVParana.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-TO",
+"subn": "Tocantins"
 },
 {
 "cat": "RELIGIOUS",
@@ -61947,7 +62909,9 @@
 "logo": "https://i.imgur.com/IkZfa4j.png",
 "ar": null,
 "cid": "SBTInterior.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-SP",
+"subn": "Sao Paulo"
 },
 {
 "cat": "AMERICAS",
@@ -61970,7 +62934,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/pt/d/d0/Logotipo_do_SBT_Nova_Mutum.png",
 "ar": null,
 "cid": "SBTNovaMutum.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-MG",
+"subn": "Minas Gerais"
 },
 {
 "cat": "AMERICAS",
@@ -61990,7 +62956,9 @@
 "logo": "https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png",
 "ar": null,
 "cid": "SOUTV.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-RS",
+"subn": "Rio Grande do Sul"
 },
 {
 "cat": "AMERICAS",
@@ -62033,7 +63001,9 @@
 "logo": "https://i.imgur.com/eqmOhtP.png",
 "ar": null,
 "cid": "TVAliancaCatarinense.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-SC",
+"subn": "Santa Catarina"
 },
 {
 "cat": "AMERICAS",
@@ -62053,7 +63023,9 @@
 "logo": "https://i.imgur.com/3395A2h.png",
 "ar": null,
 "cid": "TVArapuan.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-PB",
+"subn": "Paraiba"
 },
 {
 "cat": "AMERICAS",
@@ -62091,7 +63063,9 @@
 "logo": "https://i.imgur.com/noqGfuy.png",
 "ar": null,
 "cid": "TVBrasilOeste.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-MT",
+"subn": "Mato Grosso"
 },
 {
 "cat": "AMERICAS",
@@ -62126,7 +63100,9 @@
 "logo": "https://i.imgur.com/JdCKNZ4.png",
 "ar": null,
 "cid": "TVCuruca.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-SP",
+"subn": "Sao Paulo"
 },
 {
 "cat": "AMERICAS",
@@ -62146,7 +63122,9 @@
 "logo": "https://i.imgur.com/MTuErdw.png",
 "ar": null,
 "cid": "TVGRANDENATALHDTVBRASIL.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-RN",
+"subn": "Rio Grande do Norte"
 },
 {
 "cat": "AMERICAS",
@@ -62162,7 +63140,9 @@
 "ref": "https://tvguarapari.com/",
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
 }
-}
+},
+"sub": "BR-ES",
+"subn": "Espirito Santo"
 },
 {
 "cat": "AMERICAS",
@@ -62192,7 +63172,9 @@
 "logo": "https://i.imgur.com/lgCRX7q.png",
 "ar": null,
 "cid": "TVMaisMarica.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-RJ",
+"subn": "Rio de Janeiro"
 },
 {
 "cat": "AMERICAS",
@@ -62235,7 +63217,9 @@
 "logo": "https://i.imgur.com/QFE6TiV.png",
 "ar": null,
 "cid": "TVPassoFundo.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-RS",
+"subn": "Rio Grande do Sul"
 },
 {
 "cat": "AMERICAS",
@@ -62255,7 +63239,9 @@
 "logo": "https://i.imgur.com/f34CQIG.png",
 "ar": null,
 "cid": "TVSaoRaimundo.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-AM",
+"subn": "Amazonas"
 },
 {
 "cat": "AMERICAS",
@@ -62315,7 +63301,9 @@
 "logo": "https://i.imgur.com/TZF55f9.png",
 "ar": null,
 "cid": "TVVicosa.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-MG",
+"subn": "Minas Gerais"
 },
 {
 "cat": "AMERICAS",
@@ -62345,7 +63333,9 @@
 "logo": "https://i.imgur.com/uxefHY3.png",
 "ar": null,
 "cid": "TVComunitaria.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-DF",
+"subn": "Distrito Federal"
 },
 {
 "cat": "AMERICAS",
@@ -62365,7 +63355,9 @@
 "logo": "https://i.imgur.com/XeqcwKe.png",
 "ar": null,
 "cid": "TVitape.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-SP",
+"subn": "Sao Paulo"
 },
 {
 "cat": "AMERICAS",
@@ -62385,7 +63377,9 @@
 "logo": "https://i.imgur.com/zoHBxn1.png",
 "ar": null,
 "cid": "TVNBN.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-BA",
+"subn": "Bahia"
 },
 {
 "cat": "AMERICAS",
@@ -62405,7 +63399,9 @@
 "logo": "https://i.imgur.com/N0TvAFz.png",
 "ar": null,
 "cid": "UnisulTV.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-SC",
+"subn": "Santa Catarina"
 },
 {
 "cat": "AMERICAS",
@@ -62415,7 +63411,9 @@
 "logo": "https://i.imgur.com/naVyW1Z.png",
 "ar": null,
 "cid": "TVCaravelas.br",
-"cc": "BR"
+"cc": "BR",
+"sub": "BR-MG",
+"subn": "Minas Gerais"
 },
 {
 "cat": "AMERICAS",
@@ -62722,7 +63720,9 @@
 "logo": "https://i.imgur.com/H34quHQ.png",
 "ar": null,
 "cid": "Canal10Durango.mx",
-"cc": "MX"
+"cc": "MX",
+"sub": "MX-DUR",
+"subn": "Durango"
 },
 {
 "cat": "AMERICAS",
@@ -62889,7 +63889,9 @@
 "logo": "https://i.imgur.com/3fzB7zY.png",
 "ar": null,
 "cid": "NueveTV.mx",
-"cc": "MX"
+"cc": "MX",
+"sub": "MX-SLP",
+"subn": "San Luis Potosi"
 },
 {
 "cat": "AMERICAS",
@@ -62952,7 +63954,9 @@
 "cc": "MX",
 "alt": [
 "https://player.tvstream.mx/livestream/teleplay/livesd/playlist.m3u8"
-]
+],
+"sub": "MX-YUC",
+"subn": "Yucatan"
 },
 {
 "cat": "AMERICAS",
@@ -62972,7 +63976,9 @@
 "logo": "https://i.imgur.com/g9j0ze8.png",
 "ar": null,
 "cid": "TuristikTV.mx",
-"cc": "MX"
+"cc": "MX",
+"sub": "MX-ROO",
+"subn": "Quintana Roo"
 },
 {
 "cat": "AMERICAS",
@@ -63052,7 +64058,9 @@
 "logo": "https://i.imgur.com/brCSiGh.png",
 "ar": null,
 "cid": "UAATV.mx",
-"cc": "MX"
+"cc": "MX",
+"sub": "MX-AGU",
+"subn": "Aguascalientes"
 },
 {
 "cat": "AMERICAS",
@@ -63062,7 +64070,9 @@
 "logo": "https://i.imgur.com/5qlVblr.png",
 "ar": null,
 "cid": "VBMediaTV.mx",
-"cc": "MX"
+"cc": "MX",
+"sub": "MX-QUE",
+"subn": "Queretaro"
 },
 {
 "cat": "AMERICAS",
@@ -63139,7 +64149,9 @@
 "logo": "https://i.imgur.com/wlKFPBW.jpeg",
 "ar": null,
 "cid": "Canal2MardelPlata.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-B",
+"subn": "Buenos Aires"
 },
 {
 "cat": "AMERICAS",
@@ -63149,7 +64161,9 @@
 "logo": "https://i.imgur.com/YqTNXDf.png",
 "ar": null,
 "cid": "Canal2Misiones.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-N",
+"subn": "Misiones"
 },
 {
 "cat": "AMERICAS",
@@ -63184,7 +64198,9 @@
 "logo": "https://i.imgur.com/rVDrNIy.png",
 "ar": null,
 "cid": "Canal3Formosa.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-P",
+"subn": "Formosa"
 },
 {
 "cat": "AMERICAS",
@@ -63194,7 +64210,9 @@
 "logo": "https://i.imgur.com/SsNFudZ.png",
 "ar": null,
 "cid": "Canal3LaPampa.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-L",
+"subn": "La Pampa"
 },
 {
 "cat": "AMERICAS",
@@ -63204,7 +64222,9 @@
 "logo": "https://i.imgur.com/bd2afET.png",
 "ar": null,
 "cid": "Canal3LasHeras.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-Z",
+"subn": "Santa Cruz"
 },
 {
 "cat": "AMERICAS",
@@ -63234,7 +64254,9 @@
 "logo": "https://i.imgur.com/6kbOr16.png",
 "ar": null,
 "cid": "Canal4Esquel.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-U",
+"subn": "Chubut"
 },
 {
 "cat": "AMERICAS",
@@ -63244,7 +64266,9 @@
 "logo": "https://i.imgur.com/qB6I274.png",
 "ar": null,
 "cid": "Canal4Jujuy.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-Y",
+"subn": "Jujuy"
 },
 {
 "cat": "AMERICAS",
@@ -63254,7 +64278,9 @@
 "logo": "https://i.imgur.com/tElJr3e.png",
 "ar": null,
 "cid": "Canal4Posadas.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-N",
+"subn": "Misiones"
 },
 {
 "cat": "AMERICAS",
@@ -63264,7 +64290,9 @@
 "logo": "https://i.imgur.com/MsCnwRA.png",
 "ar": null,
 "cid": "Canal4SanJuan.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-J",
+"subn": "San Juan"
 },
 {
 "cat": "AMERICAS",
@@ -63294,7 +64322,9 @@
 "logo": "https://i.imgur.com/WX0esjQ.png",
 "ar": null,
 "cid": "Canal5SantaFe.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-S",
+"subn": "Santa Fe"
 },
 {
 "cat": "AMERICAS",
@@ -63304,7 +64334,9 @@
 "logo": "https://i.imgur.com/OamBiS5.png",
 "ar": null,
 "cid": "Canal6Posadas.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-N",
+"subn": "Misiones"
 },
 {
 "cat": "AMERICAS",
@@ -63314,7 +64346,9 @@
 "logo": "https://i.imgur.com/K0jk8p4.png",
 "ar": null,
 "cid": "Canal7Jujuy.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-Y",
+"subn": "Jujuy"
 },
 {
 "cat": "AMERICAS",
@@ -63324,7 +64358,9 @@
 "logo": "https://i.ibb.co/BrvQsWm/C7neuquenlogo2023.png",
 "ar": null,
 "cid": "Canal7Neuquen.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-Q",
+"subn": "Neuquén"
 },
 {
 "cat": "AMERICAS",
@@ -63337,7 +64373,9 @@
 "cc": "AR",
 "alt": [
 "https://vivo.solumedia.com:19360/canal7salta/canal7salta.m3u8"
-]
+],
+"sub": "AR-A",
+"subn": "Salta"
 },
 {
 "cat": "AMERICAS",
@@ -63347,7 +64385,9 @@
 "logo": "https://i.imgur.com/iJMH0UK.png",
 "ar": null,
 "cid": "Canal7TV.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-G",
+"subn": "Santiago del Estero"
 },
 {
 "cat": "AMERICAS",
@@ -63367,7 +64407,9 @@
 "logo": "https://i.imgur.com/xqgRFpC.png",
 "ar": null,
 "cid": "Canal9Resistencia.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-H",
+"subn": "Chaco"
 },
 {
 "cat": "AMERICAS",
@@ -63387,7 +64429,9 @@
 "logo": "https://i.imgur.com/bq29sfG.png",
 "ar": null,
 "cid": "Canal10MardelPlata.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-B",
+"subn": "Buenos Aires"
 },
 {
 "cat": "AMERICAS",
@@ -63397,7 +64441,9 @@
 "logo": "https://i.imgur.com/yYExcq1.jpg",
 "ar": null,
 "cid": "Canal11delaCosta.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-B",
+"subn": "Buenos Aires"
 },
 {
 "cat": "AMERICAS",
@@ -63407,7 +64453,9 @@
 "logo": "https://i.imgur.com/1pXrcdO.jpg",
 "ar": null,
 "cid": "Canal11Machagai.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-H",
+"subn": "Chaco"
 },
 {
 "cat": "AMERICAS",
@@ -63437,7 +64485,9 @@
 "logo": "https://i.imgur.com/OI97Sgq.png",
 "ar": null,
 "cid": "Canal13LaRioja.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-F",
+"subn": "La Rioja"
 },
 {
 "cat": "AMERICAS",
@@ -63452,7 +64502,9 @@
 "stmvideo3.livecastv.com": {
 "ref": "https://www.canal20villamaria.com.ar/"
 }
-}
+},
+"sub": "AR-X",
+"subn": "Cordoba"
 },
 {
 "cat": "AMERICAS",
@@ -63462,7 +64514,9 @@
 "logo": "https://i.imgur.com/Am7yMXg.png",
 "ar": null,
 "cid": "Canal21TV.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-N",
+"subn": "Misiones"
 },
 {
 "cat": "AMERICAS",
@@ -63482,7 +64536,9 @@
 "logo": "https://i.imgur.com/IDhgBav.png",
 "ar": null,
 "cid": "Canal50Morteros.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-X",
+"subn": "Cordoba"
 },
 {
 "cat": "AMERICAS",
@@ -63492,7 +64548,9 @@
 "logo": "https://i.imgur.com/HYuSqJy.png",
 "ar": null,
 "cid": "Canal79LaCosta.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-B",
+"subn": "Buenos Aires"
 },
 {
 "cat": "AMERICAS",
@@ -63502,7 +64560,9 @@
 "logo": "https://files.catbox.moe/bt6ltn.jpg",
 "ar": null,
 "cid": "Canal79MardelPlata.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-B",
+"subn": "Buenos Aires"
 },
 {
 "cat": "AMERICAS",
@@ -63512,7 +64572,9 @@
 "logo": "https://i.imgur.com/HYuSqJy.png",
 "ar": null,
 "cid": "Canal79Puan.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-B",
+"subn": "Buenos Aires"
 },
 {
 "cat": "AMERICAS",
@@ -63522,7 +64584,9 @@
 "logo": "https://i.imgur.com/I93ypGY.png",
 "ar": null,
 "cid": "Canal79SantaClaradelMar.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-B",
+"subn": "Buenos Aires"
 },
 {
 "cat": "AMERICAS",
@@ -63532,7 +64596,9 @@
 "logo": "https://i.imgur.com/HYuSqJy.png",
 "ar": null,
 "cid": "Canal79VillaMaza.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-B",
+"subn": "Buenos Aires"
 },
 {
 "cat": "AMERICAS",
@@ -63572,7 +64638,9 @@
 "logo": "https://i.imgur.com/bXHHtcb.png",
 "ar": null,
 "cid": "CanalProvincial.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-B",
+"subn": "Buenos Aires"
 },
 {
 "cat": "AMERICAS",
@@ -63592,7 +64660,9 @@
 "logo": "https://www.canalsantamaria.com.ar/images/santamaria_logo.jpg",
 "ar": null,
 "cid": "CanalSantaMaria.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-B",
+"subn": "Buenos Aires"
 },
 {
 "cat": "AMERICAS",
@@ -63602,7 +64672,9 @@
 "logo": "https://files.catbox.moe/n1b27y.png",
 "ar": null,
 "cid": "CanalUniversidad.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-B",
+"subn": "Buenos Aires"
 },
 {
 "cat": "AMERICAS",
@@ -63622,7 +64694,9 @@
 "logo": "https://i.imgur.com/rwoIF4w.png",
 "ar": null,
 "cid": "CeltaTV.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-B",
+"subn": "Buenos Aires"
 },
 {
 "cat": "AMERICAS",
@@ -63642,7 +64716,9 @@
 "logo": "https://i.imgur.com/oL8SMTL.png",
 "ar": null,
 "cid": "CiudadTVResistencia.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-H",
+"subn": "Chaco"
 },
 {
 "cat": "AMERICAS",
@@ -63662,7 +64738,9 @@
 "logo": "https://i.imgur.com/7PBkvRp.png",
 "ar": null,
 "cid": "CorrientesTV.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-W",
+"subn": "Corrientes"
 },
 {
 "cat": "AMERICAS",
@@ -63672,7 +64750,9 @@
 "logo": "https://i.imgur.com/V2ldYVd.jpg",
 "ar": null,
 "cid": "EcoTV.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-B",
+"subn": "Buenos Aires"
 },
 {
 "cat": "AMERICAS",
@@ -63778,7 +64858,9 @@
 "cc": "AR",
 "alt": [
 "https://617c5175c970b.streamlock.net:4444/tvlink/live/playlist.m3u8"
-]
+],
+"sub": "AR-H",
+"subn": "Chaco"
 },
 {
 "cat": "AMERICAS",
@@ -63828,7 +64910,9 @@
 "logo": "https://i.imgur.com/C1mY5X4.png",
 "ar": null,
 "cid": "SantaFeCanal.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-S",
+"subn": "Santa Fe"
 },
 {
 "cat": "AMERICAS",
@@ -63838,7 +64922,9 @@
 "logo": "https://yt3.ggpht.com/ytc/AKedOLTrvk7gv0uCQ8QdGREqv6Rtzm4F6UMetdxKub6D=s400-c-k-c0x00ffffff-no-rj",
 "ar": null,
 "cid": "SenillosaTV.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-Q",
+"subn": "Neuquén"
 },
 {
 "cat": "AMERICAS",
@@ -63848,7 +64934,9 @@
 "logo": "https://i.imgur.com/W2EUIL2.png",
 "ar": null,
 "cid": "SicardiTV.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-B",
+"subn": "Buenos Aires"
 },
 {
 "cat": "AMERICAS",
@@ -63878,7 +64966,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telefe_Salta_%282018%29.png/960px-Telefe_Salta_%282018%29.png",
 "ar": null,
 "cid": "TelefeSalta.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-A",
+"subn": "Salta"
 },
 {
 "cat": "AMERICAS",
@@ -63888,7 +64978,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Telefe_Tucum%C3%A1n_%282018%29.png/960px-Telefe_Tucum%C3%A1n_%282018%29.png",
 "ar": null,
 "cid": "TelefeTucuman.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-S",
+"subn": "Santa Fe"
 },
 {
 "cat": "AMERICAS",
@@ -63898,7 +64990,9 @@
 "logo": "https://i.imgur.com/gsgXGEj.png",
 "ar": null,
 "cid": "TIVTelevision.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-H",
+"subn": "Chaco"
 },
 {
 "cat": "AMERICAS",
@@ -63918,7 +65012,9 @@
 "logo": "https://i.imgur.com/4dUvFqa.png",
 "ar": null,
 "cid": "TVPublicaFueguina.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-V",
+"subn": "Tierra del Fuego"
 },
 {
 "cat": "AMERICAS",
@@ -63971,7 +65067,9 @@
 "logo": "https://i.imgur.com/qcVSZvo.png",
 "ar": null,
 "cid": "TelpinTVCanal2HD.ar",
-"cc": "AR"
+"cc": "AR",
+"sub": "AR-B",
+"subn": "Buenos Aires"
 },
 {
 "cat": "AMERICAS",
@@ -64030,7 +65128,9 @@
 "logo": "https://i.imgur.com/sF2g7KE.png",
 "ar": null,
 "cid": "CKNOFM.ca",
-"cc": "CA"
+"cc": "CA",
+"sub": "CA-AB",
+"subn": "Alberta"
 },
 {
 "cat": "AMERICAS",
@@ -64903,7 +66003,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/TLN_2015.png/500px-TLN_2015.png",
 "ar": null,
 "cid": "TLN.ca",
-"cc": "CA"
+"cc": "CA",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -65052,7 +66154,9 @@
 "logo": "https://i.imgur.com/Y5YnUit.png",
 "ar": null,
 "cid": "MontrealGreekTV.ca",
-"cc": "CA"
+"cc": "CA",
+"sub": "CA-QC",
+"subn": "Quebec"
 },
 {
 "cat": "AMERICAS",
@@ -65062,7 +66166,9 @@
 "logo": "https://i.imgur.com/FzM95rH.png",
 "ar": null,
 "cid": "NACTV.ca",
-"cc": "CA"
+"cc": "CA",
+"sub": "CA-MB",
+"subn": "Manitoba"
 },
 {
 "cat": "AMERICAS",
@@ -65072,7 +66178,9 @@
 "logo": "https://i.imgur.com/KQtQg5y.png",
 "ar": null,
 "cid": "NTV.ca",
-"cc": "CA"
+"cc": "CA",
+"sub": "CA-NL",
+"subn": "Newfoundland and Labrador"
 },
 {
 "cat": "AMERICAS",
@@ -65161,7 +66269,9 @@
 "logo": "https://i.imgur.com/pEqDDHl.png",
 "ar": null,
 "cid": "QuoVadisTV.ca",
-"cc": "CA"
+"cc": "CA",
+"sub": "CA-BC",
+"subn": "British Columbia"
 },
 {
 "cat": "RELIGIOUS",
@@ -65850,7 +66960,9 @@
 "logo": "https://i.imgur.com/arQe5qS.png",
 "ar": null,
 "cid": "SyrosTV1.gr",
-"cc": "GR"
+"cc": "GR",
+"sub": "GR-L",
+"subn": "Notio Aigaio"
 },
 {
 "cat": "EUROPE",
@@ -65860,7 +66972,9 @@
 "logo": "https://i.imgur.com/SfV2gJg.png",
 "ar": null,
 "cid": "TopChannel.gr",
-"cc": "GR"
+"cc": "GR",
+"sub": "GR-C",
+"subn": "Dytiki Makedonia"
 },
 {
 "cat": "EUROPE",
@@ -65870,7 +66984,9 @@
 "logo": "https://i.imgur.com/OBH2DfE.png",
 "ar": null,
 "cid": "TV100.gr",
-"cc": "GR"
+"cc": "GR",
+"sub": "GR-B",
+"subn": "Kentriki Makedonia"
 },
 {
 "cat": "EUROPE",
@@ -65916,7 +67032,9 @@
 "logo": "https://i.imgur.com/ZiiPNf6.png",
 "ar": null,
 "cid": "EpsilonTV.gr",
-"cc": "GR"
+"cc": "GR",
+"sub": "GR-H",
+"subn": "Sterea Ellada"
 },
 {
 "cat": "EUROPE",
@@ -66235,7 +67353,9 @@
 "ssfm.siar.us": {
 "ref": "https://www.suarasurabaya.net/"
 }
-}
+},
+"sub": "ID-JI",
+"subn": "Jawa Timur"
 },
 {
 "cat": "KIDS",
@@ -66306,7 +67426,9 @@
 "5bf7b725107e5.streamlock.net": {
 "ref": "https://abtelevisi.com/"
 }
-}
+},
+"sub": "ID-JI",
+"subn": "Jawa Timur"
 },
 {
 "cat": "ASIA",
@@ -66316,7 +67438,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/id/1/1f/Logo_BRTV.png",
 "ar": null,
 "cid": "BRTV.id",
-"cc": "ID"
+"cc": "ID",
+"sub": "ID-JB",
+"subn": "Jawa Barat"
 },
 {
 "cat": "ASIA",
@@ -66331,7 +67455,9 @@
 "stream.carubantv.id": {
 "ref": "https://stream.carubantv.id"
 }
-}
+},
+"sub": "ID-JB",
+"subn": "Jawa Barat"
 },
 {
 "cat": "RELIGIOUS",
@@ -66432,7 +67558,9 @@
 "logo": "https://static.wikia.nocookie.net/logopedia/images/1/15/Jambi_TV.png",
 "ar": null,
 "cid": "JambiTV.id",
-"cc": "ID"
+"cc": "ID",
+"sub": "ID-JA",
+"subn": "Jambi"
 },
 {
 "cat": "ASIA",
@@ -66487,7 +67615,9 @@
 "streaming.id18.tunnel.my.id": {
 "ref": "https://pktvkaltim.com/acara/live-content/?noamp=mobile"
 }
-}
+},
+"sub": "ID-KI",
+"subn": "Kalimantan Timur"
 },
 {
 "cat": "ASIA",
@@ -66502,7 +67632,9 @@
 "www.streaming.radartv.co.id": {
 "ref": "https://radartvnews.com/live-streaming/"
 }
-}
+},
+"sub": "ID-LA",
+"subn": "Lampung"
 },
 {
 "cat": "ASIA",
@@ -66606,7 +67738,9 @@
 "e.siar.us": {
 "ref": "https://smtv.digital/"
 }
-}
+},
+"sub": "ID-JB",
+"subn": "Jawa Barat"
 },
 {
 "cat": "ASIA",
@@ -66643,7 +67777,9 @@
 "parahyangan.staratv.id": {
 "ref": "https://parahyangan.staratv.id/"
 }
-}
+},
+"sub": "ID-JB",
+"subn": "Jawa Barat"
 },
 {
 "cat": "ASIA",
@@ -66681,7 +67817,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/id/e/ed/TV9_Nusantara.png",
 "ar": null,
 "cid": "TV9Nusantara.id",
-"cc": "ID"
+"cc": "ID",
+"sub": "ID-JI",
+"subn": "Jawa Timur"
 },
 {
 "cat": "ASIA",
@@ -66714,7 +67852,9 @@
 "https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8",
 "https://ott-balancer.tvri.go.id/live/eds/Babel/hls/Babel.m3u8",
 "https://ott-balancer.tvri.go.id/live/eds/Bengkulu/hls/Bengkulu.m3u8"
-]
+],
+"sub": "ID-AC",
+"subn": "Aceh"
 },
 {
 "cat": "ASIA",
@@ -66749,7 +67889,9 @@
 "logo": "https://i.imgur.com/iEKDH26.png",
 "ar": null,
 "cid": "UGTV.id",
-"cc": "ID"
+"cc": "ID",
+"sub": "ID-JK",
+"subn": "Jakarta Raya"
 },
 {
 "cat": "ASIA",
@@ -74936,7 +76078,9 @@
 "cc": "BO",
 "alt": [
 "https://live.enhdtv.com:8081/8192/index.m3u8"
-]
+],
+"sub": "BO-L",
+"subn": "La Paz"
 },
 {
 "cat": "WNEWS",
@@ -74996,7 +76140,9 @@
 "logo": "https://i.imgur.com/pVlZUSV.png",
 "ar": null,
 "cid": "EcotelTV.ec",
-"cc": "EC"
+"cc": "EC",
+"sub": "EC-L",
+"subn": "Loja"
 },
 {
 "cat": "AMERICAS",
@@ -76374,7 +77520,9 @@
 "cc": "CL",
 "alt": [
 "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/pinguinotv/pinguinotv.smil/playlist.m3u8"
-]
+],
+"sub": "CL-MA",
+"subn": "Magallanes"
 },
 {
 "cat": "AMERICAS",
@@ -77394,7 +78542,9 @@
 "cc": "PE",
 "alt": [
 "https://7.innovatestream.pe:19360/mieltv/mieltv.m3u8"
-]
+],
+"sub": "PE-JUN",
+"subn": "Junin"
 },
 {
 "cat": "AMERICAS",
@@ -79207,7 +80357,9 @@
 "logo": "https://scontent.fgua13-1.fna.fbcdn.net/v/t39.30808-6/841533063_2004411224260271_3379917015417336204_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s960x960&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=hMG-8Vr_VJcQ7kNvwGTXw7g&_nc_oc=Adr_H8nFtoVtkkocFCfnj8k3-dcY1haZjkf_31ptYbwkvoXA6QQRo6-P-DKaKT-ZKqHBxKVcVpa0QhBTTl_2bSur&_nc_zt=23&_nc_ht=scontent.fgua13-1.fna&_nc_gid=WsfZOEA4uGDavxF5-Ldntw&_nc_ss=7b3a8&oh=00_AQQ8xEJjbZfwX9Rekt6bH-vgHf2l8OhcgEfeIPQhO4O2dw&oe=6B0D1507",
 "ar": null,
 "cid": "Canal13Chiquimula.gt",
-"cc": "GT"
+"cc": "GT",
+"sub": "GT-20",
+"subn": "Chiquimula"
 },
 {
 "cat": "AMERICAS",
@@ -79227,7 +80379,9 @@
 "logo": "https://i.imgur.com/ygNKJXx.png",
 "ar": null,
 "cid": "Canal100Chinique.gt",
-"cc": "GT"
+"cc": "GT",
+"sub": "GT-14",
+"subn": "Quiche"
 },
 {
 "cat": "RELIGIOUS",
@@ -79357,7 +80511,9 @@
 "logo": "https://www.telecostaescuintla.com/gallery_gen/f57408fa00aca6d969248be4b56b48e6.png",
 "ar": null,
 "cid": "Telecosta.gt",
-"cc": "GT"
+"cc": "GT",
+"sub": "GT-05",
+"subn": "Escuintla"
 },
 {
 "cat": "AMERICAS",
@@ -79394,7 +80550,9 @@
 "https://c.mjh.nz/abc-qld.m3u8",
 "https://c.mjh.nz/abc-sa.m3u8",
 "https://c.mjh.nz/abc-tas.m3u8"
-]
+],
+"sub": "AU-ACT",
+"subn": "Australian Capital Territory"
 },
 {
 "cat": "ASIA",
@@ -79404,7 +80562,9 @@
 "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/0/0f/ABC_TV_Plus_logo_2021.svg/500px-ABC_TV_Plus_logo_2021.svg.png",
 "ar": null,
 "cid": "ABCTVPlus.au",
-"cc": "AU"
+"cc": "AU",
+"sub": "AU-SA",
+"subn": "South Australia"
 },
 {
 "cat": "ASIA",
@@ -79845,7 +81005,9 @@
 "logo": "https://raw.githubusercontent.com/biptv/fieri-tv-logo/main/120.png",
 "ar": null,
 "cid": "FieriTv.al",
-"cc": "AL"
+"cc": "AL",
+"sub": "AL-04",
+"subn": "Fier"
 },
 {
 "cat": "EUROPE",
@@ -80601,7 +81763,9 @@
 "http://81.171.10.42:554/liveD/DStream.sdp/playlist.m3u8",
 "https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8",
 "http://hbbtv-server.zivoli.it:8080/hls/deltatv/deltatv/index.m3u8"
-]
+],
+"sub": "BO-L",
+"subn": "La Paz"
 },
 {
 "cat": "AMERICAS",
@@ -80714,7 +81878,9 @@
 "logo": "https://i.imgur.com/vPvR7dX.png",
 "ar": null,
 "cid": "PTV.bo",
-"cc": "BO"
+"cc": "BO",
+"sub": "BO-L",
+"subn": "La Paz"
 },
 {
 "cat": "AMERICAS",
@@ -80985,7 +82151,9 @@
 "logo": "https://i.imgur.com/qgrWDIs.png",
 "ar": null,
 "cid": "UnivalleTelevision.bo",
-"cc": "BO"
+"cc": "BO",
+"sub": "BO-C",
+"subn": "Cochabamba"
 },
 {
 "cat": "AMERICAS",
@@ -81003,7 +82171,9 @@
 },
 "alt": [
 "http://190.181.61.93:8000/play/a00h/index.m3u8"
-]
+],
+"sub": "BO-L",
+"subn": "La Paz"
 },
 {
 "cat": "AMERICAS",
@@ -81016,7 +82186,9 @@
 "cc": "BO",
 "alt": [
 "http://190.181.61.93:8000/play/a00a/index.m3u8"
-]
+],
+"sub": "BO-L",
+"subn": "La Paz"
 },
 {
 "cat": "AMERICAS",
@@ -81375,7 +82547,9 @@
 "logo": "https://i.imgur.com/VqwyCV1.png",
 "ar": null,
 "cid": "Asomavision.ec",
-"cc": "EC"
+"cc": "EC",
+"sub": "EC-G",
+"subn": "Guayas"
 },
 {
 "cat": "AMERICAS",
@@ -81428,7 +82602,9 @@
 "logo": "https://i.imgur.com/YjgYYH3.png",
 "ar": null,
 "cid": "LatacungaTV.ec",
-"cc": "EC"
+"cc": "EC",
+"sub": "EC-X",
+"subn": "Cotopaxi"
 },
 {
 "cat": "AMERICAS",
@@ -81438,7 +82614,9 @@
 "logo": "https://i.imgur.com/3qGSAT3.png",
 "ar": null,
 "cid": "LoretoTV.ec",
-"cc": "EC"
+"cc": "EC",
+"sub": "EC-D",
+"subn": "Orellana"
 },
 {
 "cat": "AMERICAS",
@@ -81467,7 +82645,9 @@
 "logo": "https://i.imgur.com/mZkW342.png",
 "ar": null,
 "cid": "Manavision.ec",
-"cc": "EC"
+"cc": "EC",
+"sub": "EC-M",
+"subn": "Manabi"
 },
 {
 "cat": "AMERICAS",
@@ -81497,7 +82677,9 @@
 "logo": "https://i.imgur.com/CYldC2R.png",
 "ar": null,
 "cid": "PuruwaTV.ec",
-"cc": "EC"
+"cc": "EC",
+"sub": "EC-H",
+"subn": "Chimborazo"
 },
 {
 "cat": "AMERICAS",
@@ -81517,7 +82699,9 @@
 "logo": "https://i.imgur.com/dvP2yqB.png",
 "ar": null,
 "cid": "RTRTV.ec",
-"cc": "EC"
+"cc": "EC",
+"sub": "EC-F",
+"subn": "Canar"
 },
 {
 "cat": "AMERICAS",
@@ -81527,7 +82711,9 @@
 "logo": "https://i.imgur.com/HWHeqWY.png",
 "ar": null,
 "cid": "SonoOndaTV.ec",
-"cc": "EC"
+"cc": "EC",
+"sub": "EC-M",
+"subn": "Manabi"
 },
 {
 "cat": "AMERICAS",
@@ -81547,7 +82733,9 @@
 "logo": "https://i.imgur.com/0vX9oJF.png",
 "ar": null,
 "cid": "Telemar.ec",
-"cc": "EC"
+"cc": "EC",
+"sub": "EC-E",
+"subn": "Esmeraldas"
 },
 {
 "cat": "AMERICAS",
@@ -81557,7 +82745,9 @@
 "logo": "https://i.imgur.com/QJW6khK.jpg",
 "ar": null,
 "cid": "TVColorCanal36.ec",
-"cc": "EC"
+"cc": "EC",
+"sub": "EC-X",
+"subn": "Cotopaxi"
 },
 {
 "cat": "RELIGIOUS",
@@ -81577,7 +82767,9 @@
 "logo": "https://i.imgur.com/HQGBqGU.png",
 "ar": null,
 "cid": "UnsionTV.ec",
-"cc": "EC"
+"cc": "EC",
+"sub": "EC-A",
+"subn": "Azuay"
 },
 {
 "cat": "AMERICAS",
@@ -81587,7 +82779,9 @@
 "logo": "https://i.imgur.com/pJNx1za.png",
 "ar": null,
 "cid": "WuanPlus.ec",
-"cc": "EC"
+"cc": "EC",
+"sub": "EC-G",
+"subn": "Guayas"
 },
 {
 "cat": "AMERICAS",
@@ -81980,7 +83174,9 @@
 "logo": "https://i.imgur.com/7gHFKPZ.png",
 "ar": null,
 "cid": "TVAire.py",
-"cc": "PY"
+"cc": "PY",
+"sub": "PY-5",
+"subn": "Caaguazu"
 },
 {
 "cat": "AMERICAS",
@@ -82948,7 +84144,9 @@
 "alt": [
 "http://streamer1.streamhost.org:1935/salive/GMIredadvenirm/playlist.m3u8",
 "http://186.33.57.100:8000/play/a2q0/index.m3u8"
-]
+],
+"sub": "US-TX",
+"subn": "Texas"
 },
 {
 "cat": "EUROPE",
@@ -83862,7 +85060,9 @@
 "logo": "https://i.imgur.com/2312Luq.png",
 "ar": null,
 "cid": "CaliTV.co",
-"cc": "CO"
+"cc": "CO",
+"sub": "CO-VAC",
+"subn": "Valle del Cauca"
 },
 {
 "cat": "AMERICAS",
@@ -84021,7 +85221,9 @@
 "logo": "https://i.imgur.com/5vJ0aXH.png",
 "ar": null,
 "cid": "CNCPereira.co",
-"cc": "CO"
+"cc": "CO",
+"sub": "CO-RIS",
+"subn": "Risaralda"
 },
 {
 "cat": "AMERICAS",
@@ -84044,7 +85246,9 @@
 "logo": "https://i.imgur.com/NCzpcqm.png",
 "ar": null,
 "cid": "CNCTulua.co",
-"cc": "CO"
+"cc": "CO",
+"sub": "CO-VAC",
+"subn": "Valle del Cauca"
 },
 {
 "cat": "RELIGIOUS",
@@ -84097,7 +85301,9 @@
 "logo": "https://i.imgur.com/hFlGHNZ.png",
 "ar": null,
 "cid": "HuilaTV.co",
-"cc": "CO"
+"cc": "CO",
+"sub": "CO-HUI",
+"subn": "Huila"
 },
 {
 "cat": "AMERICAS",
@@ -84229,7 +85435,9 @@
 "logo": "https://i.imgur.com/XHtpEfu.png",
 "ar": null,
 "cid": "TeleMocoaCanal10.co",
-"cc": "CO"
+"cc": "CO",
+"sub": "CO-PUT",
+"subn": "Putumayo"
 },
 {
 "cat": "RELIGIOUS",
@@ -84457,7 +85665,9 @@
 "logo": "https://i.imgur.com/A3Jiffe.png",
 "ar": null,
 "cid": "CalderaVision.cl",
-"cc": "CL"
+"cc": "CL",
+"sub": "CL-AT",
+"subn": "Atacama"
 },
 {
 "cat": "AMERICAS",
@@ -84537,7 +85747,9 @@
 "logo": "https://i.imgur.com/ReZXqWR.png",
 "ar": null,
 "cid": "CanalLocal.cl",
-"cc": "CL"
+"cc": "CL",
+"sub": "CL-VS",
+"subn": "Valparaiso"
 },
 {
 "cat": "AMERICAS",
@@ -84777,7 +85989,9 @@
 "logo": "https://i.imgur.com/jUPHG21.png",
 "ar": null,
 "cid": "GVision.cl",
-"cc": "CL"
+"cc": "CL",
+"sub": "CL-BI",
+"subn": "Biobio"
 },
 {
 "cat": "AMERICAS",
@@ -85044,7 +86258,9 @@
 "logo": "https://i.imgur.com/eaJVCwM.png",
 "ar": null,
 "cid": "PichilemuTV.cl",
-"cc": "CL"
+"cc": "CL",
+"sub": "CL-LI",
+"subn": "Libertador General Bernardo O'Higgins"
 },
 {
 "cat": "AMERICAS",
@@ -85293,7 +86509,9 @@
 "logo": "https://i.imgur.com/mwUZBU9.png",
 "ar": null,
 "cid": "Sextavision.cl",
-"cc": "CL"
+"cc": "CL",
+"sub": "CL-LI",
+"subn": "Libertador General Bernardo O'Higgins"
 },
 {
 "cat": "AMERICAS",
@@ -85416,7 +86634,9 @@
 "logo": "https://i.imgur.com/tpI0WQH.png",
 "ar": null,
 "cid": "TVUCT.cl",
-"cc": "CL"
+"cc": "CL",
+"sub": "CL-AR",
+"subn": "La Araucania"
 },
 {
 "cat": "AMERICAS",
@@ -85784,7 +87004,9 @@
 "logo": "https://laraenredes.com/wp-content/uploads/elementor/thumbs/LOGO-LARA-EN-REDES-2025-r768xu4o4gvkigl9v1lorc3aq3n35710u0g7cah8e0.jpg",
 "ar": null,
 "cid": "LaraenRedes.ve",
-"cc": "VE"
+"cc": "VE",
+"sub": "VE-K",
+"subn": "Lara"
 },
 {
 "cat": "AMERICAS",
@@ -85929,7 +87151,9 @@
 "alt": [
 "https://imagenuniversaltv.net:3741/live/tvslive.m3u8",
 "http://92.114.85.87:8010/play/a00e/index.m3u8"
-]
+],
+"sub": "VE-D",
+"subn": "Aragua"
 },
 {
 "cat": "AMERICAS",
@@ -86758,7 +87982,9 @@
 "cc": "DO",
 "alt": [
 "https://server2grupocam.com/megavision/MV/playlist.m3u8"
-]
+],
+"sub": "DO-25",
+"subn": "Santiago"
 },
 {
 "cat": "AMERICAS",
@@ -86938,7 +88164,9 @@
 "logo": "https://i.imgur.com/s43eFy0.png",
 "ar": null,
 "cid": "TeleRadioNorte.do",
-"cc": "DO"
+"cc": "DO",
+"sub": "DO-01",
+"subn": "Distrito Nacional"
 },
 {
 "cat": "AMERICAS",
@@ -87120,7 +88348,9 @@
 "tiquiciatv.com": {
 "ref": "https://lossantostv.com"
 }
-}
+},
+"sub": "CR-SJ",
+"subn": "San Jose"
 },
 {
 "cat": "RELIGIOUS",
@@ -87150,7 +88380,9 @@
 "logo": "https://i.imgur.com/Yd7JOxr.png",
 "ar": null,
 "cid": "SanVitoTelevision.cr",
-"cc": "CR"
+"cc": "CR",
+"sub": "CR-P",
+"subn": "Puntarenas"
 },
 {
 "cat": "AMERICAS",
@@ -87636,7 +88868,9 @@
 "logo": "https://i.imgur.com/tqMDscD.png",
 "ar": null,
 "cid": "ABTelevision.pe",
-"cc": "PE"
+"cc": "PE",
+"sub": "PE-APU",
+"subn": "Apurimac"
 },
 {
 "cat": "AMERICAS",
@@ -87649,7 +88883,9 @@
 "cc": "PE",
 "alt": [
 "https://play.agenciastreaming.com:8081/agrotv/index.m3u8"
-]
+],
+"sub": "PE-APU",
+"subn": "Apurimac"
 },
 {
 "cat": "AMERICAS",
@@ -87758,7 +88994,9 @@
 "logo": "https://i.imgur.com/MgEN1F8.png",
 "ar": null,
 "cid": "BNBDigital.pe",
-"cc": "PE"
+"cc": "PE",
+"sub": "PE-UCA",
+"subn": "Ucayali"
 },
 {
 "cat": "AMERICAS",
@@ -87771,7 +89009,9 @@
 "cc": "PE",
 "alt": [
 "https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8"
-]
+],
+"sub": "PE-JUN",
+"subn": "Junin"
 },
 {
 "cat": "AMERICAS",
@@ -87784,7 +89024,9 @@
 "cc": "PE",
 "alt": [
 "https://play.agenciastreaming.com:8081/tvwanka/tracks-v1/index.fmp4.m3u8"
-]
+],
+"sub": "PE-JUN",
+"subn": "Junin"
 },
 {
 "cat": "AMERICAS",
@@ -87954,7 +89196,9 @@
 "logo": "https://i.pinimg.com/736x/46/24/d3/4624d356bfdaa6254c2597f686108841.jpg",
 "ar": null,
 "cid": "LaTremendaTV.pe",
-"cc": "PE"
+"cc": "PE",
+"sub": "PE-CAL",
+"subn": "El Callao"
 },
 {
 "cat": "AMERICAS",
@@ -88001,7 +89245,9 @@
 "logo": "https://i.imgur.com/BAaR5T5.png",
 "ar": null,
 "cid": "MediaTV.pe",
-"cc": "PE"
+"cc": "PE",
+"sub": "PE-AYA",
+"subn": "Ayacucho"
 },
 {
 "cat": "AMERICAS",
@@ -88024,7 +89270,9 @@
 "logo": "https://i.imgur.com/8ZiNoEa.png",
 "ar": null,
 "cid": "MilenialTV.pe",
-"cc": "PE"
+"cc": "PE",
+"sub": "PE-LIM",
+"subn": "Lima"
 },
 {
 "cat": "AMERICAS",
@@ -88044,7 +89292,9 @@
 "logo": "https://i.imgur.com/ad0GNqa.png",
 "ar": null,
 "cid": "NacionalTvPeru.pe",
-"cc": "PE"
+"cc": "PE",
+"sub": "PE-LIM",
+"subn": "Lima"
 },
 {
 "cat": "AMERICAS",
@@ -88057,7 +89307,9 @@
 "cc": "PE",
 "alt": [
 "https://7.innovatestream.pe:19360/nativatv/nativatv.m3u8"
-]
+],
+"sub": "PE-JUN",
+"subn": "Junin"
 },
 {
 "cat": "AMERICAS",
@@ -88090,7 +89342,9 @@
 "logo": "https://i.imgur.com/3R2emx7.jpg",
 "ar": null,
 "cid": "ONDADIGITAL.pe",
-"cc": "PE"
+"cc": "PE",
+"sub": "PE-LIM",
+"subn": "Lima"
 },
 {
 "cat": "AMERICAS",
@@ -88138,7 +89392,9 @@
 "logo": "https://i.imgur.com/EoLhvBN.png",
 "ar": null,
 "cid": "PlaneaTV.pe",
-"cc": "PE"
+"cc": "PE",
+"sub": "PE-AMA",
+"subn": "Amazonas"
 },
 {
 "cat": "AMERICAS",
@@ -88297,7 +89553,9 @@
 "cc": "PE",
 "alt": [
 "https://7.innovatestream.pe:19360/tvnoticiassatipo/tvnoticiassatipo.m3u8"
-]
+],
+"sub": "PE-JUN",
+"subn": "Junin"
 },
 {
 "cat": "AMERICAS",
@@ -88354,7 +89612,9 @@
 "alt": [
 "https://live-evg11.tv360.bitel.com.pe/bitel/trivutv/playlist.m3u8",
 "http://190.93.224.42/TRIVU-TV/index.m3u8"
-]
+],
+"sub": "PE-LIM",
+"subn": "Lima"
 },
 {
 "cat": "AMERICAS",
@@ -88431,7 +89691,9 @@
 "logo": "https://i.imgur.com/jBhfcqy.png",
 "ar": null,
 "cid": "UcayalinadeTelevision.pe",
-"cc": "PE"
+"cc": "PE",
+"sub": "PE-UCA",
+"subn": "Ucayali"
 },
 {
 "cat": "AMERICAS",
@@ -88441,7 +89703,9 @@
 "logo": "https://i.imgur.com/lhewC3K.png",
 "ar": null,
 "cid": "UnicentroTV.pe",
-"cc": "PE"
+"cc": "PE",
+"sub": "PE-JUN",
+"subn": "Junin"
 },
 {
 "cat": "AMERICAS",
@@ -88484,7 +89748,9 @@
 "logo": "https://i.imgur.com/AbZYWEQ.png",
 "ar": null,
 "cid": "VisionSur.pe",
-"cc": "PE"
+"cc": "PE",
+"sub": "PE-ARE",
+"subn": "Arequipa"
 },
 {
 "cat": "AMERICAS",
@@ -88494,7 +89760,9 @@
 "logo": "https://i.imgur.com/GkSoxhx.png",
 "ar": null,
 "cid": "VivaTVYurimaguas.pe",
-"cc": "PE"
+"cc": "PE",
+"sub": "PE-SAM",
+"subn": "San Martin"
 },
 {
 "cat": "AMERICAS",
@@ -88557,7 +89825,9 @@
 "logo": "https://i.imgur.com/PF71rdZ.png",
 "ar": null,
 "cid": "BXInform.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NY",
+"subn": "New York"
 },
 {
 "cat": "AMERICAS",
@@ -88577,7 +89847,9 @@
 "logo": "https://i.imgur.com/DQu3gES.png",
 "ar": null,
 "cid": "Access4PAC.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-IL",
+"subn": "Illinois"
 },
 {
 "cat": "AMERICAS",
@@ -88587,7 +89859,9 @@
 "logo": "https://i.imgur.com/7F4LJMT.png",
 "ar": null,
 "cid": "Access19.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MD",
+"subn": "Maryland"
 },
 {
 "cat": "AMERICAS",
@@ -88597,7 +89871,9 @@
 "logo": "https://i.imgur.com/6HDMVBB.png",
 "ar": null,
 "cid": "BIGCivicChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MA",
+"subn": "Massachusetts"
 },
 {
 "cat": "AMERICAS",
@@ -88607,7 +89883,9 @@
 "logo": "https://i.imgur.com/6HDMVBB.png",
 "ar": null,
 "cid": "BIGCommunityChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MA",
+"subn": "Massachusetts"
 },
 {
 "cat": "AMERICAS",
@@ -88617,7 +89895,9 @@
 "logo": "https://i.imgur.com/PF71rdZ.png",
 "ar": null,
 "cid": "BXArts.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NY",
+"subn": "New York"
 },
 {
 "cat": "AMERICAS",
@@ -88627,7 +89907,9 @@
 "logo": "https://i.imgur.com/PF71rdZ.png",
 "ar": null,
 "cid": "BXCulture.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NY",
+"subn": "New York"
 },
 {
 "cat": "RELIGIOUS",
@@ -88637,7 +89919,9 @@
 "logo": "https://i.imgur.com/PF71rdZ.png",
 "ar": null,
 "cid": "BXInspire.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NY",
+"subn": "New York"
 },
 {
 "cat": "AMERICAS",
@@ -88647,7 +89931,9 @@
 "logo": "https://i.imgur.com/PF71rdZ.png",
 "ar": null,
 "cid": "BXOmni.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NY",
+"subn": "New York"
 },
 {
 "cat": "AMERICAS",
@@ -88657,7 +89943,9 @@
 "logo": "https://i.imgur.com/1hHW3IK.png",
 "ar": null,
 "cid": "CCX1.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MN",
+"subn": "Minnesota"
 },
 {
 "cat": "AMERICAS",
@@ -88667,7 +89955,9 @@
 "logo": "https://i.imgur.com/au07aLr.png",
 "ar": null,
 "cid": "Channel18GAC.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-IL",
+"subn": "Illinois"
 },
 {
 "cat": "AMERICAS",
@@ -88677,7 +89967,9 @@
 "logo": "https://i.imgur.com/U5fZkCN.jpeg",
 "ar": null,
 "cid": "CityofMonroeGovernmentChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MI",
+"subn": "Michigan"
 },
 {
 "cat": "AMERICAS",
@@ -88687,7 +89979,9 @@
 "logo": "https://i.imgur.com/IVqjCRE.png",
 "ar": null,
 "cid": "COStv.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -88697,7 +89991,9 @@
 "logo": "https://i.imgur.com/zAdcg9m.png",
 "ar": null,
 "cid": "DetroitChannel10.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MI",
+"subn": "Michigan"
 },
 {
 "cat": "AMERICAS",
@@ -88707,7 +90003,9 @@
 "logo": "https://i.imgur.com/yXXEGKg.png",
 "ar": null,
 "cid": "DetroitChannel21.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MI",
+"subn": "Michigan"
 },
 {
 "cat": "AMERICAS",
@@ -88717,7 +90015,9 @@
 "logo": "https://i.imgur.com/zAdcg9m.png",
 "ar": null,
 "cid": "DetroitChannel22.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MI",
+"subn": "Michigan"
 },
 {
 "cat": "AMERICAS",
@@ -88727,7 +90027,9 @@
 "logo": "https://i.imgur.com/zAdcg9m.png",
 "ar": null,
 "cid": "DetroitChannel68.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MI",
+"subn": "Michigan"
 },
 {
 "cat": "AMERICAS",
@@ -88737,7 +90039,9 @@
 "logo": "https://i.imgur.com/bVbpgiD.png",
 "ar": null,
 "cid": "HCTVEducationalAccessChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NH",
+"subn": "New Hampshire"
 },
 {
 "cat": "AMERICAS",
@@ -88747,7 +90051,9 @@
 "logo": "https://i.imgur.com/bVbpgiD.png",
 "ar": null,
 "cid": "HCTVGovernmentChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NH",
+"subn": "New Hampshire"
 },
 {
 "cat": "AMERICAS",
@@ -88757,7 +90063,9 @@
 "logo": "https://i.imgur.com/bVbpgiD.png",
 "ar": null,
 "cid": "HCTVPublicAccessChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NH",
+"subn": "New Hampshire"
 },
 {
 "cat": "AMERICAS",
@@ -88767,7 +90075,9 @@
 "logo": "https://i.imgur.com/gS4x0uX.png",
 "ar": null,
 "cid": "MonroeCommunityMediaEducationChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MI",
+"subn": "Michigan"
 },
 {
 "cat": "AMERICAS",
@@ -88777,7 +90087,9 @@
 "logo": "https://i.imgur.com/gS4x0uX.png",
 "ar": null,
 "cid": "MonroeCommunityMediaPublicAccessChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MI",
+"subn": "Michigan"
 },
 {
 "cat": "AMERICAS",
@@ -88787,7 +90099,9 @@
 "logo": "https://i.imgur.com/mU1Ixfj.png",
 "ar": null,
 "cid": "MontgomeryChannel.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-MD",
+"subn": "Maryland"
 },
 {
 "cat": "AMERICAS",
@@ -88797,7 +90111,9 @@
 "logo": "https://i.imgur.com/wnB0fWG.png",
 "ar": null,
 "cid": "StLuciePublicSchools.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -88807,7 +90123,9 @@
 "logo": "https://i.imgur.com/KwlFyem.png",
 "ar": null,
 "cid": "WillametteFallsMediaCenter.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-OR",
+"subn": "Oregon"
 },
 {
 "cat": "AMERICAS",
@@ -88817,7 +90135,9 @@
 "logo": "https://i.imgur.com/Spu4s89.png",
 "ar": null,
 "cid": "KIIOLD104.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -88827,7 +90147,9 @@
 "logo": "https://i.imgur.com/sYtDaQ1.png",
 "ar": null,
 "cid": "AccessTuolumne.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -88837,7 +90159,9 @@
 "logo": "https://i.imgur.com/g8Q1ASR.png",
 "ar": null,
 "cid": "AuroraTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "AMERICAS",
@@ -88847,7 +90171,9 @@
 "logo": "https://i.imgur.com/ObNBL7L.png",
 "ar": null,
 "cid": "BPTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -88857,7 +90183,9 @@
 "logo": "https://champaignil.gov/wp-content/uploads/2011/06/cgtv-page-logo.jpg",
 "ar": null,
 "cid": "CGTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-IL",
+"subn": "Illinois"
 },
 {
 "cat": "AMERICAS",
@@ -88867,7 +90195,9 @@
 "logo": "https://i.imgur.com/1vh2a3H.png",
 "ar": null,
 "cid": "ConcordTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -88877,7 +90207,9 @@
 "logo": "https://i.imgur.com/IYuv0RF.png",
 "ar": null,
 "cid": "CreaTVChannel27.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -88887,7 +90219,9 @@
 "logo": "https://i.imgur.com/rvQdzL1.png",
 "ar": null,
 "cid": "CreaTVChannel28.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -88897,7 +90231,9 @@
 "logo": "https://i.imgur.com/Lwzio0H.png",
 "ar": null,
 "cid": "CreaTVChannel15.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -88907,7 +90243,9 @@
 "logo": "https://i.imgur.com/O5GXlmE.png",
 "ar": null,
 "cid": "CreaTVChannel30.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -88917,7 +90255,9 @@
 "logo": "https://i.imgur.com/naLbZuo.png",
 "ar": null,
 "cid": "FCPublicMedia.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "AMERICAS",
@@ -88927,7 +90267,9 @@
 "logo": "https://i.imgur.com/N5Canf3.png",
 "ar": null,
 "cid": "FCTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "AMERICAS",
@@ -88937,7 +90279,9 @@
 "logo": "https://i.imgur.com/PYhdQy9.png",
 "ar": null,
 "cid": "CMAC1.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -88947,7 +90291,9 @@
 "logo": "https://i.imgur.com/O0sYOED.png",
 "ar": null,
 "cid": "CMAC2.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -88957,7 +90303,9 @@
 "logo": "https://i.imgur.com/ToZzguz.png",
 "ar": null,
 "cid": "CMAC3.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -88967,7 +90315,9 @@
 "logo": "https://i.imgur.com/xADoSqE.png",
 "ar": null,
 "cid": "HBTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -88987,7 +90337,9 @@
 "logo": "https://i.imgur.com/5VPgAxB.jpg",
 "ar": null,
 "cid": "G10TV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-NC",
+"subn": "North Carolina"
 },
 {
 "cat": "AMERICAS",
@@ -88997,7 +90349,9 @@
 "logo": "https://i.imgur.com/r8lLsyh.png",
 "ar": null,
 "cid": "KBRI8.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "AMERICAS",
@@ -89007,7 +90361,9 @@
 "logo": "https://i.imgur.com/ZAypRkk.png",
 "ar": null,
 "cid": "KCAT.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -89017,7 +90373,9 @@
 "logo": "https://i.imgur.com/JxTzUEq.png",
 "ar": null,
 "cid": "LA36.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -89027,7 +90385,9 @@
 "logo": "https://i.imgur.com/K9eCdXD.png",
 "ar": null,
 "cid": "CityofLovelandTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "AMERICAS",
@@ -89037,7 +90397,9 @@
 "logo": "https://i.imgur.com/qEsZbZz.png",
 "ar": null,
 "cid": "SCVTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -89047,7 +90409,9 @@
 "logo": "https://i.imgur.com/aVkJkgm.png",
 "ar": null,
 "cid": "SFCommons29.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -89057,7 +90421,9 @@
 "logo": "https://i.imgur.com/7L53Gju.png",
 "ar": null,
 "cid": "SFCommons76.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -89067,7 +90433,9 @@
 "logo": "https://i.imgur.com/nNxl3F4.png",
 "ar": null,
 "cid": "TBCN.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-FL",
+"subn": "Florida"
 },
 {
 "cat": "AMERICAS",
@@ -89077,7 +90445,9 @@
 "logo": "https://i.imgur.com/El16S4C.png",
 "ar": null,
 "cid": "TemeculaTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "AMERICAS",
@@ -89087,7 +90457,9 @@
 "logo": "https://i.imgur.com/C013OWn.png",
 "ar": null,
 "cid": "Thornton8.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CO",
+"subn": "Colorado"
 },
 {
 "cat": "AMERICAS",
@@ -89097,7 +90469,9 @@
 "logo": "https://i.imgur.com/cn6pAEZ.png",
 "ar": null,
 "cid": "VSCTV.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CT",
+"subn": "Connecticut"
 },
 {
 "cat": "AMERICAS",
@@ -89107,7 +90481,9 @@
 "logo": "https://i.imgur.com/68n7ifH.png",
 "ar": null,
 "cid": "CityTVWhittier.us",
-"cc": "US"
+"cc": "US",
+"sub": "US-CA",
+"subn": "California"
 },
 {
 "cat": "ASIA",
