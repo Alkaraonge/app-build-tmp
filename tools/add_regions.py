@@ -21,16 +21,33 @@ def fetch(name):
 
 
 def main():
-    chans = list(csv.DictReader(io.StringIO(fetch('channels.csv'))))
+    # الإقليم صار بملف feeds.csv تحت broadcast_area: s/IQ-AR إقليم، ct/... مدينة
+    feeds = list(csv.DictReader(io.StringIO(fetch('feeds.csv'))))
     subs = {r['code']: r['name'] for r in csv.DictReader(io.StringIO(fetch('subdivisions.csv')))}
-    print(f'iptv-org: {len(chans)} channels, {len(subs)} subdivisions', flush=True)
+    cities = {r['code']: (r['name'], r['subdivision']) for r in csv.DictReader(io.StringIO(fetch('cities.csv')))}
+    print(f'iptv-org: {len(feeds)} feeds, {len(subs)} subdivisions, {len(cities)} cities', flush=True)
 
-    # cid -> (code, name)
+    # cid -> (code, name) — الإقليم أولاً، وإذا ماكو ناخذ إقليم المدينة
     reg = {}
-    for c in chans:
-        code = (c.get('subdivision') or '').strip()
-        if code and c.get('id'):
-            reg[c['id']] = (code, subs.get(code, code))
+    for f in feeds:
+        cid = f.get('channel')
+        if not cid or cid in reg:
+            continue
+        areas = (f.get('broadcast_area') or '').split(';')
+        code = name = None
+        for a in sorted(areas):
+            if a.startswith('s/'):
+                code = a[2:]; name = subs.get(code, code); break
+        if not code:
+            for a in sorted(areas):
+                if a.startswith('ct/'):
+                    ci = cities.get(a[3:])
+                    if ci:
+                        code = ci[1] or a[3:]
+                        name = subs.get(ci[1]) or ci[0]
+                        break
+        if code and name:
+            reg[cid] = (code, name)
 
     seed = json.load(open('data/seed.json', encoding='utf-8'))
     n = 0
