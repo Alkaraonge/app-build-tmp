@@ -1,1 +1,1 @@
-{"build": 52, "version": "1.5.52", "url": "https://github.com/Alkaraonge/app-build-tmp/releases/download/tv-live-vip-v1.5.52/TV-LIVE-VIP-v1.5.52.apk", "notes": "أمان: حماية إحصائيات المطوّر بمفتاح، منع النسخ الاحتياطي، و https إجباري لسيرفرات التحديث", "rollout": 100, "paused": false}
+{"build": 58, "version": "1.5.58", "url": "https://github.com/Alkaraonge/app-build-tmp/releases/download/tv-live-vip-v1.5.58/TV-LIVE-VIP-v1.5.58.apk", "notes": "إصلاح: التحديث كان ينزل ويُطبَّق ثم يرجع نفسه ويحرق النسخة — تطبيق متعمّد ما يُحسب خللاً", "rollout": 100, "paused": false}
