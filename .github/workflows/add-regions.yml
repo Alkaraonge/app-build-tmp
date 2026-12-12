@@ -1,0 +1,35 @@
+name: Tag channels with regions
+on:
+  workflow_dispatch:
+  push:
+    branches: [tv-live-vip]
+    paths: ['.github/workflows/add-regions.yml', 'tools/add_regions.py']
+permissions:
+  contents: write
+concurrency: update-tv-channels
+jobs:
+  regions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: tv-live-vip }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python tools/add_regions.py
+      - name: Rebuild channels.json
+        run: python tools/update_channels.py
+      - name: Commit
+        run: |
+          git config user.name "tv-live-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/channels.json data/health.json data/seed.json data/reports.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "channels: regions $(date -u +%F_%H:%M)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin tv-live-vip && git push origin HEAD:tv-live-vip && ok=1 && break
+            sleep 10
+          done
+          [ "$ok" = 1 ] || exit 1
+          curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@tv-live-vip/data/channels.json"
+          sh tools/write_ver.sh
