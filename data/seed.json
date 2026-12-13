@@ -10475,7 +10475,10 @@
 "country": "United Arab Emirates",
 "ar": null,
 "cid": "MBCMax.sa",
-"cc": "SA"
+"cc": "SA",
+"alt": [
+"http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8"
+]
 },
 {
 "cat": "UAE",
@@ -71538,7 +71541,10 @@
 "dokagents.site": {
 "ua": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36"
 }
-}
+},
+"alt": [
+"https://live.colatvromania.com/cinemaraton/manifest"
+]
 },
 {
 "cat": "EUROPE",
@@ -72384,7 +72390,10 @@
 "dokagents.site": {
 "ua": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36"
 }
-}
+},
+"alt": [
+"https://live.colatvromania.com/digianimalw/manifest"
+]
 },
 {
 "cat": "EUROPE",
@@ -72399,7 +72408,10 @@
 "dokagents.site": {
 "ua": "Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36"
 }
-}
+},
+"alt": [
+"https://live.colatvromania.com/digilife/manifest"
+]
 },
 {
 "cat": "EUROPE",
