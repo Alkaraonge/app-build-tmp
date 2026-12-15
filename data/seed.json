@@ -10079,7 +10079,10 @@
 "country": "Qatar",
 "ar": "الكأس 1",
 "cid": "AlkassOne.qa",
-"cc": "QA"
+"cc": "QA",
+"alt": [
+"http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8"
+]
 },
 {
 "cat": "QATAR",
@@ -10090,7 +10093,10 @@
 "country": "Qatar",
 "ar": "الكأس 2",
 "cid": "AlkassTwo.qa",
-"cc": "QA"
+"cc": "QA",
+"alt": [
+"http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8"
+]
 },
 {
 "cat": "QATAR",
@@ -10101,7 +10107,10 @@
 "country": "Qatar",
 "ar": "الكأس 3",
 "cid": "AlkassThree.qa",
-"cc": "QA"
+"cc": "QA",
+"alt": [
+"http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8"
+]
 },
 {
 "cat": "QATAR",
@@ -10112,7 +10121,10 @@
 "country": "Qatar",
 "ar": "الكأس 4",
 "cid": "AlkassFour.qa",
-"cc": "QA"
+"cc": "QA",
+"alt": [
+"http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8"
+]
 },
 {
 "cat": "SAUDI",
@@ -80226,7 +80238,11 @@
 "logo": "https://i.imgur.com/jaBxxpt.png",
 "ar": null,
 "cid": "SolTV.sv",
-"cc": "SV"
+"cc": "SV",
+"alt": [
+"https://cdn.streamhispanatv.net:3409/live/soltvlive.m3u8",
+"https://stream.solmediaeg.com/soltv/soltv.m3u8"
+]
 },
 {
 "cat": "RELIGIOUS",
