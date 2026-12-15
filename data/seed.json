@@ -18183,7 +18183,10 @@
 "logo": "https://i.imgur.com/sC9ELuY.jpg",
 "ar": null,
 "cid": "LiraTV.it",
-"cc": "IT"
+"cc": "IT",
+"alt": [
+"https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -62795,7 +62798,11 @@
 "cid": "PlayTV.br",
 "cc": "BR",
 "sub": "BR-SP",
-"subn": "Sao Paulo"
+"subn": "Sao Paulo",
+"alt": [
+"http://connectiktv.ddns.net:5000/playtv/@playtv/playlist.m3u8",
+"http://web.onair-radio.eu:1935/Alpha-Host/Alpha-Host/playlist.m3u8"
+]
 },
 {
 "cat": "RELIGIOUS",
