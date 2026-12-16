@@ -5837,7 +5837,10 @@
 "country": "Argentina",
 "ar": null,
 "cid": "CineAr.ar",
-"cc": "AR"
+"cc": "AR",
+"alt": [
+"http://200.50.155.180:8010/play/a0h12/index.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
