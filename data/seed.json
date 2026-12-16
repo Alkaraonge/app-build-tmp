@@ -4945,7 +4945,10 @@
 "n": "HappyKids",
 "u": "https://mumbai-edge.smartplaytv.in/HappyKids/index.m3u8",
 "logo": "https://i.imgur.com/cPrUCFw.png",
-"ar": null
+"ar": null,
+"alt": [
+"https://dil9xdvretp0f.cloudfront.net/index.m3u8"
+]
 },
 {
 "cat": "KIDS",
