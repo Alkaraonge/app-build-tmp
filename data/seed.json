@@ -2071,7 +2071,10 @@
 "logo": "https://aloula.faulio.com/storage/mediagallery/37/1a/fullhd_399eddcc4305f34f41c7fab24c3518fab5d55d97.png",
 "ar": "إذاعة الرياض",
 "cid": "AlRiyadhRadio.sa",
-"cc": "SA"
+"cc": "SA",
+"alt": [
+"https://m3u8-byte.alwaysdata.net/live/12.m3u8"
+]
 },
 {
 "cat": "SAUDI",
@@ -2144,7 +2147,10 @@
 "logo": "https://aloula.faulio.com/storage/mediagallery/bd/f5/fullhd_527bf54a5adb56ac17f572ac2cd0801304db3baf.png",
 "ar": null,
 "cid": "JeddahRadio.sa",
-"cc": "SA"
+"cc": "SA",
+"alt": [
+"https://m3u8-byte.alwaysdata.net/live/15.m3u8"
+]
 },
 {
 "cat": "SAUDI",
@@ -2193,7 +2199,10 @@
 "logo": "https://aloula.faulio.com/storage/mediagallery/0f/c5/fullhd_5da380cdfc304fd7d4672a83aeb6c62bc1d3d3e8.png",
 "ar": null,
 "cid": "NidaeAlIslamRadio.sa",
-"cc": "SA"
+"cc": "SA",
+"alt": [
+"https://m3u8-byte.alwaysdata.net/live/14.m3u8"
+]
 },
 {
 "cat": "SAUDI",
@@ -19276,7 +19285,10 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CNN_Brasil.svg/960px-CNN_Brasil.svg.png",
 "ar": null,
 "cid": "CNNBrasil.br",
-"cc": "BR"
+"cc": "BR",
+"alt": [
+"https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8"
+]
 },
 {
 "cat": "WNEWS",
