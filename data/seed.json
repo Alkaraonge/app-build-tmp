@@ -5884,7 +5884,10 @@
 "logo": "https://i.imgur.com/5pAaVih.png",
 "country": "Argentina",
 "ar": null,
-"cc": "AR"
+"cc": "AR",
+"alt": [
+"https://5fe2654d6127d.streamlock.net/telemetrika3/_definst_/videotelemetrika3/playlist.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -5905,7 +5908,10 @@
 "logo": "https://i.imgur.com/gfX0hdB.png",
 "country": "Argentina",
 "ar": null,
-"cc": "AR"
+"cc": "AR",
+"alt": [
+"https://edge.essastream.com/telemax/tracks-v1a1/mono.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -7994,7 +8000,10 @@
 "country": "Egypt",
 "ar": "القاهرة الاخبارية",
 "cid": "AlQaheraNews.eg",
-"cc": "EG"
+"cc": "EG",
+"alt": [
+"http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8"
+]
 },
 {
 "cat": "EUROPE",
