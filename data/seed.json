@@ -6338,7 +6338,8 @@
 "country": "Belarus",
 "ar": null,
 "alt": [
-"http://epg.112114.xyz/douyu/2793084"
+"http://epg.112114.xyz/douyu/2793084",
+"https://cdn.ntv.ru/ntv2/playlist.m3u8"
 ],
 "cc": "BY"
 },
