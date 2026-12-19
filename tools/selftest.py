@@ -164,8 +164,19 @@ async def main():
                         await pg.wait_for_timeout(700)
                     except Exception as e:
                         note('nav-fail', f'{tag}:{tab}', str(e)[:90]); continue
-                    await pg.evaluate("()=>{const a=document.getElementById('app');if(a)a.scrollTop=a.scrollHeight;window.scrollTo(0,document.body.scrollHeight)}")
+                    # إعادة رسم متأخرة ترجّع موضع التمرير، فننزل للأسفل مرتين
+                    # ونتأكد إننا فعلاً بالنهاية قبل ما نقيس، وإلا يطلع إنذار كاذب
+                    SCROLL = ("()=>{const a=document.getElementById('app');"
+                              "if(a)a.scrollTop=a.scrollHeight;"
+                              "window.scrollTo(0,document.body.scrollHeight);"
+                              "return a?Math.round(a.scrollHeight-a.clientHeight-a.scrollTop):0}")
+                    await pg.evaluate(SCROLL)
                     await pg.wait_for_timeout(450)
+                    left = await pg.evaluate(SCROLL)
+                    if left > 2:
+                        await pg.wait_for_timeout(350)
+                        left = await pg.evaluate(SCROLL)
+                    await pg.wait_for_timeout(250)
                     lay = await pg.evaluate(LAYOUT_JS)
                     if lay['empty']:
                         note('empty-page', f'{tag}:{tab}', 'app content under 20 chars')
