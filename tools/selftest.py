@@ -87,11 +87,26 @@ async def page_for(ctx, path, data, errs):
     except Exception:
         pass
     await pg.wait_for_timeout(1200)
+    # نشغّل المسارات الاختيارية مثل ما يسويها المستخدم: ندوس قنوات فعلياً حتى
+    # يمتلي "آخر ما شاهدت" (ما يظهر إلا بقناتين فأكثر)، وبعدها نرجع للرئيسية.
+    # الوصول لمتغيرات التطبيق من برّا ما يشتغل، والضغط يغطي المسار كله.
+    try:
+        await pg.click('nav [data-go="tab:live"]', timeout=2500)
+        await pg.wait_for_timeout(700)
+        for i in range(4):
+            els = await pg.query_selector_all('.list .ch[data-ch]')
+            if len(els) > i:
+                await els[i].click()
+                await pg.wait_for_timeout(420)
+        await pg.click('nav [data-go="tab:home"]', timeout=2500)
+        await pg.wait_for_timeout(800)
+    except Exception:
+        pass
     return pg
 
 
 LAYOUT_JS = """() => {
-  const out = {overflow: [], hidden: 0, empty: false};
+  const out = {overflow: [], hidden: 0, hiddenWho: [], empty: false};
   // تجاوز أفقي حقيقي: الصفحة نفسها تتمدد أعرض من الشاشة
   const de = document.documentElement, ap = document.getElementById('app');
   const ox = Math.max(de.scrollWidth - de.clientWidth, ap ? ap.scrollWidth - ap.clientWidth : 0);
@@ -101,7 +116,7 @@ LAYOUT_JS = """() => {
     const nb = nav.getBoundingClientRect();
     document.querySelectorAll('.list .ch, .htile').forEach(e => {
       const r = e.getBoundingClientRect();
-      if (r.top < nb.bottom && r.bottom > nb.top && r.left < nb.right && r.right > nb.left) out.hidden++;
+      if (r.top < nb.bottom && r.bottom > nb.top && r.left < nb.right && r.right > nb.left) { out.hidden++; if (out.hiddenWho.length < 3) out.hiddenWho.push((e.className||'') + ' | ' + (e.innerText||'').slice(0,24).split(String.fromCharCode(10)).join(' ')); }
     });
   }
   const app = document.getElementById('app');
@@ -155,7 +170,7 @@ async def main():
                     if lay['empty']:
                         note('empty-page', f'{tag}:{tab}', 'app content under 20 chars')
                     if lay['hidden']:
-                        note('under-nav', f'{tag}:{tab}', f"{lay['hidden']} items behind the nav bar")
+                        note('under-nav', f'{tag}:{tab}', f"{lay['hidden']} items behind the nav bar — " + '; '.join(lay.get('hiddenWho') or []))
                     if lay['overflow']:
                         note('overflow-x', f'{tag}:{tab}', ', '.join(lay['overflow'][:3]))
                 for k, m in errs:
