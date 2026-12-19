@@ -1,0 +1,21 @@
+name: Self test
+on:
+  workflow_dispatch:
+  push:
+    branches: [tv-live-vip]
+    paths: ['app/src/main/assets/index.html', 'tools/selftest.py']
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: tv-live-vip }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q playwright && python -m playwright install --with-deps chromium
+      - name: Run the full app self test
+        run: python tools/selftest.py app/src/main/assets/index.html --data data/channels.json --json selftest.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: selftest, path: selftest.json }
