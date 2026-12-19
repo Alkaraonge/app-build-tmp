@@ -119,6 +119,8 @@ async def main():
     a = ap.parse_args()
 
     from playwright.async_api import async_playwright
+    import os
+    a.html = os.path.abspath(a.html)
     data = open(a.data, encoding='utf-8').read()
     src = open(a.html, encoding='utf-8').read()
     old_path = '/tmp/_selftest_old.html'
