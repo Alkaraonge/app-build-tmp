@@ -90,5 +90,31 @@ html = html.replace(/inset:\s*([^;}!]+)(!important)?/g, (m, val, imp) => {
 });
 
 
+
+// ٥) @container ما تشتغل قبل كروم ١٠٥ — نولّد نسخة @media بديلة للمتصفحات القديمة فقط
+{
+  const blocks = [];
+  const re = /@container\s*(\([^)]*\))\s*\{/g;
+  let m;
+  while ((m = re.exec(html))) {
+    // نلگه نهاية البلوك بعدّ الأقواس
+    let i = re.lastIndex, depth = 1;
+    while (i < html.length && depth > 0) {
+      if (html[i] === '{') depth++;
+      else if (html[i] === '}') depth--;
+      i++;
+    }
+    blocks.push({ cond: m[1], body: html.slice(re.lastIndex, i - 1) });
+  }
+  if (blocks.length) {
+    const fb = '\n@supports not (container-type:inline-size){\n' +
+      blocks.map(b => `@media ${b.cond}{${b.body}}`).join('\n') +
+      '\n}\n';
+    const k = html.lastIndexOf('</style>');
+    if (k > -1) html = html.slice(0, k) + fb + html.slice(k);
+    console.log(`container fallback: ${blocks.length} blocks mirrored as @media`);
+  }
+}
+
 fs.writeFileSync(out, html);
 console.log(`asset written: ${out} (${html.length} bytes, ${n} scripts, ${changed} lowered to ${target})`);
