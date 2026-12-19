@@ -83707,7 +83707,10 @@
 "streaming.ecotv.co.mz": {
 "ref": "https://site.ecotv.co.mz/ecotv-mocambique-online"
 }
-}
+},
+"alt": [
+"https://stream.arcast.com.ar/ecotv/ngrp:ecotv_all/playlist.m3u8"
+]
 },
 {
 "cat": "AFRICA",
