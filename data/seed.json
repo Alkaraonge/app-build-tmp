@@ -60384,7 +60384,10 @@
 "logo": "https://i.imgur.com/0YTYXB9.png",
 "ar": null,
 "cid": "TeleRama.it",
-"cc": "IT"
+"cc": "IT",
+"alt": [
+"https://play.once.net.ec/telerama/live.tv/538.m3u8"
+]
 },
 {
 "cat": "EUROPE",
