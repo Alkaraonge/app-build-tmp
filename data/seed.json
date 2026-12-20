@@ -6936,7 +6936,10 @@
 "country": "Canada",
 "ar": null,
 "cid": "IciRDI.ca",
-"cc": "CA"
+"cc": "CA",
+"alt": [
+"https://rcavlive.akamaized.net/hls/live/704026/canrdi/master.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -21358,7 +21361,10 @@
 "logo": "https://files.catbox.moe/8v2y8m.png",
 "ar": null,
 "cid": "ACTV.be",
-"cc": "BE"
+"cc": "BE",
+"alt": [
+"https://castus-vod-dev.s3.amazonaws.com/vod_clients/athens/live/ch2/video.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -41139,7 +41145,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "UK"
+"cc": "UK",
+"alt": [
+"https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0"
+]
 },
 {
 "cat": "EUROPE",
@@ -84014,7 +84023,10 @@
 "logo": "https://i.imgur.com/PwbLDUQ.png",
 "ar": null,
 "cid": "RTLGold.hu",
-"cc": "HU"
+"cc": "HU",
+"alt": [
+"https://stream.rtl.lu/data/live/tele/rtlgold/playlist.m3u8"
+]
 },
 {
 "cat": "EUROPE",
