@@ -71344,7 +71344,10 @@
 "logo": "https://www.media-max.ro/wp-content/uploads/2022/11/Prima-Sport-5-HD-disponibil-in-grila-Vodafone.jpg",
 "ar": null,
 "cid": "PrimaSport5.ro",
-"cc": "RO"
+"cc": "RO",
+"alt": [
+"http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8"
+]
 },
 {
 "cat": "SPORTS",
