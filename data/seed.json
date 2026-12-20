@@ -6553,7 +6553,10 @@
 "country": "Belgium",
 "ar": null,
 "cid": "TV5Monde.fr",
-"cc": "FR"
+"cc": "FR",
+"alt": [
+"http://edge01.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -75820,7 +75823,10 @@
 "logo": "https://i.imgur.com/GbBHtwD.png",
 "ar": null,
 "cid": "Cufo.al",
-"cc": "AL"
+"cc": "AL",
+"alt": [
+"http://edge01.cdn.omxx.net/live/al/al/unit/cufo/index.m3u8"
+]
 },
 {
 "cat": "WNEWS",
