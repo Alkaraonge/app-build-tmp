@@ -70,6 +70,7 @@ public class MainActivity extends Activity {
     private volatile boolean webServedOnce = false;
     private String assetSha = null;
     private static final int REQ_FILE = 4201;
+    private static final int REQ_VOICE = 4202;
 
     @Override
     protected void onCreate(Bundle b) {
@@ -440,6 +441,24 @@ public class MainActivity extends Activity {
                 android.content.ClipboardManager cm =
                         (android.content.ClipboardManager) getSystemService(CLIPBOARD_SERVICE);
                 cm.setPrimaryClip(android.content.ClipData.newPlainText("A-Radio", text));
+                return true;
+            } catch (Exception e) { return false; }
+        }
+
+        /** بحث صوتي: يفتح مُحرّك التعرّف على الكلام في النظام ويعيد النص للصفحة */
+        @JavascriptInterface
+        public boolean voice(final String lang) {
+            try {
+                final Intent i = new Intent(android.speech.RecognizerIntent.ACTION_RECOGNIZE_SPEECH);
+                i.putExtra(android.speech.RecognizerIntent.EXTRA_LANGUAGE_MODEL,
+                        android.speech.RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);
+                i.putExtra(android.speech.RecognizerIntent.EXTRA_LANGUAGE,
+                        (lang == null || lang.isEmpty()) ? "ar" : lang);
+                i.putExtra(android.speech.RecognizerIntent.EXTRA_PROMPT, "قل اسم المحطة");
+                if (i.resolveActivity(getPackageManager()) == null) return false;
+                runOnUiThread(new Runnable() {
+                    public void run() { try { startActivityForResult(i, REQ_VOICE); } catch (Exception ignored) { } }
+                });
                 return true;
             } catch (Exception e) { return false; }
         }
@@ -875,6 +894,18 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onActivityResult(int req, int res, Intent data) {
+        if (req == REQ_VOICE) {
+            String said = "";
+            try {
+                if (res == RESULT_OK && data != null) {
+                    java.util.ArrayList<String> r = data.getStringArrayListExtra(
+                            android.speech.RecognizerIntent.EXTRA_RESULTS);
+                    if (r != null && r.size() > 0) said = r.get(0);
+                }
+            } catch (Exception ignored) { }
+            jsFn("onVoice(" + org.json.JSONObject.quote(said) + ")");
+            return;
+        }
         if (req == REQ_FILE) {
             if (filePick != null) {
                 Uri[] out = null;

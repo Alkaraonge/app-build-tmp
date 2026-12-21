@@ -23,6 +23,12 @@
         android:xlargeScreens="true"
         android:anyDensity="true" />
 
+    <queries>
+        <intent><action android:name="android.speech.action.RECOGNIZE_SPEECH" /></intent>
+        <intent><action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" /></intent>
+    </queries>
+
     <application
         android:label="A-Radio"
         android:icon="@mipmap/ic_launcher"
