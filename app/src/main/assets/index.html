@@ -700,6 +700,64 @@ $('btnMode').onclick=function(){
   if(S.tab==='more')renderMore()};
 $('netDot').onclick=function(){nav('more');setTimeout(selfTest,150)};
 
+/* ---------- تخزين القوائم: IndexedDB (بلا حد 5 ميغا) ---------- */
+var DB=null,CACHE={},CACHE_READY=false;
+function idb(){return new Promise(function(res,rej){
+  if(DB)return res(DB);
+  try{
+    var r=indexedDB.open('aradio',1);
+    r.onupgradeneeded=function(){try{r.result.createObjectStore('kv')}catch(e){}};
+    r.onsuccess=function(){DB=r.result;res(DB)};
+    r.onerror=function(){rej(r.error)};
+  }catch(e){rej(e)}})}
+function idbPut(k,v){return new Promise(function(res){
+  idb().then(function(db){
+    try{var t=db.transaction('kv','readwrite');t.objectStore('kv').put(v,k);
+      t.oncomplete=function(){res(true)};t.onerror=function(){res(false)}}
+    catch(e){res(false)}}).catch(function(){res(false)})})}
+function idbDel(k){return new Promise(function(res){
+  idb().then(function(db){
+    try{var t=db.transaction('kv','readwrite');t.objectStore('kv').delete(k);
+      t.oncomplete=function(){res(true)};t.onerror=function(){res(false)}}
+    catch(e){res(false)}}).catch(function(){res(false)})})}
+function idbAll(){return new Promise(function(res){
+  idb().then(function(db){
+    try{
+      var t=db.transaction('kv','readonly'),st=t.objectStore('kv'),
+          kq=st.getAllKeys(),vq=st.getAll(),out={};
+      t.oncomplete=function(){
+        var ks=kq.result||[],vs=vq.result||[];
+        for(var i=0;i<ks.length;i++)out[ks[i]]=vs[i];
+        res(out)};
+      t.onerror=function(){res({})};
+    }catch(e){res({})}}).catch(function(){res({})})})}
+
+async function cacheBoot(){
+  var all=await idbAll();
+  for(var k in all)if(k.indexOf('c_')===0)CACHE[k.slice(2)]=all[k];
+  /* ترحيل ما كان محفوظًا في localStorage سابقًا */
+  var old=[];
+  for(var i=0;i<localStorage.length;i++){var lk=localStorage.key(i);
+    if(lk&&lk.indexOf(LS.cache)===0)old.push(lk)}
+  for(var j=0;j<old.length;j++){
+    var cc=old[j].slice(LS.cache.length),v=get(old[j],null);
+    if(v&&v.v&&!CACHE[cc]){CACHE[cc]=v;await idbPut('c_'+cc,v)}
+    localStorage.removeItem(old[j]);
+  }
+  CACHE_READY=true;
+}
+function cachedCountries(){var o=[];for(var k in CACHE)if(CACHE[k]&&CACHE[k].v)o.push(k);return o}
+function cachedList(cc){return (CACHE[cc]&&CACHE[cc].v)?CACHE[cc].v:[]}
+function cacheBytes(){
+  var n=0;for(var k in CACHE){var v=CACHE[k];if(v&&v.v)n+=v.v.length*140}
+  return n}
+async function cachePut(cc,list){
+  var rec={t:Date.now(),v:list};CACHE[cc]=rec;
+  return await idbPut('c_'+cc,rec)}
+async function cacheClear(){
+  var ks=Object.keys(CACHE);
+  for(var i=0;i<ks.length;i++){delete CACHE[ks[i]];await idbDel('c_'+ks[i])}}
+
 /* ---------- صور المحطات ---------- */
 function hue(str){var h=0;for(var i=0;i<String(str).length;i++)h=(h*31+String(str).charCodeAt(i))%360;return h}
 function proxify(u,sz){
@@ -750,13 +808,6 @@ async function apiStations(cc){
   }
   return null;
 }
-function cachedCountries(){
-  var out=[];
-  for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);
-    if(k&&k.indexOf(LS.cache)===0)out.push(k.slice(LS.cache.length))}
-  return out;
-}
-function cachedList(cc){var v=get(LS.cache+cc,null);return (v&&v.v)?v.v:[]}
 
 async function load(){
   $('grid').innerHTML='';$('more').hidden=true;
@@ -764,12 +815,12 @@ async function load(){
   if(S.region==='recent'){S.list=get(LS.rec,[]);return paint(S.list.length?'':'لا يوجد سجل تشغيل بعد.')}
   if(S.region==='mine'){S.list=get(LS.custom,[]);
     return paint(S.list.length?'':'لم تُضف قائمة خاصة.\nالإعدادات ← إضافة قائمة محطات M3U.')}
-  var key=LS.cache+S.country,c=get(key,null);
+  var c=CACHE[S.country]||null;
   if(c&&c.v){S.list=c.v;paint('')}
   else{var st=$('status');st.hidden=false;st.textContent='جارٍ تحميل محطات '+flagOf(S.country)+' …'}
   if(navigator.onLine){
     var fresh=await apiStations(S.country);
-    if(fresh){S.list=fresh;set(key,{t:Date.now(),v:fresh});paint('')}
+    if(fresh){S.list=fresh;await cachePut(S.country,fresh);paint('')}
     else if(!c)paint('تعذّر الوصول إلى الدليل. تحقّق من الإنترنت أو استخدم قائمتك الخاصة.');
   }else if(!c)paint('أنت أوف لاين ولا توجد نسخة محفوظة لهذه الدولة.\nنزّل قاعدة المحطات من الإعدادات عند توفّر الإنترنت.');
 }
@@ -884,12 +935,46 @@ function recList(){
 }
 function renderOff(){
   var l=recList();LISTS.off=l;
+  var cc=cachedCountries(),ns=0;
+  for(var i=0;i<cc.length;i++)ns+=cachedList(cc[i]).length;
   var h='<div class="sec"><h2>🎙 الاستماع بدون إنترنت</h2></div>';
+  h+='<div class="box g"><h3>تنزيل صوت المحطة</h3>'
+   +'<p>'+(CURS&&!CURS.rec
+      ?'المحطة الحالية: <b>'+esc(CURS.name)+'</b> — اختر مدة وينزل الصوت إلى جهازك.'
+      :'شغّل محطة أولًا من «المحطات»، ثم ارجع هنا واختر مدة التنزيل.')+'</p>'
+   +'<div class="row">'
+   +[5,15,30,60].map(function(m){return '<button class="btn nv" data-dlm="'+m+'">⬇ '+m+' دقيقة</button>'}).join('')
+   +'<button class="btn nv" data-dlm="0">⬇ تسجيل مفتوح</button></div>'
+   +'<div class="prog"><i id="dlBar"></i></div>'
+   +'<p class="note" id="dlInfo">القوائم المحفوظة للتصفّح: '+cc.length+' دولة · '+ns+' محطة — '
+   +'هذي <b>أسماء وروابط</b> فقط. الصوت لا يُحفظ إلا بالتنزيل من هنا.</p></div>';
   if(!l.length)h+='<div class="status g">لا توجد تسجيلات بعد.\n'
-    +'شغّل أي محطة واضغط 🎙 في المشغّل لتسجيلها، ثم استمع لها هنا بدون إنترنت.\n'
-    +'ملاحظة: البث المباشر نفسه يحتاج إنترنت دائمًا.</div>';
+    +'اختر مدة من الأعلى وأنت تستمع، فينزل الصوت ويظهر هنا للاستماع بدون إنترنت.</div>';
   else h+='<div class="grid">'+l.map(function(s,i){return cardHTML(s,'off',i)}).join('')+'</div>';
   $('scr-off').innerHTML=h;markPlaying($('scr-off'));applyLang();
+}
+/* تنزيل صوت المحطة لمدة محددة */
+var dlTimer=null,dlEnd=0;
+function startDownload(min){
+  var n=NB();
+  if(!n||!n.startRecord)return toast('التنزيل يعمل داخل التطبيق فقط');
+  if(!CURS||CURS.rec)return toast('شغّل محطة مباشرة أولًا');
+  if(!navigator.onLine)return toast('التنزيل يحتاج إنترنت');
+  var info={};try{info=JSON.parse(n.recInfo())}catch(e){}
+  if(info.rec){n.stopRecord();if(dlTimer)clearInterval(dlTimer);dlTimer=null;return toast('أُوقف التنزيل')}
+  toast(n.startRecord(CURS.url,CURS.name));
+  if(min>0){
+    dlEnd=Date.now()+min*60000;
+    if(dlTimer)clearInterval(dlTimer);
+    dlTimer=setInterval(function(){
+      var left=dlEnd-Date.now(),bar=$('dlBar'),inf=$('dlInfo');
+      if(bar)bar.style.width=Math.min(100,100-(left/(min*60000)*100))+'%';
+      if(inf)inf.textContent='جارٍ التنزيل… باقي '+Math.max(0,Math.ceil(left/60000))+' دقيقة';
+      if(left<=0){clearInterval(dlTimer);dlTimer=null;
+        try{NB().stopRecord()}catch(e){}
+        toast('اكتمل التنزيل — صار متاحًا بدون إنترنت')}
+    },1000);
+  }
 }
 function delRec(r){
   var n=NB();if(!r||!n||!n.deleteRecording)return;
@@ -1040,7 +1125,8 @@ window.recState=function(s){
   var e=$('recBtn');if(!e)return;
   if(s==='rec'){e.innerHTML=ic('stop')+'<b style="font-size:.6rem">0.0 م.ب</b>';e.classList.add('on')}
   else{e.innerHTML=ic('mic');e.classList.remove('on');
-    if(s==='done')toast('حُفظ التسجيل — افتح «بدون إنترنت»');
+    if(s==='done')toast('حُفظ التنزيل — متاح الآن بدون إنترنت');
+    if(dlTimer){clearInterval(dlTimer);dlTimer=null}
     if(s==='error')toast('تعذّر التسجيل من هذه المحطة');
     if(S.tab==='off')renderOff();if(S.tab==='home')renderHome()}};
 $('recBtn').onclick=function(){
@@ -1080,9 +1166,8 @@ function isBeta(){return get(LS.beta,false)}
 function renderMore(){
   if(S.sub==='sizes')return renderSizes();
   AI=appInfo();
-  var cc=cachedCountries(),by=0;
-  for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);
-    if(k&&k.indexOf(LS.cache)===0)by+=(localStorage.getItem(k)||'').length}
+  var cc=cachedCountries(),by=cacheBytes(),nst=0;
+  for(var ci=0;ci<cc.length;ci++)nst+=cachedList(cc[ci]).length;
   var offs=recList(),mode=get(LS.mode,'auto');
   var h='<div class="sec"><h2>الإعدادات</h2></div><div class="set">';
 
@@ -1120,7 +1205,8 @@ function renderMore(){
   h+='<div class="box g"><h3>المقاييس</h3><p>حالة بياناتك داخل الجهاز.</p>'
     +'<div class="row">'
     +'<button class="btn">الدول المحفوظة: '+cc.length+'</button>'
-    +'<button class="btn">حجمها: '+(by/1024).toFixed(0)+' ك.ب</button>'
+    +'<button class="btn">المحطات المحفوظة: '+nst+'</button>'
+    +'<button class="btn">حجمها: '+(by/1048576).toFixed(1)+' م.ب</button>'
     +'<button class="btn">المفضلة: '+get(LS.fav,[]).length+'</button>'
     +'<button class="btn">قائمتي: '+get(LS.custom,[]).length+'</button>'
     +'<button class="btn">التسجيلات: '+offs.length+'</button>'
@@ -1165,9 +1251,10 @@ function renderMore(){
 
   /* 11 قوائم المحطات */
   h+='<div class="box g"><h3>قوائم المحطات</h3>'
-    +'<p id="dinfo">تُجلب القوائم من دليل radio-browser وتُحفظ داخل جهازك للعمل بدون إنترنت.</p>'
+    +'<p id="dinfo">يحفظ <b>أسماء وروابط</b> المحطات داخل جهازك لتتصفّحها بدون إنترنت.'
+    +' للاستماع فعليًا بدون إنترنت لازم <b>تسجيل</b> المحطة من قسم «بدون إنترنت».</p>'
     +'<div class="prog"><i id="cacheBar"></i></div>'
-    +'<div class="row"><button class="btn nv" data-act="cacheall">تنزيل كل الدول</button>'
+    +'<div class="row"><button class="btn nv" data-act="cacheall">تنزيل قوائم كل الدول</button>'
     +'<button class="btn nv" data-act="refresh">حدّث الدولة الحالية</button>'
     +'<button class="btn nv" data-act="clearcache">تفريغ المحفوظ</button>'
     +'<button class="btn nv" data-act="retry" aria-pressed="'+get(LS.retry,true)+'">'
@@ -1213,8 +1300,9 @@ function devInfoLine(){
 
 /* أفعال صفحة الإعدادات */
 document.addEventListener('click',function(e){
-  var b=e.target.closest?e.target.closest('[data-act],[data-mode],[data-sk],[data-dv],[data-l],[data-lang]'):null;
+  var b=e.target.closest?e.target.closest('[data-act],[data-mode],[data-sk],[data-dv],[data-l],[data-lang],[data-dlm]'):null;
   if(!b)return;
+  if(b.dataset.dlm!=null){startDownload(+b.dataset.dlm);return}
   if(b.dataset.lang){setLang(b.dataset.lang);return}
   if(b.dataset.mode){set(LS.mode,b.dataset.mode);applyTheme();renderMore();return}
   if(b.dataset.sk){setTheme(b.dataset.sk);return}
@@ -1244,11 +1332,7 @@ document.addEventListener('click',function(e){
   else if(a==='seturl')manualUrl();
   else if(a==='cacheall')cacheAll();
   else if(a==='refresh'){load();toast('جارٍ تحديث '+flagOf(S.country))}
-  else if(a==='clearcache'){
-    var del=[];for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);
-      if(k&&k.indexOf(LS.cache)===0)del.push(k)}
-    for(var j=0;j<del.length;j++)localStorage.removeItem(del[j]);
-    toast('فُرّغ المحفوظ');renderMore()}
+  else if(a==='clearcache'){cacheClear().then(function(){toast('فُرّغ المحفوظ');renderMore()})}
   else if(a==='retry'){set(LS.retry,!get(LS.retry,true));S.sub==='sizes'?renderSizes():renderMore()}
   else if(a==='lim'){var v=null;try{v=window.prompt('عدد المحطات لكل دولة (50 - 400)',limit())}catch(x){}
     if(v){set(LS.lim,Math.max(50,Math.min(400,+v||150)));renderMore();load()}}
@@ -1299,16 +1383,26 @@ async function exportFav(){
   try{var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));
     a.download='A-Radio-favorites.json';a.click();toast('تم التصدير')}
   catch(e){try{await navigator.clipboard.writeText(data);toast('نُسخت المفضلة')}catch(_){toast('تعذّر التصدير')}}}
+var DLING=false;
 async function cacheAll(){
-  if(!navigator.onLine)return toast('تحتاج إنترنت لتنزيل القاعدة');
+  if(DLING)return toast('التنزيل شغّال…');
+  if(!navigator.onLine)return toast('تحتاج إنترنت لتنزيل القوائم');
+  DLING=true;
   var all=[];for(var r in REGIONS)for(var i=0;i<REGIONS[r].c.length;i++)all.push(REGIONS[r].c[i][0]);
-  var done=0;
+  var done=0,okc=0,fail=0,st=0;
   for(var n=0;n<all.length;n++){
-    var v=await apiStations(all[n]);if(v)set(LS.cache+all[n],{t:Date.now(),v:v});
-    done++;var bar=$('cacheBar');if(bar)bar.style.width=(done/all.length*100)+'%';
-    var d=$('dinfo');if(d)d.textContent='تنزيل '+done+' / '+all.length+' دولة…';
+    var v=await apiStations(all[n]);
+    if(v&&v.length){var saved=await cachePut(all[n],v);
+      if(saved){okc++;st+=v.length}else fail++}
+    else fail++;
+    done++;
+    var bar=$('cacheBar');if(bar)bar.style.width=(done/all.length*100)+'%';
+    var d=$('dinfo');if(d)d.textContent='تنزيل '+done+' / '+all.length+' دولة · '+st+' محطة محفوظة'
+      +(fail?' · '+fail+' تعذّرت':'');
   }
-  toast('اكتمل التنزيل — القوائم تعمل بدون إنترنت');renderMore()}
+  DLING=false;
+  toast('حُفظت '+okc+' دولة · '+st+' محطة — تتصفّحها بدون إنترنت');
+  if(S.tab==='more')renderMore();}
 
 /* ---------- المطوّر · الفحص · التقارير ---------- */
 var AI={};
@@ -1340,10 +1434,9 @@ async function selfTest(){
     var r3=await timed(function(){return fetch(CURS.url,{method:'GET',mode:'no-cors',cache:'no-store'}).then(function(){return true})});
     out+=trow(r3[0]?'ok':'warn','بث المحطة الحالية',esc(CURS.name)+' · '+r3[1]+' مللي ثانية');
   }
-  var cc=cachedCountries(),by=0;
-  for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);
-    if(k&&k.indexOf(LS.cache)===0)by+=(localStorage.getItem(k)||'').length}
-  out+='<b>البيانات</b>'+trow(cc.length?'ok':'warn','المحطات المحفوظة أوف لاين',cc.length+' دولة · '+(by/1024).toFixed(0)+' ك.ب');
+  var cc=cachedCountries(),ns=0;
+  for(var ci=0;ci<cc.length;ci++)ns+=cachedList(cc[ci]).length;
+  out+='<b>البيانات</b>'+trow(cc.length?'ok':'warn','قوائم المحطات المحفوظة',cc.length+' دولة · '+ns+' محطة · '+(cacheBytes()/1048576).toFixed(1)+' م.ب');
   out+=trow('ok','المفضلة',get(LS.fav,[]).length+' محطة');
   out+=trow('ok','قائمتي الخاصة',get(LS.custom,[]).length+' محطة');
   out+=trow((AI.recs||0)>0?'ok':'warn','تسجيلات بدون إنترنت',(AI.recs||0)+' ملف');
@@ -1592,8 +1685,7 @@ document.addEventListener('focusin',function(e){
 
 /* ---------- الإقلاع ---------- */
 applyDev();applyTheme();paintIcons();netUI();drawTabs();drawChips();applyLang();
-nav(S.tab);
-if(S.tab!=='live')load();
+cacheBoot().then(function(){nav(S.tab);load();if(S.tab==='more')renderMore()});
 (function boot(){
   var n=NB();
   if(n&&n.recInfo){try{if(JSON.parse(n.recInfo()).rec)recState('rec')}catch(e){}}
