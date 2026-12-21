@@ -149,8 +149,9 @@ svg.i{width:1.25rem;height:1.25rem;display:block;fill:none;stroke:currentColor;s
     <!-- ======= بحث ======= -->
     <section class="scr" id="scr-search">
       <div class="searchbox g">
-        <span>🔎</span>
+        <span id="qIcon"></span>
         <input id="q" class="nv" type="search" placeholder="ابحث بين كل المحطات المحفوظة…" autocomplete="off">
+        <button class="ib nv" id="qMic" title="بحث صوتي"></button>
         <button class="ib nv" id="qClear" title="مسح">✕</button>
       </div>
       <div id="qInfo" class="status g">اكتب اسم محطة أو نوعًا (قرآن، أخبار، طرب…)</div>
@@ -184,11 +185,15 @@ html[data-dev="car"] .grid,html[data-dev="tv"] .grid{grid-template-columns:repea
 .card{padding:.65rem;display:flex;align-items:center;cursor:pointer;position:relative;min-width:0;overflow:hidden}
 .card>*+*{margin-right:.55rem}
 .card.playing{border-color:var(--acc);background:var(--glass2)}
-html[dir="rtl"] .card{padding-left:2.7rem}
+.card{padding-left:2.7rem}
 .art{width:3rem;height:3rem;flex:0 0 auto;border-radius:.8rem;overflow:hidden;position:relative;
   display:grid;place-items:center;background:linear-gradient(145deg,var(--acc),var(--acc2));
   color:#04121d;font-weight:900;font-size:1.1rem}
-.art .ini{position:absolute;left:0;top:0;right:0;bottom:0;display:grid;place-items:center}
+.art .ini{position:absolute;left:0;top:0;right:0;bottom:0;display:grid;place-items:center;
+  color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.art img{opacity:0;transition:opacity .25s;background:rgba(0,0,0,.12)}
+#qMic.on{background:#e23b3b;color:#fff;border-color:#ff8d8d;animation:micPulse 1.1s ease-in-out infinite}
+@keyframes micPulse{50%{box-shadow:0 0 0 .4rem rgba(226,59,59,.25)}}
 .art img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
 .meta{min-width:0;flex:1}
 .nm{font-weight:700;font-size:.85rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;unicode-bidi:plaintext}
@@ -197,7 +202,7 @@ html[dir="rtl"] .card{padding-left:2.7rem}
 .bd{display:flex;flex-wrap:wrap;margin-top:.25rem}
 .bd s{font-size:.58rem;padding:.08rem .38rem;border-radius:.35rem;border:1px solid var(--stroke);
   background:var(--glass2);color:var(--mute);text-decoration:none;margin-left:.22rem;margin-top:.15rem;unicode-bidi:isolate}
-.fav{position:absolute;top:.4rem;left:.4rem;width:1.85rem;height:1.85rem;border-radius:.55rem;
+.fav{position:absolute;top:.4rem;left:.4rem;inset-inline-start:auto;width:1.85rem;height:1.85rem;border-radius:.55rem;
   border:1px solid var(--stroke);background:var(--glass2);display:grid;place-items:center;font-size:.78rem;cursor:pointer}
 .fav.on{color:#ffd34d;border-color:rgba(255,211,77,.45)}
 .morebtn{display:block;width:100%;margin:.4rem 0 1rem;padding:.8rem;border-radius:.9rem;
@@ -481,6 +486,120 @@ var S={tab:get(LS.tab,'home'),region:'arab',country:'IQ',page:1,per:24,q:'',
        list:[],cur:-1,qkey:'',hls:null,tries:0,sub:''};
 var LISTS={live:[],fav:[],recent:[],off:[],q:[],home:[]};
 
+/* ================= اللغات (10 لغات مثل A-Live TV) ================= */
+var LANGS=[['ar','العربية','rtl'],['en','English','ltr'],['ku','کوردی','rtl'],['fa','فارسی','rtl'],
+           ['ur','اردو','rtl'],['tr','Türkçe','ltr'],['fr','Français','ltr'],['es','Español','ltr'],
+           ['de','Deutsch','ltr'],['ru','Русский','ltr']];
+var LORDER=['en','ku','fa','ur','tr','fr','es','de','ru'];
+/* المفتاح نص الواجهة بالعربية، والقيمة بالترتيب أعلاه */
+var TR={
+'الرئيسية':['Home','سەرەکی','خانه','ہوم','Ana sayfa','Accueil','Inicio','Start','Главная'],
+'المحطات':['Stations','وێستگەکان','ایستگاه‌ها','اسٹیشنز','İstasyonlar','Stations','Emisoras','Sender','Станции'],
+'بدون إنترنت':['Offline','بێ ئینتەرنێت','بدون اینترنت','آف لائن','Çevrimdışı','Hors ligne','Sin conexión','Offline','Офлайн'],
+'بحث':['Search','گەڕان','جستجو','تلاش','Arama','Recherche','Buscar','Suche','Поиск'],
+'الإعدادات':['Settings','ڕێکخستن','تنظیمات','ترتیبات','Ayarlar','Réglages','Ajustes','Einstellungen','Настройки'],
+'⭐ المفضلة':['⭐ Favourites','⭐ دڵخوازەکان','⭐ علاقه‌مندی‌ها','⭐ پسندیدہ','⭐ Favoriler','⭐ Favoris','⭐ Favoritos','⭐ Favoriten','⭐ Избранное'],
+'🕘 آخر ما استمعت':['🕘 Recently played','🕘 دوایین گوێگرتن','🕘 اخیراً شنیده','🕘 حالیہ','🕘 Son dinlenen','🕘 Écoutés récemment','🕘 Escuchado hace poco','🕘 Zuletzt gehört','🕘 Недавние'],
+'🎙 تسجيلاتك':['🎙 Your recordings','🎙 تۆمارەکانت','🎙 ضبط‌های شما','🎙 آپ کی ریکارڈنگ','🎙 Kayıtlarınız','🎙 Vos enregistrements','🎙 Tus grabaciones','🎙 Deine Aufnahmen','🎙 Ваши записи'],
+'🎙 الاستماع بدون إنترنت':['🎙 Offline listening','🎙 گوێگرتن بێ ئینتەرنێت','🎙 شنیدن آفلاین','🎙 آف لائن سننا','🎙 Çevrimdışı dinleme','🎙 Écoute hors ligne','🎙 Escucha sin conexión','🎙 Offline hören','🎙 Прослушивание офлайн'],
+'الكل ›':['All ›','هەموو ›','همه ›','سب ›','Tümü ›','Tout ›','Todo ›','Alle ›','Все ›'],
+'تصفّح المحطات':['Browse stations','گەڕان بە وێستگەکان','مرور ایستگاه‌ها','اسٹیشنز دیکھیں','İstasyonlara göz at','Parcourir les stations','Explorar emisoras','Sender durchsuchen','Смотреть станции'],
+'ابدأ الاستماع':['Start listening','دەست بکە بە گوێگرتن','شروع شنیدن','سننا شروع کریں','Dinlemeye başla','Commencer à écouter','Empezar a escuchar','Jetzt hören','Начать слушать'],
+'راديو العالم بين يديك':['The world’s radio in your hand','ڕادیۆی جیهان لە دەستتدا','رادیوی جهان در دست شما','دنیا کا ریڈیو آپ کے ہاتھ میں','Dünyanın radyosu elinizde','La radio du monde dans votre main','La radio del mundo en tu mano','Das Radio der Welt in deiner Hand','Радио мира в твоей руке'],
+'لم تُختر محطة':['No station selected','هیچ وێستگەیەک هەڵنەبژێردراوە','ایستگاهی انتخاب نشده','کوئی اسٹیشن منتخب نہیں','İstasyon seçilmedi','Aucune station choisie','Ninguna emisora elegida','Kein Sender gewählt','Станция не выбрана'],
+'اختر محطة للبدء':['Pick a station to start','وێستگەیەک هەڵبژێرە','یک ایستگاه انتخاب کنید','شروع کے لیے اسٹیشن چنیں','Başlamak için bir istasyon seç','Choisissez une station','Elige una emisora','Sender auswählen','Выберите станцию'],
+'قيد البث':['On air','لە پەخشدا','در حال پخش','نشریات جاری','Yayında','En direct','En directo','Live','В эфире'],
+'متوقف مؤقتًا':['Paused','وەستاوە','متوقف شد','روکا ہوا','Duraklatıldı','En pause','En pausa','Pausiert','Пауза'],
+'تحميل المخزن المؤقت…':['Buffering…','بارکردن…','در حال بافر…','بفرنگ…','Arabelleğe alınıyor…','Mise en mémoire…','Almacenando…','Puffern…','Буферизация…'],
+'⏱ بدون مؤقت':['⏱ No timer','⏱ بێ کاتژمێر','⏱ بدون تایمر','⏱ بغیر ٹائمر','⏱ Zamanlayıcı yok','⏱ Sans minuteur','⏱ Sin temporizador','⏱ Kein Timer','⏱ Без таймера'],
+'15 دقيقة':['15 minutes','١٥ خولەک','۱۵ دقیقه','15 منٹ','15 dakika','15 minutes','15 minutos','15 Minuten','15 минут'],
+'30 دقيقة':['30 minutes','٣٠ خولەک','۳۰ دقیقه','30 منٹ','30 dakika','30 minutes','30 minutos','30 Minuten','30 минут'],
+'60 دقيقة':['60 minutes','٦٠ خولەک','۶۰ دقیقه','60 منٹ','60 dakika','60 minutes','60 minutos','60 Minuten','60 минут'],
+'ساعتان':['2 hours','دوو کاتژمێر','دو ساعت','دو گھنٹے','2 saat','2 heures','2 horas','2 Stunden','2 часа'],
+'عرض المزيد':['Show more','زیاتر پیشان بدە','بیشتر','مزید دکھائیں','Daha fazla','Afficher plus','Ver más','Mehr anzeigen','Показать ещё'],
+'اللغة':['Language','زمان','زبان','زبان','Dil','Langue','Idioma','Sprache','Язык'],
+'المطوّر والتقارير':['Developer & reports','گەشەپێدەر و ڕاپۆرت','توسعه‌دهنده و گزارش','ڈویلپر اور رپورٹس','Geliştirici ve raporlar','Développeur et rapports','Desarrollador e informes','Entwickler & Berichte','Разработчик и отчёты'],
+'وضع النهار والليل':['Day & night mode','دۆخی ڕۆژ و شەو','حالت روز و شب','دن اور رات موڈ','Gündüz ve gece modu','Mode jour et nuit','Modo día y noche','Tag- und Nachtmodus','Дневной и ночной режим'],
+'تغيير الثيم':['Change theme','گۆڕینی ڕووکار','تغییر پوسته','تھیم بدلیں','Temayı değiştir','Changer de thème','Cambiar tema','Design ändern','Сменить тему'],
+'المقاييس':['Metrics','پێوانەکان','سنجه‌ها','پیمائش','Ölçümler','Mesures','Métricas','Kennzahlen','Показатели'],
+'إعدادات التطبيق':['App settings','ڕێکخستنی ئەپ','تنظیمات برنامه','ایپ کی ترتیبات','Uygulama ayarları','Réglages de l’app','Ajustes de la app','App-Einstellungen','Настройки приложения'],
+'كشف المشاكل':['Diagnostics','دۆزینەوەی کێشە','عیب‌یابی','تشخیص','Sorun tespiti','Diagnostic','Diagnóstico','Diagnose','Диагностика'],
+'تحديث التطبيق':['App update','نوێکردنەوەی ئەپ','به‌روزرسانی برنامه','ایپ اپ ڈیٹ','Uygulama güncellemesi','Mise à jour','Actualizar la app','App-Update','Обновление приложения'],
+'إضافة قائمة محطات M3U':['Add an M3U list','زیادکردنی لیستی M3U','افزودن فهرست M3U','M3U فہرست شامل کریں','M3U listesi ekle','Ajouter une liste M3U','Añadir lista M3U','M3U-Liste hinzufügen','Добавить список M3U'],
+'رابط بث يدوي':['Manual stream URL','بەستەری پەخشی دەستی','نشانی پخش دستی','دستی اسٹریم لنک','Elle yayın bağlantısı','Lien de flux manuel','Enlace manual','Manueller Stream-Link','Ссылка на поток'],
+'قوائم المحطات':['Station lists','لیستی وێستگەکان','فهرست ایستگاه‌ها','اسٹیشن فہرستیں','İstasyon listeleri','Listes de stations','Listas de emisoras','Senderlisten','Списки станций'],
+'النصوص القانونية':['Legal','دەقە یاساییەکان','متون حقوقی','قانونی متن','Yasal metinler','Mentions légales','Textos legales','Rechtliches','Юридическая информация'],
+'فحص التطبيق':['Self-test','تاقیکردنەوەی ئەپ','آزمون برنامه','سیلف ٹیسٹ','Kendi kendine test','Auto-test','Autodiagnóstico','Selbsttest','Самопроверка'],
+'إرسال تقرير':['Send a report','ناردنی ڕاپۆرت','ارسال گزارش','رپورٹ بھیجیں','Rapor gönder','Envoyer un rapport','Enviar informe','Bericht senden','Отправить отчёт'],
+'الأذونات':['Permissions','مۆڵەتەکان','مجوزها','اجازتیں','İzinler','Autorisations','Permisos','Berechtigungen','Разрешения'],
+'افحص الآن':['Run test','ئێستا تاقی بکەرەوە','اکنون بررسی کن','ابھی جانچیں','Şimdi test et','Tester maintenant','Probar ahora','Jetzt testen','Проверить'],
+'تحقق من التحديث':['Check for update','پشکنینی نوێکاری','بررسی به‌روزرسانی','اپ ڈیٹ چیک کریں','Güncellemeyi denetle','Vérifier la mise à jour','Buscar actualización','Nach Update suchen','Проверить обновление'],
+'استلام نسخ التجربة':['Get test builds','وەرگرتنی وەشانی تاقیکردنەوە','دریافت نسخه آزمایشی','ٹیسٹ ورژن حاصل کریں','Test sürümleri al','Recevoir les versions test','Recibir versiones de prueba','Testversionen erhalten','Получать тестовые сборки'],
+'تنزيل كل الدول':['Download all countries','داگرتنی هەموو وڵاتان','دانلود همه کشورها','تمام ممالک ڈاؤن لوڈ','Tüm ülkeleri indir','Télécharger tous les pays','Descargar todos los países','Alle Länder laden','Скачать все страны'],
+'تفريغ المحفوظ':['Clear cache','سڕینەوەی پاشەکەوت','پاک‌سازی ذخیره','کیش صاف کریں','Önbelleği temizle','Vider le cache','Borrar caché','Cache leeren','Очистить кэш'],
+'حذف قائمتي':['Delete my list','سڕینەوەی لیستەکەم','حذف فهرست من','میری فہرست حذف','Listemi sil','Supprimer ma liste','Borrar mi lista','Meine Liste löschen','Удалить мой список'],
+'تصدير المفضلة':['Export favourites','هەناردنی دڵخوازەکان','خروجی علاقه‌مندی‌ها','پسندیدہ ایکسپورٹ','Favorileri dışa aktar','Exporter les favoris','Exportar favoritos','Favoriten exportieren','Экспорт избранного'],
+'إضافة المحطات':['Add stations','زیادکردنی وێستگە','افزودن ایستگاه‌ها','اسٹیشنز شامل کریں','İstasyon ekle','Ajouter les stations','Añadir emisoras','Sender hinzufügen','Добавить станции'],
+'تحميل ملف':['Load a file','بارکردنی پەڕگە','بارگذاری فایل','فائل لوڈ کریں','Dosya yükle','Charger un fichier','Cargar archivo','Datei laden','Загрузить файл'],
+'تحميل من الرابط':['Load from URL','بارکردن لە بەستەر','بارگیری از لینک','لنک سے لوڈ','Bağlantıdan yükle','Charger depuis l’URL','Cargar desde enlace','Von Link laden','Загрузить по ссылке'],
+'حفظ وتشغيل':['Save & play','پاشەکەوت و لێدان','ذخیره و پخش','محفوظ اور چلائیں','Kaydet ve çal','Enregistrer et lire','Guardar y reproducir','Speichern & abspielen','Сохранить и играть'],
+'حدّث الدولة الحالية':['Refresh this country','نوێکردنەوەی ئەم وڵاتە','به‌روزرسانی این کشور','یہ ملک تازہ کریں','Bu ülkeyi yenile','Actualiser ce pays','Actualizar este país','Land aktualisieren','Обновить страну'],
+'رجوع':['Back','گەڕانەوە','بازگشت','واپس','Geri','Retour','Atrás','Zurück','Назад'],
+'لاحقًا':['Later','دواتر','بعداً','بعد میں','Sonra','Plus tard','Más tarde','Später','Позже'],
+'السماح بالكل':['Allow all','ڕێگەدان بە هەموو','اجازه به همه','سب کی اجازت','Tümüne izin ver','Tout autoriser','Permitir todo','Alles erlauben','Разрешить всё'],
+'قبل ما نبدأ':['Before we start','پێش دەستپێکردن','پیش از شروع','شروع سے پہلے','Başlamadan önce','Avant de commencer','Antes de empezar','Bevor wir starten','Прежде чем начать'],
+'تحديث جديد متوفّر':['Update available','نوێکاری بەردەستە','به‌روزرسانی موجود است','اپ ڈیٹ دستیاب','Güncelleme mevcut','Mise à jour disponible','Actualización disponible','Update verfügbar','Доступно обновление'],
+'حدّث':['Update','نوێ بکەرەوە','به‌روزرسانی','اپ ڈیٹ','Güncelle','Mettre à jour','Actualizar','Aktualisieren','Обновить'],
+'🕌 الدول العربية':['🕌 Arab countries','🕌 وڵاتانی عەرەبی','🕌 کشورهای عربی','🕌 عرب ممالک','🕌 Arap ülkeleri','🕌 Pays arabes','🕌 Países árabes','🕌 Arabische Länder','🕌 Арабские страны'],
+'🌏 آسيا':['🌏 Asia','🌏 ئاسیا','🌏 آسیا','🌏 ایشیا','🌏 Asya','🌏 Asie','🌏 Asia','🌏 Asien','🌏 Азия'],
+'🌍 أفريقيا':['🌍 Africa','🌍 ئەفریقا','🌍 آفریقا','🌍 افریقہ','🌍 Afrika','🌍 Afrique','🌍 África','🌍 Afrika','🌍 Африка'],
+'🏰 أوروبا':['🏰 Europe','🏰 ئەورووپا','🏰 اروپا','🏰 یورپ','🏰 Avrupa','🏰 Europe','🏰 Europa','🏰 Europa','🏰 Европа'],
+'🕘 الأخيرة':['🕘 Recent','🕘 دواییەکان','🕘 اخیر','🕘 حالیہ','🕘 Son','🕘 Récents','🕘 Recientes','🕘 Zuletzt','🕘 Недавние'],
+'📁 قائمتي':['📁 My list','📁 لیستەکەم','📁 فهرست من','📁 میری فہرست','📁 Listem','📁 Ma liste','📁 Mi lista','📁 Meine Liste','📁 Мой список'],
+'متصل':['Online','سەرهێڵ','آنلاین','آن لائن','Çevrimiçi','En ligne','En línea','Online','В сети'],
+'غير متصل':['Offline','دەرهێڵ','آفلاین','آف لائن','Çevrimdışı','Hors ligne','Sin conexión','Offline','Не в сети'],
+'ابحث بين كل المحطات المحفوظة…':['Search all saved stations…','گەڕان لە هەموو وێستگە پاشەکەوتکراوەکان…','جستجو در همه ایستگاه‌های ذخیره‌شده…','محفوظ تمام اسٹیشنز میں تلاش…','Kayıtlı tüm istasyonlarda ara…','Rechercher dans les stations enregistrées…','Buscar en las emisoras guardadas…','Alle gespeicherten Sender durchsuchen…','Искать среди сохранённых станций…'],
+'بحث صوتي':['Voice search','گەڕانی دەنگی','جستجوی صوتی','صوتی تلاش','Sesli arama','Recherche vocale','Búsqueda por voz','Sprachsuche','Голосовой поиск'],
+"محطات":["Stations", "وێستگەکانی", "ایستگاه‌های", "اسٹیشنز", "İstasyonları", "Stations de", "Emisoras de", "Sender aus", "Станции"],
+"ابدأ الاستماع":["Start listening", "دەست بکە بە گوێگرتن", "شروع شنیدن", "سننا شروع کریں", "Dinlemeye başla", "Commencer à écouter", "Empezar a escuchar", "Jetzt hören", "Начать слушать"],
+"اختر محطة من «المحطات» أو من المفضلة":["Pick one from Stations or Favourites", "لە «وێستگەکان» یان دڵخوازەکان هەڵبژێرە", "از «ایستگاه‌ها» یا علاقه‌مندی‌ها انتخاب کنید", "«اسٹیشنز» یا پسندیدہ سے چنیں", "«İstasyonlar» veya favorilerden seç", "Choisissez dans Stations ou Favoris", "Elige en Emisoras o Favoritos", "Wähle aus Sender oder Favoriten", "Выберите из «Станции» или избранного"],
+"تسجيل":["Recording", "تۆمار", "ضبط", "ریکارڈنگ", "Kayıt", "Enregistrement", "Grabación", "Aufnahme", "Запись"],
+"مسجّل":["Recorded", "تۆمارکراو", "ضبط‌شده", "ریکارڈ شدہ", "Kaydedildi", "Enregistré", "Grabado", "Aufgenommen", "Записано"],
+"جارٍ الاتصال…":["Connecting…", "پەیوەندی…", "در حال اتصال…", "کنیکٹ ہو رہا…", "Bağlanıyor…", "Connexion…", "Conectando…", "Verbinde…", "Подключение…"],
+"الإعدادات والبيانات":["Settings & data", "ڕێکخستن و داتا", "تنظیمات و داده", "ترتیبات اور ڈیٹا", "Ayarlar ve veriler", "Réglages et données", "Ajustes y datos", "Einstellungen & Daten", "Настройки и данные"],
+"حالة بياناتك داخل الجهاز.":["Your data on this device.", "داتاکانت لەم ئامێرەدا.", "داده‌های شما در این دستگاه.", "آپ کا ڈیٹا اس ڈیوائس پر۔", "Cihazdaki verileriniz.", "Vos données sur cet appareil.", "Tus datos en este dispositivo.", "Deine Daten auf diesem Gerät.", "Ваши данные на устройстве."]
+};
+function lang(){return get('ar_lang','ar')}
+function tr(s){
+  var L=lang();if(L==='ar')return s;
+  var i=LORDER.indexOf(L);if(i<0)return s;
+  var row=TR[s];return (row&&row[i])?row[i]:s;
+}
+/* يترجم نصوص الصفحة بعد كل رسم (نفس أسلوب A-Live TV) */
+var trBusy=false;
+function applyLang(){
+  var L=lang(),d=null;
+  for(var i=0;i<LANGS.length;i++)if(LANGS[i][0]===L)d=LANGS[i];
+  H.setAttribute('lang',L);H.setAttribute('dir',(d&&d[2])||'rtl');
+  if(L==='ar'||trBusy)return;
+  trBusy=true;
+  try{
+    var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),ns=[],n;
+    while(w.nextNode())ns.push(w.currentNode);
+    for(var j=0;j<ns.length;j++){
+      var t=ns[j],s=t.nodeValue.trim();
+      if(!s||s.length>120)continue;
+      var v=tr(s);
+      if(v!==s)t.nodeValue=t.nodeValue.replace(s,v);
+    }
+    var ph=document.querySelectorAll('[placeholder]');
+    for(var k=0;k<ph.length;k++){var p=ph[k].getAttribute('placeholder'),pv=tr(p);
+      if(pv!==p)ph[k].setAttribute('placeholder',pv)}
+  }catch(e){}
+  trBusy=false;
+}
+function setLang(l){set('ar_lang',l);location.reload()}
+
 /* ---------- أيقونات A-Live TV (SVG) ---------- */
 var I={
  rew:'<path d="M11 6L4 12l7 6zM20 6l-7 6 7 6z"/>', fwd:'<path d="M13 6l7 6-7 6zM4 6l7 6-7 6z"/>',
@@ -547,6 +666,8 @@ function setTheme(t){
 /* ---------- أيقونات ثابتة ---------- */
 function paintIcons(){
   $('btnGear').innerHTML=ic('gear');
+  var qi=$('qIcon');if(qi)qi.innerHTML=ic('search');
+  var qm=$('qMic');if(qm)qm.innerHTML=ic('mic');
   $('pPrev').innerHTML=ic('prev');$('pNext').innerHTML=ic('next');
   $('pPlay').innerHTML=ic(au&&!au.paused?'pause':'play');
   $('pMute').innerHTML=ic(au&&au.muted?'mute':'vol');
@@ -563,6 +684,7 @@ function nav(tab){
   if(tab==='home')renderHome();
   if(tab==='off')renderOff();
   if(tab==='more')renderMore();
+  applyLang();
   if(tab==='search'){setTimeout(function(){try{$('q').focus()}catch(e){}},80);doSearch()}
   if(tab==='live'&&!S.list.length)load();
   try{window.scrollTo(0,0)}catch(e){}
@@ -578,10 +700,43 @@ $('btnMode').onclick=function(){
   if(S.tab==='more')renderMore()};
 $('netDot').onclick=function(){nav('more');setTimeout(selfTest,150)};
 
+/* ---------- صور المحطات ---------- */
+function hue(str){var h=0;for(var i=0;i<String(str).length;i++)h=(h*31+String(str).charCodeAt(i))%360;return h}
+function proxify(u,sz){
+  return 'https://wsrv.nl/?url='+encodeURIComponent(String(u).replace(/^https?:\/\//,''))
+    +'&w='+sz+'&h='+sz+'&fit=cover&output=webp&q=80&default=1'}
+function logoHTML(s,sz){
+  sz=sz||96;
+  var h=hue(s.name||s.id||'x');
+  var bg='linear-gradient(145deg,hsl('+h+',70%,52%),hsl('+((h+40)%360)+',72%,38%))';
+  var ini=esc((s.name||'?').trim().slice(0,1));
+  var html='<span class="ini" style="background:'+bg+'">'+ini+'</span>';
+  if(s.logo){
+    var u=String(s.logo).trim();
+    if(u.indexOf('http://')===0)u=proxify(u,sz);          /* http لا يُحمّل داخل صفحة https */
+    html+='<img src="'+esc(u)+'" alt="" loading="lazy" referrerpolicy="no-referrer" decoding="async"'
+      +' data-p="'+esc(proxify(s.logo,sz))+'"'
+      +' onerror="imgFail(this)" onload="this.style.opacity=1">';
+  }
+  return html;
+}
+window.imgFail=function(el){
+  var p=el.getAttribute('data-p');
+  if(p&&el.src!==p){el.removeAttribute('data-p');el.src=p;return}   /* جرّب وسيط الصور */
+  el.style.display='none';                                           /* وإلا يبقى حرف المحطة */
+};
+
 /* ---------- المحطات: جلب وتخزين ---------- */
 function limit(){return get(LS.lim,150)}
-function flagOf(cc){for(var r in REGIONS){var a=REGIONS[r].c;
-  for(var i=0;i<a.length;i++)if(a[i][0]===cc)return a[i][2]+' '+a[i][1]}return cc||''}
+function flagOf(cc){
+  var fl='',nm='';
+  for(var r in REGIONS){var a=REGIONS[r].c;
+    for(var i=0;i<a.length;i++)if(a[i][0]===cc){fl=a[i][2];nm=a[i][1]}}
+  if(!fl&&!nm)return cc||'';
+  if(lang()!=='ar'){
+    try{var dn=new Intl.DisplayNames([lang()],{type:'region'}).of(cc);if(dn)nm=dn}catch(e){}
+  }
+  return (fl?fl+' ':'')+nm}
 function normalize(s){
   return{id:s.stationuuid||s.url_resolved||s.url,name:(s.name||'').trim()||'محطة',
     url:s.url_resolved||s.url,logo:s.favicon||'',cc:s.countrycode||'',
@@ -626,10 +781,9 @@ function cardHTML(s,list,i){
   return '<div class="card g nv" tabindex="0" data-l="'+list+'" data-i="'+i+'"'+(playing?' data-on="1"':'')+'>'
    +(s.rec?'<button class="fav nv del" data-l="'+list+'" data-d="'+i+'" title="حذف">'+ic('trash')+'</button>'
           :'<button class="fav nv'+(fav?' on':'')+'" data-l="'+list+'" data-f="'+i+'">'+ic('star')+'</button>')
-   +'<div class="art"><span class="ini">'+esc(s.name.slice(0,1))+'</span>'
-   +(s.logo?'<img src="'+esc(s.logo)+'" alt="" loading="lazy" onerror="this.style.display=\'none\'">':'')+'</div>'
+   +'<div class="art">'+logoHTML(s,96)+'</div>'
    +'<div class="meta"><div class="nm">'+esc(s.name)+'</div>'
-   +'<div class="sub">'+esc(s.rec?'تسجيل':flagOf(s.cc))+((s.tags&&s.tags.length)?' • '+esc(s.tags.join(' • ')):'')+'</div>'
+   +'<div class="sub">'+esc(s.rec?tr('تسجيل'):flagOf(s.cc))+((s.tags&&s.tags.length)?' • '+esc(s.tags.join(' • ')):'')+'</div>'
    +'<div class="bd">'+(s.codec?'<s>'+esc(s.codec)+'</s>':'')+(s.bitrate?'<s>'+s.bitrate+'k</s>':'')
    +(s.size?'<s>'+mb(s.size)+'</s>':'')+(s.votes?'<s>👍 '+s.votes+'</s>':'')
    +(s.lang?'<s>'+esc(String(s.lang).split(',')[0])+'</s>':'')+'</div></div></div>';
@@ -669,10 +823,9 @@ function rowHTML(title,list,key,act){
 function renderHome(){
   var fav=get(LS.fav,[]),recent=get(LS.rec,[]),offs=recList(),h='';
   var c=CURS;
-  h+='<div class="hero g"><div class="art"><span class="ini">'+esc(c?c.name.slice(0,1):'◉')+'</span>'
-    +(c&&c.logo?'<img src="'+esc(c.logo)+'" alt="" onerror="this.style.display=\'none\'">':'')+'</div>'
-    +'<div style="min-width:0;flex:1"><b>'+esc(c?c.name:'ابدأ الاستماع')+'</b>'
-    +'<small>'+(c?esc(c.rec?'تسجيل محفوظ':flagOf(c.cc)):'اختر محطة من «المحطات» أو من المفضلة')+'</small></div>'
+  h+='<div class="hero g"><div class="art">'+(c?logoHTML(c,160):'<span class="ini">◉</span>')+'</div>'
+    +'<div style="min-width:0;flex:1"><b>'+esc(c?c.name:tr('ابدأ الاستماع'))+'</b>'
+    +'<small>'+(c?esc(c.rec?tr('مسجّل'):flagOf(c.cc)):esc(tr('اختر محطة من «المحطات» أو من المفضلة')))+'</small></div>'
     +'<button class="btn nv" data-go="live">'+ic('radio')+' تصفّح المحطات</button></div>';
   h+=rowHTML('⭐ المفضلة',fav,'fav','live:fav');
   h+=rowHTML('🕘 آخر ما استمعت',recent,'recent','live:recent');
@@ -681,7 +834,7 @@ function renderHome(){
   if(cc.length){
     var pick=cachedList(S.country);
     if(!pick.length&&cc.length)pick=cachedList(cc[0]);
-    h+=rowHTML('📻 محطات '+flagOf(pick.length?(pick[0].cc||S.country):S.country),pick.slice(0,12),'home','live');
+    h+=rowHTML('📻 '+tr('محطات')+' '+flagOf(pick.length?(pick[0].cc||S.country):S.country),pick.slice(0,12),'home','live');
   }else{
     h+='<div class="box g" style="margin-top:.6rem"><h3>جهّز الاستماع بدون إنترنت</h3>'
       +'<p>نزّل قوائم محطات 88 دولة مرة واحدة، فتُفتح القوائم بدون إنترنت.</p>'
@@ -690,7 +843,7 @@ function renderHome(){
   if(!fav.length&&!recent.length&&!offs.length)
     h+='<div class="status g">ابدأ من «المحطات»، وضيف محطاتك للمفضلة بالنجمة ☆.</div>';
   $('scr-home').innerHTML=h;
-  markPlaying($('scr-home'));
+  markPlaying($('scr-home'));applyLang();
 }
 document.addEventListener('click',function(e){
   var b=e.target.closest?e.target.closest('[data-go]'):null;if(!b)return;
@@ -736,7 +889,7 @@ function renderOff(){
     +'شغّل أي محطة واضغط 🎙 في المشغّل لتسجيلها، ثم استمع لها هنا بدون إنترنت.\n'
     +'ملاحظة: البث المباشر نفسه يحتاج إنترنت دائمًا.</div>';
   else h+='<div class="grid">'+l.map(function(s,i){return cardHTML(s,'off',i)}).join('')+'</div>';
-  $('scr-off').innerHTML=h;markPlaying($('scr-off'));
+  $('scr-off').innerHTML=h;markPlaying($('scr-off'));applyLang();
 }
 function delRec(r){
   var n=NB();if(!r||!n||!n.deleteRecording)return;
@@ -774,6 +927,25 @@ function doSearch(){
 }
 $('q').oninput=function(){clearTimeout(qTimer);qTimer=setTimeout(doSearch,220)};
 $('qClear').onclick=function(){$('q').value='';doSearch();$('q').focus()};
+/* ---------- البحث الصوتي (المايك) ---------- */
+window.onVoice=function(t){
+  t=(t||'').trim();
+  if(!t)return toast('ما سمعت شي — جرّب مرة ثانية');
+  nav('search');$('q').value=t;doSearch();toast('بحث: '+t)};
+function voiceSearch(){
+  var L=lang()==='ar'?'ar-IQ':lang(),n=NB();
+  try{if(n&&n.voice&&n.voice(L))return}catch(e){}
+  var R=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(R){try{
+      var r=new R();r.lang=L;
+      $('qMic').classList.add('on');
+      r.onresult=function(e){onVoice(e.results[0][0].transcript)};
+      r.onerror=function(){onVoice('')};
+      r.onend=function(){$('qMic').classList.remove('on')};
+      r.start();return}catch(e){}}
+  toast('البحث الصوتي غير متاح على هذا الجهاز');
+}
+$('qMic').onclick=voiceSearch;
 
 /* ---------- المفضلة ---------- */
 function toggleFav(s){
@@ -811,8 +983,7 @@ async function play(s){
     toast('بدون إنترنت: افتح «بدون إنترنت» للاستماع لتسجيلاتك');return}
   CURS=s;S.tries=0;
   $('pTitle').textContent=s.name;setStat('جارٍ الاتصال… '+(s.rec?'تسجيل':flagOf(s.cc)));
-  $('pArt').innerHTML='<span class="ini">'+esc(s.name.slice(0,1))+'</span>'
-    +(s.logo?'<img src="'+esc(s.logo)+'" alt="" onerror="this.style.display=\'none\'">':'');
+  $('pArt').innerHTML=logoHTML(s,128);
   if(!s.rec){var r=get(LS.rec,[]).filter(function(x){return x.id!==s.id});r.unshift(s);set(LS.rec,r.slice(0,40))}
   syncFav();refresh();
   await start(s.url);
@@ -916,8 +1087,9 @@ function renderMore(){
   var h='<div class="sec"><h2>الإعدادات</h2></div><div class="set">';
 
   /* 1 اللغة */
-  h+='<div class="box g"><h3>اللغة</h3><p>واجهة A-Radio عربية بالكامل (RTL).</p>'
-    +'<div class="row"><button class="btn" aria-pressed="true">العربية</button></div></div>';
+  h+='<div class="box g"><h3>اللغة</h3><p>اختر لغة الواجهة — 10 لغات.</p><div class="row">'
+    +LANGS.map(function(l){return '<button class="btn nv" data-lang="'+l[0]+'" aria-pressed="'
+      +(lang()===l[0])+'">'+l[1]+'</button>'}).join('')+'</div></div>';
 
   /* 2 المطوّر والتقارير */
   h+='<div class="box g"><h3>المطوّر والتقارير</h3><p id="devCard">—</p>'
@@ -1010,7 +1182,7 @@ function renderMore(){
   $('scr-more').innerHTML=h;
   $('legalRow').innerHTML=Object.keys(LEGAL).map(function(k){
     return '<button class="btn nv" data-l="'+esc(k)+'">'+esc(k)+'</button>'}).join('');
-  repInit();devCard();checkWeb(false);
+  repInit();devCard();checkWeb(false);applyLang();
 }
 function renderSizes(){
   var z=get(LS.zoom,1),dv=get(LS.dev,'auto');
@@ -1027,7 +1199,7 @@ function renderSizes(){
     +'<button class="btn nv" data-act="retry" aria-pressed="'+get(LS.retry,true)+'">'
     +(get(LS.retry,true)?'إعادة الاتصال: مفعّلة':'إعادة الاتصال: موقوفة')+'</button></div></div>'
     +'</div>';
-  devInfoLine();
+  devInfoLine();applyLang();
   $('zoom').oninput=function(e){
     var v=(+e.target.value)/100;set(LS.zoom,v);H.style.setProperty('--z',v);$('zlbl').textContent=e.target.value+'%'};
 }
@@ -1041,8 +1213,9 @@ function devInfoLine(){
 
 /* أفعال صفحة الإعدادات */
 document.addEventListener('click',function(e){
-  var b=e.target.closest?e.target.closest('[data-act],[data-mode],[data-sk],[data-dv],[data-l]'):null;
+  var b=e.target.closest?e.target.closest('[data-act],[data-mode],[data-sk],[data-dv],[data-l],[data-lang]'):null;
   if(!b)return;
+  if(b.dataset.lang){setLang(b.dataset.lang);return}
   if(b.dataset.mode){set(LS.mode,b.dataset.mode);applyTheme();renderMore();return}
   if(b.dataset.sk){setTheme(b.dataset.sk);return}
   if(b.dataset.dv){set(LS.dev,b.dataset.dv);applyDev();renderSizes();return}
@@ -1418,7 +1591,7 @@ document.addEventListener('focusin',function(e){
 })();
 
 /* ---------- الإقلاع ---------- */
-applyDev();applyTheme();paintIcons();netUI();drawTabs();drawChips();
+applyDev();applyTheme();paintIcons();netUI();drawTabs();drawChips();applyLang();
 nav(S.tab);
 if(S.tab!=='live')load();
 (function boot(){
