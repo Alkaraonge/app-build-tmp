@@ -3541,7 +3541,10 @@
 "logo": "https://i.imgur.com/cDkIDIA.png",
 "ar": "الهدّاف تي في",
 "cid": "ElHeddafTV.dz",
-"cc": "DZ"
+"cc": "DZ",
+"alt": [
+"http://edge02.cdn.omxx.net/live/ar/dz/xx/el_heddaf/index.m3u8"
+]
 },
 {
 "cat": "MAGHREB",
@@ -10477,7 +10480,10 @@
 "logo": "https://i.imgur.com/n9mSHuP.png",
 "country": "United Arab Emirates",
 "ar": "ام بي سي 2",
-"cc": "AE"
+"cc": "AE",
+"alt": [
+"http://185.9.2.18/chid_375/index.m3u8"
+]
 },
 {
 "cat": "UAE",
@@ -10499,7 +10505,11 @@
 "country": "United Arab Emirates",
 "ar": null,
 "cid": "MBCAction.ae",
-"cc": "AE"
+"cc": "AE",
+"alt": [
+"http://185.9.2.18/chid_378/index.m3u8",
+"http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_action/index.m3u8"
+]
 },
 {
 "cat": "UAE",
@@ -28359,7 +28369,10 @@
 "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
 "ar": null,
 "cid": "NFLNetwork.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -84481,7 +84494,10 @@
 "logo": "https://i.imgur.com/NMhydr5.png",
 "ar": null,
 "cid": "K2.ua",
-"cc": "UA"
+"cc": "UA",
+"alt": [
+"http://edge01.cdn.omxx.net/live/it/it/unit/k2/index.m3u8"
+]
 },
 {
 "cat": "EUROPE",
