@@ -1954,10 +1954,46 @@ input,textarea{-webkit-user-select:text;user-select:text}
     }
   }, blankGuard2 = function() {
     try {
-      if (document.getElementById("spl") || document.getElementById("dg") && !document.getElementById("dg").hidden) return;
-      if (!app || (app.innerText || "").trim().length > 24) return;
-      if (document.querySelector("#app .box")) return;
-      app.innerHTML = errCard2("blank-screen", new Error(T("\u0627\u0644\u0634\u0627\u0634\u0629 \u0627\u0646\u0631\u0633\u0645\u062A \u0641\u0627\u0636\u064A\u0629")));
+      if (!app) return;
+      if (document.hidden || document.visibilityState !== "visible") {
+        BLANKN = 0;
+        return;
+      }
+      if (document.getElementById("spl")) {
+        BLANKN = 0;
+        return;
+      }
+      const dg = document.getElementById("dg");
+      if (dg && !dg.hidden) {
+        BLANKN = 0;
+        return;
+      }
+      if (fsEl()) {
+        BLANKN = 0;
+        return;
+      }
+      const v = document.querySelector("#app video");
+      if (v && !v.paused && v.readyState >= 2) {
+        BLANKN = 0;
+        return;
+      }
+      if (document.querySelector("#app .box, #app .wrap, #app .list, #app .ch, #app .htile")) {
+        BLANKN = 0;
+        return;
+      }
+      const empty = app.children.length === 0;
+      const unrendered = !empty && app.getBoundingClientRect().height < 4;
+      if (!empty && !unrendered) {
+        BLANKN = 0;
+        return;
+      }
+      if (++BLANKN < 2) return;
+      BLANKN = 0;
+      if (empty) {
+        app.innerHTML = errCard2("blank-screen", new Error(T("\u0627\u0644\u0634\u0627\u0634\u0629 \u0627\u0646\u0631\u0633\u0645\u062A \u0641\u0627\u0636\u064A\u0629")));
+      } else {
+        crashLog2("ui", "blank-unrendered", "");
+      }
       errBar2();
     } catch (x) {
     }
@@ -3655,7 +3691,8 @@ input,textarea{-webkit-user-select:text;user-select:text}
       render2();
     }
   });
-  setInterval(blankGuard2, 9e3);
+  let BLANKN = 0;
+  setInterval(blankGuard2, 6e3);
   const GHR = "Alkaraonge/app-build-tmp", GHB = "tv-live-vip";
   const SRC = (p) => ["https://raw.githubusercontent.com/" + GHR + "/" + GHB + "/" + p, "https://cdn.jsdelivr.net/gh/" + GHR + "@" + GHB + "/" + p, "https://fastly.jsdelivr.net/gh/" + GHR + "@" + GHB + "/" + p];
   const DATA_URL = SRC("data/channels.json")[0];

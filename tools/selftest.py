@@ -23,6 +23,9 @@ VIEWPORTS = [
     ('tablet-l', 1180, 820),
     ('car-wide', 1280, 690),
     ('car-short', 1280, 480),
+    # شاشتا سيارتَي المستخدم الحقيقيتين — كل تعديل ينفحص عليهن
+    ('car-di100', 600, 1280),
+    ('car-k65',   853, 480),
     ('tv',       1920, 1080),
 ]
 
@@ -152,7 +155,7 @@ async def main():
         vps = VIEWPORTS[:3] if a.quick else VIEWPORTS
         for name, w, h in vps:
             for label, path in (('modern', a.html), ('old-browser', old_path)):
-                if label == 'old-browser' and name not in ('car-wide', 'car-short', 'phone'):
+                if label == 'old-browser' and not (name.startswith('car-') or name == 'phone'):
                     continue
                 ctx = await b.new_context(viewport={'width': w, 'height': h})
                 errs = []
