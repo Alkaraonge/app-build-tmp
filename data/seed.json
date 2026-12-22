@@ -6320,7 +6320,11 @@
 "logo": "https://smotret.tv/images/pervyj-informacionnyj.webp",
 "country": "Belarus",
 "ar": null,
-"cc": "BY"
+"cc": "BY",
+"alt": [
+"http://85.238.112.69:8811/hls_sec/239.0.4.18-.m3u8",
+"https://stream.ntktv.ua/s/ntk/ntk.m3u8"
+]
 },
 {
 "cat": "EUROPE",
