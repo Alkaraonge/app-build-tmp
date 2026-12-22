@@ -2550,7 +2550,10 @@
 "logo": "https://i.imgur.com/XjBIi0e.png",
 "ar": null,
 "cid": "HyaTV.eg",
-"cc": "EG"
+"cc": "EG",
+"alt": [
+"http://edge02.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8"
+]
 },
 {
 "cat": "EGYPT",
@@ -17764,7 +17767,10 @@
 "logo": "https://i.imgur.com/hBswXYZ.png",
 "ar": null,
 "cid": "LiraTV.es",
-"cc": "ES"
+"cc": "ES",
+"alt": [
+"https://a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/playlist.m3u8"
+]
 },
 {
 "cat": "WNEWS",
