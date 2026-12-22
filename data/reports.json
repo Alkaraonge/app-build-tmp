@@ -1,7 +1,13 @@
 {
- "updated": "2026-12-22T06:55:53+00:00",
+ "updated": "2026-12-22T11:02:19+00:00",
  "reports_24h": [],
  "auto_fixes": [
+  {
+   "id": "eman",
+   "name": "Eman TV",
+   "reported": false,
+   "added_servers": 0
+  },
   {
    "id": "afarin-baxcha",
    "name": "Afarin Baxcha",
@@ -17,12 +23,6 @@
   {
    "id": "aljanoub",
    "name": "الجنوب",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "samarra",
-   "name": "سامراء",
    "reported": false,
    "added_servers": 0
   },
@@ -123,12 +123,6 @@
    "added_servers": 0
   },
   {
-   "id": "hya-tv",
-   "name": "Hya TV",
-   "reported": false,
-   "added_servers": 1
-  },
-  {
    "id": "mix-hollywood",
    "name": "Mix Hollywood",
    "reported": false,
@@ -171,12 +165,6 @@
    "added_servers": 0
   },
   {
-   "id": "holy-quran-radio-nablus",
-   "name": "إذاعة القرآن الكريم نابلس",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "kolalnas-tv",
    "name": "Kolalnas TV",
    "reported": false,
@@ -185,6 +173,12 @@
   {
    "id": "nablus-tv",
    "name": "Nablus TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "cna-cha-ne-nord-africaine",
+   "name": "CNA (Chaîne Nord Africaine)",
    "reported": false,
    "added_servers": 0
   },
@@ -203,12 +197,6 @@
   {
    "id": "qaf-tv",
    "name": "Qaf TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "hala-london",
-   "name": "Hala London",
    "reported": false,
    "added_servers": 0
   },
@@ -447,8 +435,8 @@
    "added_servers": 0
   },
   {
-   "id": "rtrs-plus",
-   "name": "RTRS PLUS",
+   "id": "televizija-republike-srpske-rtrs",
+   "name": "Televizija Republike Srpske (RTRS)",
    "reported": false,
    "added_servers": 0
   },
@@ -593,6 +581,12 @@
   {
    "id": "al-ghad-plus",
    "name": "Al Ghad Plus",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "nelonen",
+   "name": "Nelonen",
    "reported": false,
    "added_servers": 0
   },
@@ -807,12 +801,6 @@
    "added_servers": 0
   },
   {
-   "id": "qatar-television-the-holy-quran",
-   "name": "Qatar Television The Holy Quran",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "rotana-comedy",
    "name": "روتانا كوميدي",
    "reported": false,
@@ -851,6 +839,12 @@
   {
    "id": "somali-cable-tv",
    "name": "Somali Cable TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "trt-ocuk",
+   "name": "TRT Çocuk",
    "reported": false,
    "added_servers": 0
   },
@@ -1041,12 +1035,6 @@
    "added_servers": 0
   },
   {
-   "id": "equidia",
-   "name": "Equidia",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "pop-world-tv",
    "name": "POP World TV",
    "reported": false,
@@ -1065,12 +1053,6 @@
    "added_servers": 0
   },
   {
-   "id": "liratv",
-   "name": "LiraTV",
-   "reported": false,
-   "added_servers": 1
-  },
-  {
    "id": "7-televalencia",
    "name": "7 TeleValencia",
    "reported": false,
@@ -1079,12 +1061,6 @@
   {
    "id": "etna-espresso-channel",
    "name": "Etna Espresso Channel",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "giornale-radio-tv",
-   "name": "Giornale Radio TV",
    "reported": false,
    "added_servers": 0
   },
@@ -1125,32 +1101,14 @@
    "added_servers": 0
   },
   {
-   "id": "canal-showsport",
-   "name": "Canal Showsport",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "mercurio-noticias",
    "name": "Mercurio Noticias",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "argentin-sima-satelital",
-   "name": "Argentinísima Satelital",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "canal-2-gualeguay",
    "name": "Canal 2 Gualeguay",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "egnatia-tv",
-   "name": "Egnatia TV",
    "reported": false,
    "added_servers": 0
   },
@@ -1281,6 +1239,12 @@
    "added_servers": 0
   },
   {
+   "id": "palm-beach-county-tv-channel-20",
+   "name": "Palm Beach County TV Channel 20",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "yuma77",
    "name": "Yuma77",
    "reported": false,
@@ -1313,30 +1277,6 @@
   {
    "id": "telemundo-al-d-a",
    "name": "Telemundo Al Día",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "wfmz-dorney-park-camera",
-   "name": "WFMZ Dorney Park Camera",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "wfmz-pennst-camera",
-   "name": "WFMZ PennST camera",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "wfmz-ppl-tower-camera",
-   "name": "WFMZ PPL Tower Camera",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "wfmz-traffic",
-   "name": "WFMZ Traffic",
    "reported": false,
    "added_servers": 0
   },
@@ -1449,20 +1389,8 @@
    "added_servers": 0
   },
   {
-   "id": "latest-tv",
-   "name": "Latest TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "20-minutes-tv",
    "name": "20 Minutes TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "equidia-racing-mag",
-   "name": "Equidia Racing Mag",
    "reported": false,
    "added_servers": 0
   },
@@ -1581,6 +1509,12 @@
    "added_servers": 0
   },
   {
+   "id": "hstv",
+   "name": "HSTV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "knock-bhakti",
    "name": "Knock Bhakti",
    "reported": false,
@@ -1593,14 +1527,14 @@
    "added_servers": 0
   },
   {
-   "id": "saang",
-   "name": "Saang",
+   "id": "namdhari-tv",
+   "name": "Namdhari TV",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "shri-shyam-tv",
-   "name": "Shri Shyam TV",
+   "id": "saang",
+   "name": "Saang",
    "reported": false,
    "added_servers": 0
   },
@@ -1671,8 +1605,20 @@
    "added_servers": 0
   },
   {
+   "id": "telemia-extra",
+   "name": "TeleMia Extra",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "songtv-russia",
    "name": "SONGTV Russia",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "sportivnyy",
+   "name": "Sportivnyy",
    "reported": false,
    "added_servers": 0
   },
@@ -1685,6 +1631,12 @@
   {
    "id": "tv-arapuan",
    "name": "TV Arapuan",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tv-brasil-oeste",
+   "name": "TV Brasil Oeste",
    "reported": false,
    "added_servers": 0
   },
@@ -1707,14 +1659,8 @@
    "added_servers": 0
   },
   {
-   "id": "canal-3-tacural",
-   "name": "Canal 3 Tacural",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "canal-4-san-juan",
-   "name": "Canal 4 San Juan",
+   "id": "sizart-canal-24",
+   "name": "SIZART Canal 24",
    "reported": false,
    "added_servers": 0
   },
@@ -1731,12 +1677,6 @@
    "added_servers": 0
   },
   {
-   "id": "canal-50-morteros",
-   "name": "Canal 50 Morteros",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "celta-tv",
    "name": "Celta TV",
    "reported": false,
@@ -1749,14 +1689,14 @@
    "added_servers": 0
   },
   {
-   "id": "santa-fe-canal",
-   "name": "Santa Fe Canal",
+   "id": "tiv-television",
+   "name": "TIV Television",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "tiv-television",
-   "name": "TIV Television",
+   "id": "tv-publica-marcos-paz",
+   "name": "TV Publica Marcos Paz",
    "reported": false,
    "added_servers": 0
   },
@@ -1779,12 +1719,6 @@
    "added_servers": 0
   },
   {
-   "id": "bn-channel",
-   "name": "BN Channel",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "cnn-indonesia",
    "name": "CNN Indonesia",
    "reported": false,
@@ -1803,26 +1737,20 @@
    "added_servers": 0
   },
   {
+   "id": "radar-lampung-tv",
+   "name": "Radar Lampung TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "rinjani-tv",
    "name": "Rinjani TV",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "cool-channel",
-   "name": "Cool Channel",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "suwannabhumi-channel",
    "name": "Suwannabhumi Channel",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "dong-nai-tv-2",
-   "name": "Dong Nai TV 2",
    "reported": false,
    "added_servers": 0
   },
@@ -1899,20 +1827,8 @@
    "added_servers": 0
   },
   {
-   "id": "on-v-family",
-   "name": "ON V Family",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "quang-nam-tv",
    "name": "Quang Nam TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "ha-giang-tv",
-   "name": "Ha Giang TV",
    "reported": false,
    "added_servers": 0
   },
@@ -1971,6 +1887,12 @@
    "added_servers": 0
   },
   {
+   "id": "cinemaraton",
+   "name": "CineMaraton",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "bihor-tv",
    "name": "Bihor TV",
    "reported": false,
@@ -1983,14 +1905,32 @@
    "added_servers": 0
   },
   {
+   "id": "tv-arad",
+   "name": "TV Arad",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "alba-carolina-tv",
    "name": "Alba Carolina TV",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "tvmarineret",
-   "name": "TVMarineret",
+   "id": "salajeanul-info",
+   "name": "Salajeanul INFO",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "digi-animal-world",
+   "name": "Digi Animal World",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "digi-life",
+   "name": "Digi Life",
    "reported": false,
    "added_servers": 0
   },
@@ -2015,6 +1955,12 @@
   {
    "id": "buendia-tv",
    "name": "Buendia TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "m3u-world-4k",
+   "name": "M3U World 4K",
    "reported": false,
    "added_servers": 0
   },
@@ -2055,6 +2001,12 @@
    "added_servers": 0
   },
   {
+   "id": "npy",
+   "name": "NPY",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "venus-media",
    "name": "Venus Media",
    "reported": false,
@@ -2073,6 +2025,24 @@
    "added_servers": 0
   },
   {
+   "id": "diema-sport",
+   "name": "Diema Sport",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mrtv-farmer",
+   "name": "MRTV Farmer",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mrtv-news",
+   "name": "MRTV News",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "colimdot-tv",
    "name": "ColimdoT TV",
    "reported": false,
@@ -2081,18 +2051,6 @@
   {
    "id": "tolonews",
    "name": "TOLOnews",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "metropolitana-del-cuzco",
-   "name": "Metropolitana del Cuzco",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "rtv-novi-pazar",
-   "name": "RTV Novi Pazar",
    "reported": false,
    "added_servers": 0
   },
@@ -2139,6 +2097,12 @@
    "added_servers": 0
   },
   {
+   "id": "world-tv-guatemala",
+   "name": "World TV Guatemala",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "aza-tv-hd",
    "name": "AZA TV HD",
    "reported": false,
@@ -2153,12 +2117,6 @@
   {
    "id": "savane-tv",
    "name": "Savane TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "zjarr-tv",
-   "name": "Zjarr TV",
    "reported": false,
    "added_servers": 0
   },
@@ -2193,12 +2151,6 @@
    "added_servers": 0
   },
   {
-   "id": "imperial-tv",
-   "name": "Imperial TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "la-exitosa-tv-riberalta",
    "name": "La Exitosa TV Riberalta",
    "reported": false,
@@ -2223,26 +2175,8 @@
    "added_servers": 0
   },
   {
-   "id": "spc-canal-15",
-   "name": "SPC Canal 15",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "sucremanta-tv",
    "name": "Sucremanta TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "unitel-santa-cruz",
-   "name": "Unitel Santa Cruz",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "town-tv",
-   "name": "Town TV",
    "reported": false,
    "added_servers": 0
   },
@@ -2367,12 +2301,6 @@
    "added_servers": 0
   },
   {
-   "id": "afroculture-tv",
-   "name": "Afroculture TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "drtv-international",
    "name": "DRTV International",
    "reported": false,
@@ -2397,20 +2325,8 @@
    "added_servers": 0
   },
   {
-   "id": "kaback-tv",
-   "name": "Kaback TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "guinee-tv1",
    "name": "Guinee TV1",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "radio-tele-full-gospel",
-   "name": "Radio Tele Full Gospel",
    "reported": false,
    "added_servers": 0
   },
@@ -2499,12 +2415,6 @@
    "added_servers": 0
   },
   {
-   "id": "canal-chd",
-   "name": "Canal CHD",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "canal-telesantiago",
    "name": "Canal Telesantiago",
    "reported": false,
@@ -2547,12 +2457,6 @@
    "added_servers": 0
   },
   {
-   "id": "chiloe-red-25",
-   "name": "Chiloe Red 25",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "el-canal-feliz",
    "name": "El Canal Feliz",
    "reported": false,
@@ -2577,12 +2481,6 @@
    "added_servers": 0
   },
   {
-   "id": "andorra-tv",
-   "name": "Andorra TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "lara-en-redes",
    "name": "Lara en Redes",
    "reported": false,
@@ -2595,8 +2493,32 @@
    "added_servers": 0
   },
   {
-   "id": "espoir-tv",
-   "name": "Espoir TV",
+   "id": "hluttaw-s-d",
+   "name": "Hluttaw S & D",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mrtv",
+   "name": "MRTV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mrtv-entertainment",
+   "name": "MRTV Entertainment",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mrtv-nrc",
+   "name": "MRTV NRC",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "myanmar-international-tv",
+   "name": "Myanmar International TV",
    "reported": false,
    "added_servers": 0
   },
@@ -2613,20 +2535,14 @@
    "added_servers": 0
   },
   {
-   "id": "tv3",
-   "name": "TV3",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "mahaasin-tv",
-   "name": "Mahaasin TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "bebeto-tv",
    "name": "Bebeto TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "cibae-a-tv",
+   "name": "Cibaeña TV",
    "reported": false,
    "added_servers": 0
   },
@@ -2673,20 +2589,8 @@
    "added_servers": 0
   },
   {
-   "id": "abtelevision",
-   "name": "ABTelevision",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "atlantis-radio-tv",
    "name": "Atlantis Radio TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "canal-25-ayacucho",
-   "name": "Canal 25 Ayacucho",
    "reported": false,
    "added_servers": 0
   },
@@ -2715,12 +2619,6 @@
    "added_servers": 0
   },
   {
-   "id": "telesystem-tv",
-   "name": "Telesystem TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "tv-mar",
    "name": "TV MAR",
    "reported": false,
@@ -2733,20 +2631,8 @@
    "added_servers": 0
   },
   {
-   "id": "zeleve-tv",
-   "name": "Zeleve TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "bx-inform",
    "name": "BX Inform",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "metaleitor-tv",
-   "name": "Metaleitor TV",
    "reported": false,
    "added_servers": 0
   },
