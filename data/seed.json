@@ -71206,7 +71206,10 @@
 "logo": "https://i.imgur.com/9izrr4d.png",
 "ar": null,
 "cid": "MagicTV.ro",
-"cc": "RO"
+"cc": "RO",
+"alt": [
+"https://bss1.neterra.tv/magictv/magictv.m3u8"
+]
 },
 {
 "cat": "EUROPE",
