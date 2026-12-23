@@ -804,7 +804,10 @@
 "logo": "https://i.imgur.com/hB57mNh.png",
 "ar": "دولة الكويت - الثانية",
 "cid": "KTV2.kw",
-"cc": "KW"
+"cc": "KW",
+"alt": [
+"http://edge02.cdn.omxx.net/live/ar/kw/xx/kuwait_2/index.m3u8"
+]
 },
 {
 "cat": "KUWAIT",
@@ -78976,7 +78979,10 @@
 "logo": "https://i.imgur.com/c4pthr9.png",
 "ar": null,
 "cid": "SparkTV.ug",
-"cc": "UG"
+"cc": "UG",
+"alt": [
+"https://candlelightmedia-sparklightlove-4-us.roku.wurl.tv/playlist.m3u8"
+]
 },
 {
 "cat": "AFRICA",
