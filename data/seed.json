@@ -9313,7 +9313,10 @@
 "country": "Iran",
 "ar": null,
 "cid": "IRIBOmid.ir",
-"cc": "IR"
+"cc": "IR",
+"alt": [
+"http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8"
+]
 },
 {
 "cat": "IRAN",
@@ -23173,7 +23176,10 @@
 "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
 "ar": null,
 "cid": "HarbinComprehensiveNewsChannel.cn",
-"cc": "CN"
+"cc": "CN",
+"alt": [
+"http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8"
+]
 },
 {
 "cat": "ASIA",
@@ -23183,7 +23189,10 @@
 "logo": "https://www.tvchinese.net/uploads/tv/haerbin.jpg",
 "ar": null,
 "cid": "HarbinMovieChannel.cn",
-"cc": "CN"
+"cc": "CN",
+"alt": [
+"http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8"
+]
 },
 {
 "cat": "WNEWS",
