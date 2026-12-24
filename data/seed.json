@@ -28396,7 +28396,8 @@
 "cid": "NFLNetwork.us",
 "cc": "US",
 "alt": [
-"http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8"
+"http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8",
+"http://edge02.cdn.omxx.net/live/en/us/unit/nfl_network/index.m3u8"
 ]
 },
 {
@@ -36537,7 +36538,10 @@
 "ref": "https://tvnow.st",
 "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246"
 }
-}
+},
+"alt": [
+"http://edge02.cdn.omxx.net/live/en/us/unit/a_and_e/index.m3u8"
+]
 },
 {
 "cat": "RELIGIOUS",
@@ -48051,8 +48055,15 @@
 "cid": "RTLup.de",
 "cc": "DE",
 "alt": [
-"https://wer.hopslan.com/2/index.m3u8"
-]
+"https://wer.hopslan.com/2/index.m3u8",
+"https://w1.hopslan.com/RTLup0/tracks-v1a1/mono.m3u8"
+],
+"hdr": {
+"w1.hopslan.com": {
+"ref": "https://w1.hopslan.com",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "EUROPE",
@@ -48177,8 +48188,15 @@
 "cid": "TELE5.de",
 "cc": "DE",
 "alt": [
-"http://92.114.85.87:8012/play/a005/index.m3u8"
-]
+"http://92.114.85.87:8012/play/a005/index.m3u8",
+"https://w1.hopslan.com/TELE50/tracks-v1a1/mono.m3u8"
+],
+"hdr": {
+"w1.hopslan.com": {
+"ref": "https://w1.hopslan.com/",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "EUROPE",
@@ -48245,8 +48263,15 @@
 "cid": "Voxup.de",
 "cc": "DE",
 "alt": [
-"https://wer.hopslan.com/5/index.m3u8"
-]
+"https://wer.hopslan.com/5/index.m3u8",
+"https://w1.hopslan.com/VOXup0/tracks-v1a1/mono.m3u8"
+],
+"hdr": {
+"w1.hopslan.com": {
+"ref": "https://w1.hopslan.com/",
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+}
+}
 },
 {
 "cat": "EUROPE",
@@ -71053,7 +71078,8 @@
 "cid": "DigiSport3.ro",
 "cc": "RO",
 "alt": [
-"http://92.83.151.161:8808/play/a048/index.m3u8"
+"http://92.83.151.161:8808/play/a048/index.m3u8",
+"http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8"
 ]
 },
 {
@@ -71066,7 +71092,8 @@
 "cid": "DigiSport4.ro",
 "cc": "RO",
 "alt": [
-"http://92.83.151.161:8808/play/a04d/index.m3u8"
+"http://92.83.151.161:8808/play/a04d/index.m3u8",
+"http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8"
 ]
 },
 {
