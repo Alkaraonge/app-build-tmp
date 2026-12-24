@@ -4478,7 +4478,11 @@
 "n": "BabyFirst Spanish",
 "u": "http://168.196.127.137:6001/play/a06j/index.m3u8",
 "logo": "https://i.imgur.com/WxLHBwu.png",
-"ar": null
+"ar": null,
+"alt": [
+"http://181.78.106.127:5000/play/a0sa/index.m3u8",
+"http://186.33.57.100:8000/play/a1i2/index.m3u8"
+]
 },
 {
 "cat": "RELIGIOUS",
@@ -61385,7 +61389,8 @@
 "cid": "Channel12.ru",
 "cc": "RU",
 "alt": [
-"https://12channel.bonus-tv.ru/cdn/12channel_blackout/playlist.m3u8"
+"https://12channel.bonus-tv.ru/cdn/12channel_blackout/playlist.m3u8",
+"https://live-gtrk.smotrim.ru/vgtrk/2/russia1-hd/index.m3u8"
 ],
 "sub": "RU-OMS",
 "subn": "Omskaya oblast'"
