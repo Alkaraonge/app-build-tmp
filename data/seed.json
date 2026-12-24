@@ -8161,7 +8161,10 @@
 "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Hero_color_RGB.png",
 "country": "Finland",
 "ar": null,
-"cc": "FI"
+"cc": "FI",
+"alt": [
+"https://live-fi.tvkaista.net/hero/live.m3u8?hd=true"
+]
 },
 {
 "cat": "EUROPE",
