@@ -10093,7 +10093,10 @@
 "country": "Nigeria",
 "ar": null,
 "cid": "WaffiTV.ng",
-"cc": "NG"
+"cc": "NG",
+"alt": [
+"https://oqgdro3xd4rm-hls-live.5centscdn.com/WaffiTVlive/bee606369574f5d5b051ed5399091798.sdp/playlist.m3u8"
+]
 },
 {
 "cat": "AFRICA",
@@ -86977,7 +86980,10 @@
 "logo": "https://i.imgur.com/oYFto0V.png",
 "ar": null,
 "cid": "TVChile.cl",
-"cc": "CL"
+"cc": "CL",
+"alt": [
+"https://streaming.onnethn.com/TV_CHILE/index.m3u8"
+]
 },
 {
 "cat": "RELIGIOUS",
