@@ -62316,7 +62316,10 @@
 "cid": "AstrahanRuTV.ru",
 "cc": "RU",
 "sub": "RU-AST",
-"subn": "Astrakhanskaya oblast'"
+"subn": "Astrakhanskaya oblast'",
+"alt": [
+"https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https"
+]
 },
 {
 "cat": "ASIA",
@@ -64266,7 +64269,8 @@
 "cc": "MX",
 "alt": [
 "http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8",
-"http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8"
+"http://138.121.15.230:9002/DISTRITO-COMEDIA/index.m3u8",
+"https://streaming.onnethn.com/DISTRITO_COMEDIA_HD/playlist.m3u8"
 ]
 },
 {
