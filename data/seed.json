@@ -87502,7 +87502,17 @@
 "logo": "https://i.imgur.com/YPAM74x.jpeg",
 "ar": null,
 "cid": "MercyTV.sl",
-"cc": "SL"
+"cc": "SL",
+"hdr": {
+"fta.ektv.in": {
+"ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+}
+},
+"alt": [
+"https://5dd3981940faa.streamlock.net/mercytv/mercytv/playlist.m3u8",
+"https://fta.ektv.in/live/637/master.m3u8",
+"https://mumbai-edge.smartplaytv.in/MercyTV/index.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
