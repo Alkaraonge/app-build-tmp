@@ -16333,7 +16333,8 @@
 "cid": "NickJrClub.de",
 "cc": "DE",
 "alt": [
-"https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8"
+"https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8",
+"https://jmp2.uk/plu-5ddd7cb2cbb9010009b4fe32.m3u8"
 ]
 },
 {
@@ -24704,7 +24705,9 @@
 "https://jmp2.uk/plu-5f98487036af340008da1e37.m3u8",
 "https://jmp2.uk/plu-66c70033b1a34600087bb09a.m3u8",
 "https://jmp2.uk/plu-5d4af2ffa9506ab29cf38c38.m3u8",
-"https://jmp2.uk/plu-612ce5214bb5790007ad3016.m3u8"
+"https://jmp2.uk/plu-612ce5214bb5790007ad3016.m3u8",
+"https://jmp2.uk/plu-62b30beb81f89900071fc7b9.m3u8",
+"https://jmp2.uk/plu-62b1e4189f5db20007ff03be.m3u8"
 ]
 },
 {
@@ -24746,7 +24749,10 @@
 "https://jmp2.uk/plu-61728bb9ee3773000840c1fa.m3u8",
 "https://jmp2.uk/plu-5dc02a44a9518600094273ac.m3u8",
 "https://jmp2.uk/plu-5f2817d3d7573a00080f9175.m3u8",
-"https://jmp2.uk/plu-61f9597e78607000074f6c2a.m3u8"
+"https://jmp2.uk/plu-61f9597e78607000074f6c2a.m3u8",
+"https://jmp2.uk/plu-5f6a38eaa5b68b0007a00e7a.m3u8",
+"https://jmp2.uk/plu-61f9598588f86000078ee7d6.m3u8",
+"https://jmp2.uk/plu-61f957e051cca800076f2358.m3u8"
 ]
 },
 {
@@ -25833,7 +25839,8 @@
 "https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8",
 "https://jmp2.uk/plu-64f8a0c230ab3300084369b8.m3u8",
 "https://jmp2.uk/plu-6851407c21f49d1b9d177493.m3u8",
-"https://jmp2.uk/plu-685140bd21f49d1b9d177e21.m3u8"
+"https://jmp2.uk/plu-685140bd21f49d1b9d177e21.m3u8",
+"https://jmp2.uk/plu-685140f121f49d1b9d178249.m3u8"
 ]
 },
 {
@@ -25898,7 +25905,8 @@
 "cid": "NickelodeonToons.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-645952687cb4b100084ed52e.m3u8"
+"https://jmp2.uk/plu-645952687cb4b100084ed52e.m3u8",
+"https://jmp2.uk/plu-5ede448d3d50590007a4419e.m3u8"
 ]
 },
 {
@@ -26144,7 +26152,9 @@
 "cid": "PlutoTVJunior.us",
 "cc": "US",
 "alt": [
-"https://jmp2.uk/plu-5dcde2ac4bc6c500094ab45b.m3u8"
+"https://jmp2.uk/plu-5dcde2ac4bc6c500094ab45b.m3u8",
+"https://jmp2.uk/plu-5f1aa9bcd8160700076d45d1.m3u8",
+"https://jmp2.uk/plu-5f8ecb336537e8000764a17f.m3u8"
 ]
 },
 {
@@ -26466,7 +26476,10 @@
 "logo": "https://images.pluto.tv/channels/66588931a3865300085ca800/colorLogoPNG.png",
 "ar": null,
 "cid": "Bobleponge.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-5ffc8c345822750007e167de.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
@@ -26655,7 +26668,8 @@
 "alt": [
 "https://jmp2.uk/plu-69148c470155f9b136b5d856.m3u8",
 "https://jmp2.uk/plu-66fd35e44ca31f0008060b77.m3u8",
-"https://jmp2.uk/plu-68ac5543a1ac0c90f2c8943e.m3u8"
+"https://jmp2.uk/plu-68ac5543a1ac0c90f2c8943e.m3u8",
+"https://jmp2.uk/plu-69148c76e9dec35c9269a16c.m3u8"
 ]
 },
 {
@@ -27231,7 +27245,13 @@
 "logo": "https://images.pluto.tv/channels/620fd9f4afb9a80007a9c6d5/colorLogoPNG.png",
 "ar": null,
 "cid": "MTVTeenMom.us",
-"cc": "US"
+"cc": "US",
+"alt": [
+"https://jmp2.uk/plu-604f81a49ef73300070e554f.m3u8",
+"https://jmp2.uk/plu-5cffcf5686dfe15595fb3f56.m3u8",
+"https://jmp2.uk/plu-61c092157e1b8b0007372a35.m3u8",
+"https://jmp2.uk/plu-61c1df62b7672a0007b6c9ba.m3u8"
+]
 },
 {
 "cat": "KIDS",
@@ -33294,7 +33314,11 @@
 "alt": [
 "https://jmp2.uk/plu-5de91b7ea86ee60009d89e75.m3u8",
 "https://jmp2.uk/plu-68513950f212bedacf8ec48f.m3u8",
-"https://jmp2.uk/plu-64f89fcfd661bb00081ba45c.m3u8"
+"https://jmp2.uk/plu-64f89fcfd661bb00081ba45c.m3u8",
+"https://jmp2.uk/plu-6130d8dc943001000708548d.m3u8",
+"https://jmp2.uk/plu-685136fb33a52de120bbb086.m3u8",
+"https://jmp2.uk/plu-685137f4a1e091e16f2dd471.m3u8",
+"https://jmp2.uk/plu-685139b0f7d8b74b62f41c96.m3u8"
 ]
 },
 {
@@ -34001,7 +34025,8 @@
 "https://jmp2.uk/plu-64f9cccf110545000837912e.m3u8",
 "https://jmp2.uk/plu-5f9847fd513250000728a9a5.m3u8",
 "https://jmp2.uk/plu-62cd9641393d8400076f34db.m3u8",
-"https://jmp2.uk/plu-62cd9e0d10bb020007005628.m3u8"
+"https://jmp2.uk/plu-62cd9e0d10bb020007005628.m3u8",
+"https://jmp2.uk/plu-62cda0dfddc1040008fccacc.m3u8"
 ]
 },
 {
@@ -43614,7 +43639,8 @@
 "https://jmp2.uk/plu-654a59d483595c0008187514.m3u8",
 "https://jmp2.uk/plu-654a59742c1d33000865a797.m3u8",
 "https://jmp2.uk/plu-63a19eceb3d0eb0007439c34.m3u8",
-"https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8"
+"https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8",
+"https://jmp2.uk/plu-63eb95baa99571000898a078.m3u8"
 ]
 },
 {
@@ -43655,7 +43681,10 @@
 "https://jmp2.uk/plu-65cb77853ba51e00084cba02.m3u8",
 "https://jmp2.uk/plu-62ab579258cb950007811aad.m3u8",
 "https://jmp2.uk/plu-639b4eb4da3fda0008036f6e.m3u8",
-"https://jmp2.uk/plu-6478a9e4f77b61000817034b.m3u8"
+"https://jmp2.uk/plu-6478a9e4f77b61000817034b.m3u8",
+"https://jmp2.uk/plu-62ea43aa0c43540007f2db96.m3u8",
+"https://jmp2.uk/plu-5f77977bd924d80007eee60c.m3u8",
+"https://jmp2.uk/plu-639b4f14be012600070fe1be.m3u8"
 ]
 },
 {
@@ -43674,7 +43703,8 @@
 "https://jmp2.uk/plu-671656a37d5da50008de6514.m3u8",
 "https://jmp2.uk/plu-67164414e40c4a00087f450d.m3u8",
 "https://jmp2.uk/plu-671656dfdaad7f00085d2133.m3u8",
-"https://jmp2.uk/plu-6716571bc7626f000890c518.m3u8"
+"https://jmp2.uk/plu-6716571bc7626f000890c518.m3u8",
+"https://jmp2.uk/plu-671645c4529ac900080c9a0b.m3u8"
 ]
 },
 {
@@ -43774,7 +43804,8 @@
 "https://jmp2.uk/plu-62b30beb81f89900071fc7b9.m3u8",
 "https://jmp2.uk/plu-5adf96e3e738977e2c31cb04.m3u8",
 "https://jmp2.uk/plu-612ce5214bb5790007ad3016.m3u8",
-"https://jmp2.uk/plu-62e92a58f3e4290007290c96.m3u8"
+"https://jmp2.uk/plu-62e92a58f3e4290007290c96.m3u8",
+"https://jmp2.uk/plu-62b1e4189f5db20007ff03be.m3u8"
 ]
 },
 {
@@ -46428,7 +46459,11 @@
 "alt": [
 "https://jmp2.uk/plu-685137f4a1e091e16f2dd471.m3u8",
 "https://jmp2.uk/plu-68513950f212bedacf8ec48f.m3u8",
-"https://jmp2.uk/plu-64f89fcfd661bb00081ba45c.m3u8"
+"https://jmp2.uk/plu-64f89fcfd661bb00081ba45c.m3u8",
+"https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8",
+"https://jmp2.uk/plu-6130d8dc943001000708548d.m3u8",
+"https://jmp2.uk/plu-5de91b7ea86ee60009d89e75.m3u8",
+"https://jmp2.uk/plu-685139b0f7d8b74b62f41c96.m3u8"
 ]
 },
 {
@@ -46444,7 +46479,8 @@
 "https://jmp2.uk/plu-62cd9641393d8400076f34db.m3u8",
 "https://jmp2.uk/plu-5f9847fd513250000728a9a5.m3u8",
 "https://jmp2.uk/plu-64f9cccf110545000837912e.m3u8",
-"https://jmp2.uk/plu-62cda0dfddc1040008fccacc.m3u8"
+"https://jmp2.uk/plu-62cda0dfddc1040008fccacc.m3u8",
+"https://jmp2.uk/plu-5e98a911c881310007d7aae2.m3u8"
 ]
 },
 {
@@ -46472,7 +46508,10 @@
 "logo": null,
 "ar": null,
 "cid": null,
-"cc": "DE"
+"cc": "DE",
+"alt": [
+"https://jmp2.uk/plu-60f5fabf0721880007cd50e3.m3u8"
+]
 },
 {
 "cat": "EUROPE",
@@ -46613,7 +46652,8 @@
 "https://jmp2.uk/plu-61f957e051cca800076f2358.m3u8",
 "https://jmp2.uk/plu-61f9598588f86000078ee7d6.m3u8",
 "https://jmp2.uk/plu-5b4fc274694c027be6ed3eea.m3u8",
-"https://jmp2.uk/plu-5f6a38eaa5b68b0007a00e7a.m3u8"
+"https://jmp2.uk/plu-5f6a38eaa5b68b0007a00e7a.m3u8",
+"https://jmp2.uk/plu-61f9597e78607000074f6c2a.m3u8"
 ]
 },
 {
@@ -46645,7 +46685,8 @@
 "https://jmp2.uk/plu-61c097ec8bb1830008e3f962.m3u8",
 "https://jmp2.uk/plu-5812be1c249444e05d09cc50.m3u8",
 "https://jmp2.uk/plu-61c0b438244e50000758083b.m3u8",
-"https://jmp2.uk/plu-64a3f200f238ce0008d47247.m3u8"
+"https://jmp2.uk/plu-64a3f200f238ce0008d47247.m3u8",
+"https://jmp2.uk/plu-62e9289f8d467f0007fbc701.m3u8"
 ]
 },
 {
@@ -59230,7 +59271,8 @@
 "https://jmp2.uk/plu-61c1e88cd168ea0007068133.m3u8",
 "https://jmp2.uk/plu-61c098df897b9d00070375c8.m3u8",
 "https://jmp2.uk/plu-61c0b627e3ed94000793c18a.m3u8",
-"https://jmp2.uk/plu-62bdb1c5e25122000798ac79.m3u8"
+"https://jmp2.uk/plu-62bdb1c5e25122000798ac79.m3u8",
+"https://jmp2.uk/plu-628751bb7154a40007168843.m3u8"
 ]
 },
 {
@@ -73042,7 +73084,8 @@
 "https://jmp2.uk/plu-69148c76e9dec35c9269a16c.m3u8",
 "https://jmp2.uk/plu-69148c470155f9b136b5d856.m3u8",
 "https://jmp2.uk/plu-66fd35e44ca31f0008060b77.m3u8",
-"https://jmp2.uk/plu-68ac5543a1ac0c90f2c8943e.m3u8"
+"https://jmp2.uk/plu-68ac5543a1ac0c90f2c8943e.m3u8",
+"https://jmp2.uk/plu-655b7cbb2c46f300086f0afa.m3u8"
 ]
 },
 {
@@ -74609,7 +74652,8 @@
 "cc": "NO",
 "alt": [
 "https://jmp2.uk/plu-65787eefcbd0d60008f85b3f.m3u8",
-"https://jmp2.uk/plu-6540fec1770cf1000866b65b.m3u8"
+"https://jmp2.uk/plu-6540fec1770cf1000866b65b.m3u8",
+"https://jmp2.uk/plu-65788670b9adc40008025500.m3u8"
 ]
 },
 {
@@ -74718,7 +74762,8 @@
 "cid": null,
 "cc": "NO",
 "alt": [
-"https://jmp2.uk/plu-671b4dc049c4060008f91d3a.m3u8"
+"https://jmp2.uk/plu-671b4dc049c4060008f91d3a.m3u8",
+"https://jmp2.uk/plu-671b4e8bc7626f00089b7194.m3u8"
 ]
 },
 {
