@@ -540,7 +540,10 @@
 "logo": "https://i.imgur.com/Czxi7yk.png",
 "ar": "الشرق ديسكفري",
 "cid": "AsharqDiscovery.sa",
-"cc": "SA"
+"cc": "SA",
+"alt": [
+"https://live-discovery.asharq.com/asharq.m3u8"
+]
 },
 {
 "cat": "SAUDI",
@@ -550,7 +553,10 @@
 "logo": "https://i.imgur.com/v6VsFEt.png",
 "ar": "الشرق الوثائقية",
 "cid": "AsharqDocumentary.sa",
-"cc": "SA"
+"cc": "SA",
+"alt": [
+"https://live-documentary.asharq.com/asharq.m3u8"
+]
 },
 {
 "cat": "SAUDI",
@@ -2116,7 +2122,10 @@
 "logo": "https://i.imgur.com/M6K8cD3.jpeg",
 "ar": "الشرق راديو",
 "cid": "AsharqRadio.sa",
-"cc": "SA"
+"cc": "SA",
+"alt": [
+"https://live-radio.asharq.com/asharq.m3u8"
+]
 },
 {
 "cat": "SAUDI",
