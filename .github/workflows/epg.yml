@@ -1,0 +1,76 @@
+name: epg
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [tv-live-vip]
+    paths:
+      - '.github/workflows/epg.yml'
+      - 'tools/epg_filter.py'
+      - 'tools/epg_pack.py'
+
+concurrency:
+  group: epg
+  cancel-in-progress: false
+
+jobs:
+  epg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: tv-live-vip
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: جلب مشروع دليل البرامج
+        run: git clone --depth 1 https://github.com/iptv-org/epg epg-src
+
+      - name: تثبيت
+        working-directory: epg-src
+        run: npm install --no-audit --no-fund
+
+      - name: ترشيح القنوات الي تهمنا
+        run: python3 tools/epg_filter.py epg-src epg-work
+
+      - name: سحب المواعيد
+        working-directory: epg-src
+        continue-on-error: true
+        run: |
+          set +e
+          while read -r f; do
+            [ -z "$f" ] && continue
+            name=$(basename "$f" .channels.xml)
+            echo "::group::$name"
+            timeout 600 npx --yes epg-grabber \
+              --channels="../$f" \
+              --output="../epg-work/$name.guide.xml" \
+              --days=2 --maxConnections=10 --timeout=20000 \
+              || echo "فشل $name — نكمل"
+            echo "::endgroup::"
+          done < ../epg-work/sites.txt
+          ls -la ../epg-work || true
+
+      - name: تجميع الملف
+        run: python3 tools/epg_pack.py epg-work data/epg.json
+
+      - name: نشر
+        run: |
+          git config user.name "Ahmed Abdulkarim"
+          git config user.email "alkaraonge2@gmail.com"
+          if git diff --quiet -- data/epg.json; then
+            echo "ماكو تغيير"
+            exit 0
+          fi
+          git add data/epg.json
+          git commit -m "دليل البرامج: تحديث المواعيد"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X ours origin tv-live-vip && git push origin tv-live-vip && exit 0
+            sleep 7
+          done
+          exit 1

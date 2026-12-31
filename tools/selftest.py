@@ -26,6 +26,7 @@ VIEWPORTS = [
     # شاشتا سيارتَي المستخدم الحقيقيتين — كل تعديل ينفحص عليهن
     ('car-di100', 600, 1280),
     ('car-k65',   853, 480),
+    ('car-geely', 1280, 800),
     ('tv',       1920, 1080),
 ]
 
@@ -190,6 +191,56 @@ async def main():
                 for k, m in errs:
                     note('js-' + k, tag, m)
                 await ctx.close()
+
+        # ١ب) ريموت التلفزيون: نسوق التطبيق بالأسهم بس، بدون أي لمسة
+        ctx = await b.new_context(viewport={'width': 1920, 'height': 1080})
+        errs = []
+        pg = await page_for(ctx, a.html, data, errs)
+        who = """() => {const a=document.activeElement;
+            return (!a||a===document.body)?'':(a.tagName+'|'+((a.innerText||a.getAttribute('aria-label')||'').trim().split(String.fromCharCode(10))[0].slice(0,24)))}"""
+        moved, last = 0, await pg.evaluate(who)
+        for k in ('ArrowDown', 'ArrowDown', 'ArrowDown', 'ArrowRight', 'ArrowUp', 'ArrowLeft'):
+            await pg.keyboard.press(k)
+            await pg.wait_for_timeout(220)
+            now = await pg.evaluate(who)
+            if now and now != last:
+                moved += 1
+            last = now
+        if moved < 3:
+            note('tv-remote', 'tv/dpad', f'التركيز ما تحرك إلا {moved} مرات من 6 ضغطات')
+        if not await pg.evaluate("()=>document.getElementById('rot').classList.contains('tv')"):
+            note('tv-remote', 'tv/mode', 'وضع الريموت ما انفعّل')
+        ring = await pg.evaluate("""()=>{const a=document.activeElement;if(!a||a===document.body)return '';
+            const s=getComputedStyle(a);return (s.outlineStyle!=='none'&&parseFloat(s.outlineWidth)>1)||/rgb/.test(s.boxShadow)?'ok':''}""")
+        if not ring:
+            note('tv-remote', 'tv/focus-ring', 'العنصر المركّز بدون إطار واضح')
+        # القناة التالية والسابقة
+        try:
+            await pg.click('nav [data-go="tab:live"]')
+            await pg.wait_for_timeout(700)
+            gs = await pg.evaluate("()=>[...document.querySelectorAll('.chips button[data-g]')].map(x=>x.dataset.g)")
+            for g in gs:
+                if g != 'fav':
+                    await pg.click(f'.chips button[data-g="{g}"]')
+                    await pg.wait_for_timeout(800)
+                    break
+            els = await pg.query_selector_all('.list .ch[data-ch]')
+            if els:
+                await els[0].click()
+                await pg.wait_for_timeout(1200)
+            seq = []
+            for k in ('PageDown', 'PageDown', 'PageUp'):
+                await pg.keyboard.press(k)
+                await pg.wait_for_timeout(1100)
+                seq.append(await pg.evaluate(
+                    "()=>{const o=document.querySelector('.ch.on .n b')||document.querySelector('.tag.nm');return o?o.textContent.trim():''}"))
+            if len(set(x for x in seq if x)) < 2:
+                note('tv-remote', 'tv/channel-keys', 'زرّا القناة ما بدّلوا القناة: ' + str(seq))
+        except Exception as e:
+            note('tv-remote', 'tv/channel-keys', str(e)[:90])
+        for k, m in errs:
+            note('js-' + k, 'tv/remote', m)
+        await ctx.close()
 
         # ٢) كل مجموعات القنوات على مقاس الموبايل
         ctx = await b.new_context(viewport={'width': 390, 'height': 844})
