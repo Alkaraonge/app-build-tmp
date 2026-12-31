@@ -3945,7 +3945,10 @@
 "n": "France 24 Spanish",
 "u": "http://138.121.15.230:9002/FRANCE-24/index.m3u8",
 "logo": "https://dtil.tmsimg.com/assets/s159111_ld_h15_aa.png?lock=720x540",
-"ar": null
+"ar": null,
+"alt": [
+"https://live-evg8.tv360.bitel.com.pe/bitel/france24SRT/playlist.m3u8"
+]
 },
 {
 "cat": "VARIETY",
@@ -71655,7 +71658,8 @@
 "cid": "PrimaSport5.ro",
 "cc": "RO",
 "alt": [
-"http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8"
+"http://edge01.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8",
+"https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444111"
 ]
 },
 {
@@ -71921,7 +71925,8 @@
 }
 },
 "alt": [
-"https://live.colatvromania.com/cinemaraton/manifest"
+"https://live.colatvromania.com/cinemaraton/manifest",
+"https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444187"
 ]
 },
 {
