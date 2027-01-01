@@ -87010,7 +87010,10 @@
 "logo": "https://i.imgur.com/bmNA8hq.png",
 "ar": null,
 "cid": "Televida.cl",
-"cc": "CL"
+"cc": "CL",
+"alt": [
+"https://cnn.hostlagarto.com/televida/playlist.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
