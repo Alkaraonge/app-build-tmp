@@ -93,6 +93,10 @@ public class MainActivity extends Activity {
         web.addJavascriptInterface(new Bridge(), "Android");
         web.setWebViewClient(new Client());
         web.setWebChromeClient(new Chrome());
+        // حارس التشغيل: يمنع الشاشة السوداء على شاشات السيارات (جيلي Flyme Auto وغيرها)
+        String ver = "";
+        try { ver = getPackageManager().getPackageInfo(getPackageName(), 0).versionName; } catch (Exception ignore) {}
+        BootGuard.beforeLoad(this, web, "A-Live TV", ver);
         if (b != null) web.restoreState(b);
         else web.loadUrl("https://" + HOST + "/index.html");
         askPermsOnce();
@@ -148,7 +152,8 @@ public class MainActivity extends Activity {
                 }
             } catch (Exception ignore) {}
             try { ((ViewGroup) v.getParent()).removeView(v); v.destroy(); } catch (Exception ignore) {}
-            recreate();
+            // حلقة انهيارات (3 خلال دقيقتين) = شاشة سوداء بلا نهاية: نوقف ونعرض شاشة الحارس
+            if (BootGuard.rendererGone(MainActivity.this, Build.VERSION.SDK_INT >= 26 && d.didCrash())) recreate();
             return true;
         }
 
@@ -332,7 +337,7 @@ public class MainActivity extends Activity {
 
         /** الواجهة اشتغلت بنجاح — نثبّتها */
         @JavascriptInterface
-        public void webOk() { wp().edit().putBoolean("pending", false).apply(); }
+        public void webOk() { wp().edit().putBoolean("pending", false).apply(); BootGuard.ok(MainActivity.this); }
 
         /** تطبيق الواجهة الجديدة الآن */
         @JavascriptInterface
