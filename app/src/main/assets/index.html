@@ -1694,6 +1694,16 @@ input,textarea{-webkit-user-select:text;user-select:text}
       h.loadSource(u);
       h.attachMedia(v);
       h.on(Hls.Events.MANIFEST_PARSED, () => {
+        try {
+          if (perfOn2()) {
+            let cap = -1;
+            h.levels.forEach((l, i) => {
+              if (l.height && l.height <= 720) cap = i;
+            });
+            if (cap >= 0 && cap < h.levels.length - 1) h.autoLevelCapping = cap;
+          }
+        } catch (e) {
+        }
         v.play().catch(() => {
         });
         if (v.id === "vid") {
@@ -1702,6 +1712,32 @@ input,textarea{-webkit-user-select:text;user-select:text}
           renderQ2();
         }
       });
+      try {
+        if (v.id === "vid") {
+          let st = 0, sent = 0;
+          const t0 = Date.now();
+          v.addEventListener("waiting", () => {
+            st++;
+          });
+          const qi = setInterval(() => {
+            if (!v.isConnected || sent) {
+              clearInterval(qi);
+              return;
+            }
+            if (v.paused || Date.now() - t0 < 9e4) return;
+            sent = 1;
+            clearInterval(qi);
+            let q = {};
+            try {
+              q = v.getVideoPlaybackQuality() || {};
+            } catch (e) {
+            }
+            const lv = h.levels[h.currentLevel] || {};
+            track2("playq", { val: ("s" + st + " d" + (q.droppedVideoFrames || 0) + "/" + (q.totalVideoFrames || 0) + " " + (lv.height || v.videoHeight || 0) + "p b" + Math.round((h.bandwidthEstimate || 0) / 1e3) + " " + innerWidth + "x" + innerHeight + "@" + Math.round((window.devicePixelRatio || 1) * 10) / 10 + (perfOn2() ? " P" : "")).slice(0, 60) });
+          }, 5e3);
+        }
+      } catch (e) {
+      }
       h.on(Hls.Events.LEVEL_SWITCHED, (e, d) => {
         if (v.id === "vid") qTag2(h, d.level);
       });
@@ -2379,7 +2415,8 @@ input,textarea{-webkit-user-select:text;user-select:text}
     };
     setTimeout(() => t.remove(), act ? 12e3 : 3500);
   }, perfAuto2 = function() {
-    return innerWidth >= 1400 || innerWidth * innerHeight >= 15e5;
+    const r = window.devicePixelRatio || 1;
+    return innerWidth >= 1400 || innerWidth * innerHeight >= 15e5 || Math.min(innerWidth, innerHeight) >= 700 && innerWidth * innerHeight * r * r >= 3e6;
   }, perfOn2 = function() {
     return S.perf === void 0 || S.perf === null ? perfAuto2() : !!S.perf;
   }, perfApply2 = function() {
