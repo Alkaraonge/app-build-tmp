@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:59:09+00:00",
+ "updated": "2027-01-01T22:09:14+00:00",
  "reports_24h": [],
  "auto_fixes": [
   {
@@ -99,12 +99,6 @@
    "added_servers": 0
   },
   {
-   "id": "nidae-alislam-radio",
-   "name": "Nidae AlIslam Radio",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "fujairah-tv",
    "name": "الفجيرة",
    "reported": false,
@@ -171,12 +165,6 @@
    "added_servers": 0
   },
   {
-   "id": "cna-cha-ne-nord-africaine",
-   "name": "CNA (Chaîne Nord Africaine)",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "el-heddaf-tv",
    "name": "الهدّاف تي في",
    "reported": false,
@@ -197,12 +185,6 @@
   {
    "id": "eri-tv-1",
    "name": "ERi-TV 1",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "sahara-24",
-   "name": "صحراء 24",
    "reported": false,
    "added_servers": 0
   },
@@ -317,6 +299,12 @@
   {
    "id": "tiny-pop-1",
    "name": "Tiny Pop +1",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "giggle-mug",
+   "name": "Giggle Mug",
    "reported": false,
    "added_servers": 0
   },
@@ -585,6 +573,18 @@
    "added_servers": 0
   },
   {
+   "id": "global-news-saskatoon",
+   "name": "Global News Saskatoon",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "global-news-winnipeg",
+   "name": "Global News Winnipeg",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "cpac-en",
    "name": "CPAC (EN)",
    "reported": false,
@@ -651,6 +651,12 @@
    "added_servers": 0
   },
   {
+   "id": "plava-vinkova-ka",
+   "name": "Plava Vinkovačka",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "kanal-ri",
    "name": "Kanal Ri",
    "reported": false,
@@ -701,6 +707,24 @@
   {
    "id": "al-qahera-news",
    "name": "القاهرة الاخبارية",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mtv3",
+   "name": "MTV3",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "nelonen",
+   "name": "Nelonen",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mtv-sub",
+   "name": "MTV Sub",
    "reported": false,
    "added_servers": 0
   },
@@ -1149,6 +1173,12 @@
    "added_servers": 0
   },
   {
+   "id": "karbala-main",
+   "name": "كربلاء",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "alkass-1",
    "name": "الكأس 1",
    "reported": false,
@@ -1185,6 +1215,12 @@
    "added_servers": 0
   },
   {
+   "id": "tjk-tv",
+   "name": "TJK TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "arvan-tv",
    "name": "Arvan TV",
    "reported": false,
@@ -1193,12 +1229,6 @@
   {
    "id": "bir-tv",
    "name": "Bir TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "instant-saga",
-   "name": "Instant Saga",
    "reported": false,
    "added_servers": 0
   },
@@ -1317,20 +1347,8 @@
    "added_servers": 0
   },
   {
-   "id": "farscape",
-   "name": "Farscape",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "girlfriends",
    "name": "Girlfriends",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "highway-to-heaven",
-   "name": "Highway to Heaven",
    "reported": false,
    "added_servers": 0
   },
@@ -1343,18 +1361,6 @@
   {
    "id": "sensing-murder",
    "name": "Sensing Murder",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "wild-at-heart",
-   "name": "Wild at Heart",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "ghost-dimension",
-   "name": "Ghost Dimension",
    "reported": false,
    "added_servers": 0
   },
@@ -1569,8 +1575,50 @@
    "added_servers": 0
   },
   {
+   "id": "pluto-tv-retro-toons",
+   "name": "Pluto TV Retro Toons",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "pluto-tv-s-ries-fantastiques",
    "name": "Pluto TV Séries Fantastiques",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "pluto-tv-super-kids",
+   "name": "Pluto TV Super Kids",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "pluto-tv-teen",
+   "name": "Pluto TV Teen",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "pluto-tv-toons",
+   "name": "Pluto TV Toons",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "series-by-pluto-tv",
+   "name": "Series by Pluto TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tout-le-monde-d-teste-chris",
+   "name": "Tout le monde déteste Chris",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "true-crime-by-pluto-tv",
+   "name": "True Crime by Pluto TV",
    "reported": false,
    "added_servers": 0
   },
@@ -1593,8 +1641,8 @@
    "added_servers": 0
   },
   {
-   "id": "n24-doku",
-   "name": "N24 Doku",
+   "id": "mcleods-t-chter",
+   "name": "McLeods Töchter",
    "reported": false,
    "added_servers": 0
   },
@@ -1605,8 +1653,20 @@
    "added_servers": 0
   },
   {
+   "id": "pluto-tv-animals",
+   "name": "Pluto TV Animals",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "pluto-tv-britische-serien",
    "name": "Pluto TV Britische Serien",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "pluto-tv-bud-terence",
+   "name": "Pluto TV Bud & Terence",
    "reported": false,
    "added_servers": 0
   },
@@ -1629,12 +1689,6 @@
    "added_servers": 0
   },
   {
-   "id": "pluto-tv-haialarm",
-   "name": "Pluto TV Haialarm",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "pluto-tv-horror-serien",
    "name": "Pluto TV Horror-Serien",
    "reported": false,
@@ -1643,12 +1697,6 @@
   {
    "id": "pluto-tv-kult-comedies",
    "name": "Pluto TV Kult Comedies",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "pluto-tv-kultfilme",
-   "name": "Pluto TV Kultfilme",
    "reported": false,
    "added_servers": 0
   },
@@ -1677,6 +1725,12 @@
    "added_servers": 0
   },
   {
+   "id": "7x-music",
+   "name": "7X Music",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "9-plus-news",
    "name": "9 Plus News",
    "reported": false,
@@ -1701,32 +1755,20 @@
    "added_servers": 0
   },
   {
-   "id": "crimen-historia",
-   "name": "Crimen & Historia",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "historia-y-vida",
    "name": "Historia y Vida",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "voyages-saveurs",
-   "name": "Voyages & Saveurs",
+   "id": "7-televalencia",
+   "name": "7 TeleValencia",
    "reported": false,
    "added_servers": 0
   },
   {
    "id": "etna-espresso-channel",
    "name": "Etna Espresso Channel",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "lazio-style-channel-hd",
-   "name": "Lazio Style Channel HD",
    "reported": false,
    "added_servers": 0
   },
@@ -1785,18 +1827,6 @@
    "added_servers": 0
   },
   {
-   "id": "tv-a-folha",
-   "name": "TV A Folha",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "tv-brusque",
-   "name": "TV Brusque",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "tv-sim-cachoeiro",
    "name": "TV Sim Cachoeiro",
    "reported": false,
@@ -1823,12 +1853,6 @@
   {
    "id": "acumuladores-obsessivos",
    "name": "Acumuladores Obsessivos",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "assombra-es",
-   "name": "Assombrações",
    "reported": false,
    "added_servers": 0
   },
@@ -1869,24 +1893,6 @@
    "added_servers": 0
   },
   {
-   "id": "filmelier-tv",
-   "name": "Filmelier TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "inspetor-bugiganga",
-   "name": "Inspetor Bugiganga",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "mais-masterchef-brasil",
-   "name": "Mais MasterChef Brasil",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "milenio-televisi-n",
    "name": "Milenio Televisión",
    "reported": false,
@@ -1907,12 +1913,6 @@
   {
    "id": "azteca-deportes-premium",
    "name": "Azteca Deportes Premium",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "azteca-uno-1-hora",
-   "name": "Azteca UNO -1 hora",
    "reported": false,
    "added_servers": 0
   },
@@ -2031,50 +2031,20 @@
    "added_servers": 0
   },
   {
-   "id": "abtv-bariloche",
-   "name": "ABTV Bariloche",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "bragado-tv",
-   "name": "Bragado TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "japanim-tv",
    "name": "Japanim TV",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "bouke",
-   "name": "Bouke",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "telesambre",
-   "name": "Telesambre",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "tv-lux",
-   "name": "TV Lux",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "messatida-tv",
-   "name": "Messatida TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "xezer-tv",
    "name": "Xezer TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "chifeng-comprehensive-news-chanel",
+   "name": "Chifeng Comprehensive News Chanel",
    "reported": false,
    "added_servers": 0
   },
@@ -2091,8 +2061,20 @@
    "added_servers": 0
   },
   {
+   "id": "guangzhou-tv",
+   "name": "Guangzhou TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "tele-1",
    "name": "Tele 1",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "bet-visionaries",
+   "name": "BET Visionaries",
    "reported": false,
    "added_servers": 0
   },
@@ -2103,8 +2085,8 @@
    "added_servers": 0
   },
   {
-   "id": "blue-bloods",
-   "name": "Blue Bloods",
+   "id": "bonanza",
+   "name": "Bonanza",
    "reported": false,
    "added_servers": 0
   },
@@ -2129,6 +2111,12 @@
   {
    "id": "cine-amor",
    "name": "Cine Amor",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "cine-comedia",
+   "name": "Cine comedia",
    "reported": false,
    "added_servers": 0
   },
@@ -2301,18 +2289,6 @@
    "added_servers": 0
   },
   {
-   "id": "more-true-crime",
-   "name": "More True Crime",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "mtv-biggest-pop",
-   "name": "MTV Biggest Pop",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "mtv-flow-latino",
    "name": "MTV Flow Latino",
    "reported": false,
@@ -2457,8 +2433,8 @@
    "added_servers": 0
   },
   {
-   "id": "pluto-tv-true-crime",
-   "name": "Pluto TV True Crime",
+   "id": "pluto-tv-trending-now",
+   "name": "Pluto TV Trending Now",
    "reported": false,
    "added_servers": 0
   },
@@ -2477,6 +2453,12 @@
   {
    "id": "spike-pluto-tv",
    "name": "Spike Pluto TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "star-trek",
+   "name": "Star Trek",
    "reported": false,
    "added_servers": 0
   },
@@ -2531,6 +2513,12 @@
   {
    "id": "the-amazing-race",
    "name": "The Amazing Race",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "the-challenge",
+   "name": "The Challenge",
    "reported": false,
    "added_servers": 0
   },
@@ -2595,30 +2583,6 @@
    "added_servers": 0
   },
   {
-   "id": "vevo-true-school-hip-hop",
-   "name": "Vevo True School Hip-Hop",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "wild-n-out",
-   "name": "Wild 'N Out",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "yo-mtv",
-   "name": "Yo! MTV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "adrenalina-pura-tv",
-   "name": "Adrenalina Pura TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "avatar-a-lenda-de-aang",
    "name": "Avatar: A lenda de Aang",
    "reported": false,
@@ -2645,12 +2609,6 @@
   {
    "id": "diff-rent-strokes-arnold",
    "name": "Diff’rent Strokes Arnold",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "filmes-suspense",
-   "name": "Filmes Suspense",
    "reported": false,
    "added_servers": 0
   },
@@ -2739,6 +2697,12 @@
    "added_servers": 0
   },
   {
+   "id": "o-reino-infantil",
+   "name": "O Reino Infantil",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "oggy-e-as-baratas-tontas",
    "name": "Oggy e as Baratas Tontas",
    "reported": false,
@@ -2753,6 +2717,12 @@
   {
    "id": "pluto-tv-animais",
    "name": "Pluto TV Animais",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "pluto-tv-anime-a-o",
+   "name": "Pluto TV Anime Ação",
    "reported": false,
    "added_servers": 0
   },
@@ -2855,12 +2825,6 @@
   {
    "id": "pluto-tv-junior",
    "name": "Pluto TV Junior",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "pluto-tv-kids",
-   "name": "Pluto TV Kids",
    "reported": false,
    "added_servers": 0
   },
@@ -3027,12 +2991,6 @@
    "added_servers": 0
   },
   {
-   "id": "cheers",
-   "name": "Cheers",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "doc-martin",
    "name": "Doc Martin",
    "reported": false,
@@ -3087,12 +3045,6 @@
    "added_servers": 0
   },
   {
-   "id": "pluto-tv-comedy-movies",
-   "name": "Pluto TV Comedy Movies",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "pluto-tv-drama-movies",
    "name": "Pluto TV Drama Movies",
    "reported": false,
@@ -3135,26 +3087,8 @@
    "added_servers": 0
   },
   {
-   "id": "south-park-cartman-collection",
-   "name": "South Park: Cartman Collection",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "south-park-kenny-collection",
    "name": "South Park: Kenny Collection",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "south-park-kyle-collection",
-   "name": "South Park: Kyle Collection",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "south-park-stan-collection",
-   "name": "South Park: Stan Collection",
    "reported": false,
    "added_servers": 0
   },
@@ -3315,12 +3249,6 @@
    "added_servers": 0
   },
   {
-   "id": "pluto-tv-deportes",
-   "name": "Pluto TV Deportes",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "pluto-tv-dramas-coreanos",
    "name": "Pluto TV Dramas Coreanos",
    "reported": false,
@@ -3329,12 +3257,6 @@
   {
    "id": "pluto-tv-dramas-coreanos-teen",
    "name": "Pluto TV Dramas Coreanos Teen",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "pluto-tv-e-sports",
-   "name": "Pluto TV E-Sports",
    "reported": false,
    "added_servers": 0
   },
@@ -3543,12 +3465,6 @@
    "added_servers": 0
   },
   {
-   "id": "filamtv-network",
-   "name": "FilAmTV Network",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "the-nanny",
    "name": "The Nanny",
    "reported": false,
@@ -3563,12 +3479,6 @@
   {
    "id": "always-funny",
    "name": "Always Funny",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "america-s-next-top-model",
-   "name": "America's Next Top Model",
    "reported": false,
    "added_servers": 0
   },
@@ -4065,44 +3975,14 @@
    "added_servers": 0
   },
   {
-   "id": "sitcom-legends",
-   "name": "Sitcom Legends",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "sketchy-af",
-   "name": "Sketchy AF",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "smithsonian-channel-selects",
    "name": "Smithsonian Channel Selects",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "spike-outdoors",
-   "name": "Spike Outdoors",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "stargate",
    "name": "Stargate",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "strawberry-shortcake-and-friends",
-   "name": "Strawberry Shortcake and Friends",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "supermarket-sweep",
-   "name": "Supermarket Sweep",
    "reported": false,
    "added_servers": 0
   },
@@ -4131,8 +4011,8 @@
    "added_servers": 0
   },
   {
-   "id": "the-love-boat",
-   "name": "The Love Boat",
+   "id": "the-nba-channel",
+   "name": "The NBA Channel",
    "reported": false,
    "added_servers": 0
   },
@@ -4149,32 +4029,8 @@
    "added_servers": 0
   },
   {
-   "id": "tiktok-radio",
-   "name": "TikTok Radio",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "tony-robbins-network",
-   "name": "Tony Robbins Network",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "top-rank-classics",
    "name": "Top Rank Classics",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "tough-jobs",
-   "name": "Tough Jobs",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "tv-land-sitcoms",
-   "name": "TV Land Sitcoms",
    "reported": false,
    "added_servers": 0
   },
@@ -4197,32 +4053,20 @@
    "added_servers": 0
   },
   {
+   "id": "vevo-regional-mexicano",
+   "name": "Vevo Regional Mexicano",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "vevo-rock",
    "name": "Vevo Rock",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "vh1-queens-of-reality",
-   "name": "VH1 Queens of Reality",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "vidas-extremas",
    "name": "Vidas Extremas",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "warner-bros-tv-say-yes-to-the-dress",
-   "name": "Warner Bros. TV Say Yes to the Dress",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "weathernation-los-angeles",
-   "name": "WeatherNation Los Angeles",
    "reported": false,
    "added_servers": 0
   },
@@ -4301,6 +4145,12 @@
   {
    "id": "pluto-tv-desenhos-cl-ssicos",
    "name": "Pluto TV Desenhos Clássicos",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "pluto-tv-hist-ria",
+   "name": "Pluto TV História",
    "reported": false,
    "added_servers": 0
   },
@@ -4467,12 +4317,6 @@
    "added_servers": 0
   },
   {
-   "id": "daria",
-   "name": "Daria",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "historias-de-ultratumba",
    "name": "Historias de Ultratumba",
    "reported": false,
@@ -4559,6 +4403,24 @@
   {
    "id": "telemundo-al-d-a",
    "name": "Telemundo Al Día",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "wfmz-dorney-park-camera",
+   "name": "WFMZ Dorney Park Camera",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "wfmz-pennst-camera",
+   "name": "WFMZ PennST camera",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "wfmz-ppl-tower-camera",
+   "name": "WFMZ PPL Tower Camera",
    "reported": false,
    "added_servers": 0
   },
@@ -4731,6 +4593,12 @@
    "added_servers": 0
   },
   {
+   "id": "ocn-tv",
+   "name": "OCN TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "radio-tele-sentinel",
    "name": "Radio Tele Sentinel",
    "reported": false,
@@ -4791,12 +4659,6 @@
    "added_servers": 0
   },
   {
-   "id": "awsn",
-   "name": "AWSN",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "bet-pluto-tv-2",
    "name": "BET Pluto TV",
    "reported": false,
@@ -4829,18 +4691,6 @@
   {
    "id": "curzon-cinema",
    "name": "Curzon Cinema",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "dinner-date",
-   "name": "Dinner Date",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "earth-final-conflict",
-   "name": "Earth: Final Conflict",
    "reported": false,
    "added_servers": 0
   },
@@ -4905,20 +4755,8 @@
    "added_servers": 0
   },
   {
-   "id": "pluto-tv-comedy-movies-2",
-   "name": "Pluto TV Comedy Movies",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "pluto-tv-crime-drama-2",
    "name": "Pluto TV Crime Drama",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "pluto-tv-kids-2",
-   "name": "Pluto TV Kids",
    "reported": false,
    "added_servers": 0
   },
@@ -5049,12 +4887,6 @@
    "added_servers": 0
   },
   {
-   "id": "blue-bloods-2",
-   "name": "Blue Bloods",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "bob-l-ponge-2",
    "name": "Bob l'éponge",
    "reported": false,
@@ -5073,44 +4905,8 @@
    "added_servers": 0
   },
   {
-   "id": "charlotte-aux-fraises",
-   "name": "Charlotte aux Fraises",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "cheers-2",
-   "name": "Cheers",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "cnn-headlines-international",
-   "name": "CNN Headlines International",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "daria-2",
-   "name": "Daria",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "dawson",
    "name": "Dawson",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "diane-femme-flic",
-   "name": "Diane femme flic",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "digimon-adventure",
-   "name": "Digimon Adventure",
    "reported": false,
    "added_servers": 0
   },
@@ -5361,6 +5157,18 @@
    "added_servers": 0
   },
   {
+   "id": "pluto-tv-space",
+   "name": "Pluto TV Space",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "pluto-tv-star-trek",
+   "name": "Pluto TV Star Trek",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "pluto-tv-star-trek-animation",
    "name": "Pluto TV Star Trek: Animation",
    "reported": false,
@@ -5487,8 +5295,20 @@
    "added_servers": 0
   },
   {
+   "id": "pluto-tv-notti-di-passione",
+   "name": "Pluto TV Notti di Passione",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "pluto-tv-serie-crime",
    "name": "Pluto TV Serie Crime",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "pluto-tv-serie-sci-fi",
+   "name": "Pluto TV Serie Sci-Fi",
    "reported": false,
    "added_servers": 0
   },
@@ -5541,6 +5361,12 @@
    "added_servers": 0
   },
   {
+   "id": "pluto-tv-alien-invasion",
+   "name": "Pluto TV Alien Invasion",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "pluto-tv-american-true-crime",
    "name": "Pluto TV American True Crime",
    "reported": false,
@@ -5573,6 +5399,12 @@
   {
    "id": "pluto-tv-fantasy-horror",
    "name": "Pluto TV Fantasy & Horror",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "pluto-tv-investigation",
+   "name": "Pluto TV Investigation",
    "reported": false,
    "added_servers": 0
   },
@@ -5615,6 +5447,24 @@
   {
    "id": "pluto-tv-cat-strofes",
    "name": "Pluto TV Catástrofes",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "pluto-tv-cine-comedia",
+   "name": "Pluto TV Cine Comedia",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "pluto-tv-cine-de-autor",
+   "name": "Pluto TV Cine de autor",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "pluto-tv-cine-rom-ntico",
+   "name": "Pluto TV Cine Romántico",
    "reported": false,
    "added_servers": 0
   },
@@ -5865,12 +5715,6 @@
    "added_servers": 0
   },
   {
-   "id": "dominance-fc-tv",
-   "name": "Dominance FC TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "don-matteo",
    "name": "Don Matteo",
    "reported": false,
@@ -5943,12 +5787,6 @@
    "added_servers": 0
   },
   {
-   "id": "hausmeister-krause",
-   "name": "Hausmeister Krause",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "icarly",
    "name": "iCarly",
    "reported": false,
@@ -5991,12 +5829,6 @@
    "added_servers": 0
   },
   {
-   "id": "kultkrimi-ein-fall-f-r-zwei",
-   "name": "KultKrimi: Ein Fall für zwei",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "kultkrimi-k-stenwache",
    "name": "KultKrimi: Küstenwache",
    "reported": false,
@@ -6029,12 +5861,6 @@
   {
    "id": "missions",
    "name": "Missions",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "mork-vom-ork",
-   "name": "Mork vom Ork",
    "reported": false,
    "added_servers": 0
   },
@@ -6129,12 +5955,6 @@
    "added_servers": 0
   },
   {
-   "id": "pluto-tv-true-crime-2",
-   "name": "Pluto TV True Crime",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "profiling-paris",
    "name": "Profiling Paris",
    "reported": false,
@@ -6161,12 +5981,6 @@
   {
    "id": "red-shoe-diaries",
    "name": "Red Shoe Diaries",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "rules-of-engagement",
-   "name": "Rules of Engagement",
    "reported": false,
    "added_servers": 0
   },
@@ -6207,26 +6021,8 @@
    "added_servers": 0
   },
   {
-   "id": "south-park-cartman-collection-2",
-   "name": "South Park: Cartman Collection",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "south-park-kenny-collection-2",
    "name": "South Park: Kenny Collection",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "south-park-kyle-collection-2",
-   "name": "South Park: Kyle Collection",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "south-park-stan-collection-2",
-   "name": "South Park: Stan Collection",
    "reported": false,
    "added_servers": 0
   },
@@ -6531,20 +6327,8 @@
    "added_servers": 0
   },
   {
-   "id": "prudent-media",
-   "name": "Prudent Media",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "sathiyam-tv",
    "name": "Sathiyam TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "suriyan-tv",
-   "name": "Suriyan TV",
    "reported": false,
    "added_servers": 0
   },
@@ -6581,6 +6365,12 @@
   {
    "id": "knock-bhakti",
    "name": "Knock Bhakti",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "malappuram-cable-vision",
+   "name": "Malappuram Cable Vision",
    "reported": false,
    "added_servers": 0
   },
@@ -6897,12 +6687,6 @@
    "added_servers": 0
   },
   {
-   "id": "odeon-24",
-   "name": "Odeon 24",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "prima-tv-sicilia",
    "name": "Prima TV Sicilia",
    "reported": false,
@@ -6927,8 +6711,116 @@
    "added_servers": 0
   },
   {
-   "id": "tv-brasil-oeste",
-   "name": "TV Brasil Oeste",
+   "id": "masterchef-brasil-profissionais",
+   "name": "MasterChef Brasil Profissionais",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mist-rios-sem-solu-o",
+   "name": "Mistérios sem Solução",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "moranguinho",
+   "name": "Moranguinho",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "o-homem-que-veio-do-c-u",
+   "name": "O Homem que veio do Céu",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "os-arquivos-do-fbi",
+   "name": "Os Arquivos do FBI",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "os-padrinhos-m-gicos",
+   "name": "Os Padrinhos Mágicos",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "os-smurfs",
+   "name": "Os Smurfs",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "pegadinhas-just-for-laughs",
+   "name": "Pegadinhas Just for Laughs",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "popeye",
+   "name": "Popeye",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "portatv",
+   "name": "PORTATV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "racer-brasil",
+   "name": "RACER Brasil",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "salon-line",
+   "name": "Salon Line",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "sft-combat",
+   "name": "SFT Combat",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "sony-one-shark-tank-brasil",
+   "name": "Sony One Shark Tank Brasil",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "super-onze",
+   "name": "Super Onze",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tastemade-casa",
+   "name": "Tastemade Casa",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "tastemade-viagem",
+   "name": "Tastemade Viagem",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "the-walking-dead-by-amc",
+   "name": "The Walking Dead by AMC",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "times-brasil-cnbc",
+   "name": "Times Brasil | CNBC",
    "reported": false,
    "added_servers": 0
   },
@@ -7047,8 +6939,8 @@
    "added_servers": 0
   },
   {
-   "id": "uaa-tv",
-   "name": "UAA TV",
+   "id": "cb-tv-michoacan",
+   "name": "CB TV Michoacan",
    "reported": false,
    "added_servers": 0
   },
@@ -7065,8 +6957,8 @@
    "added_servers": 0
   },
   {
-   "id": "canal-pulpo-tv",
-   "name": "Canal Pulpo TV",
+   "id": "canal-13-la-rioja",
+   "name": "Canal 13 La Rioja",
    "reported": false,
    "added_servers": 0
   },
@@ -7221,80 +7113,8 @@
    "added_servers": 0
   },
   {
-   "id": "history-warfare",
-   "name": "History & Warfare",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "income-property",
-   "name": "Income Property",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "king-of-queens",
-   "name": "King of Queens",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "kitchen-battles",
-   "name": "Kitchen Battles",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "leave-it-to-bryan",
-   "name": "Leave it to Bryan",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "life-legend-of-wyatt-earp",
    "name": "Life & Legend of Wyatt Earp",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "max-ruby",
-   "name": "Max & Ruby",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "nonstop-drama",
-   "name": "Nonstop Drama",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "radio-canada-info",
-   "name": "Radio-Canada INFO",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "reno-duo",
-   "name": "Reno Duo",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "reno-rehab",
-   "name": "Reno Rehab",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "romance-365",
-   "name": "Romance 365",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "scare-tactics",
-   "name": "Scare Tactics",
    "reported": false,
    "added_servers": 0
   },
@@ -7305,26 +7125,20 @@
    "added_servers": 0
   },
   {
-   "id": "the-dick-van-dyke-show",
-   "name": "The Dick Van Dyke Show",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "the-dog-whisperer-with-caesar-millan",
-   "name": "The Dog Whisperer with Caesar Millan",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "the-weather-network",
    "name": "The Weather Network",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "thrillers-365",
-   "name": "Thrillers 365",
+   "id": "azan-tv",
+   "name": "Azan TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "deshebideshe-tv",
+   "name": "DesheBideshe TV",
    "reported": false,
    "added_servers": 0
   },
@@ -7337,6 +7151,12 @@
   {
    "id": "sohail-tv",
    "name": "Sohail TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "reload-play",
+   "name": "Reload Play",
    "reported": false,
    "added_servers": 0
   },
@@ -7359,8 +7179,26 @@
    "added_servers": 0
   },
   {
+   "id": "jiangsu-public-news-channel",
+   "name": "Jiangsu Public & News Channel",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "qinghai-tv",
    "name": "Qinghai TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "yichang-sanxia-general-channel",
+   "name": "Yichang Sanxia General Channel",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "yichang-sanxia-travel-life-channel",
+   "name": "Yichang Sanxia Travel & Life Channel",
    "reported": false,
    "added_servers": 0
   },
@@ -7401,6 +7239,12 @@
    "added_servers": 0
   },
   {
+   "id": "jambi-tv",
+   "name": "Jambi TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "madani-tv",
    "name": "Madani TV",
    "reported": false,
@@ -7415,6 +7259,18 @@
   {
    "id": "rinjani-tv",
    "name": "Rinjani TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "smtv",
+   "name": "SMTV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "mindanow-network",
+   "name": "Mindanow Network",
    "reported": false,
    "added_servers": 0
   },
@@ -7439,6 +7295,12 @@
   {
    "id": "htvc-movies",
    "name": "HTVC Movies",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "on-sports",
+   "name": "ON Sports+",
    "reported": false,
    "added_servers": 0
   },
@@ -7613,6 +7475,12 @@
   {
    "id": "digi-life",
    "name": "Digi Life",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "bet",
+   "name": "BET",
    "reported": false,
    "added_servers": 0
   },
@@ -7899,6 +7767,18 @@
    "added_servers": 0
   },
   {
+   "id": "pluto-tv-alien-invasion-2",
+   "name": "Pluto TV Alien Invasion",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "pluto-tv-danske-klassikere",
+   "name": "Pluto TV Danske klassikere",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "pluto-tv-dokumentar",
    "name": "Pluto TV Dokumentar",
    "reported": false,
@@ -7925,6 +7805,30 @@
   {
    "id": "pluto-tv-klassiske-tegnefilm",
    "name": "Pluto TV Klassiske tegnefilm",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "pluto-tv-kultfilm",
+   "name": "Pluto TV Kultfilm",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "pluto-tv-romantik",
+   "name": "Pluto TV Romantik",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "pluto-tv-space-2",
+   "name": "Pluto TV Space",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "pluto-tv-star-trek-2",
+   "name": "Pluto TV Star Trek",
    "reported": false,
    "added_servers": 0
   },
@@ -8271,12 +8175,6 @@
    "added_servers": 0
   },
   {
-   "id": "best-of-paradise-hotel-finalveckan",
-   "name": "Best of Paradise Hotel: Finalveckan",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "best-of-paradise-hotel-kyssar-k-rlek",
    "name": "Best of Paradise Hotel: Kyssar & kärlek",
    "reported": false,
@@ -8327,12 +8225,6 @@
   {
    "id": "klovn",
    "name": "Klovn",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "lyxf-llan",
-   "name": "Lyxfällan",
    "reported": false,
    "added_servers": 0
   },
@@ -8397,20 +8289,44 @@
    "added_servers": 0
   },
   {
-   "id": "afterwork-tv",
-   "name": "Afterwork TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "america-s-next-top-model-2",
-   "name": "America's Next Top Model",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "beauty-and-the-beast",
    "name": "Beauty and the Beast",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "best-of-magnus-midtb",
+   "name": "Best of Magnus Midtbø",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "crime-scene-solvers",
+   "name": "Crime Scene Solvers",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "dance-moms",
+   "name": "Dance Moms",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "diagnosis-murder",
+   "name": "Diagnosis Murder",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "dr-quinn-medicine-woman",
+   "name": "Dr. Quinn Medicine Woman",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "dynastiet",
+   "name": "Dynastiet",
    "reported": false,
    "added_servers": 0
   },
@@ -8739,6 +8655,12 @@
    "added_servers": 0
   },
   {
+   "id": "balapan-international",
+   "name": "Balapan International",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "unifranz",
    "name": "Unifranz",
    "reported": false,
@@ -8841,14 +8763,14 @@
    "added_servers": 0
   },
   {
-   "id": "karibena",
-   "name": "Karibena",
+   "id": "radio-rumba-tv",
+   "name": "Radio Rumba TV",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "radio-rumba-tv",
-   "name": "Radio Rumba TV",
+   "id": "radio-uno-tacna",
+   "name": "Radio Uno Tacna",
    "reported": false,
    "added_servers": 0
   },
@@ -8861,6 +8783,12 @@
   {
    "id": "krc-tv",
    "name": "KRC TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "doxa-tv",
+   "name": "Doxa TV",
    "reported": false,
    "added_servers": 0
   },
@@ -8879,6 +8807,12 @@
   {
    "id": "tsv",
    "name": "TSV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "discovery-channel-southeast-asia",
+   "name": "Discovery Channel Southeast Asia",
    "reported": false,
    "added_servers": 0
   },
@@ -8967,6 +8901,12 @@
    "added_servers": 0
   },
   {
+   "id": "tdk-42",
+   "name": "TDK 42",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "plex-tv",
    "name": "PLEX TV",
    "reported": false,
@@ -9005,6 +8945,18 @@
   {
    "id": "spc-canal-15",
    "name": "SPC Canal 15",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "sucremanta-tv",
+   "name": "Sucremanta TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "unitel-santa-cruz",
+   "name": "Unitel Santa Cruz",
    "reported": false,
    "added_servers": 0
   },
@@ -9083,12 +9035,6 @@
   {
    "id": "radio-tv-el-arca-del-pacto",
    "name": "Radio TV El Arca del Pacto",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
-   "id": "telefuturo",
-   "name": "Telefuturo",
    "reported": false,
    "added_servers": 0
   },
@@ -9249,12 +9195,6 @@
    "added_servers": 0
   },
   {
-   "id": "eduvision",
-   "name": "Eduvision",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "kalu-tv",
    "name": "Kalu TV",
    "reported": false,
@@ -9273,8 +9213,8 @@
    "added_servers": 0
   },
   {
-   "id": "tele-mocoa-canal-10",
-   "name": "Tele Mocoa Canal 10",
+   "id": "tvgracia",
+   "name": "TVGracia",
    "reported": false,
    "added_servers": 0
   },
@@ -9293,6 +9233,12 @@
   {
    "id": "canal-1-nuble",
    "name": "Canal 1 Nuble",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "chiloe-red-25",
+   "name": "Chiloe Red 25",
    "reported": false,
    "added_servers": 0
   },
@@ -9321,6 +9267,12 @@
    "added_servers": 0
   },
   {
+   "id": "t-vinet",
+   "name": "T-Vinet",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "umagtv",
    "name": "UMAGTV",
    "reported": false,
@@ -9333,20 +9285,14 @@
    "added_servers": 0
   },
   {
-   "id": "tam-tv",
-   "name": "TAM TV",
-   "reported": false,
-   "added_servers": 0
-  },
-  {
    "id": "para-so-tv",
    "name": "Paraíso TV",
    "reported": false,
    "added_servers": 0
   },
   {
-   "id": "triunfo-96-9-fm-tv",
-   "name": "Triunfo 96.9 FM TV",
+   "id": "espoir-tv",
+   "name": "Espoir TV",
    "reported": false,
    "added_servers": 0
   },
@@ -9363,8 +9309,14 @@
    "added_servers": 0
   },
   {
-   "id": "cenovision-hd",
-   "name": "Cenovision HD",
+   "id": "amenuveve-tv",
+   "name": "Amenuveve TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "claro-visi-n-tv",
+   "name": "Claro Visión TV",
    "reported": false,
    "added_servers": 0
   },
@@ -9373,6 +9325,12 @@
    "name": "Musavision",
    "reported": false,
    "added_servers": 0
+  },
+  {
+   "id": "valle-nuevo-tv",
+   "name": "Valle Nuevo TV",
+   "reported": false,
+   "added_servers": 1
   },
   {
    "id": "extrema-tv-2",
@@ -9393,8 +9351,26 @@
    "added_servers": 0
   },
   {
+   "id": "media-tv",
+   "name": "Media TV",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "teleselva",
+   "name": "Teleselva",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
    "id": "bx-inform",
    "name": "BX Inform",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "metaleitor-tv",
+   "name": "Metaleitor TV",
    "reported": false,
    "added_servers": 0
   },
@@ -9539,6 +9515,12 @@
   {
    "id": "willamette-falls-media-center",
    "name": "Willamette Falls Media Center",
+   "reported": false,
+   "added_servers": 0
+  },
+  {
+   "id": "aabc-tv",
+   "name": "AABC TV",
    "reported": false,
    "added_servers": 0
   },

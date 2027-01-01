@@ -88662,7 +88662,10 @@
 "logo": "https://i.imgur.com/RvIkFxp.png",
 "ar": null,
 "cid": "ValleNuevoTV.do",
-"cc": "DO"
+"cc": "DO",
+"alt": [
+"https://vtm2.msinteractiva.com/vallenuevotv2/vallenuevotv2/playlist.m3u8"
+]
 },
 {
 "cat": "AMERICAS",
