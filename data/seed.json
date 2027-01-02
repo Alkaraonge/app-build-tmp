@@ -3577,7 +3577,8 @@
 "cid": "ElHeddafTV.dz",
 "cc": "DZ",
 "alt": [
-"http://edge02.cdn.omxx.net/live/ar/dz/xx/el_heddaf/index.m3u8"
+"http://edge02.cdn.omxx.net/live/ar/dz/xx/el_heddaf/index.m3u8",
+"https://live.elheddaftv.com:8081/elheddaftvlv/index.fmp4.m3u8"
 ]
 },
 {
@@ -82023,7 +82024,10 @@
 "logo": "https://i.imgur.com/cQWNh3L.png",
 "ar": null,
 "cid": "CRTV.cm",
-"cc": "CM"
+"cc": "CM",
+"alt": [
+"https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8"
+]
 },
 {
 "cat": "AFRICA",
