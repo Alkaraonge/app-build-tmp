@@ -83223,7 +83223,10 @@
 "logo": "https://i.imgur.com/h4FQuIz.jpg",
 "ar": null,
 "cid": "MagicaTv.ec",
-"cc": "EC"
+"cc": "EC",
+"alt": [
+"https://streaming.hostpannel.lat/hls/video_73/index.m3u8"
+]
 },
 {
 "cat": "EUROPE",
